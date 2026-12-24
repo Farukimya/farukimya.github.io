@@ -220,6 +220,20 @@
     "tyt",
     "ogretmen"
    ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat TYT · Maddenin Hâlleri",
+   "alt": "Konu anlatımı ve 12 soru, 13 sayfa",
+   "yol": "dosya/TYT_Kimya_Modulu_Maddenin_Halleri.pdf",
+   "tarih": "2026-12-25",
+   "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 2.5,
+   "anahtar": "katı sıvı gaz plazma hâl değişimi amorf kristal viskozite buhar basıncı kaynama buharlaşma bağıl nem"
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
    "tur": "Deneme",
    "baslik": "Eski müfredat TYT · 15 Tarama Denemesi",
    "alt": "7'şer soru, kolaydan zora, kazanım analizli",
