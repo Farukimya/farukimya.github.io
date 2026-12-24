@@ -45,6 +45,20 @@
   },
   {
    "sinif": [
+    "ogretmen",
+    11
+   ],
+   "tur": "Animasyon",
+   "baslik": "Kimyasal Denge · Tahmin et, ölç, açıkla",
+   "alt": "Akıllı tahtada açılır, internetsiz de çalışır",
+   "yol": "animasyon/kimyasal_denge.html",
+   "tarih": "2026-12-24",
+   "grup": "Akıllı tahta animasyonları",
+   "sira": 2,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
     "tyt",
     "ogretmen"
    ],
