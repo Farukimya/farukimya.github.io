@@ -609,6 +609,20 @@
    "tarih": "2026-12-24",
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.5
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat AYT · Çözünürlük Dengesi",
+   "alt": "Konu anlatımı ve 54 soru, 19 sayfa",
+   "yol": "dosya/AYT_Kimya_Modulu_Cozunurluk_Dengesi.pdf",
+   "tarih": "2026-12-25",
+   "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 3.5,
+   "anahtar": "çözünürlük çarpımı Kçç ortak iyon çökelme sertlik"
   }
  ],
  "videolar": [
