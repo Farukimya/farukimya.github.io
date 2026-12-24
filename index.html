@@ -58,6 +58,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .kart b{display:block;font-size:15.5px;line-height:1.25}.kart span{display:block;font-size:13.5px;color:var(--g);margin-top:2px}
 .kart em{font-style:normal;font-size:12px;font-weight:700;background:var(--sari);color:var(--lac);padding:1px 6px;border-radius:5px;margin-left:6px;white-space:nowrap}
 .duy i{align-content:center;line-height:1.05}.duy i b{font-size:19px;line-height:1}.duy i small{font-size:12px;font-weight:700}.duy{align-items:start}.duy u{display:block;font-size:12.5px;font-weight:700;color:#0c5b6b;text-decoration:none;margin-top:4px}
+.im{width:42px;height:42px;display:block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.hucre .im{margin-left:-3px}.bolum .im{width:36px;height:36px}
 .hepsi{display:inline-block;margin-top:10px;font-weight:700;color:inherit}
 .videolar{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
 .video{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden;text-decoration:none}
@@ -133,7 +134,7 @@ const icinde = (x, s) => [].concat(x.sinif).map(String).includes(s);
 const grubu = (x, ad) => (x.grup || '').startsWith(ad);
 const sinifSayfasi = (n, r, p) => ({im: n + '.', ad: n + '. Sınıf', kutu: 'Sınıf', alt: 'Ders ve yazılı', r, p, sec: x => icinde(x, n), vid: x => icinde(x, n)});
 // Bölümler. Adres #9, #tyt, #ogretmen gibi doğrudan paylaşılabilir.
-// r, p: kutunun koyu ve açık rengi, im: kutudaki simge, sec: bölüme giren dosyalar, vid: bölüme giren videolar
+// r, p: kutunun koyu ve açık rengi, im: kutudaki yazı (9., TYT) ya da simgenin SVG çizgisi, sec: bölüme giren dosyalar, vid: bölüme giren videolar
 const BOLUM = {
   9: sinifSayfasi('9', '#0a7f63', '#12a37f'),
   10: sinifSayfasi('10', '#6d3bd1', '#8f63ee'),
@@ -142,17 +143,17 @@ const BOLUM = {
     not: 'Ders anlatım modülleri ve denemeler. 9 ve 10. sınıflar için Maarif denemeleri ayrıca verilmiştir.'},
   ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Ders anlatım modülleri', r: '#1558ab', p: '#2f7fe0', sec: x => grubu(x, 'AYT') || x.tur === 'Animasyon' && icinde(x, 'ayt'),
     not: "Ders anlatım modülleri: konu anlatımı, örnekler ve sorular. 2027 YKS'ye girecekler içindir."},
-  cikmis: {im: 'Çı', ad: 'Çıkmış Sorular', alt: 'TYT, AYT, MSÜ', r: '#8a5a00', p: '#b77a08', sec: () => false,
+  cikmis: {im: 'M6 3h9l4 4v14H6zM15 3v4h4M9 13l2.2 2.2L15.5 11', ad: 'Çıkmış Sorular', alt: 'TYT, AYT, MSÜ', r: '#8a5a00', p: '#b77a08', sec: () => false,
     not: 'Soru kitapçıkları ve cevap anahtarları ÖSYM\'nin kendi sitesinde açılır. Kimya soruları TYT kitapçığında Fen Bilimleri Testi 8-14, AYT kitapçığında Fen Bilimleri Testi 15-27. sorulardır.'},
-  ogretmen: {im: 'Öğ', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#1f3a8a', p: '#3b5fc9', sec: x => icinde(x, 'ogretmen'),
+  ogretmen: {im: 'M3 4h18v12H3zM12 16v5M8 21h8M7 8h7M7 12h4', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#1f3a8a', p: '#3b5fc9', sec: x => icinde(x, 'ogretmen'),
     not: 'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez.'},
-  proje: {im: 'Pr', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', p: '#2f9a58', sec: x => grubu(x, 'Proje'),
+  proje: {im: 'M9.5 3h5M10.5 3v6L5 19a1.4 1.4 0 0 0 1.2 2h11.6a1.4 1.4 0 0 0 1.2-2L13.5 9V3M7.8 15h8.4', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', p: '#2f9a58', sec: x => grubu(x, 'Proje'),
     not: 'Konu listesi, görevler, puanlama anahtarı ve öğrenci formu.'},
-  animasyon: {im: 'An', ad: 'Animasyonlar', alt: 'Tahmin et, ölç, açıkla', r: '#a3246e', p: '#cc3f90', sec: x => x.tur === 'Animasyon',
+  animasyon: {im: 'M12 13.4a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8M12 16c5.5 0 10-1.8 10-4s-4.500-4-10-4S2 9.800 2 12s4.500 4 10 4M8.500 14c2.800 4.800 6.600 7.700 8.500 6.700s1.300-5.900-1.500-10.700S8.900 2.300 7 3.300 5.700 9.200 8.500 14', ad: 'Animasyonlar', alt: 'Tahmin et, ölç, açıkla', r: '#a3246e', p: '#cc3f90', sec: x => x.tur === 'Animasyon',
     not: 'Telefonda ve akıllı tahtada açılır, internetsiz de çalışır.'},
-  duyuru: {im: 'Du', ad: 'Duyurular', alt: 'Sınav ve okul takvimi', r: '#0c5b6b', p: '#12808f', sec: () => false,
+  duyuru: {im: 'M4 10v4h3l8 4.500v-13L7 10zM18.500 9.500a4 4 0 0 1 0 5M8 14l1.500 6h2.500l-1.200-4.200', ad: 'Duyurular', alt: 'Sınav ve okul takvimi', r: '#0c5b6b', p: '#12808f', sec: () => false,
     not: 'MEB, ÖSYM ve TÜBİTAK duyuruları. Duyuruya dokununca kurumun resmî sayfası açılır.'},
-  video: {im: 'Vi', ad: 'Videolar', alt: 'Ders ve soru çözümü', r: '#4a5568', p: '#6b7890', sec: () => false, vid: () => true}
+  video: {im: 'M2.500 5h19v14h-19zM10 9v6l5-3z', ad: 'Videolar', alt: 'Ders ve soru çözümü', r: '#4a5568', p: '#6b7890', sec: () => false, vid: () => true}
 };
 // Çıkmış sorular: kitapçık siteye konmaz, yalnız ÖSYM'deki resmî adresine bağlantı verilir (testlerin her hakkı ÖSYM'dedir).
 function cikmisGruplari(){
@@ -187,9 +188,14 @@ const liste = (ds, yerli) => el('div', 'kartlar', ...ds.map(x => kart(x, yerli))
 const videoListesi = vs => el('div', 'kartlar videolar', ...vs.map(video));
 const videolari = b => b.vid ? veri.videolar.filter(x => /^[\w-]{11}$/.test(x.id) && b.vid(x)) : [];
 
+function simge(im){ // kısa yazı olduğu gibi kalır, uzun değer SVG çizgisidir
+  if(im.length < 5) return im;
+  const ns = 'http://www.w3.org/2000/svg', g = document.createElementNS(ns, 'svg'), y = document.createElementNS(ns, 'path');
+  g.setAttribute('viewBox', '0 0 24 24'); g.setAttribute('class', 'im'); g.setAttribute('aria-hidden', 'true'); y.setAttribute('d', im); g.append(y); return g;
+}
 function hucre(k){
   const b = BOLUM[k], v = videolari(b).length, n = veri.dosyalar.filter(b.sec).length;
-  const a = el('a', 'hucre', el('small', null, k === 'cikmis' ? veri.cikmis.length + ' yıl' : n ? n + ' dosya' : v + ' video'), el('strong', null, b.im), el('b', null, b.kutu || b.ad), el('span', null, b.alt));
+  const a = el('a', 'hucre', el('small', null, k === 'cikmis' ? veri.cikmis.length + ' yıl' : n ? n + ' dosya' : v + ' video'), el('strong', null, simge(b.im)), el('b', null, b.kutu || b.ad), el('span', null, b.alt));
   a.href = '#' + k; a.setAttribute('aria-label', b.ad); a.style.setProperty('--r', b.r); a.style.setProperty('--p', b.p); return a;
 }
 // Duyurular: metinler icerik.json "duyurular" listesinde. bitis günü geçen duyuru kendiliğinden kalkar; tarih, olayın günüdür.
@@ -230,7 +236,7 @@ function gruplar(k){
 }
 
 function sayfaCiz(k){
-  const b = BOLUM[k], g = gruplar(k), bas = el('div', 'bolum', el('i', null, b.im), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt)));
+  const b = BOLUM[k], g = gruplar(k), bas = el('div', 'bolum', el('i', null, simge(b.im)), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt)));
   bas.style.setProperty('--r', b.r);
   const yer = el('div'), adlar = [...new Set(g.map(x => x.kisa))];
   const goster = s => yer.replaceChildren(...g.filter(x => !s || x.kisa === s).flatMap(x => [el('h2', null, x.baslik), x.govde]));
