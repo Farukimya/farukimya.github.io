@@ -48,11 +48,11 @@
     "ogretmen"
    ],
    "tur": "Deneme",
-   "baslik": "TYT Kimya · 15 Tarama Denemesi",
+   "baslik": "Eski müfredat TYT · 15 Tarama Denemesi",
    "alt": "7'şer soru, kolaydan zora, kazanım analizli",
    "yol": "dosya/TYT_Kimya_15_Deneme.pdf",
    "tarih": "2026-12-24",
-   "grup": "TYT denemeleri",
+   "grup": "TYT · Eski müfredat (2027 YKS'ye girecekler)",
    "sira": 3
   },
   {
@@ -61,12 +61,25 @@
     "ogretmen"
    ],
    "tur": "Çözüm",
-   "baslik": "15 Tarama Denemesi · Cevap Anahtarı",
+   "baslik": "Eski müfredat TYT · 15 Denemenin Anahtarı",
    "alt": "105 sorunun kısa çözümü",
    "yol": "dosya/TYT_Kimya_15_Deneme_Cozumlu_Anahtar.pdf",
    "tarih": "2026-12-24",
-   "grup": "TYT denemeleri",
+   "grup": "TYT · Eski müfredat (2027 YKS'ye girecekler)",
    "sira": 3
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Maarif denemesi",
+   "baslik": "Maarif TYT · 3 Örnek Deneme",
+   "alt": "9 ve 10. sınıf Maarif konuları, 7'şer soru, çözümler sonda",
+   "yol": "dosya/TYT_Kimya_Maarif_Ornek_Denemeler_1-3.pdf",
+   "tarih": "2026-12-24",
+   "grup": "TYT · Maarif Modeli (2028 YKS ve sonrası)",
+   "sira": 4
   },
   {
    "sinif": [
@@ -79,7 +92,7 @@
    "yol": "dosya/9_Sinif_1D_2Yazili_Soru_Cozumu.pdf",
    "tarih": "2026-12-22",
    "grup": "9. sınıf",
-   "sira": 4
+   "sira": 5
   },
   {
    "sinif": [
@@ -92,7 +105,7 @@
    "yol": "dosya/9_Sinif_1D_1Yazili_Ozet.pdf",
    "tarih": "2026-10-30",
    "grup": "9. sınıf",
-   "sira": 4
+   "sira": 5
   },
   {
    "sinif": [
@@ -105,7 +118,7 @@
    "yol": "dosya/10_Sinif_1D_1Yazili_Ozet.pdf",
    "tarih": "2026-10-30",
    "grup": "10. sınıf",
-   "sira": 5
+   "sira": 6
   },
   {
    "sinif": [
@@ -118,7 +131,7 @@
    "yol": "dosya/11_Sinif_1D_1Yazili_Ozet.pdf",
    "tarih": "2026-10-30",
    "grup": "11. sınıf",
-   "sira": 6
+   "sira": 7
   },
   {
    "sinif": [
@@ -131,7 +144,7 @@
    "yol": "dosya/11_Sinif_1D_1Yazili_Soru_Cozumu.pdf",
    "tarih": "2026-10-30",
    "grup": "11. sınıf",
-   "sira": 6
+   "sira": 7
   }
  ],
  "videolar": [
