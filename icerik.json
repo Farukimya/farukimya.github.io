@@ -7,6 +7,43 @@
  "dosyalar": [
   {
    "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Proje ödevi",
+   "baslik": "Proje ve Performans Görevleri · 9-12",
+   "alt": "40 konu, 12 görev, puanlama anahtarı, öğrenci formu",
+   "yol": "dosya/FaruKimya_Proje_ve_Performans_Gorevleri.pdf",
+   "tarih": "2026-12-24",
+   "grup": "Proje ve performans",
+   "sira": 1
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Proje ödevi",
+   "baslik": "Proje ve Performans Görevleri · Düzenlenebilir",
+   "alt": "Zümre kararınıza göre değiştirin",
+   "yol": "dosya/FaruKimya_Proje_ve_Performans_Gorevleri.docx",
+   "tarih": "2026-12-24",
+   "grup": "Proje ve performans",
+   "sira": 1
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    11
+   ],
+   "tur": "Animasyon",
+   "baslik": "Tepkime Hızı · Tahmin et, ölç, açıkla",
+   "alt": "Akıllı tahtada açılır, internetsiz de çalışır",
+   "yol": "animasyon/tepkime_hizi.html",
+   "tarih": "2026-12-24",
+   "grup": "Akıllı tahta animasyonları",
+   "sira": 2
+  },
+  {
+   "sinif": [
     "tyt",
     "ogretmen"
    ],
@@ -16,7 +53,7 @@
    "yol": "dosya/TYT_Kimya_15_Deneme.pdf",
    "tarih": "2026-12-24",
    "grup": "TYT denemeleri",
-   "sira": 1
+   "sira": 3
   },
   {
    "sinif": [
@@ -29,7 +66,7 @@
    "yol": "dosya/TYT_Kimya_15_Deneme_Cozumlu_Anahtar.pdf",
    "tarih": "2026-12-24",
    "grup": "TYT denemeleri",
-   "sira": 1
+   "sira": 3
   },
   {
    "sinif": [
@@ -42,7 +79,7 @@
    "yol": "dosya/9_Sinif_1D_2Yazili_Soru_Cozumu.pdf",
    "tarih": "2026-12-22",
    "grup": "9. sınıf",
-   "sira": 9
+   "sira": 4
   },
   {
    "sinif": [
@@ -55,7 +92,7 @@
    "yol": "dosya/9_Sinif_1D_1Yazili_Ozet.pdf",
    "tarih": "2026-10-30",
    "grup": "9. sınıf",
-   "sira": 9
+   "sira": 4
   },
   {
    "sinif": [
@@ -68,7 +105,7 @@
    "yol": "dosya/10_Sinif_1D_1Yazili_Ozet.pdf",
    "tarih": "2026-10-30",
    "grup": "10. sınıf",
-   "sira": 10
+   "sira": 5
   },
   {
    "sinif": [
@@ -81,7 +118,7 @@
    "yol": "dosya/11_Sinif_1D_1Yazili_Ozet.pdf",
    "tarih": "2026-10-30",
    "grup": "11. sınıf",
-   "sira": 11
+   "sira": 6
   },
   {
    "sinif": [
@@ -94,7 +131,7 @@
    "yol": "dosya/11_Sinif_1D_1Yazili_Soru_Cozumu.pdf",
    "tarih": "2026-10-30",
    "grup": "11. sınıf",
-   "sira": 11
+   "sira": 6
   }
  ],
  "videolar": [
