@@ -75,6 +75,19 @@
     "tyt",
     "ogretmen"
    ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat TYT · Atom ve Periyodik Sistem",
+   "alt": "Konu anlatımı ve 56 soru, 34 sayfa",
+   "yol": "dosya/TYT_Kimya_Modulu_Atom_ve_Periyodik_Sistem.pdf",
+   "tarih": "2026-12-24",
+   "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 2.5
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
    "tur": "Deneme",
    "baslik": "Eski müfredat TYT · 15 Tarama Denemesi",
    "alt": "7'şer soru, kolaydan zora, kazanım analizli",
