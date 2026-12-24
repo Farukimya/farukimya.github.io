@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Yazılı Dosyaları · FaruKimya</title>
+<meta name="description" content="Kimya öğretmenleri için yazılı senaryoları ve cevap anahtarları.">
+<meta name="theme-color" content="#0c5b6b">
+<link rel="icon" href="../ikon/amblem192.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.4;color:#14263d;background:#f3f6fa}
+a{color:inherit}button{font:inherit}:focus-visible{outline:3px solid #facc15;outline-offset:2px}
+.gizli{display:none!important}
+.ic{max-width:760px;margin:auto;padding:0 16px}
+header{background:#08243a;color:#fff;padding:calc(16px + env(safe-area-inset-top)) 0 16px}
+.marka{display:flex;align-items:center;gap:12px;text-decoration:none}
+.marka img{width:58px;height:58px;border-radius:14px}
+.marka b{display:block;font-size:25px;line-height:1.15}.marka i{font-style:normal;color:#facc15}
+h1{font-size:24px;margin:22px 0 4px}h2{font-size:18px;margin:24px 0 8px}
+p{margin:0}.alt{color:#56677d}
+.rol{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;border:1px solid #d6dfea;border-radius:10px;padding:12px 14px;margin-top:16px}
+.rol p{flex:1 1 200px;font-weight:600}
+.rol button{border:0;border-radius:8px;background:#0c5b6b;color:#fff;font-weight:700;padding:10px 13px;cursor:pointer}
+.satir{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;background:#fff;border:1px solid #d6dfea;border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.satir b{flex:1 1 180px}
+.satir a{padding:9px 15px;border-radius:8px;font-weight:700;text-decoration:none;border:1px solid #0c5b6b;color:#0c5b6b}
+.satir a.indir{background:#0c5b6b;color:#fff}
+.uyari{margin-top:18px;background:#fff6cf;border:1px solid #e9c63c;border-radius:10px;padding:12px 14px}
+footer{margin-top:30px;border-top:1px solid #d6dfea;padding:16px 0 calc(28px + env(safe-area-inset-bottom));color:#56677d;font-size:13.5px}
+</style>
+</head>
+<body>
+<header><div class="ic"><a class="marka" href="../"><img src="../ikon/amblem192.png" alt=""><span><b>Faru<i>Kimya</i></b>Her öğrencide bir cevher var.</span></a></div></header>
+<main class="ic">
+<div id="liste"></div>
+<p id="uyari" class="uyari gizli">Bağlantı eksik görünüyor. Lütfen size gönderilen bağlantının tamamını açınız.</p>
+</main>
+<footer class="ic">Yalnız sınıf içi kullanım içindir. Çoğaltılıp dağıtılması kesinlikle yasaktır. Çerez kullanılmadan yalnız toplam giriş ve indirme sayısı tutulur.</footer>
+<script>
+const VERI = 'gGxL3NU1P9srqN2RbxAMYI5VBZlyrmAs99PV9YNXDTIj8EYFGe56aO5pQzi+qAzIRVXkE8Oqo9sYmZMNzri2LawcKcpmWHjwo/O0KvXYlnEHOVcu2NtIm7kDaI5ivX48ePCTPsgL/uUQDmy+eqbN0LrNbbfB73f2hBrK4d32E+tP6SPC/oFCWXQW1py5A7l6D4QtRz/lLAwdSH8kgjDOSPQHjSpeaWwqFM59gQAgD1OW8NkDbkjMEtTWGAhqlp+SpN5sZXjp7UF6TzWLu/Pjf2O8X9LipBYlGe5zVc4Fd56NgWp1RMi/FL8ndqFmUeSNASbc06wXT5RiO/mNRAN2s1WUWuGyg5bluHtQHQB0m51xcB/Za9/UFCjaSTewfRDKezXAPMmy50CbMr/ZoPrPAshxE5tgKr/Taq/AUSZdSNemDV4mCJP3M1L0LYXeQu5q/R026AQXj7elIitF4BdLmJyKo3groJ/yv96YPdQ1c1M0pCfsS7gAs1am9m6+x4wqgWO1QZ/o7qqgWzA+Ak7RmLkd9KrwLksbUhaeWKtKE44aXk6kQByuzonwq4/kEbkalk6x7lsWU0IAOVvRpbWthy67L6pRMNeVIPOMRaRHOUq3zDgAY0F6oNCuSQQ3gsrFj/hOHTm0j4Ot7+eCLOzmq0TKIzHMiG7eQu4A0PfqsWVp1lYDP9jDCKJoAZJ6sV+tSxjxRKbRFXPhi3FYNDx01fXq0f4mR/ydyMLpYfBqWrQpIOuPUio4xWq14ChvGkkRzb3FC8T2CrpQGLUeDDprTALNsqNrhgSS9gIHlTYl4WFn1DtSaRDdAZfgGQMq/mXtIJmPzy/PyUKWGbFAaT8hpk8F/8Lom7fJ/NFIPz30UtylSm1G/IM9zZI8xIPAj/E4Ec/DVyVcyHTHzBjQnXRxDT7KFL1iBQAIYUz41ZBZbnkCG8aHYsNpzIMjXkykhjgEUb6Tsvw3k+4DC2q31eywcwGqnhS81ZUHYySzA1aXgqPi/NO1/tZGzJDVguioWmZx/+lG0Pw/93KXCqFu4Ydhnt2pD+DNmO4Hlp0XPT6RJ4Y/MgY9gzsKSm33zQXD2zK8X41/IPFT3RyFZhWqUIFPNN9cbhb4SjdTmyGHy/cQYlv7IxQMpx24aB4F2UF8SXAsDh0Br/FeXxQpSIjzvOOcyIGRlVL1U5w3nJP79opcZUwmA9cj6zLKFbcK+6suaWuT7IKjj1XKlOvp1Fi1MeO8PvdPH2noID86wiBrtoSeNuJRyjkFoRj5TLopJBkK4CDh+AIcpKGk+d3HkKs6HlVu7lJ9a/cTh5SPMVLfDDLcZz95rXaVfczXaIgEheC7sU1RzkyAIYW2vmKou6rIHX4YWLbSPpXQq409RTh8oYzrg6F3fs6QnebA9Vx7LErsmIeSff3Vilxly0ccwqDseg/CI2dOCZJMVfR5c49xfrMdMdS+bShwZGietVyu6cZ1rlrRFsKCKct1/0zpvCSfsPg49lDwPOyz6Z5lYJSHWXp7uNXLCciXpoGi3zlFghQi5ovNVt2TJiHL636FkKDB/zEn79lUDabOcnf0/NW12JXtEc69dlDX1z9lbmPsySftUiItcOWHFfGa7BmwkKK/JCdb0aeD+iXCCN8=';   // Dosya listesi şifrelidir; anahtar yalnız paylaşılan bağlantının # kısmında bulunur.
+const ROLLER = {ogretmen: 'Öğretmenim', ogrenci: 'Öğrenciyim', disaridan: 'Diğer'};
+const rol = () => Object.hasOwn(ROLLER, localStorage.getItem('rol') || '') ? localStorage.getItem('rol') : 'secmedi';
+const bayt = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+function say(yol, baslik, olay = true){
+  const p = new URLSearchParams({p: yol, t: baslik, r: olay ? '' : document.referrer, s: screen.width, rnd: Math.random().toString(36).slice(2)});
+  if(olay) p.set('e', 'true');
+  navigator.sendBeacon('https://farukimya.goatcounter.com/count?' + p);
+}
+function el(ad, sinif, metin){ const e = document.createElement(ad); if(sinif) e.className = sinif; if(metin) e.textContent = metin; return e; }
+
+async function coz(anahtar){
+  const ham = bayt(VERI), ozet = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(anahtar));
+  const k = await crypto.subtle.importKey('raw', ozet, 'AES-GCM', false, ['decrypt']);
+  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name: 'AES-GCM', iv: ham.slice(0, 12)}, k, ham.slice(12))));
+}
+
+function rolSor(yer){
+  if(rol() !== 'secmedi') return;
+  const kutu = el('div', 'rol'); kutu.append(el('p', null, 'Size uygun dosyaları hazırlayabilmemiz için seçiniz:'));
+  Object.entries(ROLLER).forEach(([k, ad]) => {
+    const b = el('button', null, ad); b.type = 'button';
+    b.addEventListener('click', () => { localStorage.setItem('rol', k); say('drive-giris/' + k, 'Yazılı sayfası: ' + ad); kutu.remove(); });
+    kutu.append(b);
+  });
+  yer.append(kutu);
+}
+
+function ciz(v){
+  const yer = document.getElementById('liste'); let sinif = '';
+  yer.append(el('h1', null, v.baslik), el('p', 'alt', 'Yazılı senaryoları ve cevap anahtarları'));
+  rolSor(yer);
+  v.dosyalar.forEach(([s, ad, id, kod]) => {
+    if(s !== sinif) yer.append(el('h2', null, sinif = s));
+    const satir = el('div', 'satir'); satir.append(el('b', null, ad));
+    [['Aç', 'ac', 'https://drive.google.com/file/d/' + id + '/view'], ['İndir', 'indir', 'https://drive.google.com/uc?export=download&id=' + id]].forEach(([yazi, tur, adres]) => {
+      const a = el('a', tur, yazi); a.href = adres; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('aria-label', s + ' ' + ad + ': ' + yazi);
+      a.addEventListener('click', () => { say('drive-' + tur + '/' + v.ad + '/' + kod, 'Drive ' + yazi + ': ' + s + ' ' + ad); say('kim-drive-' + tur + '/' + rol(), 'Drive ' + yazi + ': ' + (ROLLER[rol()] || 'Seçmedi')); });
+      satir.append(a);
+    });
+    yer.append(satir);
+  });
+  say('/yazili/' + v.ad, 'Yazılı dosyaları: ' + v.baslik, false);
+  say('drive-giris/' + rol(), 'Yazılı sayfası: ' + (ROLLER[rol()] || 'Seçmedi'));
+}
+
+coz(location.hash.slice(1)).then(ciz).catch(() => document.getElementById('uyari').classList.remove('gizli'));
+</script>
+</body>
+</html>
