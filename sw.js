@@ -1,5 +1,5 @@
-const KAB = 'farukimya-v6';
-const KABUK = ['./', 'index.html', 'icerik.json', 'manifest.webmanifest', 'ikon/ikon192.png', 'ikon/ikon512.png'];
+const KAB = 'farukimya-v7';
+const KABUK = ['./', 'index.html', 'icerik.json', 'manifest.webmanifest', 'ikon/amblem192.png', 'ikon/amblem512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(KAB).then(c => c.addAll(KABUK))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== KAB).map(k => caches.delete(k)))));
