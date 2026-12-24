@@ -105,7 +105,7 @@ const BOLUM = {
   11: sinifSayfasi('11', '#c02626'),
   tyt: {im: 'TYT', ad: 'TYT Kimya', kutu: 'Kimya', alt: 'Modüller, denemeler', r: '#b8480b', sec: x => icinde(x, 'tyt') && !grubu(x, 'AYT'), vid: x => icinde(x, 'tyt'),
     not: 'Ders anlatım modülleri ve denemeler. 9 ve 10. sınıflar için Maarif denemeleri ayrıca verilmiştir.'},
-  ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Ders anlatım modülleri', r: '#1558ab', sec: x => grubu(x, 'AYT'),
+  ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Ders anlatım modülleri', r: '#1558ab', sec: x => grubu(x, 'AYT') || x.tur === 'Animasyon' && icinde(x, 'ayt'),
     not: "Ders anlatım modülleri: konu anlatımı, örnekler ve sorular. 2027 YKS'ye girecekler içindir."},
   ogretmen: {im: 'Öğ', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#0b1d33', sec: x => icinde(x, 'ogretmen'),
     not: 'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez.'},
@@ -159,7 +159,7 @@ function evCiz(){
 function gruplar(k){
   const ds = veri.dosyalar.filter(BOLUM[k].sec).sort((a, b) => b.tarih.localeCompare(a.tarih)), sinifMi = /^\d+$/.test(k);
   const ad = x => sinifMi ? x.bolum || SINIF_SIRASI[0] : x.grup;
-  if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else ds.sort((a, b) => (a.sira || 99) - (b.sira || 99));
+  if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else { const n = x => k === 'ayt' && x.tur === 'Animasyon' ? 98 : x.sira || 99; ds.sort((a, b) => n(a) - n(b)); } // AYT'de önce modüller
   const g = new Map(); ds.forEach(x => g.set(ad(x), [...(g.get(ad(x)) || []), x]));
   const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0] + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: liste(d)}));
   const vs = videolari(BOLUM[k]);
