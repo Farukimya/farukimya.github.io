@@ -679,6 +679,20 @@
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.5,
    "anahtar": "kuantum sayıları orbital elektron dizilimi aufbau pauli hund küresel simetri izoelektronik iyonlaşma enerjisi yükseltgenme basamağı"
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat AYT · Hidrokarbonlar",
+   "alt": "Konu anlatımı ve 104 soru, 39 sayfa",
+   "yol": "dosya/AYT_Kimya_Modulu_Hidrokarbonlar.pdf",
+   "tarih": "2026-12-25",
+   "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 3.5,
+   "anahtar": "organik kimya alkan alken alkin benzen aromatik izomerlik IUPAC adlandırma markovnikov polimer"
   }
  ],
  "videolar": [
