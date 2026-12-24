@@ -32,9 +32,9 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding
 <nav><button data-a="1" class="on">1. Tahmin</button><button data-a="2">2. Gözlem</button><button data-a="3">3. Açıklama</button></nav>
 <main>
 <section id="a1" class="on">
-  <div class="soru">Kapalı bir şırıngada kahverengi NO₂ ile renksiz N₂O₄ gazları dengededir. Pistonu itince renk önce koyulaşır, sonra biraz açılır. Neden?</div>
+  <div class="soru">Kapalı bir şırıngada kahverengi NO₂ ile renksiz N₂O₄ gazları dengededir. Piston itildiğinde renk önce koyulaşır, sonra biraz açılır. Bunun nedeni nedir?</div>
   <p style="font-size:20px;text-align:center"><b>2NO₂(g) ⇌ N₂O₄(g) + ısı</b><br><span class="not">kahverengi &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; renksiz</span></p>
-  <p>Grubunuzla tartışın. Dengedeki sisteme aşağıdaki değişiklikler ayrı ayrı uygulanıyor. Yeni dengede ne olur?</p>
+  <p>Grubunuzla tartışınız. Dengedeki sisteme aşağıdaki değişiklikler ayrı ayrı uygulanıyor. Yeni dengede ne olur?</p>
   <div class="kutu kay"><table class="sec"><thead><tr><th>Yapılan değişiklik</th><th>N₂O₄ molekülü sayısı</th><th>Denge sabiti (K<sub>c</sub>)</th></tr></thead><tbody id="tahmin"></tbody></table></div>
   <p>Bir tahmin daha: Denge kurulunca tepkimeler durur mu?</p>
   <p class="sec" id="durur"><button>Durur</button><button>Sürer</button></p>
@@ -50,14 +50,14 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding
       <div class="sayi"><div><b id="sA">0</b>NO₂ molekülü</div><div><b id="sC">0</b>N₂O₄ molekülü</div><div><b id="sI">0</b>N₂O₄ oluşumu (son 5 s)</div><div><b id="sG">0</b>N₂O₄ ayrışması (son 5 s)</div></div>
     </div>
     <div>
-      <div class="kutu"><b>Dengeyi bozun</b>
+      <div class="kutu"><b>Dengeyi bozunuz</b>
         <div class="dort" id="hazir" style="margin-top:8px"><button data-h="0">Başlangıç dengesi</button><button data-h="1">NO₂ ekle</button><button data-h="2">Hacmi yarıya indir</button><button data-h="3">Sıcaklığı artır</button><button data-h="4">Sıcaklığı azalt</button><button data-h="5">Katalizör ekle</button></div>
         <p class="not">Her düğme önce başlangıç dengesini gösterir, 5. saniyede değişikliği yapar. Böylece her seferinde tek değişken değişir.</p>
         <button id="olc" class="on" style="width:100%">Yeni dengeyi ölç ve tabloya yaz</button>
       </div>
-      <div class="kutu kay"><table><thead><tr><th>Koşul</th><th>NO₂</th><th>N₂O₄</th><th>K<sub>c</sub></th></tr></thead><tbody id="veri"><tr><td colspan="4" class="not">Önce "Başlangıç dengesi" koşulunu ölçün.</td></tr></tbody></table>
+      <div class="kutu kay"><table><thead><tr><th>Koşul</th><th>NO₂</th><th>N₂O₄</th><th>K<sub>c</sub></th></tr></thead><tbody id="veri"><tr><td colspan="4" class="not">Önce "Başlangıç dengesi" koşulunu ölçünüz.</td></tr></tbody></table>
       <p class="not" style="margin-bottom:0">Ölçüm, denge kurulduktan sonraki uzun bir sürenin ortalamasıdır. K<sub>c</sub> model birimindedir.</p></div>
-      <div class="kutu"><b>Gözlerken bakın</b><p style="margin:6px 0 0">Sayılar sabitlendiğinde oluşum ve ayrışma sayaçları sıfıra iniyor mu?</p></div>
+      <div class="kutu"><b>Gözlem sırasında dikkat ediniz</b><p style="margin:6px 0 0">Sayılar sabitlendiğinde oluşum ve ayrışma sayaçları sıfıra iniyor mu?</p></div>
       <button data-git="3">Verilerimiz hazır, açıklamaya geç</button>
     </div>
   </div>
@@ -65,13 +65,13 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding
 <section id="a3">
   <div class="soru">Tahmininiz verilerinizle uyuştu mu?</div>
   <div class="kutu kay"><table><thead><tr><th>Değişiklik</th><th>N₂O₄ sayısı</th><th>K<sub>c</sub></th><th>Neden?</th></tr></thead><tbody id="sonuc"></tbody></table></div>
-  <div class="kutu"><b>Denge kurulunca tepkimeler durur mu?</b> <span id="durS"></span><p style="margin:6px 0 0">Durmaz. İleri ve geri tepkimenin hızları eşitlenir. Bir saniyede oluşan N₂O₄ kadar N₂O₄ ayrışır, bu yüzden derişimler sabit kalır.</p></div>
+  <div class="kutu"><b>Denge kurulunca tepkimeler durur mu?</b> <span id="durS"></span><p style="margin:6px 0 0">Durmaz. İleri ve geri tepkimenin hızları eşitlenir. Bir saniyede oluşan N₂O₄ kadar N₂O₄ ayrışır; bu da derişimlerin sabit kalmasını sağlar.</p></div>
   <div class="kutu dort" id="acB" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"><button data-d="1">NO₂ eklendi</button><button data-d="2">Hacim yarıya indi</button><button data-d="3">Sıcaklık arttı</button><button data-d="4">Sıcaklık azaldı</button><button data-d="5">Katalizör eklendi</button></div>
   <div class="izgara" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"><div class="kutu"><b>Derişim - zaman</b><canvas id="gD" width="900" height="460" role="img" aria-label="Derişim zaman grafiği"></canvas></div>
   <div class="kutu"><b>Hız - zaman</b><canvas id="gH" width="900" height="460" role="img" aria-label="İleri ve geri hız zaman grafiği"></canvas></div></div>
   <div class="kutu"><b id="acBas"></b><p id="acYaz" style="margin:6px 0 0"></p></div>
-  <div class="kutu"><b>Derinleştirme</b><p style="margin:6px 0 0">Bir öğrenci "Pistonu itince renk ilk hâlinden daha açık olur, çünkü denge renksiz N₂O₄ yönüne kayar." diyor. Derişim - zaman grafiğindeki hangi bilgi bu düşünceyi sınar?</p></div>
-  <p class="not">Bu bir modeldir. Gerçekte bu denge çok hızlı kurulur; olaylar izlenebilsin diye yavaşlatılmıştır. Sayılar gerçek değerleri değil, değişimin yönünü ve nedenini gösterir.</p>
+  <div class="kutu"><b>Derinleştirme</b><p style="margin:6px 0 0">Bir öğrenci "Piston itildiğinde renk, ilk hâline göre daha açık olur; çünkü denge renksiz N₂O₄ yönüne kayar." diyor. Derişim - zaman grafiğindeki hangi bilgi bu düşünceyi sınar?</p></div>
+  <p class="not">Bu bir modeldir. Gerçekte bu denge çok hızlı kurulur; olayların izlenebilmesi için yavaşlatılmıştır. Sayılar gerçek değerleri değil, değişimin yönünü ve nedenini gösterir.</p>
 </section>
 </main>
 <script>
@@ -145,10 +145,10 @@ function ilerle(dt){kap.adim(dt/2);kap.adim(dt/2);if(secili&&!uyg&&kap.t>=SAAT){
 function kare(z){requestAnimationFrame(kare);const dt=Math.min(.033,(z-son)/1000);son=z;if(!$('a2').classList.contains('on')||dt<=0)return;ilerle(dt);ciz();grafik()}
 
 // 3. aşama
-const NEDEN=['Eklenen NO₂ ileri tepkimeyi hızlandırır. Denge, eklenen NO₂’nin bir kısmını harcayacak yönde kayar. Sıcaklık aynı olduğu için K<sub>c</sub> değişmez.','Derişimler artar, çarpışmaya bağlı ileri tepkime daha çok hızlanır. Denge, gaz molekülü sayısının az olduğu yöne kayar. K<sub>c</sub> değişmez.','İki tepkime de hızlanır, endotermik olan geri tepkime daha çok hızlanır. N₂O₄ ayrışır, K<sub>c</sub> küçülür.','İleri ve geri tepkimeyi aynı oranda hızlandırır. Dengedeki sistemde miktarlar ve K<sub>c</sub> değişmez.'];
+const NEDEN=['Eklenen NO₂ ileri tepkimeyi hızlandırır. Denge, eklenen NO₂’nin bir kısmını harcayacak yönde kayar. Sıcaklık aynı olduğu için K<sub>c</sub> değişmez.','Derişimler artar, ileri tepkime geri tepkimeye göre daha çok hızlanır. Denge, gaz molekülü sayısının az olduğu yöne kayar. K<sub>c</sub> değişmez.','İki tepkime de hızlanır, endotermik olan geri tepkime ileri tepkimeye göre daha çok hızlanır. N₂O₄ ayrışır, K<sub>c</sub> küçülür.','İleri ve geri tepkimeyi aynı oranda hızlandırır. Dengedeki sistemde miktarlar ve K<sub>c</sub> değişmez.'];
 const isaret=(t,g)=>`<small class="${t===g?'dogru':t?'yanlis':'not'}">${t?(t===g?'Tahmininiz tuttu':'Tahmininiz: '+t):'Tahmin yok'}</small>`;
 function sonuc(){$('sonuc').innerHTML=DEG.map((a,i)=>'<tr><td>'+a+'</td>'+[0,1].map(j=>`<td>${GERCEK[i][j]}<br>${isaret(tah[i][j],GERCEK[i][j])}</td>`).join('')+`<td style="text-align:left">${NEDEN[i]}</td></tr>`).join('');$('durS').innerHTML=isaret(dur,'Sürer')}
-const AC=['','NO₂ derişimi birden artar, ileri hız sıçrar. NO₂ harcandıkça ileri hız düşer, N₂O₄ arttıkça geri hız yükselir. Hızlar eşitlenince yeni denge kurulur. NO₂ derişimi ilk değerine kadar düşmez.','Hacim yarıya inince iki gazın derişimi de iki katına çıkar; renk bu yüzden koyulaşır. İleri hız geri hızdan daha çok arttığı için NO₂’nin bir kısmı N₂O₄’e dönüşür ve renk biraz açılır. Yeni dengede NO₂ derişimi yine başlangıçtakinden büyüktür; renk ilk hâlinden koyudur.','Derişimler birden değişmez, hızlar birden artar. Geri tepkime endotermiktir ve daha çok hızlanır. NO₂ artar, renk koyulaşır.','İki tepkime de yavaşlar, geri tepkime daha çok yavaşlar. N₂O₄ artar, renk açılır.','İki hız aynı anda ve aynı oranda artar, eşit kalır. Derişim çizgileri hiç değişmez. Katalizör, henüz dengeye ulaşmamış bir sistemin dengeye daha kısa sürede ulaşmasını sağlar.'];
+const AC=['','NO₂ derişimi aniden artar, ileri tepkimenin hızı da aniden yükselir. NO₂ harcandıkça ileri hız düşer, N₂O₄ arttıkça geri hız yükselir. Hızlar eşitlenince yeni denge kurulur. NO₂ derişimi ilk değerine kadar düşmez.','Hacim yarıya inince iki gazın derişimi de iki katına çıkar; rengin koyulaşması bundan kaynaklanır. İleri hız, geri hıza göre daha çok arttığından NO₂’nin bir kısmı N₂O₄’e dönüşür ve renk biraz açılır. Yeni dengede NO₂ derişimi başlangıç derişimine göre daha yüksektir; renk, ilk hâline göre daha koyudur.','Derişimler aniden değişmez, hızlar aniden artar. Endotermik olan geri tepkime, ileri tepkimeye göre daha çok hızlanır. NO₂ artar, renk koyulaşır.','İki tepkime de yavaşlar, geri tepkime ileri tepkimeye göre daha çok yavaşlar. N₂O₄ artar, renk açılır.','İki hız aynı anda ve aynı oranda artar, eşit kalır. Derişim çizgileri hiç değişmez. Katalizör, henüz dengeye ulaşmamış bir sistemin dengeye daha kısa sürede ulaşmasını sağlar.'];
 function coz(i){const k=KOSUL[i],kf0=KG0*20/1600,kk=k.kat?KATKAT:1,kf=kf0*kk*carpan(EI,k.T)*Math.sqrt(k.T/T0),kg=KG0*kk*carpan(EG,k.T),o=[];let a=40,c=20,v=1;const dt=.01;
   for(let n=0;n<=1800;n++){const t=n*dt,s=t>=4;if(n===400){o.push([t,a,c,kf0*a*a,KG0*c]);v=k.v;a=(a+k.ek)/v;c=c/v}const f=(s?kf:kf0)*a*a,g=(s?kg:KG0)*c;o.push([t,a,c,f,g]);a+=2*(g-f)*dt;c+=(f-g)*dt}return o}
 function cizgi(id,o,s,renk,ad,ust){const c=$(id).getContext('2d'),w=900,h=460,x0=56,y0=405,X=t=>x0+t/18*(w-x0-16),Y=v=>y0-v/ust*(y0-60);c.clearRect(0,0,w,h);c.font='600 26px system-ui,sans-serif';

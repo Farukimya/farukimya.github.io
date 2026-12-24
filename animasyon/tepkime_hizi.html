@@ -32,8 +32,8 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding
 <nav><button data-a="1" class="on">1. Tahmin</button><button data-a="2">2. Gözlem</button><button data-a="3">3. Açıklama</button></nav>
 <main>
 <section id="a1" class="on">
-  <div class="soru">Bir tepkimeyi üç yolla hızlandırabiliriz: ısıtırız, derişimi artırırız ya da katalizör ekleriz. Üçü de taneciklere aynı şeyi mi yapar?</div>
-  <p>Grubunuzla tartışın. Her değişiklik için tahmininizi seçin.</p>
+  <div class="soru">Bir tepkime üç yolla hızlandırılabilir: sıcaklık artırılır, derişim artırılır veya katalizör eklenir. Sizce üçünün de taneciklere etkisi aynı mıdır?</div>
+  <p>Grubunuzla tartışınız. Her değişiklik için tahmininizi seçiniz.</p>
   <div class="kutu kay"><table class="sec"><thead><tr><th>Yapılan değişiklik</th><th>Bir saniyedeki çarpışma sayısı</th><th>Etkin çarpışmaların yüzdesi</th></tr></thead><tbody id="tahmin"></tbody></table></div>
   <p class="not">Etkin çarpışma: Ürün oluşturan çarpışma.</p>
   <button class="on" data-git="2">Tahminimiz hazır, gözleme geç</button>
@@ -46,7 +46,7 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding
       <div class="sayi"><div><b id="sT">0</b>A-B çarpışması</div><div><b id="sE">0</b>etkin çarpışma</div><div><b id="sZ">0</b>saniye</div></div>
     </div>
     <div>
-      <div class="kutu"><b>Tek değişkeni değiştirin</b>
+      <div class="kutu"><b>Tek değişkeni değiştiriniz</b>
         <div class="dort" id="hazir" style="margin-top:8px"><button data-h="0">Başlangıç</button><button data-h="1">Sıcaklığı artır</button><button data-h="2">Derişimi artır</button><button data-h="3">Katalizör ekle</button></div>
         <label for="t">Sıcaklık: <span id="tY"></span> K</label><input id="t" type="range" min="280" max="420" step="10">
         <label for="n">A ve B tanecikleri: <span id="nY"></span> + <span id="nY2"></span></label><input id="n" type="range" min="20" max="80" step="10">
@@ -54,7 +54,7 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding
         <button id="olc" class="on" style="width:100%;margin-top:12px">Ölç ve tabloya yaz</button>
         <p class="not">Tepkimenin başlangıcı ölçülür: A ve B sayıları sabit tutulur, 500 denemenin ortalaması alınır.</p>
       </div>
-      <div class="kutu kay"><table><thead><tr><th>Koşul</th><th>Çarpışma (1 s)</th><th>Etkin (1 s)</th><th>Etkin yüzde</th></tr></thead><tbody id="veri"><tr><td colspan="4" class="not">Önce "Başlangıç" koşulunu ölçün.</td></tr></tbody></table></div>
+      <div class="kutu kay"><table><thead><tr><th>Koşul</th><th>Çarpışma (1 s)</th><th>Etkin (1 s)</th><th>Etkin yüzde</th></tr></thead><tbody id="veri"><tr><td colspan="4" class="not">Önce "Başlangıç" koşulunu ölçünüz.</td></tr></tbody></table></div>
       <button data-git="3">Verilerimiz hazır, açıklamaya geç</button>
     </div>
   </div>
@@ -64,8 +64,8 @@ table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding
   <div class="kutu kay"><table><thead><tr><th>Değişiklik</th><th>Çarpışma sayısı</th><th>Etkin yüzde</th><th>Neden?</th></tr></thead><tbody id="sonuc"></tbody></table></div>
   <div class="izgara"><div class="kutu"><b>Taneciklerin enerji dağılımı</b><canvas id="dag" width="900" height="460" role="img" aria-label="Kinetik enerji dağılımı ve aktivasyon enerjisi"></canvas>
   <div class="dort" id="dagB" style="margin-top:10px"><button data-d="0">Başlangıç</button><button data-d="1">Sıcaklık arttı</button><button data-d="2">Derişim arttı</button><button data-d="3">Katalizör eklendi</button></div></div>
-  <div class="kutu"><b id="dagBas"></b><p id="dagYaz"></p><p class="not">Boyalı alan, enerjisi aktivasyon enerjisine eşit ya da ondan büyük olan tanecikleri gösterir.</p>
-  <hr style="border-color:#2b4d70"><b>Derinleştirme</b><p>Bir öğrenci "Derişimi artırırsak eşiği aşan taneciklerin yüzdesi de artar." diyor. Tablonuzdaki hangi iki satır bu düşünceyi sınar?</p></div></div>
+  <div class="kutu"><b id="dagBas"></b><p id="dagYaz"></p><p class="not">Boyalı alan, enerjisi aktivasyon enerjisine eşit veya daha büyük olan tanecikleri gösterir.</p>
+  <hr style="border-color:#2b4d70"><b>Derinleştirme</b><p>Bir öğrenci "Derişim artırıldığında eşiği aşan taneciklerin yüzdesi de artar." diyor. Tablonuzdaki hangi iki satır bu düşünceyi sınar?</p></div></div>
   <p class="not">Bu bir modeldir. Tanecik sayısı ve birimler gerçek değerleri göstermez; değişimin yönünü ve nedenini gösterir.</p>
 </section>
 </main>
@@ -114,9 +114,9 @@ function kare(z){requestAnimationFrame(kare);const dt=Math.min(.033,(z-son)/1000
   $('sT').textContent=kap.carp;$('sE').textContent=kap.etkin;$('sZ').textContent=bir(kap.t)}
 
 // 3. aşama
-const NEDEN=['Tanecikler hızlanır. Daha sık çarpışırlar; asıl etki, eşiği aşan taneciklerin oranının artmasıdır.','Tanecikler sıklaşır, daha çok çarpışırlar. Sıcaklık değişmediği için eşiği aşanların oranı aynı kalır.','Tepkime, aktivasyon enerjisi daha düşük bir yoldan ilerler. Aynı çarpışmaların daha büyük bölümü eşiği aşar.'];
+const NEDEN=['Tanecikler hızlanır. Daha sık çarpışırlar; asıl etki, eşiği aşan taneciklerin oranının artmasıdır.','Tanecikler sıklaşır, daha çok çarpışırlar. Sıcaklık değişmediği için eşiği aşanların oranı aynı kalır.','Tepkime, aktivasyon enerjisi daha düşük bir yoldan ilerler. Çarpışmaların daha büyük bir bölümü eşiği aşar.'];
 function sonuc(){$('sonuc').innerHTML=DEG.map((a,i)=>'<tr><td>'+a+'</td>'+[0,1].map(j=>{const g=GERCEK[i][j],t=tah[i][j];return`<td>${g}<br><small class="${t===g?'dogru':t?'yanlis':'not'}">${t?(t===g?'Tahmininiz tuttu':'Tahmininiz: '+t):'Tahmin yok'}</small></td>`}).join('')+`<td style="text-align:left">${NEDEN[i]}</td></tr>`).join('')}
-const DY=[['Başlangıç','300 K. Taneciklerin küçük bir bölümü eşiği aşar.'],['Sıcaklık arttı','Eğri yayılır ve tepe noktası alçalır. Eşik aynı yerdedir, eşiği aşanların oranı artar.'],['Derişim arttı','Tanecik sayısı arttığı için eğri yükselir. Eşiği aşanların sayısı artar, toplam içindeki oranı değişmez.'],['Katalizör eklendi','Eğri değişmez. Eşik sola kayar, eşiği aşanların oranı artar.']];
+const DY=[['Başlangıç','300 K. Taneciklerin küçük bir bölümü eşiği aşar.'],['Sıcaklık arttı','Eğri yayılır ve tepe noktası alçalır. Eşik aynı yerdedir, eşiği aşanların oranı artar.'],['Derişim arttı','Tanecik sayısı arttığından eğri yükselir. Eşiği aşanların sayısı artar, toplam içindeki oranı değişmez.'],['Katalizör eklendi','Eğri değişmez. Eşik sola kayar, eşiği aşanların oranı artar.']];
 function dagilim(i){const c=$('dag').getContext('2d'),w=900,h=460,x0=60,y0=400,X=e=>x0+e/6*(w-x0-20),f=(e,T)=>Math.sqrt(e)*Math.exp(-e/T)/T**1.5,Y=v=>y0-v*380;
   const d=KOSUL[i],T=d.T/300,m=d.n/40,ea=d.k?EA.var:EA.yok;c.clearRect(0,0,w,h);const yol=(T,m,a,b)=>{c.beginPath();for(let e=a;e<=b+1e-9;e+=.02)c.lineTo(X(e),Y(f(e,T)*m))};
   yol(T,m,ea,6);c.lineTo(X(6),y0);c.lineTo(X(ea),y0);c.fillStyle='rgba(250,204,21,.55)';c.fill();
