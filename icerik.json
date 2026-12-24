@@ -6,44 +6,95 @@
  },
  "dosyalar": [
   {
-   "sinif": 9,
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Deneme",
+   "baslik": "TYT Kimya · 15 Tarama Denemesi",
+   "alt": "7'şer soru, kolaydan zora, kazanım analizli",
+   "yol": "dosya/TYT_Kimya_15_Deneme.pdf",
+   "tarih": "2026-12-24",
+   "grup": "TYT denemeleri",
+   "sira": 1
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Çözüm",
+   "baslik": "15 Tarama Denemesi · Cevap Anahtarı",
+   "alt": "105 sorunun kısa çözümü",
+   "yol": "dosya/TYT_Kimya_15_Deneme_Cozumlu_Anahtar.pdf",
+   "tarih": "2026-12-24",
+   "grup": "TYT denemeleri",
+   "sira": 1
+  },
+  {
+   "sinif": [
+    9,
+    "ogretmen"
+   ],
    "tur": "Yazılı",
    "baslik": "1. Dönem 2. Yazılı · Tüm Senaryolar Soru Çözümü",
    "alt": "22 soru, adım adım çözüm",
    "yol": "dosya/9_Sinif_1D_2Yazili_Soru_Cozumu.pdf",
-   "tarih": "2026-12-22"
+   "tarih": "2026-12-22",
+   "grup": "9. sınıf",
+   "sira": 9
   },
   {
-   "sinif": 9,
+   "sinif": [
+    9,
+    "ogretmen"
+   ],
    "tur": "Özet",
    "baslik": "1. Dönem 1. Yazılı · Özet Konu Anlatımı",
    "alt": "Yazılı öncesi hızlı tekrar",
    "yol": "dosya/9_Sinif_1D_1Yazili_Ozet.pdf",
-   "tarih": "2026-10-30"
+   "tarih": "2026-10-30",
+   "grup": "9. sınıf",
+   "sira": 9
   },
   {
-   "sinif": 10,
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
    "tur": "Özet",
    "baslik": "1. Dönem 1. Yazılı · Özet Konu Anlatımı",
    "alt": "Yazılı öncesi hızlı tekrar",
    "yol": "dosya/10_Sinif_1D_1Yazili_Ozet.pdf",
-   "tarih": "2026-10-30"
+   "tarih": "2026-10-30",
+   "grup": "10. sınıf",
+   "sira": 10
   },
   {
-   "sinif": 11,
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
    "tur": "Özet",
    "baslik": "1. Dönem 1. Yazılı · Özet Konu Anlatımı",
    "alt": "Yazılı öncesi hızlı tekrar",
    "yol": "dosya/11_Sinif_1D_1Yazili_Ozet.pdf",
-   "tarih": "2026-10-30"
+   "tarih": "2026-10-30",
+   "grup": "11. sınıf",
+   "sira": 11
   },
   {
-   "sinif": 11,
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
    "tur": "Yazılı",
    "baslik": "1. Dönem 1. Yazılı · Özet Soru Çözümü",
    "alt": "Senaryolara uygun sorular",
    "yol": "dosya/11_Sinif_1D_1Yazili_Soru_Cozumu.pdf",
-   "tarih": "2026-10-30"
+   "tarih": "2026-10-30",
+   "grup": "11. sınıf",
+   "sira": 11
   }
  ],
  "videolar": [

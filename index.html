@@ -21,13 +21,16 @@ header h1{font-size:22px;margin:0;letter-spacing:.3px}header h1 b{color:var(--sa
 header p.soz{color:var(--sari);font-weight:600}
 header p{margin:2px 0 0;color:var(--g);font-size:13px}
 main{max-width:960px;margin:auto;padding:0 18px 40px}
-.sinif{display:flex;gap:8px;margin:12px 0 4px;position:sticky;top:0;background:var(--lac);padding:8px 0;z-index:2}
-.sinif button{flex:1;padding:12px 0;border-radius:14px;border:2px solid var(--lac2);background:var(--lac2);color:var(--y);font-size:17px;font-weight:700;cursor:pointer}
+.sinif{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:12px 0 4px;position:sticky;top:0;background:var(--lac);padding:8px 0;z-index:2}
+.sinif button{grid-column:span 2;padding:12px 0;border-radius:14px;border:2px solid var(--lac2);background:var(--lac2);color:var(--y);font-size:17px;font-weight:700;cursor:pointer}
+.sinif button.genis{grid-column:span 3;padding:10px 0;font-size:16px}
 .sinif button.on{border-color:var(--sari);background:var(--sari);color:var(--lac)}
 .duyuru{background:linear-gradient(90deg,var(--tur),#0e7490);color:#fff;border-radius:14px;padding:12px 14px;margin:10px 0;font-weight:600}
 .aksiyon{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
 .aksiyon button,.aksiyon a{flex:1;min-width:150px;text-align:center;padding:11px 12px;border-radius:12px;border:0;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
 .btn-yukle{background:var(--sari);color:var(--lac)}.btn-bildir{background:#fff;color:var(--lac)}.btn-yt{background:#ff0033;color:#fff}
+h3{font-size:15px;margin:16px 0 8px;color:var(--sari)}
+.grup{grid-column:1/-1;margin:8px 0 0}
 .gizli{display:none!important}
 h2{font-size:18px;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
 h2::before{content:"";width:6px;height:20px;background:var(--sari);border-radius:3px}
@@ -54,6 +57,7 @@ footer a{color:var(--y)}
 <main>
   <div class="sinif" id="sinif">
     <button data-s="9">9. Sınıf</button><button data-s="10">10. Sınıf</button><button data-s="11">11. Sınıf</button>
+    <button class="genis" data-s="tyt">TYT · AYT</button><button class="genis" data-s="ogretmen">Öğretmenler</button>
   </div>
   <div class="duyuru gizli" id="duyuru"></div>
   <div class="aksiyon">
@@ -62,9 +66,10 @@ footer a{color:var(--y)}
     <a class="btn-yt" href="https://www.youtube.com/@FaruKimya?sub_confirmation=1" target="_blank" rel="noopener">YouTube'da abone ol</a>
   </div>
   <div class="ios gizli" id="ios">iPhone'da: Paylaş düğmesine dokun, "Ana Ekrana Ekle"yi seç. Bildirimler ancak böyle açılır.</div>
-  <h2>Yazılılar ve özetler</h2>
+  <h2 id="dbaslik">Yazılılar ve özetler</h2>
+  <p class="bos gizli" id="aciklama"></p>
   <div class="kartlar" id="dosyalar"></div>
-  <h2>Videolar</h2>
+  <h2 id="vbaslik">Videolar</h2>
   <div class="kartlar videolar" id="videolar"></div>
 </main>
 <footer>
@@ -80,23 +85,42 @@ const $ = id => document.getElementById(id);
 let sinif = localStorage.getItem('sinif') || '9';
 let veri = null;
 
+// Sekmeler: başlık, açıklama ve renk. Öğretmenler sekmesinde dosyalar "grup" alanına göre başlıklanır.
+const SEKME = {
+  9: {baslik:'Yazılılar ve özetler', renk:'var(--k9)'},
+  10: {baslik:'Yazılılar ve özetler', renk:'var(--k10)'},
+  11: {baslik:'Yazılılar ve özetler', renk:'var(--k11)'},
+  tyt: {baslik:'TYT ve AYT', renk:'#f97316', aciklama:'Denemeler 2027 YKS konularına göre hazırlandı.'},
+  ogretmen: {baslik:'Öğretmen köşesi', renk:'var(--tur)', aciklama:'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez, indirip çıktısını alabilirsiniz.'}
+};
+if(!SEKME[sinif]) sinif = '9';
+// Bir dosya birden çok sekmede görünebilir: "sinif": 9 ya da ["tyt", "ogretmen"]
+const buSekme = x => [].concat(x.sinif).map(String).includes(sinif);
+
 function el(tag, cls, metin){ const e = document.createElement(tag); if(cls) e.className = cls; if(metin != null) e.textContent = metin; return e; }
 function yeniMi(t){ return (Date.now() - new Date(t).getTime()) < 14*864e5; }
 
 function ciz(){
   document.querySelectorAll('#sinif button').forEach(b => b.classList.toggle('on', b.dataset.s === sinif));
-  const renk = {9:'var(--k9)',10:'var(--k10)',11:'var(--k11)'}[sinif];
+  const {baslik, renk, aciklama} = SEKME[sinif];
+  $('dbaslik').textContent = baslik;
+  $('aciklama').textContent = aciklama || ''; $('aciklama').classList.toggle('gizli', !aciklama);
   const d = $('dosyalar'); d.replaceChildren();
-  const ds = veri.dosyalar.filter(x => String(x.sinif) === sinif).sort((a,b) => b.tarih.localeCompare(a.tarih));
-  if(!ds.length) d.append(el('p','bos','Bu sınıf için dosya yakında.'));
+  const ds = veri.dosyalar.filter(buSekme).sort((a,b) => b.tarih.localeCompare(a.tarih));
+  if(!ds.length) d.append(el('p','bos','Dosyalar yakında.'));
+  if(sinif === 'ogretmen') ds.sort((a,b) => (a.sira || 99) - (b.sira || 99));
+  let grup = null;
   ds.forEach(x => {
+    if(sinif === 'ogretmen' && x.grup !== grup){ grup = x.grup; d.append(el('h3','grup',grup)); }
     const a = el('a','kart'); a.href = x.yol; a.target = '_blank'; a.rel = 'noopener'; a.style.borderLeftColor = renk;
     a.append(el('div','tur',x.tur), el('div','bas',x.baslik), el('div','alt',x.alt + ' · PDF'));
     if(yeniMi(x.tarih)) a.append(el('span','yeni','YENİ'));
     d.append(a);
   });
   const v = $('videolar'); v.replaceChildren();
-  veri.videolar.filter(x => String(x.sinif) === sinif).forEach(x => {
+  const vs = veri.videolar.filter(buSekme);
+  $('vbaslik').classList.toggle('gizli', !vs.length);
+  vs.forEach(x => {
     if(!/^[\w-]{11}$/.test(x.id)) return;
     const a = el('a','video'); a.href = 'https://www.youtube.com/watch?v=' + x.id; a.target = '_blank'; a.rel = 'noopener';
     const im = el('img'); im.loading = 'lazy'; im.alt = ''; im.src = 'https://i.ytimg.com/vi/' + x.id + '/mqdefault.jpg';
