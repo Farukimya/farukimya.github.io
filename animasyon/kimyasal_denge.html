@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kimyasal Denge Animasyonu · FaruKimya</title>
+<meta name="theme-color" content="#0b1d33">
+<style>
+:root{--lac:#0b1d33;--lac2:#12304f;--tur:#14b8a6;--sari:#facc15;--y:#e6edf5;--g:#a9b8ca;--a:#d9773b;--b:#e2e8f0;--u:#4ade80}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--lac);color:var(--y);font-size:17px;line-height:1.45}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px 18px;max-width:1280px;margin:auto}
+header b{color:var(--sari)}h1{font-size:22px;margin:0}a{color:var(--y)}
+nav{display:flex;gap:8px;max-width:1280px;margin:auto;padding:0 18px}
+button{font:inherit;font-weight:700;border:2px solid transparent;border-radius:12px;padding:11px 14px;background:var(--lac2);color:var(--y);cursor:pointer}
+button.on,nav button.on{background:var(--sari);color:var(--lac)}button:focus-visible{outline:3px solid #fff}button:disabled{opacity:.5;cursor:wait}
+nav button{flex:1}
+main{max-width:1280px;margin:auto;padding:14px 18px 30px}section{display:none}section.on{display:block}
+.soru{background:linear-gradient(90deg,#0f766e,#0e5a75);border-radius:14px;padding:14px 16px;font-size:20px;font-weight:600;margin-bottom:14px}
+.izgara{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}@media(max-width:860px){.izgara{grid-template-columns:1fr}nav button{padding:11px 4px;font-size:15px}}
+canvas{width:100%;display:block;border-radius:14px;background:#071526}
+.kutu{background:var(--lac2);border-radius:14px;padding:14px;margin-bottom:14px}
+.dort{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dort button{background:#1d4468}.dort button.on{background:var(--sari)}
+label{display:block;margin:12px 0 2px;font-weight:600}input[type=range]{width:100%;height:28px;accent-color:var(--sari)}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding:8px;text-align:center}th{background:#0e2742;font-size:15px}td:first-child,th:first-child{text-align:left}
+.kay{overflow-x:auto}.sec button{padding:7px 10px;margin:2px;background:#1d4468}.sec button.on{background:var(--sari)}
+.lej span{display:inline-block;margin-right:14px}.lej i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.not{color:var(--g);font-size:15px}.dogru{color:var(--u);font-weight:700}.yanlis{color:#fda4af;font-weight:700}
+.sayi{display:flex;gap:10px;margin-top:10px}.sayi div{flex:1;background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:15px;color:var(--g)}.sayi b{display:block;font-size:26px;color:var(--y)}
+</style>
+</head>
+<body>
+<header><h1>Faru<b>Kimya</b> · Kimyasal Denge</h1><a id="indir" href="kimyasal_denge.html" download>Bilgisayara indir (internetsiz açılır)</a></header>
+<nav><button data-a="1" class="on">1. Tahmin</button><button data-a="2">2. Gözlem</button><button data-a="3">3. Açıklama</button></nav>
+<main>
+<section id="a1" class="on">
+  <div class="soru">Kapalı bir şırıngada kahverengi NO₂ ile renksiz N₂O₄ gazları dengededir. Pistonu itince renk önce koyulaşır, sonra biraz açılır. Neden?</div>
+  <p style="font-size:20px;text-align:center"><b>2NO₂(g) ⇌ N₂O₄(g) + ısı</b><br><span class="not">kahverengi &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; renksiz</span></p>
+  <p>Grubunuzla tartışın. Dengedeki sisteme aşağıdaki değişiklikler ayrı ayrı uygulanıyor. Yeni dengede ne olur?</p>
+  <div class="kutu kay"><table class="sec"><thead><tr><th>Yapılan değişiklik</th><th>N₂O₄ molekülü sayısı</th><th>Denge sabiti (K<sub>c</sub>)</th></tr></thead><tbody id="tahmin"></tbody></table></div>
+  <p>Bir tahmin daha: Denge kurulunca tepkimeler durur mu?</p>
+  <p class="sec" id="durur"><button>Durur</button><button>Sürer</button></p>
+  <button class="on" data-git="2" style="margin-top:8px">Tahminimiz hazır, gözleme geç</button>
+</section>
+<section id="a2">
+  <div class="izgara">
+    <div>
+      <canvas id="kap" width="900" height="430" role="img" aria-label="Pistonlu kapta NO2 ve N2O4 molekülleri"></canvas>
+      <p class="lej" style="margin:8px 0"><span><i style="background:var(--a)"></i>NO₂ (kahverengi)</span><span><i style="background:var(--b)"></i><i style="background:var(--b);margin-left:-9px"></i>N₂O₄ (renksiz)</span><span id="durumY" class="not"></span></p>
+      <canvas id="graf" width="900" height="300" role="img" aria-label="Molekül sayılarının zamanla değişimi"></canvas>
+      <p class="not" style="margin:6px 0 0">Düz çizgi bu kaptaki sayı, kesikli çizgi ortalama gidiştir. Az sayıda molekül olduğu için düz çizgi dalgalanır.</p>
+      <div class="sayi"><div><b id="sA">0</b>NO₂ molekülü</div><div><b id="sC">0</b>N₂O₄ molekülü</div><div><b id="sI">0</b>N₂O₄ oluşumu (son 5 s)</div><div><b id="sG">0</b>N₂O₄ ayrışması (son 5 s)</div></div>
+    </div>
+    <div>
+      <div class="kutu"><b>Dengeyi bozun</b>
+        <div class="dort" id="hazir" style="margin-top:8px"><button data-h="0">Başlangıç dengesi</button><button data-h="1">NO₂ ekle</button><button data-h="2">Hacmi yarıya indir</button><button data-h="3">Sıcaklığı artır</button><button data-h="4">Sıcaklığı azalt</button><button data-h="5">Katalizör ekle</button></div>
+        <p class="not">Her düğme önce başlangıç dengesini gösterir, 5. saniyede değişikliği yapar. Böylece her seferinde tek değişken değişir.</p>
+        <button id="olc" class="on" style="width:100%">Yeni dengeyi ölç ve tabloya yaz</button>
+      </div>
+      <div class="kutu kay"><table><thead><tr><th>Koşul</th><th>NO₂</th><th>N₂O₄</th><th>K<sub>c</sub></th></tr></thead><tbody id="veri"><tr><td colspan="4" class="not">Önce "Başlangıç dengesi" koşulunu ölçün.</td></tr></tbody></table>
+      <p class="not" style="margin-bottom:0">Ölçüm, denge kurulduktan sonraki uzun bir sürenin ortalamasıdır. K<sub>c</sub> model birimindedir.</p></div>
+      <div class="kutu"><b>Gözlerken bakın</b><p style="margin:6px 0 0">Sayılar sabitlendiğinde oluşum ve ayrışma sayaçları sıfıra iniyor mu?</p></div>
+      <button data-git="3">Verilerimiz hazır, açıklamaya geç</button>
+    </div>
+  </div>
+</section>
+<section id="a3">
+  <div class="soru">Tahmininiz verilerinizle uyuştu mu?</div>
+  <div class="kutu kay"><table><thead><tr><th>Değişiklik</th><th>N₂O₄ sayısı</th><th>K<sub>c</sub></th><th>Neden?</th></tr></thead><tbody id="sonuc"></tbody></table></div>
+  <div class="kutu"><b>Denge kurulunca tepkimeler durur mu?</b> <span id="durS"></span><p style="margin:6px 0 0">Durmaz. İleri ve geri tepkimenin hızları eşitlenir. Bir saniyede oluşan N₂O₄ kadar N₂O₄ ayrışır, bu yüzden derişimler sabit kalır.</p></div>
+  <div class="kutu dort" id="acB" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"><button data-d="1">NO₂ eklendi</button><button data-d="2">Hacim yarıya indi</button><button data-d="3">Sıcaklık arttı</button><button data-d="4">Sıcaklık azaldı</button><button data-d="5">Katalizör eklendi</button></div>
+  <div class="izgara" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"><div class="kutu"><b>Derişim - zaman</b><canvas id="gD" width="900" height="460" role="img" aria-label="Derişim zaman grafiği"></canvas></div>
+  <div class="kutu"><b>Hız - zaman</b><canvas id="gH" width="900" height="460" role="img" aria-label="İleri ve geri hız zaman grafiği"></canvas></div></div>
+  <div class="kutu"><b id="acBas"></b><p id="acYaz" style="margin:6px 0 0"></p></div>
+  <div class="kutu"><b>Derinleştirme</b><p style="margin:6px 0 0">Bir öğrenci "Pistonu itince renk ilk hâlinden daha açık olur, çünkü denge renksiz N₂O₄ yönüne kayar." diyor. Derişim - zaman grafiğindeki hangi bilgi bu düşünceyi sınar?</p></div>
+  <p class="not">Bu bir modeldir. Gerçekte bu denge çok hızlı kurulur; olaylar izlenebilsin diye yavaşlatılmıştır. Sayılar gerçek değerleri değil, değişimin yönünü ve nedenini gösterir.</p>
+</section>
+</main>
+<script>
+'use strict';
+const $=i=>document.getElementById(i), W=900, H=430, R=9, RC=11.5, HIZ=150, T0=300, SAAT=5;
+// İleri: NO2-NO2 çarpışması PI olasılıkla N2O4 oluşturur. Geri: her N2O4 saniyede KG olasılıkla ayrışır.
+const PI0=.27, KG0=.25, EI=300, EG=3500, KATKAT=2.5, KATD=1.04; // KATD: ileri çarpışma olasılığı büyüyünce oluşan küçük sapmanın ayarı
+const carpan=(E,T)=>Math.exp(-E*(1/T-1/T0));
+const KOSUL=[{ad:'Başlangıç'},{ad:'NO₂ eklendi',ek:30},{ad:'Hacim yarıya indi',v:.5},{ad:'Sıcaklık arttı',T:350},{ad:'Sıcaklık azaldı',T:270},{ad:'Katalizör eklendi',kat:1}].map(k=>({ek:0,v:1,T:T0,kat:0,...k}));
+const gauss=()=>Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(2*Math.PI*Math.random());
+
+class Kap{
+  constructor(nA,nC){this.t=0;this.w=W;this.hedef=W;this.T=T0;this.kat=0;this.p=[];this.olay=[];this.isik=[];
+    const m=nA+nC,sut=Math.ceil(Math.sqrt(m*W/H)),sat=Math.ceil(m/sut),yer=[...Array(sut*sat).keys()].sort(()=>Math.random()-.5);
+    for(let i=0;i<m;i++)this.ekle(((yer[i]%sut)+.5)*W/sut,((yer[i]/sut|0)+.5)*H/sat,i<nA?1:2)}
+  ekle(x,y,m){const h=HIZ*Math.sqrt(this.T/T0/m),q={x,y,vx:gauss()*h,vy:gauss()*h,m,a:Math.random()*6.28,d:(Math.random()-.5)*3,es:null};this.p.push(q);return q}
+  say(m){let n=0;for(const q of this.p)if(q.m===m)n++;return n}
+  uygula(k){this.T=k.T;this.kat=k.kat;this.hedef=W*k.v;for(let i=0;i<k.ek;i++)this.ekle(R+Math.random()*(this.w-2*R),R+Math.random()*(H-2*R),1)}
+  adim(dt){this.t+=dt;const p=this.p;
+    if(this.w>this.hedef){const y=Math.max(this.hedef,this.w-900*dt),o=y/this.w;this.w=y;for(const q of[...p,...this.isik])q.x*=o}
+    const w=this.w,kk=this.kat?KATKAT:1,kg=KG0*kk*carpan(EG,this.T)*dt;
+    // Tanecikler nokta değildir: sıkışık kapta çarpışma artışını dengeleyen düzeltme
+    let alan=0;for(const q of p)alan+=Math.PI*(q.m===1?R*R:RC*RC);const e=alan/(w*H),pi=PI0*kk*(this.kat?KATD:1)*carpan(EI,this.T)*(1-.35*e);
+    let ek=0;for(const q of p){q.x+=q.vx*dt;q.y+=q.vy*dt;q.a+=q.d*dt;const r=q.m===1?R:RC;
+      if(q.x<r){q.x=r;q.vx=Math.abs(q.vx)}else if(q.x>w-r){q.x=w-r;q.vx=-Math.abs(q.vx)}if(q.y<r){q.y=r;q.vy=Math.abs(q.vy)}else if(q.y>H-r){q.y=H-r;q.vy=-Math.abs(q.vy)}ek+=q.m*(q.vx*q.vx+q.vy*q.vy)}
+    const o=1+Math.min(1,dt*4)*(Math.sqrt(2*p.length*HIZ*HIZ*this.T/T0/ek)-1);for(const q of p){q.vx*=o;q.vy*=o}
+    for(let i=0;i<p.length;i++)for(let j=i+1;j<p.length;j++){const a=p[i],b=p[j];if(!a.m||!b.m)continue;const dx=b.x-a.x,D=(a.m===1?R:RC)+(b.m===1?R:RC);if(dx>D||dx<-D)continue;const dy=b.y-a.y,q=dx*dx+dy*dy;if(q>=D*D||q===0)continue;
+      const u=Math.sqrt(q),nx=dx/u,ny=dy/u,v=(a.vx-b.vx)*nx+(a.vy-b.vy)*ny;if(v<=0)continue;
+      if(a.m===1&&b.m===1&&a.es!==b&&Math.random()<pi){a.x=(a.x+b.x)/2;a.y=(a.y+b.y)/2;a.vx=(a.vx+b.vx)/2;a.vy=(a.vy+b.vy)/2;a.a=Math.atan2(dy,dx);a.m=2;a.es=null;b.m=0;this.olay.push([this.t,1]);this.isik.push({x:a.x,y:a.y,t:this.t,c:'74,222,128'});continue}
+      a.es=b.es=null;const s=2*v/(a.m+b.m);a.vx-=s*b.m*nx;a.vy-=s*b.m*ny;b.vx+=s*a.m*nx;b.vy+=s*a.m*ny}
+    const yeni=[];for(const q of p)if(q.m===2&&Math.random()<kg){const c=Math.cos(q.a),s=Math.sin(q.a),u=HIZ*Math.sqrt(this.T/T0)*.9;
+      const b={x:q.x+c*R,y:q.y+s*R,vx:q.vx+c*u,vy:q.vy+s*u,m:1,a:0,d:0,es:q};q.m=1;q.x-=c*R;q.y-=s*R;q.vx-=c*u;q.vy-=s*u;q.es=b;yeni.push(b);this.olay.push([this.t,-1]);this.isik.push({x:q.x,y:q.y,t:this.t,c:'251,113,133'})}
+    this.p=p.filter(q=>q.m).concat(yeni)}
+}
+// Uzun süreli denge ortalaması. Kc = [N2O4]/[NO2]^2, model birimi
+function olc(k,sure=1000){const s=new Kap(40,20);s.w=W*k.v;s.uygula(k);for(const q of s.p)if(q.x>s.w-RC)q.x=RC+Math.random()*(s.w-2*RC);let a=0,c=0,aa=0,n=0;const dt=1/60;
+  for(let i=0;i<sure*60;i++){s.adim(dt);if(i%6===0){s.olay.length=s.isik.length=0;if(s.t>15){const x=s.say(1),y=s.say(2);a+=x;c+=y;aa+=x*(x-1);n++}}}
+  return{a:a/n,c:c/n,k:72.8*(c/n)*(s.w-2*R)/(W-2*R)/(aa/n)}}
+
+// 1. aşama
+const DEG=['NO₂ ekleme','Hacmi yarıya indirme','Sıcaklığı artırma','Katalizör ekleme'],GERCEK=[['Artar','Değişmez'],['Artar','Değişmez'],['Azalır','Azalır'],['Değişmez','Değişmez']],tah=DEG.map(()=>[null,null]);let dur=null;
+DEG.forEach((ad,i)=>{const r=document.createElement('tr');r.innerHTML='<td>'+ad+'</td>'+[0,1].map(j=>'<td>'+['Artar','Değişmez','Azalır'].map(s=>`<button data-i="${i}" data-j="${j}">${s}</button>`).join('')+'</td>').join('');$('tahmin').append(r)});
+const sec=(b,k)=>k.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+$('tahmin').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tah[b.dataset.i][b.dataset.j]=b.textContent;sec(b,b.parentElement)});
+$('durur').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dur=b.textContent;sec(b,$('durur'))});
+
+// 2. aşama
+let kap,secili=0,uyg=false,iz=[],son=0;const c2=$('kap').getContext('2d'),g2=$('graf').getContext('2d'),YAZI='600 22px system-ui,sans-serif';
+let ort=[];function kur(i){secili=i;ort=coz(i);kap=new Kap(40,20);uyg=false;iz=[];$('hazir').querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.h===i))}
+$('hazir').addEventListener('click',e=>{if(e.target.dataset.h!=null)kur(+e.target.dataset.h)});
+const olcum=new Map(),bir=(x,n=1)=>x.toFixed(n).replace('.',',');
+$('olc').addEventListener('click',()=>{const b=$('olc');b.disabled=true;b.textContent='Ölçülüyor…';setTimeout(()=>{olcum.set(secili,olc(KOSUL[secili]));
+  $('veri').innerHTML='';for(const[i,o]of olcum){const r=document.createElement('tr');for(const x of[KOSUL[i].ad,bir(o.a,0),bir(o.c,0),bir(o.k)]){const d=document.createElement('td');d.textContent=x;r.append(d)}$('veri').append(r)}
+  b.disabled=false;b.textContent='Yeni dengeyi ölç ve tabloya yaz'},30)});
+function ciz(){const c=c2,w=kap.w,nA=kap.say(1),yog=kap.yog=kap.yog?kap.yog+(nA/w*W-kap.yog)*.05:40;c.clearRect(0,0,W,H);
+  c.fillStyle=`rgba(180,83,9,${Math.min(.75,yog/110)})`;c.fillRect(0,0,w,H);
+  if(w<W){c.fillStyle='#64748b';c.fillRect(w,0,16,H);c.fillStyle='#475569';c.fillRect(w+16,H/2-16,W-w-16,32);c.fillStyle='#e6edf5';c.font=YAZI;c.fillText('Piston',w+40,H/2-32)}
+  for(const q of kap.p){if(q.m===1){c.fillStyle='#f59e5b';c.strokeStyle='#5b2708';c.lineWidth=2;c.beginPath();c.arc(q.x,q.y,R,0,7);c.fill();c.stroke()}else{const x=Math.cos(q.a)*8,y=Math.sin(q.a)*8;c.fillStyle='#f1f5f9';c.strokeStyle='#475569';c.lineWidth=2;for(const s of[-1,1]){c.beginPath();c.arc(q.x+s*x,q.y+s*y,R,0,7);c.fill();c.stroke()}}}
+  kap.isik=kap.isik.filter(s=>kap.t-s.t<.6);for(const s of kap.isik){const g=(kap.t-s.t)/.6;c.strokeStyle=`rgba(${s.c},${1-g})`;c.lineWidth=4;c.beginPath();c.arc(s.x,s.y,14+26*g,0,7);c.stroke()}
+  const k=KOSUL[secili];$('durumY').textContent=!secili?'Başlangıç dengesi, 300 K':uyg?`${k.ad}${k.T!==T0?` (${k.T} K)`:''}`:`Değişikliğe ${Math.max(1,Math.ceil(SAAT-kap.t))} s`;
+  kap.olay=kap.olay.filter(o=>kap.t-o[0]<5);$('sA').textContent=nA;$('sC').textContent=kap.say(2);$('sI').textContent=kap.olay.filter(o=>o[1]>0).length;$('sG').textContent=kap.olay.filter(o=>o[1]<0).length}
+function grafik(){const c=g2,w=900,h=300,x0=50,y0=262,SN=25,bas=Math.max(0,kap.t-SN),X=t=>x0+(t-bas)/SN*(w-x0-12),Y=n=>y0-n/90*(y0-14);c.clearRect(0,0,w,h);c.font='600 19px system-ui,sans-serif';
+  c.fillStyle='#a9b8ca';c.strokeStyle='#1d3a57';c.lineWidth=1;for(const n of[0,20,40,60,80]){c.beginPath();c.moveTo(x0,Y(n));c.lineTo(w,Y(n));c.stroke();c.textAlign='right';c.fillText(n,x0-8,Y(n)+6)}
+  c.textAlign='left';c.fillText('Molekül sayısı',x0+8,Y(80)-0+18);c.textAlign='right';c.fillText('Zaman (s): '+bir(kap.t),w-14,292);c.textAlign='left';
+  if(uyg&&SAAT>bas){c.strokeStyle='#facc15';c.setLineDash([8,7]);c.lineWidth=2;c.beginPath();c.moveTo(X(SAAT),14);c.lineTo(X(SAAT),y0);c.stroke();c.setLineDash([]);c.fillStyle='#facc15';if(X(SAAT)<w-250)c.fillText(KOSUL[secili].ad,X(SAAT)+8,292)}
+  // Kesikli çizgi: hız denklemlerinden hesaplanan ortalama gidiş
+  const V=KOSUL[secili].v;c.setLineDash([6,7]);c.lineWidth=2;for(const[i,r]of[[1,'#f59e5b'],[2,'#f1f5f9']]){c.strokeStyle=r;c.beginPath();for(let t=bas;t<=Math.max(kap.t,bas);t+=.1){const o=ort[Math.min(ort.length-1,Math.max(0,Math.round((t-SAAT+4)*100)))],n=o[i]*(uyg&&t>=SAAT?V:1);c.lineTo(X(t),Y(n))}c.stroke()}c.setLineDash([]);
+  for(const[i,r]of[[1,'#f59e5b'],[2,'#f1f5f9']]){c.strokeStyle=r;c.lineWidth=4;c.beginPath();for(const o of iz)if(o[0]>=bas)c.lineTo(X(o[0]),Y(o[i]));c.stroke()}}
+function ilerle(dt){kap.adim(dt/2);kap.adim(dt/2);if(secili&&!uyg&&kap.t>=SAAT){kap.uygula(KOSUL[secili]);uyg=true}
+  if(!iz.length||kap.t-iz[iz.length-1][0]>.1){iz.push([kap.t,kap.say(1),kap.say(2)]);if(iz.length>400)iz.splice(0,100)}}
+function kare(z){requestAnimationFrame(kare);const dt=Math.min(.033,(z-son)/1000);son=z;if(!$('a2').classList.contains('on')||dt<=0)return;ilerle(dt);ciz();grafik()}
+
+// 3. aşama
+const NEDEN=['Eklenen NO₂ ileri tepkimeyi hızlandırır. Denge, eklenen NO₂’nin bir kısmını harcayacak yönde kayar. Sıcaklık aynı olduğu için K<sub>c</sub> değişmez.','Derişimler artar, çarpışmaya bağlı ileri tepkime daha çok hızlanır. Denge, gaz molekülü sayısının az olduğu yöne kayar. K<sub>c</sub> değişmez.','İki tepkime de hızlanır, endotermik olan geri tepkime daha çok hızlanır. N₂O₄ ayrışır, K<sub>c</sub> küçülür.','İleri ve geri tepkimeyi aynı oranda hızlandırır. Dengedeki sistemde miktarlar ve K<sub>c</sub> değişmez.'];
+const isaret=(t,g)=>`<small class="${t===g?'dogru':t?'yanlis':'not'}">${t?(t===g?'Tahmininiz tuttu':'Tahmininiz: '+t):'Tahmin yok'}</small>`;
+function sonuc(){$('sonuc').innerHTML=DEG.map((a,i)=>'<tr><td>'+a+'</td>'+[0,1].map(j=>`<td>${GERCEK[i][j]}<br>${isaret(tah[i][j],GERCEK[i][j])}</td>`).join('')+`<td style="text-align:left">${NEDEN[i]}</td></tr>`).join('');$('durS').innerHTML=isaret(dur,'Sürer')}
+const AC=['','NO₂ derişimi birden artar, ileri hız sıçrar. NO₂ harcandıkça ileri hız düşer, N₂O₄ arttıkça geri hız yükselir. Hızlar eşitlenince yeni denge kurulur. NO₂ derişimi ilk değerine kadar düşmez.','Hacim yarıya inince iki gazın derişimi de iki katına çıkar; renk bu yüzden koyulaşır. İleri hız geri hızdan daha çok arttığı için NO₂’nin bir kısmı N₂O₄’e dönüşür ve renk biraz açılır. Yeni dengede NO₂ derişimi yine başlangıçtakinden büyüktür; renk ilk hâlinden koyudur.','Derişimler birden değişmez, hızlar birden artar. Geri tepkime endotermiktir ve daha çok hızlanır. NO₂ artar, renk koyulaşır.','İki tepkime de yavaşlar, geri tepkime daha çok yavaşlar. N₂O₄ artar, renk açılır.','İki hız aynı anda ve aynı oranda artar, eşit kalır. Derişim çizgileri hiç değişmez. Katalizör, henüz dengeye ulaşmamış bir sistemin dengeye daha kısa sürede ulaşmasını sağlar.'];
+function coz(i){const k=KOSUL[i],kf0=KG0*20/1600,kk=k.kat?KATKAT:1,kf=kf0*kk*carpan(EI,k.T)*Math.sqrt(k.T/T0),kg=KG0*kk*carpan(EG,k.T),o=[];let a=40,c=20,v=1;const dt=.01;
+  for(let n=0;n<=1800;n++){const t=n*dt,s=t>=4;if(n===400){o.push([t,a,c,kf0*a*a,KG0*c]);v=k.v;a=(a+k.ek)/v;c=c/v}const f=(s?kf:kf0)*a*a,g=(s?kg:KG0)*c;o.push([t,a,c,f,g]);a+=2*(g-f)*dt;c+=(f-g)*dt}return o}
+function cizgi(id,o,s,renk,ad,ust){const c=$(id).getContext('2d'),w=900,h=460,x0=56,y0=405,X=t=>x0+t/18*(w-x0-16),Y=v=>y0-v/ust*(y0-60);c.clearRect(0,0,w,h);c.font='600 26px system-ui,sans-serif';
+  c.strokeStyle='#facc15';c.setLineDash([9,8]);c.lineWidth=2;c.beginPath();c.moveTo(X(4),50);c.lineTo(X(4),y0);c.stroke();c.setLineDash([]);
+  s.forEach((j,n)=>{c.strokeStyle=renk[n];c.lineWidth=n?5:8;c.beginPath();for(const r of o)c.lineTo(X(r[0]),Y(r[j]));c.stroke()});
+  c.strokeStyle='#e6edf5';c.lineWidth=3;c.beginPath();c.moveTo(x0,20);c.lineTo(x0,y0);c.lineTo(w-8,y0);c.stroke();
+  let x=x0+20;ad.forEach((a,n)=>{c.fillStyle=renk[n];c.fillRect(x,22,34,8);c.fillText(a,x+44,36);x+=c.measureText(a).width+90});c.fillStyle='#facc15';c.fillText('Değişiklik',X(4)+10,y0-14);c.fillStyle='#e6edf5';c.textAlign='right';c.fillText('Zaman',w-12,446);c.textAlign='left';c.save();c.translate(38,300);c.rotate(-Math.PI/2);c.fillText(id==='gD'?'Derişim':'Hız',0,0);c.restore()}
+function acikla(i){const o=coz(i),m=(a,b)=>Math.max(...o.map(r=>Math.max(r[a],r[b])))*1.12;cizgi('gD',o,[1,2],['#f59e5b','#f1f5f9'],['NO₂','N₂O₄'],m(1,2));cizgi('gH',o,[3,4],['#4ade80','#fb7185'],['İleri hız','Geri hız'],m(3,4));$('acBas').textContent=KOSUL[i].ad;$('acYaz').textContent=AC[i];$('acB').querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.d===i))}
+$('acB').addEventListener('click',e=>{if(e.target.dataset.d!=null)acikla(+e.target.dataset.d)});
+function git(n){for(const i of[1,2,3])$('a'+i).classList.toggle('on',i===n);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',+b.dataset.a===n));if(n===2)kur(secili);if(n===3){sonuc();acikla(2)}scrollTo(0,0)}
+document.querySelector('nav').addEventListener('click',e=>{if(e.target.dataset.a)git(+e.target.dataset.a)});
+document.querySelectorAll('[data-git]').forEach(b=>b.addEventListener('click',()=>git(+b.dataset.git)));
+if(location.protocol==='file:')$('indir').remove();
+kur(0);requestAnimationFrame(kare);
+</script>
+</body>
+</html>
