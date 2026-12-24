@@ -276,6 +276,20 @@
     "tyt",
     "ogretmen"
    ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat TYT · Kimya Her Yerde",
+   "alt": "Konu anlatımı ve 5 soru, 9 sayfa",
+   "yol": "dosya/TYT_Kimya_Modulu_Kimya_Her_Yerde.pdf",
+   "tarih": "2026-12-25",
+   "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 2.5,
+   "anahtar": "sabun deterjan sert su polimer plastik geri dönüşüm kozmetik ilaç gıda yağ temizlik"
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
    "tur": "Deneme",
    "baslik": "Eski müfredat TYT · 15 Tarama Denemesi",
    "alt": "7'şer soru, kolaydan zora, kazanım analizli",
