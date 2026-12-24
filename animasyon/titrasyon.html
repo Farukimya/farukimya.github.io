@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titrasyon Animasyonu · FaruKimya</title>
+<meta name="theme-color" content="#0b1d33">
+<style>
+:root{--lac:#0b1d33;--lac2:#12304f;--tur:#14b8a6;--sari:#facc15;--y:#e6edf5;--g:#a9b8ca;--a:#d9773b;--b:#e2e8f0;--u:#4ade80}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--lac);color:var(--y);font-size:17px;line-height:1.45}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px 18px;max-width:1280px;margin:auto}
+header b{color:var(--sari)}h1{font-size:22px;margin:0}a{color:var(--y)}
+nav{display:flex;gap:8px;max-width:1280px;margin:auto;padding:0 18px}
+button{font:inherit;font-weight:700;border:2px solid transparent;border-radius:12px;padding:11px 14px;background:var(--lac2);color:var(--y);cursor:pointer}
+button.on,nav button.on{background:var(--sari);color:var(--lac)}button:focus-visible{outline:3px solid #fff}button:disabled{opacity:.5;cursor:wait}
+nav button{flex:1}
+main{max-width:1280px;margin:auto;padding:14px 18px 30px}section{display:none}section.on{display:block}
+.soru{background:linear-gradient(90deg,#0f766e,#0e5a75);border-radius:14px;padding:14px 16px;font-size:20px;font-weight:600;margin-bottom:14px}
+.izgara{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}@media(max-width:860px){.izgara{grid-template-columns:1fr}nav button{padding:11px 4px;font-size:15px}}
+canvas{width:100%;display:block;border-radius:14px;background:#071526}
+.kutu{background:var(--lac2);border-radius:14px;padding:14px;margin-bottom:14px}
+.dort{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dort button{background:#1d4468}.dort button.on{background:var(--sari)}
+label{display:block;margin:12px 0 2px;font-weight:600}input[type=range]{width:100%;height:28px;accent-color:var(--sari)}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding:8px;text-align:center}th{background:#0e2742;font-size:15px}td:first-child,th:first-child{text-align:left}
+.kay{overflow-x:auto}.sec button{padding:7px 10px;margin:2px;background:#1d4468}.sec button.on{background:var(--sari)}
+.lej span{display:inline-block;margin-right:14px}.lej i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.not{color:var(--g);font-size:15px}.dogru{color:var(--u);font-weight:700}.yanlis{color:#fda4af;font-weight:700}
+.sayi{display:flex;gap:10px;margin-top:10px}.sayi div{flex:1;background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:15px;color:var(--g)}.sayi b{display:block;font-size:26px;color:var(--y)}
+.sik button{display:block;width:100%;text-align:left;margin:6px 0;background:var(--lac2);font-weight:600}.sik button.on{background:var(--sari)}
+.gos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.gos div{background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:14px;color:var(--g)}.gos b{display:block;font-size:24px;color:var(--y)}@media(max-width:520px){.gos{grid-template-columns:1fr 1fr}}
+label b{float:right;color:var(--sari)}
+@media(max-width:620px){.yigin,.yigin tbody,.yigin tr,.yigin td{display:block;width:100%}.yigin thead{display:none}.yigin tr{border:1px solid #2b4d70;border-radius:10px;margin-bottom:10px;padding:8px}.yigin td{border:0;padding:5px 4px;text-align:left!important}.yigin td:first-child{font-weight:700;color:var(--sari)}.yigin td[data-b]::before{content:attr(data-b) ": ";color:var(--g);font-size:15px;display:block}}
+.uc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:6px 0 12px}.uc button{background:#1d4468;padding:11px 6px;font-size:16px}.uc button.on{background:var(--sari)}.renk{display:inline-block;width:16px;height:16px;border-radius:50%;border:2px solid #cbd5e1;vertical-align:-3px;margin-right:6px}</style>
+</head>
+<body>
+<header><h1>Faru<b>Kimya</b> · Titrasyon</h1><a id="indir" href="titrasyon.html" download>Bilgisayara indir (internetsiz açılır)</a></header>
+<nav><button data-a="1" class="on">1. Tahmin</button><button data-a="2">2. Gözlem</button><button data-a="3">3. Açıklama</button></nav>
+<main>
+<section id="a1" class="on">
+  <div class="soru">Bir asit çözeltisine büretten damla damla baz ekleniyor. Uzun süre renk değişmiyor. Sonra tek bir damla, çözeltinin tamamını renklendiriyor. O damlanın diğerlerinden farkı nedir?</div>
+  <p>Erlenmayerde 0,1 M 50 mL asit çözeltisi, bürette 0,1 M NaOH çözeltisi vardır. Sıcaklık 25 °C'dir. Bir damlanın hacmi 0,05 mL kabul edilecektir.</p>
+  <p>Grubunuzla tartışınız. Tahminlerinizi işaretleyiniz.</p>
+  <div class="kutu kay"><table class="sec yigin"><thead><tr><th>Soru</th><th>Tahmininiz</th></tr></thead><tbody id="tahmin"></tbody></table></div>
+  <button class="on" data-git="2" style="margin-top:8px">Tahminimiz hazır, gözleme geç</button>
+</section>
+<section id="a2">
+  <div class="izgara">
+    <div>
+      <canvas id="kap" width="900" height="560" role="img" aria-label="Titrasyon düzeneği ve pH - hacim grafiği"></canvas>
+      <div class="gos" style="grid-template-columns:1fr 1fr 1fr"><div><b id="sV"></b>Eklenen NaOH (mL)</div><div><b id="sP"></b>pH</div><div><b id="sR" style="font-size:19px;line-height:32px"></b>Çözeltinin rengi</div><div><b id="sA"></b>Kalan asit (mmol)</div><div><b id="sT"></b>Oluşan tuz (mmol)</div><div><b id="sB"></b>Artan OH⁻ (mmol)</div></div>
+    </div>
+    <div>
+      <div class="kutu"><b>Asit</b><div class="dort" style="margin:6px 0 12px" id="asit"><button data-v="hcl">HCl (kuvvetli)</button><button data-v="ch">CH₃COOH (zayıf)</button></div>
+        <b>İndikatör</b><div class="uc" id="ind"><button data-v="mo">Metil oranj</button><button data-v="bt">Bromtimol mavisi</button><button data-v="ff">Fenolftalein</button></div>
+        <b>Büretten ilave et</b><div class="uc" id="ekle" style="margin-bottom:8px"><button data-e="10">10 mL</button><button data-e="1">1 mL</button><button data-e="0.05">1 damla</button></div>
+        <div class="dort"><button id="olc" class="on">Ölç ve tabloya yaz</button><button id="bas">Baştan başla</button></div>
+      </div>
+      <div class="kutu kay" style="max-height:290px;overflow-y:auto"><table><thead><tr><th>Asit</th><th>V (mL)</th><th>pH</th><th>Renk</th></tr></thead><tbody id="veri"><tr><td colspan="4" class="not">0, 25, 49, 49,95, 50, 50,05 ve 60 mL'de ölçüm alınız.</td></tr></tbody></table></div>
+      <div class="kutu"><b>Gözlem sırasında dikkat ediniz</b><p style="margin:6px 0 0">İlk 10 mL ile pH ne kadar değişti? 50 mL'ye yaklaşırken birer damla ekleyiniz. Aynı deneyi CH₃COOH ile ve farklı bir indikatörle tekrarlayınız.</p></div>
+      <button data-git="3">Verilerimiz hazır, açıklamaya geç</button>
+    </div>
+  </div>
+</section>
+<section id="a3">
+  <div class="soru">Tahmininiz verilerinizle uyuştu mu?</div>
+  <div class="kutu"><b>O damlanın farkı nedir?</b><p style="margin:6px 0 0">Önceki damlalardaki OH⁻ iyonlarını ortamdaki asit harcar. 50 mL'de asit tükenir. Bundan sonra eklenen damladaki OH⁻ iyonları ortamda kalır. Damla aynıdır fakat onu harcayacak asit kalmamıştır. Renk değişimi bundan kaynaklanır.</p></div>
+  <div class="kutu kay"><table class="yigin"><thead><tr><th>Soru</th><th>Sonuç</th><th>Neden?</th></tr></thead><tbody id="sonuc"></tbody></table></div>
+  <div class="izgara"><div class="kutu"><b>pH - eklenen NaOH hacmi</b><canvas id="gr" width="900" height="560" role="img" aria-label="HCl ve CH₃COOH titrasyon eğrileri"></canvas><p class="not" style="margin:6px 0 0">Çizgiler hesaplanan değerler, noktalar sizin ölçümlerinizdir. Renkli şeritler indikatörlerin renk değiştirdiği pH aralıklarıdır.</p></div>
+  <div><div class="kutu"><b>Eşdeğerlik noktası</b><p style="margin:6px 0 0">n(H⁺) = n(OH⁻)<br><b>M<sub>A</sub> · td · V<sub>A</sub> = M<sub>B</sub> · td · V<sub>B</sub></b><br>0,1 · 1 · 50 = 0,1 · 1 · V<sub>B</sub> ⇒ V<sub>B</sub> = 50 mL</p><p style="margin-bottom:0">Zayıf asitte de aynı hacim gerekir. CH₃COOH moleküllerinin az bir kısmı iyonlaşır fakat OH⁻ iyonları H⁺ iyonlarını harcadıkça denge ürünler yönüne kayar ve asidin tamamı tepkime verir.</p></div>
+  <div class="kutu"><b>İndikatör seçimi</b><p style="margin:6px 0 0">İndikatörün renk değiştirdiği aralık, grafiğin dik kısmında olmalıdır. CH₃COOH titrasyonunda metil oranj daha 10 mL dolayında sararır; bu nedenle uygun değildir. Fenolftalein her iki titrasyonda da kullanılabilir.</p></div></div></div>
+  <div class="kutu"><b>Derinleştirme</b><p style="margin:6px 0 8px">50 mL CH₃COOH çözeltisine 25 mL NaOH çözeltisi eklendiğinde pH yaklaşık 4,75 olur. Bu çözeltiye 1 damla daha NaOH eklendiğinde pH neredeyse hiç değişmez. Bunun nedeni aşağıdakilerden hangisidir?</p>
+    <div class="sik" id="soru"></div><p id="sbil" class="not" aria-live="polite" style="margin-bottom:0"></p></div>
+  <p class="not">Bu bir modeldir. pH değerleri 25 °C için, hacimlerin toplandığı kabul edilerek hesaplanmıştır. CH₃COOH için Ka = 1,8·10⁻⁵ alınmıştır. İndikatör aralıkları: metil oranj 3,1-4,4; bromtimol mavisi 6,0-7,6; fenolftalein 8,2-10,0.</p>
+</section>
+</main>
+<script>
+'use strict';
+const $=i=>document.getElementById(i),bir=(x,n=2)=>x.toFixed(n).replace('.',','),W=900,H=560;
+const yaz=(k,n)=>Math.round(n*Math.min(1.5,Math.max(1,600/(k.clientWidth||900))));
+const AS={hcl:{ad:'HCl',r:'#38bdf8',Ka:1e7},ch:{ad:'CH₃COOH',r:'#fb923c',Ka:1.8e-5}},KW=1e-14,SON=100;
+// Yük denkliği: [Na⁺] + [H⁺] = [A⁻] + [OH⁻]
+function ph(a,v){const V=50+v,na=.1*v/V,ca=5/V,K=AS[a].Ka;let x=0,y=14;for(let i=0;i<60;i++){const o=(x+y)/2,h=10**-o;if(na+h-KW/h-ca*K/(K+h)>0)x=o;else y=o}return x}
+// Renkler [kırmızı, yeşil, mavi, saydamlık]
+const IN={mo:{ad:'Metil oranj',a:3.1,b:4.4,r1:[239,68,68,.62],r2:[250,204,21,.6],n1:'Kırmızı',n2:'Sarı',ara:'Turuncu'},bt:{ad:'Bromtimol mavisi',a:6,b:7.6,r1:[250,204,21,.6],r2:[37,99,235,.65],n1:'Sarı',n2:'Mavi',ara:'Yeşil'},ff:{ad:'Fenolftalein',a:8.2,b:10,r1:[186,230,253,.2],r2:[236,72,153,.72],n1:'Renksiz',n2:'Pembe',ara:'Açık pembe'}};
+const YESIL=[34,197,94,.6];
+function renk(i,p){const t=Math.min(1,Math.max(0,(p-IN[i].a)/(IN[i].b-IN[i].a))),k=(a,b,s)=>a.map((x,j)=>x+(b[j]-x)*s),q=i==='bt'?(t<.5?k(IN.bt.r1,YESIL,t*2):k(YESIL,IN.bt.r2,t*2-1)):k(IN[i].r1,IN[i].r2,t);return{c:`rgba(${q.slice(0,3).map(Math.round)},${q[3].toFixed(2)})`,ad:t<=.02?IN[i].n1:t>=.75?IN[i].n2:IN[i].ara}}
+const d={a:'hcl',i:'ff',v:0,hedef:0,damla:[],iz:[],dal:0};
+const yuv=x=>Math.round(x*100)/100;
+function sec(){for(const[k,o]of[['asit','a'],['ind','i']])$(k).querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===d[o]))}
+function sifirla(){d.v=d.hedef=0;d.damla=[];sec()}
+$('asit').addEventListener('click',e=>{if(e.target.dataset.v){d.a=e.target.dataset.v;sifirla()}});
+$('ind').addEventListener('click',e=>{if(e.target.dataset.v){d.i=e.target.dataset.v;sec()}});
+$('ekle').addEventListener('click',e=>{if(e.target.dataset.e)d.hedef=Math.min(SON,yuv(d.hedef+ +e.target.dataset.e))});
+$('bas').addEventListener('click',sifirla);
+const olcum=[];
+$('olc').addEventListener('click',()=>{d.v=d.hedef;const v=yuv(d.v);if(!olcum.some(o=>o.a===d.a&&o.v===v&&o.i===d.i))olcum.push({a:d.a,v,i:d.i});olcum.sort((x,y)=>(x.a<y.a?1:x.a>y.a?-1:x.v-y.v));$('veri').innerHTML='';
+  for(const o of olcum){const r=document.createElement('tr'),q=renk(o.i,ph(o.a,o.v));r.innerHTML=`<td>${AS[o.a].ad}</td><td>${bir(o.v)}</td><td>${bir(ph(o.a,o.v))}</td><td><i class="renk" style="background:${q.c}"></i>${q.ad}</td>`;$('veri').append(r)}});
+const c=$('kap').getContext('2d');
+function eksen(c,X,Y,F,x0,y0,x1){c.font='600 '+F+'px system-ui,sans-serif';c.lineWidth=1;for(let p=0;p<=14;p+=2){c.strokeStyle='#1d3d5e';c.beginPath();c.moveTo(x0,Y(p));c.lineTo(x1,Y(p));c.stroke();c.fillStyle='#a9b8ca';c.textAlign='right';c.fillText(p,x0-8,Y(p)+F*.35)}for(const v of[0,25,50,75,100]){c.strokeStyle='#1d3d5e';c.beginPath();c.moveTo(X(v),Y(14));c.lineTo(X(v),y0);c.stroke();c.fillStyle='#a9b8ca';c.textAlign='center';c.fillText(v,X(v),y0+F+8)}c.strokeStyle='#e6edf5';c.lineWidth=3;c.beginPath();c.moveTo(x0,Y(14)-12);c.lineTo(x0,y0);c.lineTo(x1+8,y0);c.stroke();c.fillStyle='#e6edf5';c.textAlign='left';c.fillText('pH',x0-34,Y(14)-22);c.textAlign='right';c.fillText('Eklenen NaOH (mL)',x1+8,y0+2*F+18)}
+function egri(c,X,Y,a,son,k){c.strokeStyle=AS[a].r;c.lineWidth=k;c.lineJoin='round';c.beginPath();for(let v=0;v<son;v+=Math.abs(v-50)<2?.02:.5)c.lineTo(X(v),Y(ph(a,v)));c.lineTo(X(son),Y(ph(a,son)));c.stroke()}
+function ciz(t){c.clearRect(0,0,W,H);const F=yaz($('kap'),20),p=ph(d.a,d.v),q=renk(d.i,p);
+  // Ayak ve büret
+  c.fillStyle='#64748b';c.fillRect(52,40,10,490);c.fillRect(30,526,290,14);c.fillRect(62,130,130,8);
+  const bx=192,bw=34,b0=30,b1=330,sv=b0+18+d.v/SON*(b1-b0-30);
+  c.fillStyle='rgba(56,189,248,.45)';c.fillRect(bx,sv,bw,b1-sv);c.strokeStyle='#e2e8f0';c.lineWidth=3;c.beginPath();c.moveTo(bx,b0-14);c.lineTo(bx,b1);c.lineTo(bx+bw/2-4,b1+20);c.lineTo(bx+bw/2-4,b1+36);c.moveTo(bx+bw,b0-14);c.lineTo(bx+bw,b1);c.lineTo(bx+bw/2+4,b1+20);c.lineTo(bx+bw/2+4,b1+36);c.stroke();
+  c.lineWidth=2;for(let i=0;i<=10;i++){const y=b0+18+i*(b1-b0-30)/10;c.beginPath();c.moveTo(bx,y);c.lineTo(bx+(i%5?10:18),y);c.stroke()}
+  c.fillStyle='#f59e0b';c.fillRect(bx-10,b1+14,bw+20,9);
+  c.font='700 '+F+'px system-ui,sans-serif';c.fillStyle='#e6edf5';c.textAlign='left';c.fillText('0,1 M',72,196);c.fillText('NaOH',72,196+F*1.25);
+  // Damlalar
+  c.fillStyle='#7dd3fc';for(const y of d.damla){c.beginPath();c.moveTo(bx+17,y-11);c.quadraticCurveTo(bx+25,y+3,bx+17,y+6);c.quadraticCurveTo(bx+9,y+3,bx+17,y-11);c.fill()}
+  // Erlenmayer
+  const ex=bx+17,dip=520,sey=462-d.v*.42,gen=y=>y<418?20:20+(y-418)/(dip-418)*84;
+  c.fillStyle=q.c;c.beginPath();c.moveTo(ex-gen(sey)+3,sey);for(let i=-20;i<=20;i++)c.lineTo(ex+(gen(sey)-3)*i/20,sey+(d.dal>0?Math.sin(i*.6+t/90)*3*d.dal:0));c.lineTo(ex+gen(dip)-3,dip-3);c.lineTo(ex-gen(dip)+3,dip-3);c.fill();
+  c.strokeStyle='#e2e8f0';c.lineWidth=4;c.beginPath();c.moveTo(ex-24,376);c.lineTo(ex-20,382);c.lineTo(ex-20,418);c.lineTo(ex-104,dip);c.lineTo(ex+104,dip);c.lineTo(ex+20,418);c.lineTo(ex+20,382);c.lineTo(ex+24,376);c.stroke();
+  c.fillStyle='#e6edf5';c.textAlign='left';c.font='700 '+F+'px system-ui,sans-serif';c.fillText(AS[d.a].ad,72,430);
+  // Canlı grafik
+  const x0=410,x1=868,y0=464,X=v=>x0+v/SON*(x1-x0),Y=p=>y0-p/14*(y0-64);
+  c.fillStyle='rgba(250,204,21,.13)';c.fillRect(x0,Y(IN[d.i].b),x1-x0,Y(IN[d.i].a)-Y(IN[d.i].b));eksen(c,X,Y,F,x0,y0,x1);
+  c.font='600 '+Math.round(F*.88)+'px system-ui,sans-serif';c.fillStyle='#facc15';c.textAlign=d.i==='mo'?'right':'left';c.fillText(IN[d.i].ad+' aralığı',d.i==='mo'?x1-6:x0+8,Y(IN[d.i].b)-6);
+  egri(c,X,Y,d.a,d.v,5);for(const o of olcum)if(o.a===d.a){c.fillStyle=AS[o.a].r;c.strokeStyle='#fff';c.lineWidth=2;c.beginPath();c.arc(X(o.v),Y(ph(o.a,o.v)),7,0,7);c.fill();c.stroke()}
+  c.fillStyle='#fff';c.beginPath();c.arc(X(d.v),Y(p),9,0,7);c.fill();
+  $('sV').textContent=bir(d.v);$('sP').textContent=bir(p);$('sR').textContent=q.ad;$('sA').textContent=bir(Math.max(0,5-.1*d.v),3);$('sT').textContent=bir(Math.min(5,.1*d.v),3);$('sB').textContent=bir(Math.max(0,.1*d.v-5),3)}
+let son=0,bek=0;
+function kare(z){requestAnimationFrame(kare);const dt=Math.min(.04,(z-son)/1000);son=z;if(!$('a2').classList.contains('on')||dt<=0)return;
+  const kal=d.hedef-d.v;if(kal>1e-6){const h=kal>2?9:kal>.2?2.2:.12;d.v=Math.min(d.hedef,d.v+h*dt);bek-=dt;if(bek<=0){d.damla.push(374);bek=kal>.2?.09:.5}d.dal=1}else{d.v=d.hedef;d.dal=Math.max(0,d.dal-dt)}
+  d.damla=d.damla.map(y=>y+420*dt).filter(y=>y<462-d.v*.42);ciz(z)}
+// Tahmin ve sonuç
+const S=[["HCl çözeltisine ilk 10 mL NaOH eklendiğinde pH ne kadar artar?",['Yaklaşık 0,2','Yaklaşık 2','Yaklaşık 4'],'Yaklaşık 0,2',"pH 1,00'den 1,18'e çıkar. Ortamda hâlâ çok miktarda H⁺ vardır."],
+["Eklenen hacim 49,95 mL'den 50,05 mL'ye çıkarken (2 damla) pH ne kadar artar?",['Yaklaşık 0,1','Yaklaşık 1','Yaklaşık 5'],'Yaklaşık 5',"HCl titrasyonunda pH 4,3'ten 9,7'ye çıkar. H⁺ derişimi çok küçüldüğünden iki damla baz bile pH'ı çok değiştirir."],
+['Aynı derişim ve hacimdeki CH₃COOH için gereken NaOH hacmi HCl için gerekene göre nasıldır?',['Daha azdır','Eşittir','Daha fazladır'],'Eşittir',"İki asidin mol sayısı ve tesir değeri eşittir. Zayıf asidin de tamamı tepkime verir."],
+["CH₃COOH titrasyonunda eşdeğerlik noktasında pH nasıldır?",["7'den küçük","7'ye eşit","7'den büyük"],"7'den büyük","Oluşan CH₃COO⁻ iyonu hidrolize uğrar ve OH⁻ oluşturur. pH ≈ 8,7 olur."]];
+const tah={};S.forEach((s,i)=>{const r=document.createElement('tr');r.innerHTML='<td>'+s[0]+'</td><td>'+s[1].map(x=>`<button data-k="${i}">${x}</button>`).join('')+'</td>';$('tahmin').append(r)});
+$('tahmin').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tah[b.dataset.k]=b.textContent;b.parentElement.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});
+function sonuc(){$('sonuc').innerHTML=S.map((s,i)=>{const t=tah[i];return`<tr><td>${s[0]}</td><td>${s[2]}<br><small class="${t===s[2]?'dogru':t?'yanlis':'not'}">${t?(t===s[2]?'Tahmininiz tuttu':'Tahmininiz: '+t):'Tahmin yok'}</small></td><td style="text-align:left">${s[3]}</td></tr>`}).join('')}
+function grafik(){const g=$('gr').getContext('2d'),F=yaz($('gr'),22),x0=78,x1=868,y0=464,X=v=>x0+v/SON*(x1-x0),Y=p=>y0-p/14*(y0-64);g.clearRect(0,0,W,H);
+  for(const[k,r]of[['mo','rgba(239,68,68,.22)'],['bt','rgba(34,197,94,.2)'],['ff','rgba(236,72,153,.22)']]){g.fillStyle=r;g.fillRect(x0,Y(IN[k].b),x1-x0,Y(IN[k].a)-Y(IN[k].b))}
+  eksen(g,X,Y,F,x0,y0,x1);g.fillStyle='#e6edf5';g.textAlign='right';for(const k in IN)g.fillText(IN[k].ad,x1-8,Y((IN[k].a+IN[k].b)/2)+F*.35);
+  for(const a in AS)egri(g,X,Y,a,SON,5);g.textAlign='left';g.fillStyle=AS.ch.r;g.fillText('CH₃COOH',X(6),Y(5.2));g.fillStyle=AS.hcl.r;g.fillText('HCl',X(9),Y(1.85));
+  for(const o of olcum){g.fillStyle=AS[o.a].r;g.strokeStyle='#fff';g.lineWidth=3;g.beginPath();g.arc(X(o.v),Y(ph(o.a,o.v)),9,0,7);g.fill();g.stroke()}}
+const SK=['Asidin tamamı tükenmiştir.','Çözelti nötrdür.','Çözeltide CH₃COOH ile CH₃COO⁻ birlikte bulunur.','CH₃COOH kuvvetli asittir.','Eklenen NaOH iyonlaşmaz.'];
+SK.forEach((s,i)=>{const b=document.createElement('button');b.textContent='ABCDE'[i]+') '+s;b.addEventListener('click',()=>{$('soru').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));$('sbil').className=i===2?'dogru':'yanlis';$('sbil').textContent=i===2?'Doğru. Çözelti tampon özelliği gösterir: eklenen OH⁻ iyonlarını CH₃COOH harcar.':'Tekrar düşününüz. 25 mL NaOH eklendiğinde asidin yarısı tepkime vermiştir. Çözeltide hangi tanecikler vardır?'});$('soru').append(b)});
+function git(n){for(const i of[1,2,3])$('a'+i).classList.toggle('on',i===n);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',+b.dataset.a===n));if(n===3){sonuc();grafik()}scrollTo(0,0)}
+document.querySelector('nav').addEventListener('click',e=>{if(e.target.dataset.a)git(+e.target.dataset.a)});
+document.querySelectorAll('[data-git]').forEach(b=>b.addEventListener('click',()=>git(+b.dataset.git)));
+if(location.protocol==='file:')$('indir').remove();
+sifirla();requestAnimationFrame(kare);
+</script>
+</body>
+</html>
