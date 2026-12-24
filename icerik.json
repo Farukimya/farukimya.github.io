@@ -262,6 +262,20 @@
     "tyt",
     "ogretmen"
    ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat TYT · Asitler, Bazlar ve Tuzlar",
+   "alt": "Konu anlatımı ve 12 soru, 13 sayfa",
+   "yol": "dosya/TYT_Kimya_Modulu_Asitler_Bazlar_ve_Tuzlar.pdf",
+   "tarih": "2026-12-25",
+   "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 2.5,
+   "anahtar": "asit baz tuz pH turnusol nötrleşme amfoter metal oksit asit yağmuru kral suyu tesir değerliği"
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
    "tur": "Deneme",
    "baslik": "Eski müfredat TYT · 15 Tarama Denemesi",
    "alt": "7'şer soru, kolaydan zora, kazanım analizli",
