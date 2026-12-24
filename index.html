@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FaruKimya · Yazılılar, Özetler, Soru Çözümleri</title>
+<meta name="description" content="9, 10 ve 11. sınıf kimya yazılı soruları, özet konu anlatımları, soru çözümleri ve videolar. Her öğrencide bir cevher var.">
+<meta name="theme-color" content="#0b1d33">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon/ikon192.png">
+<link rel="apple-touch-icon" href="ikon/ikon180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FaruKimya">
+<style>
+:root{--lac:#0b1d33;--lac2:#12304f;--tur:#14b8a6;--sari:#facc15;--y:#e6edf5;--g:#94a3b8;--k9:#0d9488;--k10:#7c3aed;--k11:#dc2626}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--lac);color:var(--y);min-height:100vh}
+header{display:flex;align-items:center;gap:12px;padding:16px 18px 8px;max-width:960px;margin:auto}
+header img{width:52px;height:52px;border-radius:50%;border:3px solid var(--sari)}
+header h1{font-size:22px;margin:0;letter-spacing:.3px}header h1 b{color:var(--sari)}
+header p.soz{color:var(--sari);font-weight:600}
+header p{margin:2px 0 0;color:var(--g);font-size:13px}
+main{max-width:960px;margin:auto;padding:0 18px 40px}
+.sinif{display:flex;gap:8px;margin:12px 0 4px;position:sticky;top:0;background:var(--lac);padding:8px 0;z-index:2}
+.sinif button{flex:1;padding:12px 0;border-radius:14px;border:2px solid var(--lac2);background:var(--lac2);color:var(--y);font-size:17px;font-weight:700;cursor:pointer}
+.sinif button.on{border-color:var(--sari);background:var(--sari);color:var(--lac)}
+.duyuru{background:linear-gradient(90deg,var(--tur),#0e7490);color:#fff;border-radius:14px;padding:12px 14px;margin:10px 0;font-weight:600}
+.aksiyon{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.aksiyon button,.aksiyon a{flex:1;min-width:150px;text-align:center;padding:11px 12px;border-radius:12px;border:0;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
+.btn-yukle{background:var(--sari);color:var(--lac)}.btn-bildir{background:#fff;color:var(--lac)}.btn-yt{background:#ff0033;color:#fff}
+.gizli{display:none!important}
+h2{font-size:18px;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:6px;height:20px;background:var(--sari);border-radius:3px}
+.kartlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.kart{display:block;background:var(--lac2);border-radius:14px;padding:14px;color:var(--y);text-decoration:none;border-left:6px solid var(--tur);position:relative}
+.kart .tur{font-size:12px;font-weight:800;letter-spacing:.6px;color:var(--sari);text-transform:uppercase}
+.kart .bas{font-size:16px;font-weight:700;margin:4px 0}.kart .alt{font-size:13px;color:var(--g)}
+.kart .yeni{position:absolute;top:10px;right:10px;background:var(--sari);color:var(--lac);font-size:11px;font-weight:800;padding:3px 7px;border-radius:8px}
+.videolar{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.video{display:block;background:var(--lac2);border-radius:14px;overflow:hidden;color:var(--y);text-decoration:none}
+.video img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.video div{padding:8px 10px;font-weight:600;font-size:13px}
+.bos{color:var(--g);font-size:14px}
+.ios{background:var(--lac2);border-radius:12px;padding:10px 12px;font-size:14px;color:var(--y)}
+footer{max-width:960px;margin:auto;padding:16px 18px 30px;color:var(--g);font-size:12px;border-top:1px solid var(--lac2)}
+footer a{color:var(--y)}
+</style>
+</head>
+<body>
+<header>
+  <img src="ikon/ikon192.png" alt="FaruKimya">
+  <div><h1>Faru<b>Kimya</b></h1><p>9 · 10 · 11. sınıf ve TYT kimya</p><p class="soz">Her öğrencide bir cevher var.</p></div>
+</header>
+<main>
+  <div class="sinif" id="sinif">
+    <button data-s="9">9. Sınıf</button><button data-s="10">10. Sınıf</button><button data-s="11">11. Sınıf</button>
+  </div>
+  <div class="duyuru gizli" id="duyuru"></div>
+  <div class="aksiyon">
+    <button class="btn-yukle gizli" id="yukle">Telefona yükle</button>
+    <button class="btn-bildir gizli" id="bildir">Yeni yazılılardan haberdar ol</button>
+    <a class="btn-yt" href="https://www.youtube.com/@FaruKimya?sub_confirmation=1" target="_blank" rel="noopener">YouTube'da abone ol</a>
+  </div>
+  <div class="ios gizli" id="ios">iPhone'da: Paylaş düğmesine dokun, "Ana Ekrana Ekle"yi seç. Bildirimler ancak böyle açılır.</div>
+  <h2>Yazılılar ve özetler</h2>
+  <div class="kartlar" id="dosyalar"></div>
+  <h2>Videolar</h2>
+  <div class="kartlar videolar" id="videolar"></div>
+</main>
+<footer>
+  © 2026 FaruKimya · <a href="https://www.youtube.com/@FaruKimya" target="_blank" rel="noopener">youtube.com/@FaruKimya</a><br>
+  Üyelik yoktur; adınız ve iletişim bilginiz istenmez.<br>
+  Kişisel çalışma ve sınıf içi kullanım içindir. Çoğaltılıp dağıtılması kesinlikle yasaktır.
+</footer>
+<script>
+// Bildirim servisi kimliği (OneSignal). Hesap açılınca doldurulur; boşken bildirim düğmesi görünmez.
+const BILDIRIM_APP_ID = '';
+
+const $ = id => document.getElementById(id);
+let sinif = localStorage.getItem('sinif') || '9';
+let veri = null;
+
+function el(tag, cls, metin){ const e = document.createElement(tag); if(cls) e.className = cls; if(metin != null) e.textContent = metin; return e; }
+function yeniMi(t){ return (Date.now() - new Date(t).getTime()) < 14*864e5; }
+
+function ciz(){
+  document.querySelectorAll('#sinif button').forEach(b => b.classList.toggle('on', b.dataset.s === sinif));
+  const renk = {9:'var(--k9)',10:'var(--k10)',11:'var(--k11)'}[sinif];
+  const d = $('dosyalar'); d.replaceChildren();
+  const ds = veri.dosyalar.filter(x => String(x.sinif) === sinif).sort((a,b) => b.tarih.localeCompare(a.tarih));
+  if(!ds.length) d.append(el('p','bos','Bu sınıf için dosya yakında.'));
+  ds.forEach(x => {
+    const a = el('a','kart'); a.href = x.yol; a.target = '_blank'; a.rel = 'noopener'; a.style.borderLeftColor = renk;
+    a.append(el('div','tur',x.tur), el('div','bas',x.baslik), el('div','alt',x.alt + ' · PDF'));
+    if(yeniMi(x.tarih)) a.append(el('span','yeni','YENİ'));
+    d.append(a);
+  });
+  const v = $('videolar'); v.replaceChildren();
+  veri.videolar.filter(x => String(x.sinif) === sinif).forEach(x => {
+    if(!/^[\w-]{11}$/.test(x.id)) return;
+    const a = el('a','video'); a.href = 'https://www.youtube.com/watch?v=' + x.id; a.target = '_blank'; a.rel = 'noopener';
+    const im = el('img'); im.loading = 'lazy'; im.alt = ''; im.src = 'https://i.ytimg.com/vi/' + x.id + '/mqdefault.jpg';
+    a.append(im, el('div', null, x.baslik)); v.append(a);
+  });
+  const du = veri.duyuru;
+  if(du && du.metin && (du.sinif === 'hepsi' || String(du.sinif) === sinif)){ $('duyuru').textContent = du.metin; $('duyuru').classList.remove('gizli'); }
+  else $('duyuru').classList.add('gizli');
+}
+
+$('sinif').addEventListener('click', e => {
+  const s = e.target.dataset && e.target.dataset.s; if(!s) return;
+  sinif = s; localStorage.setItem('sinif', s); ciz();
+  if(window.OneSignal && OneSignal.User) OneSignal.User.addTag('sinif', s);
+});
+
+fetch('icerik.json', {cache:'no-cache'}).then(r => r.json()).then(j => { veri = j; ciz(); });
+
+// Telefona yükleme
+let istek = null;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); istek = e; $('yukle').classList.remove('gizli'); });
+$('yukle').addEventListener('click', async () => { if(!istek) return; istek.prompt(); await istek.userChoice; istek = null; $('yukle').classList.add('gizli'); });
+const iosCihaz = /iphone|ipad|ipod/i.test(navigator.userAgent);
+const yuklu = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+if(iosCihaz && !yuklu) $('ios').classList.remove('gizli');
+
+if('serviceWorker' in navigator && !BILDIRIM_APP_ID) navigator.serviceWorker.register('sw.js');
+
+// Bildirimler: sınıfa göre etiket, yalnız o sınıfın duyurusu gider
+if(BILDIRIM_APP_ID){
+  const sc = document.createElement('script'); sc.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js'; sc.defer = true; document.head.append(sc);
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async OneSignal => {
+    await OneSignal.init({ appId: BILDIRIM_APP_ID, serviceWorkerPath: 'OneSignalSDKWorker.js' });
+    $('bildir').classList.remove('gizli');
+    $('bildir').addEventListener('click', async () => {
+      await OneSignal.Notifications.requestPermission();
+      OneSignal.User.addTag('sinif', sinif);
+      $('bildir').textContent = 'Bildirimler açık';
+    });
+  });
+}
+</script>
+</body>
+</html>

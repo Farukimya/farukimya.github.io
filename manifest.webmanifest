@@ -1,0 +1,16 @@
+{
+  "name": "FaruKimya",
+  "short_name": "FaruKimya",
+  "description": "9, 10, 11. sınıf kimya: yazılılar, özetler, soru çözümleri, videolar. Her öğrencide bir cevher var.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1d33",
+  "theme_color": "#0b1d33",
+  "icons": [
+    {"src": "ikon/ikon192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "ikon/ikon512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "ikon/ikon512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

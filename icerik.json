@@ -1,0 +1,156 @@
+{
+ "guncelleme": "2026-12-24",
+ "duyuru": {
+  "metin": "2. yazılı yaklaşıyor. Özet videoyu izle, çözümlü soruları indir.",
+  "sinif": 9
+ },
+ "dosyalar": [
+  {
+   "sinif": 9,
+   "tur": "Yazılı",
+   "baslik": "1. Dönem 2. Yazılı · Tüm Senaryolar Soru Çözümü",
+   "alt": "22 soru, adım adım çözüm",
+   "yol": "dosya/9_Sinif_1D_2Yazili_Soru_Cozumu.pdf",
+   "tarih": "2026-12-22"
+  },
+  {
+   "sinif": 9,
+   "tur": "Özet",
+   "baslik": "1. Dönem 1. Yazılı · Özet Konu Anlatımı",
+   "alt": "Yazılı öncesi hızlı tekrar",
+   "yol": "dosya/9_Sinif_1D_1Yazili_Ozet.pdf",
+   "tarih": "2026-10-30"
+  },
+  {
+   "sinif": 10,
+   "tur": "Özet",
+   "baslik": "1. Dönem 1. Yazılı · Özet Konu Anlatımı",
+   "alt": "Yazılı öncesi hızlı tekrar",
+   "yol": "dosya/10_Sinif_1D_1Yazili_Ozet.pdf",
+   "tarih": "2026-10-30"
+  },
+  {
+   "sinif": 11,
+   "tur": "Özet",
+   "baslik": "1. Dönem 1. Yazılı · Özet Konu Anlatımı",
+   "alt": "Yazılı öncesi hızlı tekrar",
+   "yol": "dosya/11_Sinif_1D_1Yazili_Ozet.pdf",
+   "tarih": "2026-10-30"
+  },
+  {
+   "sinif": 11,
+   "tur": "Yazılı",
+   "baslik": "1. Dönem 1. Yazılı · Özet Soru Çözümü",
+   "alt": "Senaryolara uygun sorular",
+   "yol": "dosya/11_Sinif_1D_1Yazili_Soru_Cozumu.pdf",
+   "tarih": "2026-10-30"
+  }
+ ],
+ "videolar": [
+  {
+   "sinif": 9,
+   "id": "VjWCON5kH1A",
+   "baslik": "2. Yazılı · Tek Videoda Tüm Senaryolar"
+  },
+  {
+   "sinif": 9,
+   "id": "YSiex375X8I",
+   "baslik": "1. Yazılı · 5 Senaryo Tek Videoda"
+  },
+  {
+   "sinif": 9,
+   "id": "jWzBDx0WGc8",
+   "baslik": "1. Yazılı · Konu Özeti"
+  },
+  {
+   "sinif": 9,
+   "id": "Jsu1TEF4Vuo",
+   "baslik": "Periyodik Özellikler · Soru Çözümü"
+  },
+  {
+   "sinif": 9,
+   "id": "z20wvPUjtEw",
+   "baslik": "Atom Orbitalleri"
+  },
+  {
+   "sinif": 9,
+   "id": "eWEePJfpgBo",
+   "baslik": "Krom Tuzağı"
+  },
+  {
+   "sinif": 9,
+   "id": "fBzDy3ODVQ0",
+   "baslik": "Metalik Bağ"
+  },
+  {
+   "sinif": 9,
+   "id": "p8QEm9YBcJs",
+   "baslik": "Atom Modelleri"
+  },
+  {
+   "sinif": 9,
+   "id": "M7bl9Yc6Cqg",
+   "baslik": "5 Model 5 Deney"
+  },
+  {
+   "sinif": 9,
+   "id": "Il6dGi9EX3M",
+   "baslik": "Yanıcı mı Yakıcı mı?"
+  },
+  {
+   "sinif": 9,
+   "id": "U1o5L6LeQGQ",
+   "baslik": "Laboratuvarda Asla Yapma!"
+  },
+  {
+   "sinif": 9,
+   "id": "KdgrdHkgRxU",
+   "baslik": "Sakın Karıştırma!"
+  },
+  {
+   "sinif": 10,
+   "id": "R3uLmn82C6w",
+   "baslik": "2. Yazılı · 8 Senaryo Tek Videoda"
+  },
+  {
+   "sinif": 10,
+   "id": "TueKPpqHgNA",
+   "baslik": "1. Yazılı · Konu Özeti + Soru Çözümü"
+  },
+  {
+   "sinif": 10,
+   "id": "mTlVuqd91pI",
+   "baslik": "1. Yazılı · Soru Çözümü"
+  },
+  {
+   "sinif": 10,
+   "id": "IJ0qgrqZwfY",
+   "baslik": "Denkleştirme ve Miktar Geçişi"
+  },
+  {
+   "sinif": 11,
+   "id": "EhAYV7gZdGE",
+   "baslik": "2. Yazılı · Video 1: Enerji ve Hız"
+  },
+  {
+   "sinif": 11,
+   "id": "Gjqd5VXhaME",
+   "baslik": "2. Yazılı · Video 2: Kimyasal Denge"
+  },
+  {
+   "sinif": 11,
+   "id": "U3fPjF-a6SE",
+   "baslik": "1. Yazılı · 100 Aldıran Özet"
+  },
+  {
+   "sinif": 11,
+   "id": "1BfVt3XMZSQ",
+   "baslik": "Tepkime Hızı · Ders 1"
+  },
+  {
+   "sinif": 11,
+   "id": "kxTVN1j0OBY",
+   "baslik": "Hıza Etki Eden Faktörler · Ders 2"
+  }
+ ]
+}
