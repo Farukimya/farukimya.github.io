@@ -248,6 +248,20 @@
     "tyt",
     "ogretmen"
    ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat TYT · Karışımlar",
+   "alt": "Konu anlatımı ve 15 soru, 15 sayfa",
+   "yol": "dosya/TYT_Kimya_Modulu_Karisimlar.pdf",
+   "tarih": "2026-12-25",
+   "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 2.5,
+   "anahtar": "homojen heterojen çözelti süspansiyon emülsiyon aerosol koloit tyndall derişim yüzde ppm koligatif damıtma süzme ayırma hunisi"
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
    "tur": "Deneme",
    "baslik": "Eski müfredat TYT · 15 Tarama Denemesi",
    "alt": "7'şer soru, kolaydan zora, kazanım analizli",
