@@ -46,7 +46,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .gezin a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:9px 13px;border-radius:8px;white-space:nowrap}
 .gezin a.on{background:var(--sari);color:var(--lac)}.gezin a.ev{background:var(--lac2);position:sticky;left:0;box-shadow:0 0 0 6px var(--lac)}
 .bolum{display:flex;gap:14px;align-items:center;margin:18px 0 4px}
-.bolum i{font-style:normal;font-weight:800;font-size:25px;min-width:62px;height:62px;padding:0 9px;border-radius:8px;background:var(--r);color:#fff;display:grid;place-items:center}
+.bolum i{flex:none;font-style:normal;font-weight:800;font-size:25px;min-width:62px;height:62px;padding:0 9px;border-radius:8px;background:var(--r);color:#fff;display:grid;place-items:center}
 .bolum h1{font-size:23px;margin:0;line-height:1.2}.bolum p{margin:3px 0 0;color:var(--g);font-size:14.5px}
 .suz{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
 .suz button{border:1px solid #b9c6d6;background:var(--kagit);color:var(--yazi);border-radius:8px;padding:8px 12px;font-size:14.5px;font-weight:600;cursor:pointer}
@@ -102,10 +102,10 @@ const BOLUM = {
   9: sinifSayfasi('9', '#0b7a70'),
   10: sinifSayfasi('10', '#6d3bd1'),
   11: sinifSayfasi('11', '#c02626'),
-  tyt: {im: 'TYT', ad: 'TYT Kimya', kutu: 'Kimya', alt: 'Denemeler ve çözümleri', r: '#b8480b', sec: x => icinde(x, 'tyt') && !grubu(x, 'AYT'), vid: x => icinde(x, 'tyt'),
-    not: '2027 YKS için eski müfredat, 9 ve 10. sınıflar Maarif denemelerini çözsün.'},
-  ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Konu anlatımı ve sorular', r: '#1558ab', sec: x => grubu(x, 'AYT'),
-    not: "2027 YKS'ye girecekler için eski müfredat ders modülleri."},
+  tyt: {im: 'TYT', ad: 'TYT Kimya', kutu: 'Kimya', alt: 'Modüller, denemeler', r: '#b8480b', sec: x => icinde(x, 'tyt') && !grubu(x, 'AYT'), vid: x => icinde(x, 'tyt'),
+    not: 'Ders anlatım modülleri ve denemeler. 9 ve 10. sınıflar için Maarif denemeleri ayrıca verilmiştir.'},
+  ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Ders anlatım modülleri', r: '#1558ab', sec: x => grubu(x, 'AYT'),
+    not: "Ders anlatım modülleri: konu anlatımı, örnekler ve sorular. 2027 YKS'ye girecekler içindir."},
   ogretmen: {im: 'Öğ', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#0b1d33', sec: x => icinde(x, 'ogretmen'),
     not: 'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez.'},
   proje: {im: 'Pr', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', sec: x => grubu(x, 'Proje'),
@@ -160,7 +160,7 @@ function gruplar(k){
   const ad = x => sinifMi ? x.bolum || SINIF_SIRASI[0] : x.grup;
   if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else ds.sort((a, b) => (a.sira || 99) - (b.sira || 99));
   const g = new Map(); ds.forEach(x => g.set(ad(x), [...(g.get(ad(x)) || []), x]));
-  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0] : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: liste(d)}));
+  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0] + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: liste(d)}));
   const vs = videolari(BOLUM[k]);
   if(k === 'video') ['9', '10', '11', 'tyt'].forEach(s => { const v = vs.filter(x => [].concat(x.sinif).map(String)[0] === s); if(v.length) o.push({baslik: BOLUM[s].ad, kisa: BOLUM[s].ad, govde: videoListesi(v)}); });
   else if(vs.length) o.push({baslik: 'Videolar', kisa: 'Videolar', govde: videoListesi(vs)});

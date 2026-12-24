@@ -62,12 +62,25 @@
     "tyt",
     "ogretmen"
    ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat TYT · Kimya Bilimi",
+   "alt": "Konu anlatımı ve 60 soru, 23 sayfa",
+   "yol": "dosya/TYT_Kimya_Modulu_Kimya_Bilimi.pdf",
+   "tarih": "2026-12-24",
+   "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 2.5
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
    "tur": "Deneme",
    "baslik": "Eski müfredat TYT · 15 Tarama Denemesi",
    "alt": "7'şer soru, kolaydan zora, kazanım analizli",
    "yol": "dosya/TYT_Kimya_15_Deneme.pdf",
    "tarih": "2026-12-24",
-   "grup": "TYT · Eski müfredat (2027 YKS'ye girecekler)",
+   "grup": "TYT · Denemeler, eski müfredat (2027 YKS'ye girecekler)",
    "sira": 3
   },
   {
@@ -80,7 +93,7 @@
    "alt": "105 sorunun kısa çözümü",
    "yol": "dosya/TYT_Kimya_15_Deneme_Cozumlu_Anahtar.pdf",
    "tarih": "2026-12-24",
-   "grup": "TYT · Eski müfredat (2027 YKS'ye girecekler)",
+   "grup": "TYT · Denemeler, eski müfredat (2027 YKS'ye girecekler)",
    "sira": 3
   },
   {
@@ -93,7 +106,7 @@
    "alt": "9 ve 10. sınıf Maarif konuları, 7'şer soru, çözümler sonda",
    "yol": "dosya/TYT_Kimya_Maarif_Ornek_Denemeler_1-3.pdf",
    "tarih": "2026-12-24",
-   "grup": "TYT · Maarif Modeli (2028 YKS ve sonrası)",
+   "grup": "TYT · Denemeler, Maarif Modeli (2028 YKS ve sonrası)",
    "sira": 4
   },
   {
@@ -404,12 +417,12 @@
     "tyt",
     "ogretmen"
    ],
-   "tur": "AYT modülü",
+   "tur": "Ders anlatım modülü",
    "baslik": "Eski müfredat AYT · Gazlar",
    "alt": "Konu anlatımı ve 62 soru, 33 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Gazlar.pdf",
    "tarih": "2026-12-24",
-   "grup": "AYT · Eski müfredat ders modülleri (2027 YKS'ye girecekler)",
+   "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.5
   },
   {
@@ -417,12 +430,12 @@
     "tyt",
     "ogretmen"
    ],
-   "tur": "AYT modülü",
+   "tur": "Ders anlatım modülü",
    "baslik": "Eski müfredat AYT · Karbon Kimyasına Giriş",
    "alt": "Konu anlatımı ve 69 soru, 35 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Karbon_Kimyasina_Giris.pdf",
    "tarih": "2026-12-24",
-   "grup": "AYT · Eski müfredat ders modülleri (2027 YKS'ye girecekler)",
+   "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.5
   }
  ],
