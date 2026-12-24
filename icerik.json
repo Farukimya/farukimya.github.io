@@ -40,7 +40,8 @@
    "yol": "animasyon/tepkime_hizi.html",
    "tarih": "2026-12-24",
    "grup": "Akıllı tahta animasyonları",
-   "sira": 2
+   "sira": 2,
+   "bolum": "Animasyon"
   },
   {
    "sinif": [
@@ -91,7 +92,7 @@
    "alt": "22 soru, adım adım çözüm",
    "yol": "dosya/9_Sinif_1D_2Yazili_Soru_Cozumu.pdf",
    "tarih": "2026-12-22",
-   "grup": "9. sınıf",
+   "grup": "9. sınıf · Yazılı ve özet",
    "sira": 5
   },
   {
@@ -104,7 +105,7 @@
    "alt": "Yazılı öncesi hızlı tekrar",
    "yol": "dosya/9_Sinif_1D_1Yazili_Ozet.pdf",
    "tarih": "2026-10-30",
-   "grup": "9. sınıf",
+   "grup": "9. sınıf · Yazılı ve özet",
    "sira": 5
   },
   {
@@ -117,7 +118,7 @@
    "alt": "Yazılı öncesi hızlı tekrar",
    "yol": "dosya/10_Sinif_1D_1Yazili_Ozet.pdf",
    "tarih": "2026-10-30",
-   "grup": "10. sınıf",
+   "grup": "10. sınıf · Yazılı ve özet",
    "sira": 6
   },
   {
@@ -130,7 +131,7 @@
    "alt": "Yazılı öncesi hızlı tekrar",
    "yol": "dosya/11_Sinif_1D_1Yazili_Ozet.pdf",
    "tarih": "2026-10-30",
-   "grup": "11. sınıf",
+   "grup": "11. sınıf · Yazılı ve özet",
    "sira": 7
   },
   {
@@ -143,8 +144,259 @@
    "alt": "Senaryolara uygun sorular",
    "yol": "dosya/11_Sinif_1D_1Yazili_Soru_Cozumu.pdf",
    "tarih": "2026-10-30",
-   "grup": "11. sınıf",
+   "grup": "11. sınıf · Yazılı ve özet",
    "sira": 7
+  },
+  {
+   "sinif": [
+    9,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Ders 1 · Metalik Bağ",
+   "alt": "Etkileşimler ünitesi, soru çözümlü",
+   "yol": "dosya/FaruKimya_9_Ders1_Metalik_Bag.pdf",
+   "tarih": "2026-12-24",
+   "grup": "9. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 5.5
+  },
+  {
+   "sinif": [
+    9,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Ders 2 · İyonik Bağ",
+   "alt": "Etkileşimler ünitesi, soru çözümlü",
+   "yol": "dosya/FaruKimya_9_Ders2_Iyonik_Bag.pdf",
+   "tarih": "2026-12-24",
+   "grup": "9. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 5.5
+  },
+  {
+   "sinif": [
+    9,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Ders 3 · Kovalent Bağ",
+   "alt": "Etkileşimler ünitesi, soru çözümlü",
+   "yol": "dosya/FaruKimya_9_Ders3_Kovalent_Bag.pdf",
+   "tarih": "2026-12-24",
+   "grup": "9. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 5.5
+  },
+  {
+   "sinif": [
+    9,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Ders 4 · Lewis Yapısı ve Polarlık",
+   "alt": "Etkileşimler ünitesi, soru çözümlü",
+   "yol": "dosya/FaruKimya_9_Ders4_Lewis_ve_Polarlik.pdf",
+   "tarih": "2026-12-24",
+   "grup": "9. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 5.5
+  },
+  {
+   "sinif": [
+    9,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Ders 5 · Bileşiklerin Adlandırılması",
+   "alt": "Etkileşimler ünitesi, soru çözümlü",
+   "yol": "dosya/FaruKimya_9_Ders5_Bilesiklerin_Adlandirilmasi.pdf",
+   "tarih": "2026-12-24",
+   "grup": "9. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 5.5
+  },
+  {
+   "sinif": [
+    9,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Ders 6 · Moleküller Arası Etkileşimler",
+   "alt": "Etkileşimler ünitesi, soru çözümlü",
+   "yol": "dosya/FaruKimya_9_Ders6_Molekuller_Arasi_Etkilesimler.pdf",
+   "tarih": "2026-12-24",
+   "grup": "9. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 5.5
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Ders 1 · Kimyasal Denklemler ve Hesaplamalar",
+   "alt": "Çözümlü örnekli konu anlatımı",
+   "yol": "dosya/FaruKimya_10_Ders1_Kimyasal_Denklemler.pdf",
+   "tarih": "2026-12-24",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Ders 2 · Sınırlayıcı Bileşen ve Yüzde Verim",
+   "alt": "Çözümlü örnekli konu anlatımı",
+   "yol": "dosya/FaruKimya_10_Ders2_Sinirlayici_Bilesen_ve_Verim.pdf",
+   "tarih": "2026-12-24",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Enerji 1 · Tepkimelerde Enerji",
+   "alt": "Konu anlatımı, açık uçlu çözümlü örnekler",
+   "yol": "dosya/FaruKimya_11_Enerji1_Tepkimelerde_Enerji.pdf",
+   "tarih": "2026-12-24",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Enerji 2 · Maddelerin Enerji Kaynağı Potansiyeli",
+   "alt": "Konu anlatımı, açık uçlu çözümlü örnekler",
+   "yol": "dosya/FaruKimya_11_Enerji2_Enerji_Kaynagi.pdf",
+   "tarih": "2026-12-24",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Enerji 3 · Bağ Enerjisi",
+   "alt": "Konu anlatımı, açık uçlu çözümlü örnekler",
+   "yol": "dosya/FaruKimya_11_Enerji3_Bag_Enerjisi.pdf",
+   "tarih": "2026-12-24",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Enerji 4 · Standart Oluşum Entalpisi",
+   "alt": "Konu anlatımı, açık uçlu çözümlü örnekler",
+   "yol": "dosya/FaruKimya_11_Enerji4_Olusum_Entalpisi.pdf",
+   "tarih": "2026-12-24",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Enerji 5 · Tepkimelerin Gerçekleşme Şartları",
+   "alt": "Konu anlatımı, açık uçlu çözümlü örnekler",
+   "yol": "dosya/FaruKimya_11_Enerji5_Gerceklesme_Sartlari.pdf",
+   "tarih": "2026-12-24",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Hız 1 · Tepkime Hızı ve Zamanla Değişimi",
+   "alt": "Konu anlatımı, soru çözümlü",
+   "yol": "dosya/FaruKimya_11_Hiz1_Tepkime_Hizi.pdf",
+   "tarih": "2026-12-24",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Hız 2 · Hıza Etki Eden Faktörler",
+   "alt": "Konu anlatımı, soru çözümlü",
+   "yol": "dosya/FaruKimya_11_Hiz2_Hiza_Etki_Eden_Faktorler.pdf",
+   "tarih": "2026-12-24",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Hız 3 · Hız Denklemi",
+   "alt": "Konu anlatımı, soru çözümlü",
+   "yol": "dosya/FaruKimya_11_Hiz3_Hiz_Denklemi.pdf",
+   "tarih": "2026-12-24",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Hız 4 · Çok Basamaklı Tepkimeler",
+   "alt": "Konu anlatımı, soru çözümlü",
+   "yol": "dosya/FaruKimya_11_Hiz4_Cok_Basamakli_Tepkimeler.pdf",
+   "tarih": "2026-12-24",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "AYT modülü",
+   "baslik": "Eski müfredat AYT · Karbon Kimyasına Giriş",
+   "alt": "Konu anlatımı ve 69 soru, 35 sayfa",
+   "yol": "dosya/AYT_Kimya_Modulu_Karbon_Kimyasina_Giris.pdf",
+   "tarih": "2026-12-24",
+   "grup": "AYT · Eski müfredat ders modülleri (2027 YKS'ye girecekler)",
+   "sira": 3.5
   }
  ],
  "videolar": [
