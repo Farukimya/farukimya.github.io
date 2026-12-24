@@ -32,7 +32,8 @@
   {
    "sinif": [
     "ogretmen",
-    11
+    11,
+    "ayt"
    ],
    "tur": "Animasyon",
    "baslik": "Tepkime Hızı · Tahmin et, ölç, açıkla",
@@ -46,12 +47,42 @@
   {
    "sinif": [
     "ogretmen",
-    11
+    11,
+    "ayt"
    ],
    "tur": "Animasyon",
    "baslik": "Kimyasal Denge · Tahmin et, ölç, açıkla",
    "alt": "Akıllı tahtada açılır, internetsiz de çalışır",
    "yol": "animasyon/kimyasal_denge.html",
+   "tarih": "2026-12-24",
+   "grup": "Akıllı tahta animasyonları",
+   "sira": 2,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    10,
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Gaz Yasaları · Tahmin et, ölç, açıkla",
+   "alt": "Akıllı tahtada açılır, internetsiz de çalışır",
+   "yol": "animasyon/gaz_yasalari.html",
+   "tarih": "2026-12-24",
+   "grup": "Akıllı tahta animasyonları",
+   "sira": 2,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Zn-Cu Pili · Tahmin et, ölç, açıkla",
+   "alt": "Akıllı tahtada açılır, internetsiz de çalışır",
+   "yol": "animasyon/cinko_bakir_pili.html",
    "tarih": "2026-12-24",
    "grup": "Akıllı tahta animasyonları",
    "sira": 2,

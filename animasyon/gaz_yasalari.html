@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaz Yasaları Animasyonu · FaruKimya</title>
+<meta name="theme-color" content="#0b1d33">
+<style>
+:root{--lac:#0b1d33;--lac2:#12304f;--tur:#14b8a6;--sari:#facc15;--y:#e6edf5;--g:#a9b8ca;--a:#d9773b;--b:#e2e8f0;--u:#4ade80}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--lac);color:var(--y);font-size:17px;line-height:1.45}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px 18px;max-width:1280px;margin:auto}
+header b{color:var(--sari)}h1{font-size:22px;margin:0}a{color:var(--y)}
+nav{display:flex;gap:8px;max-width:1280px;margin:auto;padding:0 18px}
+button{font:inherit;font-weight:700;border:2px solid transparent;border-radius:12px;padding:11px 14px;background:var(--lac2);color:var(--y);cursor:pointer}
+button.on,nav button.on{background:var(--sari);color:var(--lac)}button:focus-visible{outline:3px solid #fff}button:disabled{opacity:.5;cursor:wait}
+nav button{flex:1}
+main{max-width:1280px;margin:auto;padding:14px 18px 30px}section{display:none}section.on{display:block}
+.soru{background:linear-gradient(90deg,#0f766e,#0e5a75);border-radius:14px;padding:14px 16px;font-size:20px;font-weight:600;margin-bottom:14px}
+.izgara{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}@media(max-width:860px){.izgara{grid-template-columns:1fr}nav button{padding:11px 4px;font-size:15px}}
+canvas{width:100%;display:block;border-radius:14px;background:#071526}
+.kutu{background:var(--lac2);border-radius:14px;padding:14px;margin-bottom:14px}
+.dort{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dort button{background:#1d4468}.dort button.on{background:var(--sari)}
+label{display:block;margin:12px 0 2px;font-weight:600}input[type=range]{width:100%;height:28px;accent-color:var(--sari)}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding:8px;text-align:center}th{background:#0e2742;font-size:15px}td:first-child,th:first-child{text-align:left}
+.kay{overflow-x:auto}.sec button{padding:7px 10px;margin:2px;background:#1d4468}.sec button.on{background:var(--sari)}
+.lej span{display:inline-block;margin-right:14px}.lej i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.not{color:var(--g);font-size:15px}.dogru{color:var(--u);font-weight:700}.yanlis{color:#fda4af;font-weight:700}
+.sayi{display:flex;gap:10px;margin-top:10px}.sayi div{flex:1;background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:15px;color:var(--g)}.sayi b{display:block;font-size:26px;color:var(--y)}
+.sik button{display:block;width:100%;text-align:left;margin:6px 0;background:var(--lac2);font-weight:600}.sik button.on{background:var(--sari)}
+.gos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.gos div{background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:14px;color:var(--g)}.gos b{display:block;font-size:24px;color:var(--y)}@media(max-width:520px){.gos{grid-template-columns:1fr 1fr}}
+label b{float:right;color:var(--sari)}
+@media(max-width:620px){.yigin,.yigin tbody,.yigin tr,.yigin td{display:block;width:100%}.yigin thead{display:none}.yigin tr{border:1px solid #2b4d70;border-radius:10px;margin-bottom:10px;padding:8px}.yigin td{border:0;padding:5px 4px;text-align:left!important}.yigin td:first-child{font-weight:700;color:var(--sari)}.yigin td[data-b]::before{content:attr(data-b) ": ";color:var(--g);font-size:15px;display:block}}
+</style>
+</head>
+<body>
+<header><h1>Faru<b>Kimya</b> · Gaz Yasaları</h1><a id="indir" href="gaz_yasalari.html" download>Bilgisayara indir (internetsiz açılır)</a></header>
+<nav><button data-a="1" class="on">1. Tahmin</button><button data-a="2">2. Gözlem</button><button data-a="3">3. Açıklama</button></nav>
+<main>
+<section id="a1" class="on">
+  <div class="soru">Ucu kapalı bir şırınganın pistonu itildikçe itmek zorlaşır. Bunun nedeni nedir?</div>
+  <p>Grubunuzla tartışınız ve bir açıklama seçiniz.</p>
+  <div class="sik" id="neden"><button data-v="0">Gaz tanecikleri küçülür ve sertleşir.</button><button data-v="1">Gaz tanecikleri sıkıştırıldığı için hızlanır.</button><button data-v="2">Gaz tanecikleri şırınganın çeperine daha sık çarpar.</button><button data-v="3">Şırınganın içindeki tanecik sayısı artar.</button></div>
+  <p style="margin-top:18px">Pistonlu bir kaptaki gaza aşağıdaki değişiklikler ayrı ayrı uygulanıyor. Ne olur?</p>
+  <div class="kutu kay"><table class="sec yigin"><thead><tr><th>Yapılan değişiklik</th><th>Gazın basıncı</th><th>Taneciklerin ortalama hızı</th></tr></thead><tbody id="tahmin"></tbody></table></div>
+  <p>Bir tahmin daha: Serbest pistonlu kaptaki gazın sıcaklığı 27 °C'den 54 °C'ye çıkarılıyor. Hacmi nasıl değişir?</p>
+  <p class="sec" id="cel"><button>İki katına çıkar</button><button>Biraz artar</button><button>Değişmez</button></p>
+  <button class="on" data-git="2" style="margin-top:8px">Tahminimiz hazır, gözleme geç</button>
+</section>
+<section id="a2">
+  <div class="izgara">
+    <div>
+      <canvas id="kap" width="900" height="430" role="img" aria-label="Pistonlu kapta hareket eden gaz tanecikleri"></canvas>
+      <p class="lej" style="margin:8px 0"><span><i style="background:#60a5fa"></i>yavaş</span><span><i style="background:#facc15"></i>orta</span><span><i style="background:#f87171"></i>hızlı</span><span id="durumY" class="not"></span></p>
+      <div class="gos"><div><b id="sP"></b>Basınç (atm)</div><div><b id="sV"></b>Hacim (L)</div><div><b id="sT"></b><span id="sC"></span></div><div><b id="sN"></b>Mol sayısı</div></div>
+      <div class="gos" style="grid-template-columns:1fr 1fr"><div><b id="sK"></b>Birim yüzeye 1 saniyedeki çarpma</div><div><b id="sH"></b>Ortalama hız (başlangıç = 1)</div></div>
+      <p class="not">Basınç, taneciklerin çepere çarpmalarından ölçülür. Değişiklikten hemen sonra biraz dalgalanır, ölçüm uzadıkça sabitlenir.</p>
+      <div class="kutu kay"><table><thead><tr><th>P (atm)</th><th>V (L)</th><th>T (K)</th><th>n (mol)</th><th>P·V / n·T</th></tr></thead><tbody id="veri"><tr><td colspan="5" class="not">Önce başlangıç durumunu ölçünüz.</td></tr></tbody></table></div>
+    </div>
+    <div>
+      <div class="kutu"><b>Hazır deneyler</b> <span class="not">(her biri başlangıç durumundan başlar)</span>
+        <div class="dort" id="hazir" style="margin-top:8px"><button data-h="0">Başlangıç durumu</button><button data-h="1">Hacmi yarıya indir</button><button data-h="2">Sabit hacimde ısıt</button><button data-h="3">Serbest pistonda ısıt</button><button data-h="4">Sabit hacimde gaz ekle</button><button data-h="5">Serbest pistonda gaz ekle</button></div>
+        <button id="olc" class="on" style="width:100%;margin-top:10px">Ölç ve tabloya yaz</button>
+      </div>
+      <div class="kutu"><b>Kendiniz ayarlayınız</b>
+        <p class="sec" id="mod" style="margin:8px 0 0"><button data-m="0">Piston kilitli</button><button data-m="1">Piston serbest</button></p>
+        <label for="rV">Hacim <b id="lV"></b></label><input type="range" id="rV" min="1.5" max="6" step="0.1">
+        <label for="rT">Sıcaklık <b id="lT"></b></label><input type="range" id="rT" min="150" max="600" step="1">
+        <label for="rN">Mol sayısı <b id="lN"></b></label><input type="range" id="rN" min="30" max="120" step="1">
+      </div>
+      <div class="kutu"><b>Gözlem sırasında dikkat ediniz</b><p style="margin:6px 0 0">Tablonun son sütunundaki sayı, koşullar değiştikçe nasıl değişiyor?</p></div>
+      <button data-git="3">Verilerimiz hazır, açıklamaya geç</button>
+    </div>
+  </div>
+</section>
+<section id="a3">
+  <div class="soru">Tahmininiz verilerinizle uyuştu mu?</div>
+  <div class="kutu"><b>Pistonu itmek neden zorlaşır?</b> <span id="nedS"></span><p style="margin:6px 0 0">Hacim azalınca tanecikler çepere daha kısa sürede ulaşır ve birim yüzeye daha sık çarpar. Basınç artışı bundan kaynaklanır. Sıcaklık sabit olduğu için taneciklerin büyüklüğü, sayısı ve ortalama hızı değişmez.</p></div>
+  <div class="kutu kay"><table class="yigin"><thead><tr><th>Değişiklik</th><th>Basınç</th><th>Ortalama hız</th><th>Neden?</th></tr></thead><tbody id="sonuc"></tbody></table></div>
+  <div class="kutu dort" id="yB" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))"><button data-y="0">P - V</button><button data-y="1">P - T</button><button data-y="2">V - T</button><button data-y="3">V - n</button><button data-y="4">P - n</button></div>
+  <div class="izgara"><div class="kutu"><b id="yBas"></b><canvas id="gr" width="900" height="520" role="img" aria-label="Seçilen iki nicelik arasındaki ilişkinin grafiği"></canvas><p class="not" style="margin:6px 0 0">Mavi çizgi hesaplanan ilişki, sarı noktalar sizin ölçümlerinizdir.</p></div>
+  <div><div class="kutu"><b id="yAd"></b><p id="yYaz" style="margin:6px 0 0"></p></div>
+  <div class="kutu"><b>27 °C'den 54 °C'ye</b> <span id="celS"></span><p style="margin:6px 0 0">Hacim, mutlak sıcaklıkla doğru orantılıdır. Sıcaklık 300 K'den 327 K'e çıkar. Dolayısıyla hacim 327 / 300 = 1,09 katına çıkar; artış yalnızca %9'dur.</p></div>
+  <div class="kutu"><b>Tablodaki sabit sayı</b><p style="margin:6px 0 0">P·V / n·T oranı her ölçümde yaklaşık 0,082 çıkar. Bu sayı ideal gaz sabitidir (R = 0,082 L·atm/mol·K): <b>P·V = n·R·T</b></p></div></div></div>
+  <div class="kutu"><b>Derinleştirme</b><p style="margin:6px 0 0">Serbest pistonlu kapta gaz ısıtıldığında tanecikler hızlanır ancak basınç değişmez. Tanecikler çepere daha hızlı çarptığı hâlde basınç neden artmaz? Gözlem ekranındaki çarpma sayısından yararlanarak açıklayınız.</p></div>
+  <p class="not">Bu bir ideal gaz modelidir: Taneciklerin öz hacmi ve aralarındaki çekim kuvveti önemsenmez. Tanecikler, görülebilmeleri için çok büyük; sayıları ise çok az gösterilmiştir. Ekrandaki 1 tanecik 0,002 mol gazı temsil eder.</p>
+</section>
+</main>
+<script>
+'use strict';
+const $=i=>document.getElementById(i),W=900,H=430,R=8,D=4,HIZ=165,PXL=140,P0=.082*.12*300/3,VMAX=6;
+const bir=(x,n=2)=>x.toFixed(n).replace('.',','),gauss=()=>Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(2*Math.PI*Math.random());
+// Basınç ölçeği: 60 tanecik, 3 L, 300 K için duvardaki ortalama itme 0,984 atm sayılır.
+const OLCEK=P0/(60*HIZ*HIZ/((3*PXL)*(H-2*R)));
+class Kap{
+  constructor(V,T,N){this.V=V;this.T=T;this.p=[];this.sifir();for(let i=0;i<N;i++)this.ekle()}
+  get w(){return this.V*PXL+2*R}
+  sifir(){this.itme=0;this.sure=0;this.carp=0;this.son=[]}
+  ekle(){const h=HIZ*Math.sqrt(this.T/300);this.p.push({x:R+Math.random()*(this.w-2*R),y:R+Math.random()*(H-2*R),vx:gauss()*h,vy:gauss()*h})}
+  sayi(n){while(this.p.length<n)this.ekle();if(this.p.length>n)this.p.length=n}
+  hacim(V){const o=(V*PXL)/(this.V*PXL);this.V=V;for(const q of this.p)q.x=R+(q.x-R)*o}
+  adim(dt){const p=this.p,w=this.w,n=p.length;let I=0,k=0;
+    // Sıcaklık sabit tutulur (iki doğrultuda ayrı ayrı)
+    let a=0,b=0;for(const q of p){a+=q.vx*q.vx;b+=q.vy*q.vy}const e=n*HIZ*HIZ*this.T/300,fa=Math.sqrt(e/a),fb=Math.sqrt(e/b);
+    for(const q of p){q.vx*=fa;q.vy*=fb;q.x+=q.vx*dt;q.y+=q.vy*dt;
+      if(q.x<R){q.x=2*R-q.x;I-=2*q.vx;q.vx=-q.vx;k++;q.i=1}else if(q.x>w-R){q.x=2*(w-R)-q.x;I+=2*q.vx;q.vx=-q.vx;k++;q.i=1}
+      if(q.y<R){q.y=2*R-q.y;I-=2*q.vy;q.vy=-q.vy;k++;q.i=1}else if(q.y>H-R){q.y=2*(H-R)-q.y;I+=2*q.vy;q.vy=-q.vy;k++;q.i=1}
+      if(q.i>0)q.i-=dt*5}
+    for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const a=p[i],b=p[j],dx=b.x-a.x;if(dx>D||dx<-D)continue;const dy=b.y-a.y,q=dx*dx+dy*dy;if(q>=D*D||q===0)continue;const u=Math.sqrt(q),nx=dx/u,ny=dy/u,v=(a.vx-b.vx)*nx+(a.vy-b.vy)*ny;if(v<=0)continue;a.vx-=v*nx;a.vy-=v*ny;b.vx+=v*nx;b.vy+=v*ny}
+    this.itme+=I;this.carp+=k;this.sure+=dt}
+  get cevre(){return 2*(this.w-2*R+H-2*R)}
+  // Başta 4 saniyelik beklenen değer, ardından gerçek çarpmaların ortalaması
+  ideal(){return .082*this.p.length*.002*this.T/this.V}
+  basinc(on=4){const s=this.sure+on;return(this.itme*OLCEK/this.cevre+this.ideal()*on)/s}
+  carpma(on=4){const m=this.p.length*HIZ*Math.sqrt(this.T/300)*.7979/(2*(this.w-2*R)*(H-2*R));return(this.carp/this.cevre+m*on)/(this.sure+on)*this.birim}
+}
+Kap.prototype.birim=400;
+const DENEY=[{V:3,T:300,N:60,m:0},{V:1.5,T:300,N:60,m:0},{V:3,T:600,N:60,m:0},{V:3,T:600,N:60,m:1},{V:3,T:300,N:120,m:0},{V:3,T:300,N:120,m:1}];
+const DUR=['Başlangıç durumu','Hacim yarıya indi; sıcaklık ve mol sabit','Mutlak sıcaklık iki katına çıktı; hacim sabit','Mutlak sıcaklık iki katına çıktı; piston serbest','Mol sayısı iki katına çıktı; hacim sabit','Mol sayısı iki katına çıktı; piston serbest'];
+let kap,h={},bekle=0,sonra=null,son=0;
+function kur(i){kap=new Kap(3,300,60);h={...DENEY[0]};sonra=i?{...DENEY[i]}:null;h.m=DENEY[i].m;bekle=i?1.2:0;$('durumY').textContent=DUR[i];$('hazir').querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.h===i));panel()}
+function panel(){const s=sonra||h;$('rV').value=h.m?Math.min(VMAX,.082*s.N*.002*s.T/P0):s.V;$('rT').value=s.T;$('rN').value=s.N;$('rV').disabled=!!s.m;$('lV').textContent=s.m?'kendisi ayarlanır':bir(+s.V,1)+' L';$('lT').textContent=s.T+' K ('+(s.T-273)+' °C)';$('lN').textContent=bir(s.N*.002,3)+' mol';$('mod').querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.m===s.m))}
+$('hazir').addEventListener('click',e=>{if(e.target.dataset.h!=null)kur(+e.target.dataset.h)});
+function elle(){if(sonra){h=sonra;sonra=null}$('hazir').querySelectorAll('button').forEach(b=>b.classList.remove('on'));$('durumY').textContent='Kendi ayarınız';panel()}
+$('mod').addEventListener('click',e=>{const m=e.target.dataset.m;if(m==null)return;if(sonra){h=sonra;sonra=null}h.m=+m;if(!h.m)h.V=Math.round(kap.V*10)/10;elle()});
+$('rV').addEventListener('input',()=>{const v=+$('rV').value;if(sonra){h=sonra;sonra=null}h.V=v;elle()});
+$('rT').addEventListener('input',()=>{const v=+$('rT').value;if(sonra){h=sonra;sonra=null}h.T=v;elle()});
+$('rN').addEventListener('input',()=>{const v=+$('rN').value;if(sonra){h=sonra;sonra=null}h.N=v;elle()});
+const hedefV=s=>s.m?Math.max(1.5,Math.min(VMAX,.082*s.N*.002*s.T/P0)):s.V;
+function ilerle(dt){
+  if(sonra){bekle-=dt;if(bekle<=0){h=sonra;sonra=null}}
+  let d=false;if(kap.T!==h.T){const f=h.T-kap.T,a=260*dt;kap.T=Math.abs(f)<a?h.T:kap.T+Math.sign(f)*a;d=true}
+  if(kap.p.length!==h.N){const f=h.N-kap.p.length;kap.sayi(kap.p.length+Math.sign(f)*Math.min(Math.abs(f),1));d=true}
+  const v=h.m?hedefV({m:1,N:kap.p.length,T:kap.T}):h.V;if(Math.abs(kap.V-v)>1e-6){const f=v-kap.V,a=1.8*dt;kap.hacim(Math.abs(f)<a?v:kap.V+Math.sign(f)*a);d=true}
+  if(d)kap.sifir();kap.adim(dt/2);kap.adim(dt/2)}
+const yaz=(k,n)=>Math.round(n*Math.min(1.5,Math.max(1,600/(k.clientWidth||900))));
+const c2=$('kap').getContext('2d');
+const RENK=[[96,165,250],[250,204,21],[248,113,113]],renk=u=>{const t=Math.max(0,Math.min(1.999,u)),i=t|0,f=t-i;return'rgb('+RENK[i].map((a,k)=>Math.round(a+(RENK[i+1][k]-a)*f)).join()+')'};
+function ciz(){const c=c2,w=kap.w;c.clearRect(0,0,W,H);c.fillStyle='#0d2440';c.fillRect(0,0,w,H);
+  c.fillStyle='#64748b';c.fillRect(w,0,18,H);c.fillStyle='#475569';c.fillRect(w+18,H/2-15,W,30);
+  c.font='600 '+yaz($('kap'),21)+'px system-ui,sans-serif';c.textAlign='left';if(W-w>170){c.fillStyle='#e6edf5';c.fillText(h.m?'Serbest piston':'Kilitli piston',w+34,H/2-30);if(!h.m){c.fillStyle='#facc15';c.fillRect(w+60,H/2-22,26,44);c.fillStyle='#0b1d33';c.beginPath();c.arc(w+73,H/2,5,0,7);c.fill()}else{c.fillText('Dış basınç: '+bir(P0)+' atm',w+34,H/2+50)}}
+  for(const q of kap.p){const u=Math.hypot(q.vx,q.vy)/(HIZ*1.25);if(q.i>0){c.strokeStyle='rgba(255,255,255,'+Math.min(1,q.i)*.8+')';c.lineWidth=3;c.beginPath();c.arc(q.x,q.y,R+5,0,7);c.stroke()}c.fillStyle=renk(u);c.beginPath();c.arc(q.x,q.y,R,0,7);c.fill()}
+  const P=kap.basinc();$('sP').textContent=bir(P);$('sV').textContent=bir(kap.V);$('sT').textContent=Math.round(kap.T)+' K';$('sC').textContent='Sıcaklık ('+Math.round(kap.T-273)+' °C)';$('sN').textContent=bir(kap.p.length*.002,3);$('sK').textContent=bir(kap.carpma(),1);$('sH').textContent=bir(Math.sqrt(kap.T/300))}
+function kare(z){requestAnimationFrame(kare);const dt=Math.min(.033,(z-son)/1000);son=z;if(!$('a2').classList.contains('on')||dt<=0)return;ilerle(dt);ciz()}
+// Uzun süreli ölçüm: aynı model hızlandırılarak çalıştırılır, basınç yalnız çarpmalardan bulunur
+function olc(s,sure=400){const k=new Kap(hedefV(s),s.T,s.N),dt=1/50;for(let i=0;i<sure*50;i++)k.adim(dt);return{P:k.basinc(0),V:k.V,T:k.T,n:s.N*.002}}
+const olcum=[];
+$('olc').addEventListener('click',()=>{const b=$('olc');b.disabled=true;b.textContent='Ölçülüyor…';setTimeout(()=>{const s=sonra||h,k=[s.m,hedefV(s).toFixed(2),s.T,s.N].join(),e=olcum.findIndex(o=>o.k===k);if(e>=0)olcum.splice(e,1);olcum.push({k,...olc(s)});
+  $('veri').innerHTML='';for(const o of olcum){const r=document.createElement('tr');for(const x of[bir(o.P),bir(o.V),o.T,bir(o.n,3),bir(o.P*o.V/o.n/o.T,3)]){const d=document.createElement('td');d.textContent=x;r.append(d)}$('veri').append(r)}b.disabled=false;b.textContent='Ölç ve tabloya yaz'},30)});
+// 1. aşama
+const DEG=['Sıcaklık sabitken hacim yarıya iniyor','Hacim sabitken gaz ısıtılıyor','Piston serbestken gaz ısıtılıyor','Piston serbestken gaz ekleniyor'],GER=[['Artar','Değişmez'],['Artar','Artar'],['Değişmez','Artar'],['Değişmez','Değişmez']],tah=DEG.map(()=>[null,null]);let ned=null,cel=null;
+DEG.forEach((ad,i)=>{const r=document.createElement('tr');r.innerHTML='<td>'+ad+'</td>'+[0,1].map(j=>'<td data-b="'+['Gazın basıncı','Ortalama hız'][j]+'">'+['Artar','Değişmez','Azalır'].map(s=>`<button data-i="${i}" data-j="${j}">${s}</button>`).join('')+'</td>').join('');$('tahmin').append(r)});
+const sec=(b,k)=>k.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+$('tahmin').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tah[b.dataset.i][b.dataset.j]=b.textContent;sec(b,b.parentElement)}});
+$('neden').addEventListener('click',e=>{const b=e.target.closest('button');if(b){ned=+b.dataset.v;sec(b,$('neden'))}});
+$('cel').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cel=b.textContent;sec(b,$('cel'))}});
+// 3. aşama
+const NED=['Tanecikler birim yüzeye daha sık çarpar. Sıcaklık değişmediği için ortalama hız değişmez.','Tanecikler hızlanır; çepere hem daha sık hem daha kuvvetli çarpar.','Tanecikler hızlanır ve pistonu iter. Hacim artınca birim yüzeye çarpma sayısı azalır; iç basınç yeniden dış basınca eşit olur.','Tanecik sayısı artınca piston yükselir. Hacim, mol sayısıyla aynı oranda artar; basınç dış basınca eşit kalır.'];
+const isaret=(t,g)=>`<small class="${t===g?'dogru':t!=null?'yanlis':'not'}">${t!=null?(t===g?'Tahmininiz tuttu':'Tahmininiz: '+t):'Tahmin yok'}</small>`;
+function sonuc(){$('sonuc').innerHTML=DEG.map((a,i)=>'<tr><td>'+a+'</td>'+[0,1].map(j=>`<td data-b="${['Basınç','Ortalama hız'][j]}">${GER[i][j]}<br>${isaret(tah[i][j],GER[i][j])}</td>`).join('')+`<td style="text-align:left">${NED[i]}</td></tr>`).join('');$('celS').innerHTML=isaret(cel,'Biraz artar');$('nedS').innerHTML=ned==null?'<small class="not">Tahmin yok</small>':ned===2?'<small class="dogru">Tahmininiz tuttu</small>':'<small class="yanlis">Tahmininiz farklıydı</small>'}
+const YASA=[
+ {b:'Basınç - hacim (T ve n sabit)',ad:'Boyle Yasası: P₁·V₁ = P₂·V₂',y:'Sabit sıcaklıkta belirli miktardaki gazın basıncı ile hacmi ters orantılıdır. Hacim yarıya indiğinde basınç iki katına çıkar.',x:'V',yy:'P',mx:6.4,my:2.4,f:v=>.082*.12*300/v,x0:1.3,u:o=>Math.abs(o.T-300)<1&&Math.abs(o.n-.12)<1e-6,ex:'Hacim (L)',ey:'Basınç (atm)'},
+ {b:'Basınç - sıcaklık (V ve n sabit)',ad:'Gay-Lussac Yasası: P₁ / T₁ = P₂ / T₂',y:'Sabit hacimde belirli miktardaki gazın basıncı, mutlak sıcaklıkla doğru orantılıdır. Çizginin uzantısı 0 K\'e ulaşır.',x:'T',yy:'P',mx:640,my:2.4,f:t=>.082*.12*t/3,x0:150,u:o=>Math.abs(o.V-3)<.01&&Math.abs(o.n-.12)<1e-6,ex:'Sıcaklık (K)',ey:'Basınç (atm)'},
+ {b:'Hacim - sıcaklık (P ve n sabit)',ad:'Charles Yasası: V₁ / T₁ = V₂ / T₂',y:'Sabit basınçta belirli miktardaki gazın hacmi, mutlak sıcaklıkla doğru orantılıdır. Celsius sıcaklığı iki katına çıktığında hacim iki katına çıkmaz.',x:'T',yy:'V',mx:640,my:7,f:t=>.082*.12*t/P0,x0:150,u:o=>Math.abs(o.V-.082*o.n*o.T/P0)<.01&&Math.abs(o.n-.12)<1e-6,ex:'Sıcaklık (K)',ey:'Hacim (L)'},
+ {b:'Hacim - mol sayısı (P ve T sabit)',ad:'Avogadro Yasası: V₁ / n₁ = V₂ / n₂',y:'Aynı sıcaklık ve basınçta gazların hacmi, mol sayısıyla doğru orantılıdır. Gazın türü bu ilişkiyi değiştirmez.',x:'n',yy:'V',mx:.26,my:7,f:n=>.082*n*300/P0,x0:.06,u:o=>Math.abs(o.V-.082*o.n*o.T/P0)<.01&&Math.abs(o.T-300)<1,ex:'Mol sayısı',ey:'Hacim (L)'},
+ {b:'Basınç - mol sayısı (V ve T sabit)',ad:'P₁ / n₁ = P₂ / n₂',y:'Sabit hacim ve sıcaklıkta basınç, mol sayısıyla doğru orantılıdır. Mol sayısı iki katına çıkınca çarpma sayısı da iki katına çıkar.',x:'n',yy:'P',mx:.26,my:2.4,f:n=>.082*n*300/3,x0:.06,u:o=>Math.abs(o.V-3)<.01&&Math.abs(o.T-300)<1,ex:'Mol sayısı',ey:'Basınç (atm)'}];
+function yasa(i){const y=YASA[i],c=$('gr').getContext('2d'),w=900,g=520,x0=96,y0=440,X=v=>x0+v/y.mx*(w-x0-24),Y=v=>y0-v/y.my*(y0-54);c.clearRect(0,0,w,g);c.font='600 '+yaz($('gr'),24)+'px system-ui,sans-serif';
+  c.strokeStyle='#23476b';c.fillStyle='#a9b8ca';c.lineWidth=1;const gx=y.x==='T'?[0,150,300,450,600]:y.x==='V'?[0,1.5,3,4.5,6]:[0,.06,.12,.18,.24],gy=y.yy==='P'?[0,.5,1,1.5,2]:[0,1.5,3,4.5,6],s=v=>String(v).replace('.',',');
+  c.textAlign='center';for(const v of gx){c.beginPath();c.moveTo(X(v),54);c.lineTo(X(v),y0);c.stroke();c.fillText(s(v),X(v),y0+30)}c.textAlign='right';for(const v of gy){c.beginPath();c.moveTo(x0,Y(v));c.lineTo(w-24,Y(v));c.stroke();if(v)c.fillText(s(v),x0-12,Y(v)+8)}
+  c.strokeStyle='#e6edf5';c.lineWidth=3;c.beginPath();c.moveTo(x0,40);c.lineTo(x0,y0);c.lineTo(w-16,y0);c.stroke();
+  const u=y.x==='T'?600:y.x==='V'?6:.24;c.strokeStyle='#60a5fa';c.lineWidth=6;c.beginPath();for(let k=0;k<=80;k++){const v=y.x0+(u-y.x0)*k/80;c.lineTo(X(v),Y(y.f(v)))}c.stroke();
+  if(i){c.setLineDash([10,9]);c.lineWidth=4;c.beginPath();c.moveTo(X(0),Y(0));c.lineTo(X(y.x0),Y(y.f(y.x0)));c.stroke();c.setLineDash([])}
+  c.fillStyle='#facc15';c.strokeStyle='#0b1d33';c.lineWidth=3;for(const o of olcum)if(y.u(o)){c.beginPath();c.arc(X(o[y.x]),Y(o[y.yy]),12,0,7);c.fill();c.stroke()}
+  c.fillStyle='#e6edf5';c.textAlign='left';c.fillText(y.ey,14,28);c.textAlign='right';c.fillText(y.ex,w-16,506);
+  $('yBas').textContent=y.b;$('yAd').textContent=y.ad;$('yYaz').textContent=y.y;$('yB').querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.y===i))}
+$('yB').addEventListener('click',e=>{if(e.target.dataset.y!=null)yasa(+e.target.dataset.y)});
+function git(n){for(const i of[1,2,3])$('a'+i).classList.toggle('on',i===n);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',+b.dataset.a===n));if(n===3){sonuc();yasa(0)}scrollTo(0,0)}
+document.querySelector('nav').addEventListener('click',e=>{if(e.target.dataset.a)git(+e.target.dataset.a)});
+document.querySelectorAll('[data-git]').forEach(b=>b.addEventListener('click',()=>git(+b.dataset.git)));
+if(location.protocol==='file:')$('indir').remove();
+kur(0);requestAnimationFrame(kare);
+</script>
+</body>
+</html>

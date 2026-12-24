@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zn-Cu Pili Animasyonu · FaruKimya</title>
+<meta name="theme-color" content="#0b1d33">
+<style>
+:root{--lac:#0b1d33;--lac2:#12304f;--tur:#14b8a6;--sari:#facc15;--y:#e6edf5;--g:#a9b8ca;--a:#d9773b;--b:#e2e8f0;--u:#4ade80}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--lac);color:var(--y);font-size:17px;line-height:1.45}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px 18px;max-width:1280px;margin:auto}
+header b{color:var(--sari)}h1{font-size:22px;margin:0}a{color:var(--y)}
+nav{display:flex;gap:8px;max-width:1280px;margin:auto;padding:0 18px}
+button{font:inherit;font-weight:700;border:2px solid transparent;border-radius:12px;padding:11px 14px;background:var(--lac2);color:var(--y);cursor:pointer}
+button.on,nav button.on{background:var(--sari);color:var(--lac)}button:focus-visible{outline:3px solid #fff}button:disabled{opacity:.5;cursor:wait}
+nav button{flex:1}
+main{max-width:1280px;margin:auto;padding:14px 18px 30px}section{display:none}section.on{display:block}
+.soru{background:linear-gradient(90deg,#0f766e,#0e5a75);border-radius:14px;padding:14px 16px;font-size:20px;font-weight:600;margin-bottom:14px}
+.izgara{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}@media(max-width:860px){.izgara{grid-template-columns:1fr}nav button{padding:11px 4px;font-size:15px}}
+canvas{width:100%;display:block;border-radius:14px;background:#071526}
+.kutu{background:var(--lac2);border-radius:14px;padding:14px;margin-bottom:14px}
+.dort{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dort button{background:#1d4468}.dort button.on{background:var(--sari)}
+label{display:block;margin:12px 0 2px;font-weight:600}input[type=range]{width:100%;height:28px;accent-color:var(--sari)}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding:8px;text-align:center}th{background:#0e2742;font-size:15px}td:first-child,th:first-child{text-align:left}
+.kay{overflow-x:auto}.sec button{padding:7px 10px;margin:2px;background:#1d4468}.sec button.on{background:var(--sari)}
+.lej span{display:inline-block;margin-right:14px}.lej i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.not{color:var(--g);font-size:15px}.dogru{color:var(--u);font-weight:700}.yanlis{color:#fda4af;font-weight:700}
+.sayi{display:flex;gap:10px;margin-top:10px}.sayi div{flex:1;background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:15px;color:var(--g)}.sayi b{display:block;font-size:26px;color:var(--y)}
+.sik button{display:block;width:100%;text-align:left;margin:6px 0;background:var(--lac2);font-weight:600}.sik button.on{background:var(--sari)}
+.gos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.gos div{background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:14px;color:var(--g)}.gos b{display:block;font-size:24px;color:var(--y)}@media(max-width:520px){.gos{grid-template-columns:1fr 1fr}}
+label b{float:right;color:var(--sari)}
+@media(max-width:620px){.yigin,.yigin tbody,.yigin tr,.yigin td{display:block;width:100%}.yigin thead{display:none}.yigin tr{border:1px solid #2b4d70;border-radius:10px;margin-bottom:10px;padding:8px}.yigin td{border:0;padding:5px 4px;text-align:left!important}.yigin td:first-child{font-weight:700;color:var(--sari)}.yigin td[data-b]::before{content:attr(data-b) ": ";color:var(--g);font-size:15px;display:block}}
+</style>
+</head>
+<body>
+<header><h1>Faru<b>Kimya</b> · Zn-Cu Pili</h1><a id="indir" href="cinko_bakir_pili.html" download>Bilgisayara indir (internetsiz açılır)</a></header>
+<nav><button data-a="1" class="on">1. Tahmin</button><button data-a="2">2. Gözlem</button><button data-a="3">3. Açıklama</button></nav>
+<main>
+<section id="a1" class="on">
+  <div class="soru">Çinko levha CuSO₄ çözeltisine daldırıldığında tepkime gerçekleşir ama lamba yakılamaz. Aynı tepkime iki ayrı kapta gerçekleştirildiğinde ise lamba yanar. Bunun nedeni nedir?</div>
+  <p>Birinci kapta Zn levha ve 1 M ZnSO₄, ikinci kapta Cu levha ve 1 M CuSO₄ çözeltisi vardır. Levhalar iletken telle, çözeltiler KCl içeren tuz köprüsüyle birleştirilmiştir.</p>
+  <p>Grubunuzla tartışınız. Pil çalıştıkça aşağıdakiler nasıl değişir?</p>
+  <div class="kutu kay"><table class="sec yigin"><thead><tr><th>Nicelik</th><th>Tahmininiz</th></tr></thead><tbody id="tahmin"></tbody></table></div>
+  <div class="kutu kay"><table class="sec yigin"><thead><tr><th>Soru</th><th>Tahmininiz</th></tr></thead><tbody id="tahmin2"></tbody></table></div>
+  <button class="on" data-git="2" style="margin-top:8px">Tahminimiz hazır, gözleme geç</button>
+</section>
+<section id="a2">
+  <div class="izgara">
+    <div>
+      <canvas id="kap" width="900" height="530" role="img" aria-label="Zn-Cu pili: elektrotlar, çözeltiler, tuz köprüsü ve iletken tel"></canvas>
+      <p class="lej" style="margin:8px 0"><span><i style="background:#facc15"></i>e⁻</span><span><i style="background:#94a3b8"></i>Zn²⁺</span><span><i style="background:#38bdf8"></i>Cu²⁺</span><span><i style="background:#fb923c"></i>SO₄²⁻</span><span><i style="background:#4ade80"></i>Cl⁻</span><span><i style="background:#c084fc"></i>K⁺</span></p>
+      <p id="durumY" class="kutu" style="margin:0" aria-live="polite"></p>
+      <div class="gos" style="grid-template-columns:1fr 1fr 1fr"><div><b id="sZ"></b>Zn elektrot (g)</div><div><b id="sE"></b>Pil gerilimi (V)</div><div><b id="sU"></b>Cu elektrot (g)</div><div><b id="sZi"></b>Zn²⁺ derişimi (M)</div><div><b id="sM"></b>Telden geçen e⁻ (mol)</div><div><b id="sUi"></b>Cu²⁺ derişimi (M)</div><div><b id="sCl"></b>Anot kabına geçen Cl⁻ (mol)</div><div><b id="sY"></b>Anot / katot kabının yükü</div><div><b id="sK"></b>Katot kabına geçen K⁺ (mol)</div></div>
+    </div>
+    <div>
+      <div class="kutu"><b>Pili çalıştırınız</b>
+        <div class="dort" style="margin-top:8px"><button id="anah"></button><button id="kopru"></button><button id="hiz"></button><button id="bas">Baştan başla</button></div>
+        <button id="olc" class="on" style="width:100%;margin-top:10px">Ölç ve tabloya yaz</button>
+        <p class="not" style="margin-bottom:0">Başlangıçta, pil çalışırken ve sonda ölçüm alınız.</p>
+      </div>
+      <div class="kutu kay"><table><thead><tr><th>e⁻ (mol)</th><th>Zn (g)</th><th>Cu (g)</th><th>Zn²⁺ (M)</th><th>Cu²⁺ (M)</th></tr></thead><tbody id="veri"><tr><td colspan="5" class="not">Önce başlangıç durumunu ölçünüz.</td></tr></tbody></table></div>
+      <div class="kutu"><b>Gözlem sırasında dikkat ediniz</b><p style="margin:6px 0 0">1 tane Zn²⁺ çözeltiye geçtiğinde tuz köprüsünden kaç tane Cl⁻ geliyor? Tuz köprüsü çıkarıldığında ne oluyor?</p></div>
+      <button data-git="3">Verilerimiz hazır, açıklamaya geç</button>
+    </div>
+  </div>
+</section>
+<section id="a3">
+  <div class="soru">Tahmininiz verilerinizle uyuştu mu?</div>
+  <div class="kutu"><b>Lamba neden yalnız iki ayrı kapta yanar?</b><p style="margin:6px 0 0">Zn levha doğrudan CuSO₄ çözeltisine daldırıldığında elektronlar, Zn'den Cu²⁺ iyonlarına levhanın yüzeyinde geçer. Kaplar ayrıldığında elektronlar Cu²⁺ iyonlarına ancak dış devredeki telden geçerek ulaşabilir. Lambayı yakan, bu elektron akışıdır.</p></div>
+  <div class="kutu kay"><table class="yigin"><thead><tr><th>Nicelik ya da soru</th><th>Sonuç</th><th>Neden?</th></tr></thead><tbody id="sonuc"></tbody></table></div>
+  <div class="izgara"><div class="kutu"><b>Elektrot kütlesi - telden geçen elektron</b><canvas id="gr" width="900" height="500" role="img" aria-label="Elektrot kütlelerinin geçen elektron miktarıyla değişimi"></canvas><p class="not" style="margin:6px 0 0">Çizgiler hesaplanan değişim, noktalar sizin ölçümlerinizdir.</p></div>
+  <div><div class="kutu"><b>Yarı tepkimeler</b><p style="margin:6px 0 0">Anot (−), yükseltgenme:<br><b>Zn(k) → Zn²⁺(suda) + 2e⁻</b></p><p>Katot (+), indirgenme:<br><b>Cu²⁺(suda) + 2e⁻ → Cu(k)</b></p><p style="margin-bottom:0">Pil tepkimesi:<br><b>Zn(k) + Cu²⁺(suda) → Zn²⁺(suda) + Cu(k)</b><br>E°<sub>pil</sub> = E°<sub>katot</sub> − E°<sub>anot</sub> = 0,34 − (−0,76) = 1,10 V</p></div>
+  <div class="kutu"><b>Yük denkliği</b><p style="margin:6px 0 0">Anot kabına 1 tane Zn²⁺ geçtiğinde tuz köprüsünden 2 tane Cl⁻ gelir. Katot kabında 1 tane Cu²⁺ indirgendiğinde ise tuz köprüsünden 2 tane K⁺ gelir. Böylece iki çözelti de nötr kalır.</p></div></div></div>
+  <div class="kutu"><b>Derinleştirme</b><p style="margin:6px 0 0">Tablonuza göre Zn elektrodun kütlesindeki azalma ile Cu elektrodun kütlesindeki artış birbirine tam olarak eşit değildir. Hiç madde kaybı olmadığına göre bu farkın nedeni nedir? (Zn: 65 g/mol, Cu: 64 g/mol)</p></div>
+  <p class="not">Bu bir modeldir. Tanecikler çok büyük gösterilmiş, olay hızlandırılmıştır. Ekrandaki her iyon 0,01 mol iyonu temsil eder; su molekülleri gösterilmemiştir. Elektrotlar başlangıçta 50 g, çözeltiler 200 mL'dir. Gerilim 25 °C için hesaplanmıştır.</p>
+</section>
+</main>
+<script>
+'use strict';
+const $=i=>document.getElementById(i),W=900,H=530,bir=(x,n=2)=>x.toFixed(n).replace('.',','),SON=18;
+const yaz=(k,n)=>Math.round(n*Math.min(1.5,Math.max(1,600/(k.clientWidth||900))));
+const SOL={x0:62,x1:392},SAG={x0:508,x1:838},UST=272,ALT=498;
+const TEL=[[137,150],[137,46],[763,46],[763,150]],KOP=[[338,418],[338,196],[562,196],[562,418]];
+const boy=P=>P.slice(1).reduce((s,p,i)=>s+Math.hypot(p[0]-P[i][0],p[1]-P[i][1]),0),LT=boy(TEL),LK=boy(KOP);
+function yer(P,s){for(let i=1;i<P.length;i++){const d=Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1]);if(s<=d||i===P.length-1){const t=Math.min(1,s/d);return[P[i-1][0]+(P[i][0]-P[i-1][0])*t,P[i-1][1]+(P[i][1]-P[i-1][1])*t]}s-=d}}
+let d;const rast=(a,b)=>a+Math.random()*(b-a);
+const iyon=(t,k,x,y)=>({t,k,x:x??rast(k.x0+14,k.x1-14),y:y??rast(UST+16,ALT-14),vx:rast(-30,30),vy:rast(-30,30),g:0});
+function sifirla(){const o=d||{hiz:1};d={basla:0,bit:0,iy:[],el:[],say:0,anah:false,kop:true,hiz:o.hiz,kay:0,yuk:0,sure:0};for(let i=0;i<20;i++)d.iy.push(iyon('Zn',SOL),iyon('SO4',SOL),iyon('Cu',SAG),iyon('SO4',SAG));dugme()}
+const E=n=>1.10-.0296*Math.log10((1+n*.05)/(1-n*.05));
+const akar=()=>d.anah&&d.kop&&d.basla<SON;
+function dugme(){$('anah').textContent=d.anah?'Anahtarı aç (akımı kes)':'Anahtarı kapat (akım geçsin)';$('kopru').textContent=d.kop?'Tuz köprüsünü çıkar':'Tuz köprüsünü tak';$('hiz').textContent='Hız: '+d.hiz+' kat';$('anah').classList.toggle('on',!d.anah);
+  const D=!d.anah?(d.bit?'Anahtar açık. Dış devreden elektron geçmez, lamba söner.':'Anahtar açık. İki elektrot arasında gerilim vardır ancak elektron akışı yoktur.')
+   :!d.kop?'Tuz köprüsü yok. Zn²⁺ iyonları anot kabını (+), azalan Cu²⁺ iyonları katot kabını (−) yüklü hâle getirmeye başlar. Yük dengelenemediği için elektron akışı durur, lamba söner.'
+   :d.basla>=SON?'Cu²⁺ iyonlarının çoğu harcandı. Modeldeki gözlem burada biter; baştan başlayabilirsiniz.'
+   :'Pil çalışıyor. Elektronlar telden Zn elektrottan Cu elektroda gider.';$('durumY').textContent=D}
+$('anah').addEventListener('click',()=>{d.anah=!d.anah;dugme()});$('kopru').addEventListener('click',()=>{d.kop=!d.kop;dugme()});$('hiz').addEventListener('click',()=>{d.hiz=d.hiz===1?3:1;dugme()});$('bas').addEventListener('click',sifirla);
+function olay(){d.basla++;const x=iyon('Zn',SOL,152,rast(310,430));x.vx=70;x.g=1;d.iy.push(x);
+  d.el.push({s:0,ilk:1},{s:-34,ilk:0});
+  for(const o of[-9,9]){const c=iyon('Cl',SOL,338+o,430);c.vy=40;c.g=1;d.iy.push(c)}
+  if(d.basla===SON)dugme()}
+function ilerle(dt){
+  if(akar()){d.sure-=dt;if(d.sure<=0){olay();d.sure=1.7}d.kay+=dt*26}
+  if(d.anah)for(const e of d.el)e.s+=300*dt;
+  for(const e of d.el)if(e.s>=LT&&!e.bitti){e.bitti=1;if(e.ilk)continue;
+    // İkinci elektron da ulaşınca en yakın Cu2+ iyonu elektroda yönelir
+    let en=null,m=1e9;for(const q of d.iy)if(q.t==='Cu'&&!q.git){const u=Math.hypot(q.x-746,q.y-380);if(u<m){m=u;en=q}}if(en)en.git=1}
+  d.el=d.el.filter(e=>!e.bitti);
+  for(const q of d.iy){if(q.git){const hx=744,hy=Math.max(300,Math.min(450,q.y)),u=Math.hypot(hx-q.x,hy-q.y);if(u<8){q.sil=1;d.bit++;for(const o of[-9,9]){const c=iyon('K',SAG,562+o,430);c.vy=40;c.g=1;d.iy.push(c)}continue}q.x+=(hx-q.x)/u*230*dt;q.y+=(hy-q.y)/u*230*dt;continue}
+    q.g=Math.max(0,q.g-dt*.8);q.vx+=rast(-150,150)*dt;q.vy+=rast(-150,150)*dt;const v=Math.hypot(q.vx,q.vy);if(v>42&&!q.g){q.vx*=42/v;q.vy*=42/v}q.x+=q.vx*dt;q.y+=q.vy*dt;
+    if(q.x<q.k.x0+13){q.x=q.k.x0+13;q.vx=Math.abs(q.vx)}if(q.x>q.k.x1-13){q.x=q.k.x1-13;q.vx=-Math.abs(q.vx)}if(q.y<UST+14){q.y=UST+14;q.vy=Math.abs(q.vy)}if(q.y>ALT-13){q.y=ALT-13;q.vy=-Math.abs(q.vy)}}
+  // İyonlar üst üste binmesin
+  for(let i=0;i<d.iy.length;i++)for(let j=i+1;j<d.iy.length;j++){const a=d.iy[i],b=d.iy[j];if(a.k!==b.k)continue;const x=b.x-a.x,y=b.y-a.y,u=x*x+y*y;if(u<484&&u>0){const r=Math.sqrt(u),f=(22-r)*4*dt/r;a.x-=x*f;a.y-=y*f;b.x+=x*f;b.y+=y*f}}
+  d.iy=d.iy.filter(q=>!q.sil)}
+const c=$('kap').getContext('2d'),RENK={Zn:'#94a3b8',Cu:'#38bdf8',SO4:'#fb923c',Cl:'#4ade80',K:'#c084fc'},ISR={Zn:'2+',Cu:'2+',SO4:'2−',Cl:'−',K:'+'};
+function tane(x,y,t,r=11){c.fillStyle=RENK[t];c.beginPath();c.arc(x,y,r,0,7);c.fill();c.fillStyle='#0b1d33';c.font='800 '+(ISR[t].length>1?13:17)+'px system-ui,sans-serif';c.textAlign='center';c.fillText(ISR[t],x,y+(ISR[t].length>1?4.5:6))}
+function yol(P,g,r){c.strokeStyle=r;c.lineWidth=g;c.lineJoin='round';c.beginPath();P.forEach(p=>c.lineTo(p[0],p[1]));c.stroke()}
+function ciz(){c.clearRect(0,0,W,H);const n=d.bit,F=yaz($('kap'),20),yan=d.anah&&(akar()||d.el.length>0);
+  for(const[k,r]of[[SOL,'rgba(148,163,184,.16)'],[SAG,`rgba(56,189,248,${.36-.016*n})`]]){c.fillStyle=r;c.fillRect(k.x0,UST,k.x1-k.x0,ALT-UST);c.strokeStyle='#cbd5e1';c.lineWidth=4;c.beginPath();c.moveTo(k.x0,232);c.lineTo(k.x0,ALT);c.lineTo(k.x1,ALT);c.lineTo(k.x1,232);c.stroke()}
+  for(const q of d.iy)tane(q.x,q.y,q.t);
+  // Elektrotlar
+  const zw=46-d.basla*1.1,cw=40+n*1.1;c.fillStyle='#8896a8';c.fillRect(137-23,150,46,122);c.fillRect(137-zw/2,272,zw,190);c.fillStyle='#c2703d';c.fillRect(763-20,150,40,122);c.fillRect(763-cw/2,272,cw,190);
+  c.font='800 '+F+'px system-ui,sans-serif';c.textAlign='center';c.fillStyle='#0b1d33';c.fillText('Zn',137,205);c.fillText('Cu',763,205);
+  c.fillStyle='#e6edf5';c.textAlign='left';c.fillText('Anot (−)',172,205);c.textAlign='right';c.fillText('Katot (+)',732,205);
+  // Tuz köprüsü
+  if(d.kop){yol(KOP,46,'#cbd5e1');yol(KOP,39,'#16324d');for(let i=0;i<8;i++){const a=yer(KOP,((i*LK/8-d.kay)%LK+LK)%LK),b=yer(KOP,(i*LK/8+LK/16+d.kay)%LK);const f=(p,s)=>p[1]===196?[p[0],p[1]+s*8]:[p[0]+s*8,p[1]];tane(...f(a,1),'Cl',9);tane(...f(b,-1),'K',9)}c.font='700 '+F+'px system-ui,sans-serif';c.fillStyle='#e6edf5';c.textAlign='center';c.fillText('Tuz köprüsü (KCl)',450,160)}
+  // Tel, lamba, anahtar
+  yol(TEL,7,'#475569');const lx=330,sx=590;if(yan){const g=c.createRadialGradient(lx,46,8,lx,46,70);g.addColorStop(0,'rgba(250,204,21,.9)');g.addColorStop(1,'rgba(250,204,21,0)');c.fillStyle=g;c.fillRect(lx-70,0,140,120)}
+  c.fillStyle=yan?'#fde047':'#1e3a55';c.strokeStyle='#cbd5e1';c.lineWidth=3;c.beginPath();c.arc(lx,46,24,0,7);c.fill();c.stroke();c.beginPath();c.moveTo(lx-14,56);c.lineTo(lx-6,38);c.lineTo(lx,54);c.lineTo(lx+6,38);c.lineTo(lx+14,56);c.strokeStyle=yan?'#92400e':'#64748b';c.stroke();
+  c.fillStyle='#071526';c.fillRect(sx-28,30,56,32);c.strokeStyle='#e6edf5';c.lineWidth=6;c.beginPath();c.moveTo(sx-28,46);if(d.anah)c.lineTo(sx+28,46);else c.lineTo(sx+20,16);c.stroke();c.fillStyle='#e6edf5';for(const s of[-28,28]){c.beginPath();c.arc(sx+s,46,6,0,7);c.fill()}
+  c.font='600 '+F+'px system-ui,sans-serif';c.textAlign='center';c.fillText('Lamba',lx,102);c.fillText('Anahtar',sx,102);
+  for(const e of d.el)if(e.s>0&&e.s<LT){const[p,q]=yer(TEL,e.s);c.fillStyle='#facc15';c.strokeStyle='#0b1d33';c.lineWidth=2;c.beginPath();c.arc(p,q,11,0,7);c.fill();c.stroke();c.fillStyle='#0b1d33';c.font='800 17px system-ui,sans-serif';c.fillText('−',p,q+6)}
+  if(yan){c.fillStyle='#facc15';c.font='700 '+F+'px system-ui,sans-serif';c.fillText('e⁻  →',460,30)}
+  const kes=d.anah&&!d.kop;if(kes){c.font='800 '+F+'px system-ui,sans-serif';c.fillStyle='#fda4af';c.fillText('(+) yük birikir',240,256);c.fillText('(−) yük birikir',655,256)}
+  $('sZ').textContent=bir(50-n*.65);$('sU').textContent=bir(50+n*.64);$('sZi').textContent=bir(1+n*.05);$('sUi').textContent=bir(1-n*.05);$('sM').textContent=bir(n*.02);$('sE').textContent=d.kop?bir(E(n)):'0,00';$('sCl').textContent=bir(n*.02);$('sK').textContent=bir(n*.02);$('sY').textContent=kes?'(+) / (−)':'0 / 0'}
+let son=0;function kare(z){requestAnimationFrame(kare);const dt=Math.min(.033,(z-son)/1000);son=z;if(!$('a2').classList.contains('on')||dt<=0)return;for(let i=0;i<d.hiz;i++)ilerle(dt);ciz()}
+const olcum=[];$('olc').addEventListener('click',()=>{const n=d.bit;if(!olcum.includes(n)){olcum.push(n);olcum.sort((a,b)=>a-b)}$('veri').innerHTML='';for(const o of olcum){const r=document.createElement('tr');for(const x of[o*.02,50-o*.65,50+o*.64,1+o*.05,1-o*.05]){const h=document.createElement('td');h.style.textAlign='center';h.textContent=bir(x);r.append(h)}$('veri').append(r)}});
+// Tahmin ve sonuç
+const AR=['Artar','Değişmez','Azalır'];
+const S1=[['Zn elektrodun kütlesi',AR,'Azalır','Zn atomları elektron vererek yükseltgenir ve Zn²⁺ iyonları hâlinde çözeltiye geçer.'],['Cu elektrodun kütlesi',AR,'Artar','Cu²⁺ iyonları elektron alarak indirgenir ve elektrodun yüzeyinde Cu(k) hâlinde birikir.'],['Zn²⁺ iyonlarının derişimi',AR,'Artar','Anotta sürekli Zn²⁺ iyonu oluşur.'],['Cu²⁺ iyonlarının derişimi',AR,'Azalır','Katotta Cu²⁺ iyonları harcanır. Çözeltinin mavi renginin açılması bundan kaynaklanır.']];
+const S2=[['Elektronlar Cu elektroda nereden gider?',['İletken telden','Tuz köprüsünden','İkisinden de'],'İletken telden','Tuz köprüsünden elektron geçmez, iyonlar geçer.'],['Tuz köprüsündeki Cl⁻ iyonları hangi kaba gider?',['Anot (Zn) kabına','Katot (Cu) kabına'],'Anot (Zn) kabına','Anot kabında artan (+) yükü anyonlar, katot kabında azalan (+) yükü katyonlar dengeler.'],['Tuz köprüsü çıkarılırsa ne olur?',['Lamba yanmaya devam eder','Lamba söner'],'Lamba söner','Kaplarda yük denkliği bozulur, elektron akışı durur.']];
+const tah={};[[S1,'tahmin','n'],[S2,'tahmin2','s']].forEach(([S,k,o])=>{S.forEach((s,i)=>{const r=document.createElement('tr');r.innerHTML='<td>'+s[0]+'</td><td>'+s[1].map(x=>`<button data-k="${o+i}">${x}</button>`).join('')+'</td>';$(k).append(r)});$(k).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tah[b.dataset.k]=b.textContent;b.parentElement.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))})});
+function sonuc(){const f=(S,o)=>S.map((s,i)=>{const t=tah[o+i];return`<tr><td>${s[0]}</td><td>${s[2]}<br><small class="${t===s[2]?'dogru':t?'yanlis':'not'}">${t?(t===s[2]?'Tahmininiz tuttu':'Tahmininiz: '+t):'Tahmin yok'}</small></td><td style="text-align:left">${s[3]}</td></tr>`}).join('');$('sonuc').innerHTML=f(S1,'n')+f(S2,'s')}
+function grafik(){const c=$('gr').getContext('2d'),w=900,h=500,x0=80,y0=420,X=v=>x0+v/.4*(w-x0-30),Y=m=>y0-(m-35)/30*(y0-56);c.clearRect(0,0,w,h);c.font='600 '+yaz($('gr'),24)+'px system-ui,sans-serif';c.lineWidth=1;
+  for(const v of[0,.1,.2,.3,.4]){c.strokeStyle='#23476b';c.beginPath();c.moveTo(X(v),56);c.lineTo(X(v),y0);c.stroke();c.fillStyle='#a9b8ca';c.textAlign='center';c.fillText(bir(v,1),X(v),y0+32)}for(const m of[35,40,45,50,55,60,65]){c.beginPath();c.moveTo(x0,Y(m));c.lineTo(w-30,Y(m));c.stroke();if(m%10===0){c.textAlign='right';c.fillText(m,x0-10,Y(m)+8)}}
+  c.strokeStyle='#e6edf5';c.lineWidth=3;c.beginPath();c.moveTo(x0,44);c.lineTo(x0,y0);c.lineTo(w-20,y0);c.stroke();
+  for(const[e,r,ad]of[[-.65,'#94a3b8','Zn elektrot'],[.64,'#e08a55','Cu elektrot']]){c.strokeStyle=c.fillStyle=r;c.lineWidth=6;c.beginPath();c.moveTo(X(0),Y(50));c.lineTo(X(.36),Y(50+e*18));c.stroke();c.textAlign='left';c.fillText(ad,X(.12),e>0?Y(57.5):Y(41));for(const o of olcum){c.beginPath();c.arc(X(o*.02),Y(50+e*o),11,0,7);c.fill();c.strokeStyle='#fff';c.lineWidth=3;c.stroke()}}
+  c.fillStyle='#e6edf5';c.textAlign='left';c.fillText('Kütle (g)',12,28);c.textAlign='right';c.fillText('Telden geçen e⁻ (mol)',w-20,490)}
+function git(n){for(const i of[1,2,3])$('a'+i).classList.toggle('on',i===n);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',+b.dataset.a===n));if(n===3){sonuc();grafik()}scrollTo(0,0)}
+document.querySelector('nav').addEventListener('click',e=>{if(e.target.dataset.a)git(+e.target.dataset.a)});
+document.querySelectorAll('[data-git]').forEach(b=>b.addEventListener('click',()=>git(+b.dataset.git)));
+if(location.protocol==='file:')$('indir').remove();
+sifirla();requestAnimationFrame(kare);
+</script>
+</body>
+</html>

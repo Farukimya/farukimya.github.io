@@ -1,6 +1,6 @@
-const KAB = 'farukimya-v13';
+const KAB = 'farukimya-v14';
 const DOSYA = 'farukimya-dosya';   // açılan PDF'ler; sürüm değişince silinmez
-const KABUK = ['./', 'index.html', 'icerik.json', 'manifest.webmanifest', 'ikon/amblem192.png', 'ikon/amblem512.png', 'animasyon/tepkime_hizi.html', 'animasyon/kimyasal_denge.html'];
+const KABUK = ['./', 'index.html', 'icerik.json', 'manifest.webmanifest', 'ikon/amblem192.png', 'ikon/amblem512.png', 'animasyon/tepkime_hizi.html', 'animasyon/kimyasal_denge.html', 'animasyon/gaz_yasalari.html', 'animasyon/cinko_bakir_pili.html'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(KAB).then(c => c.addAll(KABUK))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== KAB && k !== DOSYA).map(k => caches.delete(k)))));
