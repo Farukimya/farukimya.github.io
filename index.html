@@ -57,6 +57,8 @@ h2{font-size:17px;margin:22px 0 9px}
 .kart i{font-style:normal;font-size:12.5px;font-weight:800;height:50px;border-radius:7px;display:grid;place-items:center;background:var(--r);color:#fff}
 .kart b{display:block;font-size:15.5px;line-height:1.25}.kart span{display:block;font-size:13.5px;color:var(--g);margin-top:2px}
 .kart em{font-style:normal;font-size:12px;font-weight:700;background:var(--sari);color:var(--lac);padding:1px 6px;border-radius:5px;margin-left:6px;white-space:nowrap}
+.duy i{align-content:center;line-height:1.05}.duy i b{font-size:19px;line-height:1}.duy i small{font-size:12px;font-weight:700}.duy{align-items:start}.duy u{display:block;font-size:12.5px;font-weight:700;color:#0c5b6b;text-decoration:none;margin-top:4px}
+.hepsi{display:inline-block;margin-top:10px;font-weight:700;color:inherit}
 .videolar{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
 .video{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden;text-decoration:none}
 .video img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--cizgi)}.video div{padding:9px 11px;font-weight:600;font-size:14px;line-height:1.3}
@@ -93,7 +95,7 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 <main class="ic">
   <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Konu arayınız: gazlar, iyonik bağ…" aria-label="Konu ara" autocomplete="off"></div>
   <div class="rol gizli" id="rol"><span>Size uygun dosyaları hazırlayabilmemiz için seçiniz:</span></div>
-  <div class="duyuru gizli" id="duyuru"></div>
+  <div class="duyuru gizli" id="uyari"></div>
   <div id="ev"></div>
   <div id="sayfa"></div>
   <div class="aksiyon" id="aksiyon">
@@ -148,6 +150,8 @@ const BOLUM = {
     not: 'Konu listesi, görevler, puanlama anahtarı ve öğrenci formu.'},
   animasyon: {im: 'An', ad: 'Animasyonlar', alt: 'Tahmin et, ölç, açıkla', r: '#a3246e', p: '#cc3f90', sec: x => x.tur === 'Animasyon',
     not: 'Telefonda ve akıllı tahtada açılır, internetsiz de çalışır.'},
+  duyuru: {im: 'Du', ad: 'Duyurular', alt: 'Sınav ve okul takvimi', r: '#0c5b6b', p: '#12808f', sec: () => false,
+    not: 'MEB, ÖSYM ve TÜBİTAK duyuruları. Duyuruya dokununca kurumun resmî sayfası açılır.'},
   video: {im: 'Vi', ad: 'Videolar', alt: 'Ders ve soru çözümü', r: '#4a5568', p: '#6b7890', sec: () => false, vid: () => true}
 };
 // Çıkmış sorular: kitapçık siteye konmaz, yalnız ÖSYM'deki resmî adresine bağlantı verilir (testlerin her hakkı ÖSYM'dedir).
@@ -163,7 +167,7 @@ const SINIF_SIRASI = ['Yazılıya hazırlık', 'Animasyon', 'Ders anlatımı'];
 function el(tag, cls, ...ic){ const e = document.createElement(tag); if(cls) e.className = cls; e.append(...ic.filter(x => x != null)); return e; }
 const yeniMi = t => Date.now() - new Date(t).getTime() < 14*864e5;
 const sade = s => s.toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-const rengi = x => x.tur === 'Animasyon' ? BOLUM.animasyon.r : (Object.keys(BOLUM).filter(k => !['ogretmen', 'animasyon', 'video'].includes(k)).map(k => BOLUM[k]).find(b => b.sec(x)) || BOLUM.ogretmen).r;
+const rengi = x => x.tur === 'Animasyon' ? BOLUM.animasyon.r : (Object.keys(BOLUM).filter(k => !['ogretmen', 'animasyon', 'video', 'duyuru'].includes(k)).map(k => BOLUM[k]).find(b => b.sec(x)) || BOLUM.ogretmen).r;
 
 // yerli: dosyanın sınıfı da yazılsın mı (arama ve son eklenenler)
 function kart(x, yerli){
@@ -188,19 +192,32 @@ function hucre(k){
   const a = el('a', 'hucre', el('small', null, k === 'cikmis' ? veri.cikmis.length + ' yıl' : n ? n + ' dosya' : v + ' video'), el('strong', null, b.im), el('b', null, b.kutu || b.ad), el('span', null, b.alt));
   a.href = '#' + k; a.setAttribute('aria-label', b.ad); a.style.setProperty('--r', b.r); a.style.setProperty('--p', b.p); return a;
 }
+// Duyurular: metinler icerik.json "duyurular" listesinde. bitis günü geçen duyuru kendiliğinden kalkar; tarih, olayın günüdür.
+const AY = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+const bugun = () => new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+const duyurular = () => (veri.duyurular || []).filter(x => x.bitis >= bugun()).sort((a, b) => a.tarih.localeCompare(b.tarih));
+function duyuruKarti(x){
+  const [, ay, gun] = x.tarih.split('-'), disari = /^https:/.test(x.yol), a = el('a', 'kart duy', el('i', null, el('b', null, String(+gun)), el('small', null, AY[ay - 1])),
+    el('div', null, el('b', null, x.baslik), el('span', null, x.metin), el('u', null, x.kaynak + (disari ? ' ↗' : ''))));
+  a.href = x.yol; if(disari){ a.target = '_blank'; a.rel = 'noopener'; } a.dataset.say = 'duyuru/' + x.baslik; a.style.setProperty('--r', BOLUM.duyuru.r); return a;
+}
+const duyuruListesi = ds => el('div', 'kartlar', ...ds.map(duyuruKarti));
 const sira = (baslik, ...ks) => el('section', null, el('h2', null, baslik), el('div', 'sira u' + ks.length, ...ks.map(hucre)));
 
 function evCiz(){
-  // Son eklenenler: tarihe göre, aynı bölümden bir dosya
+  // Son yüklenenler: tarihe göre, aynı bölümden bir dosya
   const gorulen = new Set(), son = [...veri.dosyalar].sort((a, b) => b.tarih.localeCompare(a.tarih)).filter(x => { const g = x.grup.split(' · ')[0]; return !gorulen.has(g) && gorulen.add(g); }).slice(0, 6);
+  const du = duyurular(), hepsi = el('a', 'hepsi', 'Bütün duyurular (' + du.length + ')'); hepsi.href = '#duyuru';
   $('ev').replaceChildren(
     el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
     el('div', 'genis2', sira('Öğretmenler', 'ogretmen', 'proje'), sira('İzleyiniz, deneyiniz', 'animasyon', 'video')),
-    el('h2', null, 'Son eklenenler'), liste(son, true));
+    ...(du.length ? [el('h2', null, 'Duyurular'), duyuruListesi(du.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])] : []),
+    el('h2', null, 'Son yüklenenler'), liste(son, true));
 }
 
 function gruplar(k){
   if(k === 'cikmis') return cikmisGruplari();
+  if(k === 'duyuru'){ const ad = [['sinav', 'Sınavlar'], ['okul', 'Okul takvimi'], ['yarisma', 'Yarışmalar']]; return ad.map(([t, baslik]) => ({baslik, kisa: baslik, d: duyurular().filter(x => x.tur === t)})).filter(x => x.d.length).map(x => ({...x, govde: duyuruListesi(x.d)})); }
   const ds = veri.dosyalar.filter(BOLUM[k].sec).sort((a, b) => b.tarih.localeCompare(a.tarih)), sinifMi = /^\d+$/.test(k);
   const ad = x => sinifMi ? x.bolum || SINIF_SIRASI[0] : x.grup;
   if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else { const n = x => k === 'ayt' && x.tur === 'Animasyon' ? 98 : x.sira || 99; ds.sort((a, b) => n(a) - n(b)); } // AYT'de önce modüller
@@ -253,7 +270,7 @@ function ciz(){
     sayfaCiz(k);
   } else if(m) araCiz(m); else evCiz();
   const du = veri.duyuru, goster = du && du.metin && (du.sinif === 'hepsi' || String(du.sinif) === k);
-  $('duyuru').textContent = goster ? du.metin : ''; $('duyuru').classList.toggle('gizli', !goster);
+  $('uyari').textContent = goster ? du.metin : ''; $('uyari').classList.toggle('gizli', !goster);
 }
 window.addEventListener('hashchange', () => {
   $('aranan').value = ''; ciz(); scrollTo(0, 0);

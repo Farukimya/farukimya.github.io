@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24",
+ "guncelleme": "2026-12-25",
  "duyuru": {
   "metin": "2. yazılı yaklaşıyor. Özet videoyu izleyiniz, çözümlü soruları indiriniz.",
   "sinif": 9
@@ -575,6 +575,20 @@
     "ogretmen"
    ],
    "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat AYT · Kimyasal Tepkimelerde Denge",
+   "alt": "Konu anlatımı ve 70 soru, 31 sayfa",
+   "yol": "dosya/AYT_Kimya_Modulu_Kimyasal_Denge.pdf",
+   "tarih": "2026-12-25",
+   "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 3.5,
+   "anahtar": "kimyasal denge Kc Kp Le Chatelier denge sabiti denge kesri"
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Ders anlatım modülü",
    "baslik": "Eski müfredat AYT · Asit-Baz Dengesi",
    "alt": "Konu anlatımı ve 60 soru, 30 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Asit_Baz_Dengesi.pdf",
@@ -758,6 +772,116 @@
    "tyt": "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/TYT_01072018.pdf",
    "ayt": "https://dokuman.osym.gov.tr/pdfdokuman/2018/YKS/AYT_01072018.pdf",
    "msu": "https://www.osym.gov.tr/2018msu-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi"
+  }
+ ],
+ "duyurular": [
+  {
+   "tarih": "2027-01-04",
+   "bitis": "2027-01-04",
+   "tur": "yarisma",
+   "baslik": "TÜBİTAK 2204-A başvurularında son gün",
+   "metin": "Lise Öğrencileri Araştırma Projeleri Yarışması başvuruları 4 Ocak 2027 saat 17.30'da sona erecektir. Kimya, yarışma alanları arasındadır.",
+   "kaynak": "TÜBİTAK",
+   "yol": "https://tubitak.gov.tr/tr/yarismalar/2204-lise-ogrencileri-arastirma-projeleri-yarismasi"
+  },
+  {
+   "tarih": "2027-01-05",
+   "bitis": "2027-01-06",
+   "tur": "sinav",
+   "baslik": "Ülke geneli ortak yazılılar",
+   "metin": "5-6 Ocak 2027. 1. dönem 2. ortak yazılılar 7. sınıfta Türkçe, 9. sınıfta matematik dersinden yapılacaktır.",
+   "kaynak": "MEB",
+   "yol": "https://www.meb.gov.tr/ulke-geneli-ortak-yazili-sinav-takvimi-belli-oldu/haber/41874/tr"
+  },
+  {
+   "tarih": "2027-01-13",
+   "bitis": "2027-02-10",
+   "tur": "sinav",
+   "baslik": "2027 MSÜ başvuruları başlıyor",
+   "metin": "Başvurular 13 Ocak - 10 Şubat 2027 tarihleri arasında alınacaktır. Sınav 20 Mart 2027 Cumartesi günü yapılacaktır.",
+   "kaynak": "ÖSYM",
+   "yol": "https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak"
+  },
+  {
+   "tarih": "2027-01-22",
+   "bitis": "2027-02-07",
+   "tur": "okul",
+   "baslik": "Birinci dönem sona eriyor",
+   "metin": "Yarıyıl tatili 25 Ocak - 5 Şubat 2027 tarihleri arasındadır. İkinci dönem 8 Şubat 2027 Pazartesi günü başlayacaktır.",
+   "kaynak": "MEB",
+   "yol": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-takvimi-aciklandi/haber/41057/tr"
+  },
+  {
+   "tarih": "2027-02-04",
+   "bitis": "2027-03-02",
+   "tur": "sinav",
+   "baslik": "2027 YKS başvuruları başlıyor",
+   "metin": "Başvurular 4 Şubat - 2 Mart 2027 tarihleri arasında alınacaktır.",
+   "kaynak": "ÖSYM",
+   "yol": "https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak"
+  },
+  {
+   "tarih": "2027-03-08",
+   "bitis": "2027-03-12",
+   "tur": "okul",
+   "baslik": "İkinci dönem ara tatili",
+   "metin": "8-12 Mart 2027 tarihleri arasındadır.",
+   "kaynak": "MEB",
+   "yol": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-takvimi-aciklandi/haber/41057/tr"
+  },
+  {
+   "tarih": "2027-03-19",
+   "bitis": "2027-03-29",
+   "tur": "sinav",
+   "baslik": "MEB-AGS başvuruları başlıyor",
+   "metin": "Başvurular 19-29 Mart 2027 tarihleri arasında alınacaktır. AGS 8 Mayıs, ÖABT 9 Mayıs 2027 tarihinde yapılacaktır.",
+   "kaynak": "ÖSYM",
+   "yol": "https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak"
+  },
+  {
+   "tarih": "2027-03-20",
+   "bitis": "2027-03-20",
+   "tur": "sinav",
+   "baslik": "2027 MSÜ",
+   "metin": "Sınav 20 Mart 2027 Cumartesi günü yapılacaktır. Sonuçlar 15 Nisan 2027 tarihinde açıklanacaktır.",
+   "kaynak": "ÖSYM",
+   "yol": "https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak"
+  },
+  {
+   "tarih": "2027-04-06",
+   "bitis": "2027-04-07",
+   "tur": "sinav",
+   "baslik": "2. dönem 1. ortak yazılılar",
+   "metin": "Ülke geneli ortak yazılı sınavlar 6-7 Nisan 2027 tarihlerinde yapılacaktır.",
+   "kaynak": "MEB",
+   "yol": "https://www.meb.gov.tr/ulke-geneli-ortak-yazili-sinav-takvimi-belli-oldu/haber/41874/tr"
+  },
+  {
+   "tarih": "2027-06-08",
+   "bitis": "2027-06-09",
+   "tur": "sinav",
+   "baslik": "2. dönem 2. ortak yazılılar",
+   "metin": "Ülke geneli ortak yazılı sınavlar 8-9 Haziran 2027 tarihlerinde yapılacaktır.",
+   "kaynak": "MEB",
+   "yol": "https://www.meb.gov.tr/ulke-geneli-ortak-yazili-sinav-takvimi-belli-oldu/haber/41874/tr"
+  },
+  {
+   "tarih": "2027-06-19",
+   "bitis": "2027-06-20",
+   "tur": "sinav",
+   "baslik": "2027 YKS",
+   "metin": "TYT 19 Haziran Cumartesi, AYT ve YDT 20 Haziran Pazar günü yapılacaktır. Sonuçlar 21 Temmuz 2027 tarihinde açıklanacaktır.",
+   "kaynak": "ÖSYM",
+   "yol": "https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak"
+  },
+  {
+   "tarih": "2027-06-25",
+   "bitis": "2027-06-25",
+   "tur": "okul",
+   "baslik": "Ders yılı sona eriyor",
+   "metin": "2026-2027 ders yılının son günü 25 Haziran 2027 Cuma günüdür.",
+   "kaynak": "MEB",
+   "yol": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-takvimi-aciklandi/haber/41057/tr"
   }
  ]
 }
