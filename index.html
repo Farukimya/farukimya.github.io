@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FaruKimya · Yazılılar, Özetler, Soru Çözümleri</title>
-<meta name="description" content="9, 10 ve 11. sınıf kimya yazılı soruları, özet konu anlatımları, soru çözümleri ve videolar. Her öğrencide bir cevher var.">
+<meta name="description" content="9, 10 ve 11. sınıf kimya yazılı soruları, özet konu anlatımları, TYT-AYT modülleri, öğretmen dosyaları, projeler ve videolar. Her öğrencide bir cevher var.">
 <meta name="theme-color" content="#0b1d33">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="ikon/amblem192.png">
@@ -12,135 +12,204 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="FaruKimya">
 <style>
-:root{--lac:#0b1d33;--lac2:#12304f;--tur:#14b8a6;--sari:#facc15;--y:#e6edf5;--g:#94a3b8;--k9:#0d9488;--k10:#7c3aed;--k11:#dc2626}
-*{box-sizing:border-box}html,body{margin:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--lac);color:var(--y);min-height:100vh}
-header{display:flex;align-items:center;gap:12px;padding:16px 18px 8px;max-width:960px;margin:auto}
-header img{width:64px;height:64px;margin:-6px;display:block}
-header h1{font-size:22px;margin:0;letter-spacing:.3px}header h1 b{color:var(--sari)}
-header p.soz{color:var(--sari);font-weight:600}
-header p{margin:2px 0 0;color:var(--g);font-size:13px}
-main{max-width:960px;margin:auto;padding:0 18px 40px}
-.sinif{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:12px 0 4px;position:sticky;top:0;background:var(--lac);padding:8px 0;z-index:2}
-.sinif button{grid-column:span 2;padding:12px 0;border-radius:14px;border:2px solid var(--lac2);background:var(--lac2);color:var(--y);font-size:17px;font-weight:700;cursor:pointer}
-.sinif button.genis{grid-column:span 3;padding:10px 0;font-size:16px}
-.sinif button.on{border-color:var(--sari);background:var(--sari);color:var(--lac)}
-.duyuru{background:linear-gradient(90deg,var(--tur),#0e7490);color:#fff;border-radius:14px;padding:12px 14px;margin:10px 0;font-weight:600}
-.aksiyon{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.aksiyon button,.aksiyon a{flex:1;min-width:150px;text-align:center;padding:11px 12px;border-radius:12px;border:0;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
-.btn-yukle{background:var(--sari);color:var(--lac)}.btn-bildir{background:#fff;color:var(--lac)}.btn-yt{background:#ff0033;color:#fff}
-h3{font-size:15px;margin:16px 0 8px;color:var(--sari)}
-.grup{grid-column:1/-1;margin:8px 0 0}
+:root{--lac:#0b1d33;--lac2:#12304f;--sari:#facc15;--zemin:#f3f6fa;--kagit:#fff;--yazi:#14263d;--g:#56677d;--cizgi:#d6dfea}
+*{box-sizing:border-box}html,body{margin:0}html{scroll-padding-top:70px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--zemin);color:var(--yazi);min-height:100vh;line-height:1.4}
+a{color:inherit}button,input{font:inherit}:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
 .gizli{display:none!important}
-h2{font-size:18px;margin:22px 0 10px;display:flex;align-items:center;gap:8px}
-h2::before{content:"";width:6px;height:20px;background:var(--sari);border-radius:3px}
-.kartlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
-.kart{display:block;background:var(--lac2);border-radius:14px;padding:14px;color:var(--y);text-decoration:none;border-left:6px solid var(--tur);position:relative}
-.kart .tur{font-size:12px;font-weight:800;letter-spacing:.6px;color:var(--sari);text-transform:uppercase}
-.kart .bas{font-size:16px;font-weight:700;margin:4px 0}.kart .alt{font-size:13px;color:var(--g)}
-.kart .yeni{position:absolute;top:10px;right:10px;background:var(--sari);color:var(--lac);font-size:11px;font-weight:800;padding:3px 7px;border-radius:8px}
+.ic{max-width:1040px;margin:auto;padding:0 16px}
+header{background:var(--lac);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 0 44px}
+.marka{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.marka img{width:58px;height:58px;display:block;flex:none}
+.marka b{display:block;font-size:25px;line-height:1.15}.marka b i{font-style:normal;color:var(--sari)}
+.marka span{font-size:14.5px;color:#d9e3ef}
+.ara{margin-top:-26px;position:relative}
+.ara input{width:100%;height:52px;border-radius:12px;border:1px solid var(--cizgi);background:var(--kagit);padding:0 16px 0 48px;font-size:16.5px;color:var(--yazi);box-shadow:0 4px 14px rgba(11,29,51,.12)}
+.ara input::placeholder{color:#66778c}
+.ara svg{position:absolute;left:16px;top:16px;width:20px;height:20px;stroke:#56677d;fill:none;stroke-width:2.4;stroke-linecap:round}
+h2{font-size:17px;margin:22px 0 9px}
+/* Ana sayfa kutuları: periyodik tablo hücresi düzeninde */
+.sira{display:grid;gap:10px}.u3{grid-template-columns:repeat(3,1fr)}.u2{grid-template-columns:repeat(2,1fr)}
+.hucre{display:flex;flex-direction:column;min-height:112px;padding:9px 11px 11px;border-radius:8px;background:var(--r);color:#fff;text-decoration:none;transition:transform .12s}
+.hucre:hover{transform:translateY(-2px)}.hucre:active{transform:scale(.97)}
+.hucre small{font-size:12.5px;align-self:flex-end}
+.hucre strong{font-size:38px;line-height:1;font-weight:800;margin-top:auto;letter-spacing:-.5px}
+.hucre b{font-size:16px;margin-top:6px;line-height:1.2}.hucre span{font-size:13px;line-height:1.3;margin-top:2px}
+.duyuru{background:#fff6cf;border:1px solid #e9c63c;border-radius:10px;padding:11px 14px;margin:16px 0 0;font-weight:600}
+.aksiyon{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 0}
+.aksiyon button,.aksiyon a{flex:1;min-width:150px;text-align:center;padding:13px 12px;border-radius:10px;border:0;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
+.btn-yukle{background:var(--sari);color:var(--lac)}.btn-bildir{background:var(--lac);color:#fff}.btn-yt{background:#c80028;color:#fff}
+.ios{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;padding:11px 14px;font-size:14.5px;margin-top:10px}
+/* Bölüm sayfası */
+.gezin{position:sticky;top:0;z-index:3;background:var(--lac)}
+.gezin .ic{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}.gezin .ic::-webkit-scrollbar{display:none}
+.gezin a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:9px 13px;border-radius:8px;white-space:nowrap}
+.gezin a.on{background:var(--sari);color:var(--lac)}.gezin a.ev{background:var(--lac2);position:sticky;left:0;box-shadow:0 0 0 6px var(--lac)}
+.bolum{display:flex;gap:14px;align-items:center;margin:18px 0 4px}
+.bolum i{font-style:normal;font-weight:800;font-size:25px;min-width:62px;height:62px;padding:0 9px;border-radius:8px;background:var(--r);color:#fff;display:grid;place-items:center}
+.bolum h1{font-size:23px;margin:0;line-height:1.2}.bolum p{margin:3px 0 0;color:var(--g);font-size:14.5px}
+.suz{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
+.suz button{border:1px solid #b9c6d6;background:var(--kagit);color:var(--yazi);border-radius:8px;padding:8px 12px;font-size:14.5px;font-weight:600;cursor:pointer}
+.suz button.on{background:var(--lac);border-color:var(--lac);color:#fff}
+.kartlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:9px}
+.kart{display:grid;grid-template-columns:50px 1fr;gap:0 12px;align-items:center;background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;padding:11px 12px;text-decoration:none}
+.kart:hover{border-color:#8ea3bb}
+.kart i{font-style:normal;font-size:12.5px;font-weight:800;height:50px;border-radius:7px;display:grid;place-items:center;background:var(--r);color:#fff}
+.kart b{display:block;font-size:15.5px;line-height:1.25}.kart span{display:block;font-size:13.5px;color:var(--g);margin-top:2px}
+.kart em{font-style:normal;font-size:12px;font-weight:700;background:var(--sari);color:var(--lac);padding:1px 6px;border-radius:5px;margin-left:6px;white-space:nowrap}
 .videolar{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
-.video{display:block;background:var(--lac2);border-radius:14px;overflow:hidden;color:var(--y);text-decoration:none}
-.video img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
-.video div{padding:8px 10px;font-weight:600;font-size:13px}
-.bos{color:var(--g);font-size:14px}
-.ios{background:var(--lac2);border-radius:12px;padding:10px 12px;font-size:14px;color:var(--y)}
-footer{max-width:960px;margin:auto;padding:16px 18px 30px;color:var(--g);font-size:12px;border-top:1px solid var(--lac2)}
-footer a{color:var(--y)}
+.video{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;overflow:hidden;text-decoration:none}
+.video img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--cizgi)}.video div{padding:9px 11px;font-weight:600;font-size:14px;line-height:1.3}
+.bos{color:var(--g)}
+footer{margin-top:34px;padding:18px 0 calc(30px + env(safe-area-inset-bottom));color:var(--g);font-size:13px;border-top:1px solid var(--cizgi)}
+@media(min-width:760px){.genis{display:grid;grid-template-columns:3fr 2fr;gap:0 26px}.genis2{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}.hucre{min-height:132px;padding:11px 14px 13px}.hucre strong{font-size:44px}.hucre b{font-size:17px}header{padding-top:22px}}
+@media(prefers-reduced-motion:reduce){.hucre{transition:none}}
 </style>
 </head>
 <body>
-<header>
-  <img src="ikon/amblem192.png" alt="FaruKimya">
-  <div><h1>Faru<b>Kimya</b></h1><p>9 · 10 · 11. sınıf ve TYT kimya</p><p class="soz">Her öğrencide bir cevher var.</p></div>
-</header>
-<main>
-  <div class="sinif" id="sinif">
-    <button data-s="9">9. Sınıf</button><button data-s="10">10. Sınıf</button><button data-s="11">11. Sınıf</button>
-    <button class="genis" data-s="tyt">TYT · AYT</button><button class="genis" data-s="ogretmen">Öğretmenler</button>
-  </div>
+<header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem192.png" alt=""><div><b>Faru<i>Kimya</i></b><span>Her öğrencide bir cevher var.</span></div></a></div></header>
+<nav class="gezin gizli" id="gezin"><div class="ic"></div></nav>
+<main class="ic">
+  <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Konu arayınız: gazlar, iyonik bağ…" aria-label="Konu ara" autocomplete="off"></div>
   <div class="duyuru gizli" id="duyuru"></div>
-  <div class="aksiyon">
+  <div id="ev"></div>
+  <div id="sayfa"></div>
+  <div class="aksiyon" id="aksiyon">
     <button class="btn-yukle gizli" id="yukle">Telefona yükle</button>
     <button class="btn-bildir gizli" id="bildir">Yeni yazılılardan haberdar ol</button>
     <a class="btn-yt" href="https://www.youtube.com/@FaruKimya?sub_confirmation=1" target="_blank" rel="noopener">YouTube'da abone ol</a>
   </div>
-  <div class="ios gizli" id="ios">iPhone'da: Paylaş düğmesine dokun, "Ana Ekrana Ekle"yi seç. Bildirimler ancak böyle açılır.</div>
-  <h2 id="dbaslik">Yazılılar ve özetler</h2>
-  <p class="bos gizli" id="aciklama"></p>
-  <div class="kartlar" id="dosyalar"></div>
-  <h2 id="vbaslik">Videolar</h2>
-  <div class="kartlar videolar" id="videolar"></div>
+  <div class="ios gizli" id="ios">iPhone'da: Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz.</div>
 </main>
-<footer>
+<footer><div class="ic">
   © 2026 FaruKimya · <a href="https://www.youtube.com/@FaruKimya" target="_blank" rel="noopener">youtube.com/@FaruKimya</a><br>
   Üyelik yoktur; adınız ve iletişim bilginiz istenmez.<br>
   Kişisel çalışma ve sınıf içi kullanım içindir. Çoğaltılıp dağıtılması kesinlikle yasaktır.
-</footer>
+</div></footer>
 <script>
 // Bildirim servisi kimliği (OneSignal). Hesap açılınca doldurulur; boşken bildirim düğmesi görünmez.
 const BILDIRIM_APP_ID = '';
 
 const $ = id => document.getElementById(id);
-let sinif = localStorage.getItem('sinif') || '9';
 let veri = null;
 
-// Sekmeler: başlık, açıklama ve renk. Öğretmenler ve TYT sekmelerinde dosyalar "grup" alanına göre başlıklanır.
-const SEKME = {
-  9: {baslik:'Dersler ve yazılılar', renk:'var(--k9)'},
-  10: {baslik:'Dersler ve yazılılar', renk:'var(--k10)'},
-  11: {baslik:'Dersler ve yazılılar', renk:'var(--k11)'},
-  tyt: {baslik:'TYT ve AYT', renk:'#f97316', aciklama:'2027 YKS için eski müfredat, 9 ve 10. sınıflar Maarif denemelerini çözsün.'},
-  ogretmen: {baslik:'Öğretmen köşesi', renk:'var(--tur)', aciklama:'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez, indirip çıktısını alabilirsiniz.'}
+const icinde = (x, s) => [].concat(x.sinif).map(String).includes(s);
+const grubu = (x, ad) => (x.grup || '').startsWith(ad);
+const sinifSayfasi = (n, r) => ({im: n + '.', ad: n + '. Sınıf', kutu: 'Sınıf', alt: 'Ders ve yazılı', r, sec: x => icinde(x, n), vid: x => icinde(x, n)});
+// Bölümler. Adres #9, #tyt, #ogretmen gibi doğrudan paylaşılabilir.
+// im: kutudaki simge, sec: bölüme giren dosyalar, vid: bölüme giren videolar
+const BOLUM = {
+  9: sinifSayfasi('9', '#0b7a70'),
+  10: sinifSayfasi('10', '#6d3bd1'),
+  11: sinifSayfasi('11', '#c02626'),
+  tyt: {im: 'TYT', ad: 'TYT Kimya', kutu: 'Kimya', alt: 'Denemeler ve çözümleri', r: '#b8480b', sec: x => icinde(x, 'tyt') && !grubu(x, 'AYT'), vid: x => icinde(x, 'tyt'),
+    not: '2027 YKS için eski müfredat, 9 ve 10. sınıflar Maarif denemelerini çözsün.'},
+  ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Konu anlatımı ve sorular', r: '#1558ab', sec: x => grubu(x, 'AYT'),
+    not: "2027 YKS'ye girecekler için eski müfredat ders modülleri."},
+  ogretmen: {im: 'Öğ', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#0b1d33', sec: x => icinde(x, 'ogretmen'),
+    not: 'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez.'},
+  proje: {im: 'Pr', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', sec: x => grubu(x, 'Proje'),
+    not: 'Konu listesi, görevler, puanlama anahtarı ve öğrenci formu.'},
+  animasyon: {im: 'An', ad: 'Animasyonlar', alt: 'Tahmin et, ölç, açıkla', r: '#a3246e', sec: x => x.tur === 'Animasyon',
+    not: 'Telefonda ve akıllı tahtada açılır, internetsiz de çalışır.'},
+  video: {im: 'Vi', ad: 'Videolar', alt: 'Ders ve soru çözümü', r: '#4a5568', sec: () => false, vid: () => true}
 };
-if(!SEKME[sinif]) sinif = '9';
-// Bir dosya birden çok sekmede görünebilir: "sinif": 9 ya da ["tyt", "ogretmen"]
-const buSekme = x => [].concat(x.sinif).map(String).includes(sinif);
+const SINIF_SIRASI = ['Yazılıya hazırlık', 'Animasyon', 'Ders anlatımı'];
 
-function el(tag, cls, metin){ const e = document.createElement(tag); if(cls) e.className = cls; if(metin != null) e.textContent = metin; return e; }
-function yeniMi(t){ return (Date.now() - new Date(t).getTime()) < 14*864e5; }
+function el(tag, cls, ...ic){ const e = document.createElement(tag); if(cls) e.className = cls; e.append(...ic.filter(x => x != null)); return e; }
+const yeniMi = t => Date.now() - new Date(t).getTime() < 14*864e5;
+const sade = s => s.toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const rengi = x => x.tur === 'Animasyon' ? BOLUM.animasyon.r : (Object.keys(BOLUM).filter(k => !['ogretmen', 'animasyon', 'video'].includes(k)).map(k => BOLUM[k]).find(b => b.sec(x)) || BOLUM.ogretmen).r;
 
-function ciz(){
-  document.querySelectorAll('#sinif button').forEach(b => b.classList.toggle('on', b.dataset.s === sinif));
-  const GRUPLU = sinif === 'ogretmen' || sinif === 'tyt';
-  const {baslik, renk, aciklama} = SEKME[sinif];
-  $('dbaslik').textContent = baslik;
-  $('aciklama').textContent = aciklama || ''; $('aciklama').classList.toggle('gizli', !aciklama);
-  const d = $('dosyalar'); d.replaceChildren();
-  const ds = veri.dosyalar.filter(buSekme).sort((a,b) => b.tarih.localeCompare(a.tarih));
-  if(!ds.length) d.append(el('p','bos','Dosyalar yakında.'));
-  // Sınıf sekmelerinde başlık "bolum" alanından gelir; yazılılar her zaman önce durur.
-  const BOLUM = ['Yazılıya hazırlık', 'Animasyon', 'Ders anlatımı'], bolum = x => x.bolum || BOLUM[0];
-  if(GRUPLU) ds.sort((a,b) => (a.sira || 99) - (b.sira || 99));
-  else ds.sort((a,b) => BOLUM.indexOf(bolum(a)) - BOLUM.indexOf(bolum(b)));
-  let grup = null;
-  ds.forEach(x => {
-    const g = GRUPLU ? x.grup : bolum(x);
-    if(g !== grup){ grup = g; d.append(el('h3','grup',grup)); }
-    const a = el('a','kart'); a.href = x.yol; a.target = '_blank'; a.rel = 'noopener'; a.style.borderLeftColor = renk;
-    a.append(el('div','tur',x.tur), el('div','bas',x.baslik), el('div','alt',x.alt + ' · ' + (/\.html$/.test(x.yol) ? 'Animasyon' : x.yol.split('.').pop().toLowerCase() === 'docx' ? 'Word' : 'PDF')));
-    if(yeniMi(x.tarih)) a.append(el('span','yeni','YENİ'));
-    d.append(a);
-  });
-  const v = $('videolar'); v.replaceChildren();
-  const vs = veri.videolar.filter(buSekme);
-  $('vbaslik').classList.toggle('gizli', !vs.length);
-  vs.forEach(x => {
-    if(!/^[\w-]{11}$/.test(x.id)) return;
-    const a = el('a','video'); a.href = 'https://www.youtube.com/watch?v=' + x.id; a.target = '_blank'; a.rel = 'noopener';
-    const im = el('img'); im.loading = 'lazy'; im.alt = ''; im.src = 'https://i.ytimg.com/vi/' + x.id + '/mqdefault.jpg';
-    a.append(im, el('div', null, x.baslik)); v.append(a);
-  });
-  const du = veri.duyuru;
-  if(du && du.metin && (du.sinif === 'hepsi' || String(du.sinif) === sinif)){ $('duyuru').textContent = du.metin; $('duyuru').classList.remove('gizli'); }
-  else $('duyuru').classList.add('gizli');
+// yerli: dosyanın sınıfı da yazılsın mı (arama ve son eklenenler)
+function kart(x, yerli){
+  const s = yerli && [].concat(x.sinif).find(n => +n), on = s && !x.baslik.includes(s + '. ') ? s + '. sınıf · ' : '';
+  const a = el('a', 'kart'); a.href = x.yol; a.target = '_blank'; a.rel = 'noopener'; a.style.setProperty('--r', rengi(x));
+  const uz = x.yol.split('.').pop().toLowerCase();
+  const b = el('b', null, x.baslik); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
+  a.append(el('i', null, uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt)));
+  return a;
+}
+function video(x){
+  const a = el('a', 'video'); a.href = 'https://www.youtube.com/watch?v=' + x.id; a.target = '_blank'; a.rel = 'noopener';
+  const im = el('img'); im.loading = 'lazy'; im.alt = ''; im.src = 'https://i.ytimg.com/vi/' + x.id + '/mqdefault.jpg';
+  a.append(im, el('div', null, x.baslik)); return a;
+}
+const liste = (ds, yerli) => el('div', 'kartlar', ...ds.map(x => kart(x, yerli)));
+const videoListesi = vs => el('div', 'kartlar videolar', ...vs.map(video));
+const videolari = b => b.vid ? veri.videolar.filter(x => /^[\w-]{11}$/.test(x.id) && b.vid(x)) : [];
+
+function hucre(k){
+  const b = BOLUM[k], v = videolari(b).length, n = veri.dosyalar.filter(b.sec).length;
+  const a = el('a', 'hucre', el('small', null, n ? n + ' dosya' : v + ' video'), el('strong', null, b.im), el('b', null, b.kutu || b.ad), el('span', null, b.alt));
+  a.href = '#' + k; a.setAttribute('aria-label', b.ad); a.style.setProperty('--r', b.r); return a;
+}
+const sira = (baslik, ...ks) => el('section', null, el('h2', null, baslik), el('div', 'sira u' + ks.length, ...ks.map(hucre)));
+
+function evCiz(){
+  // Son eklenenler: tarihe göre, aynı bölümden bir dosya
+  const gorulen = new Set(), son = [...veri.dosyalar].sort((a, b) => b.tarih.localeCompare(a.tarih)).filter(x => { const g = x.grup.split(' · ')[0]; return !gorulen.has(g) && gorulen.add(g); }).slice(0, 6);
+  $('ev').replaceChildren(
+    el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt')),
+    el('div', 'genis2', sira('Öğretmenler', 'ogretmen', 'proje'), sira('İzleyiniz, deneyiniz', 'animasyon', 'video')),
+    el('h2', null, 'Son eklenenler'), liste(son, true));
 }
 
-$('sinif').addEventListener('click', e => {
-  const s = e.target.dataset && e.target.dataset.s; if(!s) return;
-  sinif = s; localStorage.setItem('sinif', s); ciz();
-  if(window.OneSignal && OneSignal.User) OneSignal.User.addTag('sinif', s);
+function gruplar(k){
+  const ds = veri.dosyalar.filter(BOLUM[k].sec).sort((a, b) => b.tarih.localeCompare(a.tarih)), sinifMi = /^\d+$/.test(k);
+  const ad = x => sinifMi ? x.bolum || SINIF_SIRASI[0] : x.grup;
+  if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else ds.sort((a, b) => (a.sira || 99) - (b.sira || 99));
+  const g = new Map(); ds.forEach(x => g.set(ad(x), [...(g.get(ad(x)) || []), x]));
+  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0] : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: liste(d)}));
+  const vs = videolari(BOLUM[k]);
+  if(k === 'video') ['9', '10', '11', 'tyt'].forEach(s => { const v = vs.filter(x => [].concat(x.sinif).map(String)[0] === s); if(v.length) o.push({baslik: BOLUM[s].ad, kisa: BOLUM[s].ad, govde: videoListesi(v)}); });
+  else if(vs.length) o.push({baslik: 'Videolar', kisa: 'Videolar', govde: videoListesi(vs)});
+  return o;
+}
+
+function sayfaCiz(k){
+  const b = BOLUM[k], g = gruplar(k), bas = el('div', 'bolum', el('i', null, b.im), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt)));
+  bas.style.setProperty('--r', b.r);
+  const yer = el('div'), adlar = [...new Set(g.map(x => x.kisa))];
+  const goster = s => yer.replaceChildren(...g.filter(x => !s || x.kisa === s).flatMap(x => [el('h2', null, x.baslik), x.govde]));
+  const suz = el('div', 'suz');
+  if(adlar.length > 1) ['Tümü', ...adlar].forEach((ad, i) => {
+    const d = el('button', i ? null : 'on', ad); d.type = 'button';
+    d.addEventListener('click', () => { suz.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === d)); goster(i ? ad : null); });
+    suz.append(d);
+  });
+  goster(null);
+  $('sayfa').replaceChildren(bas, suz, yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
+}
+
+function araCiz(m){
+  const kelime = sade(m).split(/\s+/).filter(Boolean), uyar = s => kelime.every(w => sade(s).includes(w));
+  const ds = veri.dosyalar.filter(x => uyar([x.baslik, x.alt, x.tur, x.grup, x.anahtar || ''].join(' '))), vs = veri.videolar.filter(x => uyar(x.baslik));
+  $('sayfa').replaceChildren(el('h2', null, ds.length + vs.length ? (ds.length + vs.length) + ' sonuç bulundu' : 'Bu konuda henüz dosya yok. Başka bir sözcükle arayabilirsiniz.'), liste(ds, true));
+  if(vs.length) $('sayfa').append(el('h2', null, 'Videolar'), videoListesi(vs));
+}
+
+function ciz(){
+  if(!veri) return;
+  const k = decodeURIComponent(location.hash.slice(1)), b = Object.hasOwn(BOLUM, k) ? BOLUM[k] : null, m = $('aranan').value.trim();
+  $('ust').classList.toggle('gizli', !!b); $('ara').classList.toggle('gizli', !!b); $('gezin').classList.toggle('gizli', !b);
+  $('ev').classList.toggle('gizli', !!b || !!m); $('sayfa').classList.toggle('gizli', !b && !m);
+  document.title = b ? b.ad + ' · FaruKimya' : 'FaruKimya · Yazılılar, Özetler, Soru Çözümleri';
+  if(b){
+    const ev = el('a', 'ev', 'Ana sayfa'); ev.href = '#';
+    $('gezin').firstChild.replaceChildren(ev, ...Object.keys(BOLUM).map(x => { const a = el('a', x === k ? 'on' : null, BOLUM[x].ad.replace(' Kimya', '').replace(' Köşesi', '')); a.href = '#' + x; return a; }));
+    const on = $('gezin').querySelector('.on'), kap = $('gezin').firstChild; kap.scrollLeft = on.offsetLeft - 60 - kap.clientWidth / 2 + on.offsetWidth / 2;
+    sayfaCiz(k);
+  } else if(m) araCiz(m); else evCiz();
+  const du = veri.duyuru, goster = du && du.metin && (du.sinif === 'hepsi' || String(du.sinif) === k);
+  $('duyuru').textContent = goster ? du.metin : ''; $('duyuru').classList.toggle('gizli', !goster);
+}
+window.addEventListener('hashchange', () => {
+  $('aranan').value = ''; ciz(); scrollTo(0, 0);
+  const k = location.hash.slice(1);
+  if(BOLUM[k]){ localStorage.setItem('sinif', k); if(window.OneSignal && OneSignal.User) OneSignal.User.addTag('sinif', k); }
 });
+$('aranan').addEventListener('input', ciz);
 
 fetch('icerik.json', {cache:'no-cache'}).then(r => r.json()).then(j => { veri = j; ciz(); });
 
@@ -163,7 +232,7 @@ if(BILDIRIM_APP_ID){
     $('bildir').classList.remove('gizli');
     $('bildir').addEventListener('click', async () => {
       await OneSignal.Notifications.requestPermission();
-      OneSignal.User.addTag('sinif', sinif);
+      OneSignal.User.addTag('sinif', localStorage.getItem('sinif') || 'hepsi');
       $('bildir').textContent = 'Bildirimler açık';
     });
   });
