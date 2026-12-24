@@ -90,6 +90,21 @@
   },
   {
    "sinif": [
+    "ogretmen",
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Titrasyon · Tahmin et, ölç, açıkla",
+   "alt": "Akıllı tahtada açılır, internetsiz de çalışır",
+   "yol": "animasyon/titrasyon.html",
+   "tarih": "2026-12-24",
+   "grup": "Akıllı tahta animasyonları",
+   "sira": 2,
+   "bolum": "Animasyon",
+   "anahtar": "asit baz pH indikatör nötrleşme tampon"
+  },
+  {
+   "sinif": [
     "tyt",
     "ogretmen"
    ],
@@ -481,6 +496,20 @@
    "tarih": "2026-12-24",
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.5
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat AYT · Asit-Baz Dengesi",
+   "alt": "Konu anlatımı ve 60 soru, 30 sayfa",
+   "yol": "dosya/AYT_Kimya_Modulu_Asit_Baz_Dengesi.pdf",
+   "tarih": "2026-12-24",
+   "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 3.5,
+   "anahtar": "titrasyon pH pOH nötrleşme tampon hidroliz asit baz"
   },
   {
    "sinif": [
