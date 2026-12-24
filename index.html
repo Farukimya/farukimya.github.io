@@ -87,9 +87,9 @@ let veri = null;
 
 // Sekmeler: başlık, açıklama ve renk. Öğretmenler ve TYT sekmelerinde dosyalar "grup" alanına göre başlıklanır.
 const SEKME = {
-  9: {baslik:'Yazılılar ve özetler', renk:'var(--k9)'},
-  10: {baslik:'Yazılılar ve özetler', renk:'var(--k10)'},
-  11: {baslik:'Yazılılar ve özetler', renk:'var(--k11)'},
+  9: {baslik:'Dersler ve yazılılar', renk:'var(--k9)'},
+  10: {baslik:'Dersler ve yazılılar', renk:'var(--k10)'},
+  11: {baslik:'Dersler ve yazılılar', renk:'var(--k11)'},
   tyt: {baslik:'TYT ve AYT', renk:'#f97316', aciklama:'2027 YKS için eski müfredat, 9 ve 10. sınıflar Maarif denemelerini çözsün.'},
   ogretmen: {baslik:'Öğretmen köşesi', renk:'var(--tur)', aciklama:'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez, indirip çıktısını alabilirsiniz.'}
 };
@@ -109,10 +109,14 @@ function ciz(){
   const d = $('dosyalar'); d.replaceChildren();
   const ds = veri.dosyalar.filter(buSekme).sort((a,b) => b.tarih.localeCompare(a.tarih));
   if(!ds.length) d.append(el('p','bos','Dosyalar yakında.'));
+  // Sınıf sekmelerinde başlık "bolum" alanından gelir; yazılılar her zaman önce durur.
+  const BOLUM = ['Yazılıya hazırlık', 'Animasyon', 'Ders anlatımı'], bolum = x => x.bolum || BOLUM[0];
   if(GRUPLU) ds.sort((a,b) => (a.sira || 99) - (b.sira || 99));
+  else ds.sort((a,b) => BOLUM.indexOf(bolum(a)) - BOLUM.indexOf(bolum(b)));
   let grup = null;
   ds.forEach(x => {
-    if(GRUPLU && x.grup !== grup){ grup = x.grup; d.append(el('h3','grup',grup)); }
+    const g = GRUPLU ? x.grup : bolum(x);
+    if(g !== grup){ grup = g; d.append(el('h3','grup',grup)); }
     const a = el('a','kart'); a.href = x.yol; a.target = '_blank'; a.rel = 'noopener'; a.style.borderLeftColor = renk;
     a.append(el('div','tur',x.tur), el('div','bas',x.baslik), el('div','alt',x.alt + ' · ' + (/\.html$/.test(x.yol) ? 'Animasyon' : x.yol.split('.').pop().toLowerCase() === 'docx' ? 'Word' : 'PDF')));
     if(yeniMi(x.tarih)) a.append(el('span','yeni','YENİ'));
