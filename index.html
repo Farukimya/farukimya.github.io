@@ -113,7 +113,7 @@ function ciz(){
   ds.forEach(x => {
     if(sinif === 'ogretmen' && x.grup !== grup){ grup = x.grup; d.append(el('h3','grup',grup)); }
     const a = el('a','kart'); a.href = x.yol; a.target = '_blank'; a.rel = 'noopener'; a.style.borderLeftColor = renk;
-    a.append(el('div','tur',x.tur), el('div','bas',x.baslik), el('div','alt',x.alt + ' · PDF'));
+    a.append(el('div','tur',x.tur), el('div','bas',x.baslik), el('div','alt',x.alt + ' · ' + (/\.html$/.test(x.yol) ? 'Animasyon' : x.yol.split('.').pop().toLowerCase() === 'docx' ? 'Word' : 'PDF')));
     if(yeniMi(x.tarih)) a.append(el('span','yeni','YENİ'));
     d.append(a);
   });

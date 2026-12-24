@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tepkime Hızı Animasyonu · FaruKimya</title>
+<meta name="theme-color" content="#0b1d33">
+<style>
+:root{--lac:#0b1d33;--lac2:#12304f;--tur:#14b8a6;--sari:#facc15;--y:#e6edf5;--g:#a9b8ca;--a:#38bdf8;--b:#fb923c;--u:#4ade80}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--lac);color:var(--y);font-size:17px;line-height:1.45}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px 18px;max-width:1280px;margin:auto}
+header b{color:var(--sari)}h1{font-size:22px;margin:0}a{color:var(--y)}
+nav{display:flex;gap:8px;max-width:1280px;margin:auto;padding:0 18px}
+button{font:inherit;font-weight:700;border:2px solid transparent;border-radius:12px;padding:11px 14px;background:var(--lac2);color:var(--y);cursor:pointer}
+button.on,nav button.on{background:var(--sari);color:var(--lac)}button:focus-visible{outline:3px solid #fff}button:disabled{opacity:.5;cursor:wait}
+nav button{flex:1}
+main{max-width:1280px;margin:auto;padding:14px 18px 30px}section{display:none}section.on{display:block}
+.soru{background:linear-gradient(90deg,#0f766e,#0e5a75);border-radius:14px;padding:14px 16px;font-size:20px;font-weight:600;margin-bottom:14px}
+.izgara{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}@media(max-width:860px){.izgara{grid-template-columns:1fr}nav button{padding:11px 4px;font-size:15px}}
+canvas{width:100%;display:block;border-radius:14px;background:#071526}
+.kutu{background:var(--lac2);border-radius:14px;padding:14px;margin-bottom:14px}
+.dort{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dort button{background:#1d4468}.dort button.on{background:var(--sari)}
+label{display:block;margin:12px 0 2px;font-weight:600}input[type=range]{width:100%;height:28px;accent-color:var(--sari)}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding:8px;text-align:center}th{background:#0e2742;font-size:15px}td:first-child,th:first-child{text-align:left}
+.kay{overflow-x:auto}.sec button{padding:7px 10px;margin:2px;background:#1d4468}.sec button.on{background:var(--sari)}
+.lej span{display:inline-block;margin-right:14px}.lej i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.not{color:var(--g);font-size:15px}.dogru{color:var(--u);font-weight:700}.yanlis{color:#fda4af;font-weight:700}
+.sayi{display:flex;gap:10px;margin-top:10px}.sayi div{flex:1;background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:15px;color:var(--g)}.sayi b{display:block;font-size:26px;color:var(--y)}
+</style>
+</head>
+<body>
+<header><h1>Faru<b>Kimya</b> · Tepkime Hızı</h1><a id="indir" href="tepkime_hizi.html" download>Bilgisayara indir (internetsiz açılır)</a></header>
+<nav><button data-a="1" class="on">1. Tahmin</button><button data-a="2">2. Gözlem</button><button data-a="3">3. Açıklama</button></nav>
+<main>
+<section id="a1" class="on">
+  <div class="soru">Bir tepkimeyi üç yolla hızlandırabiliriz: ısıtırız, derişimi artırırız ya da katalizör ekleriz. Üçü de taneciklere aynı şeyi mi yapar?</div>
+  <p>Grubunuzla tartışın. Her değişiklik için tahmininizi seçin.</p>
+  <div class="kutu kay"><table class="sec"><thead><tr><th>Yapılan değişiklik</th><th>Bir saniyedeki çarpışma sayısı</th><th>Etkin çarpışmaların yüzdesi</th></tr></thead><tbody id="tahmin"></tbody></table></div>
+  <p class="not">Etkin çarpışma: Ürün oluşturan çarpışma.</p>
+  <button class="on" data-git="2">Tahminimiz hazır, gözleme geç</button>
+</section>
+<section id="a2">
+  <div class="izgara">
+    <div>
+      <canvas id="kap" width="900" height="560" role="img" aria-label="Kapta hareket eden A ve B tanecikleri"></canvas>
+      <p class="lej"><span><i style="background:var(--a)"></i>A</span><span><i style="background:var(--b)"></i>B</span><span><i style="background:var(--u)"></i>Ürün</span><span class="not">A + B → ürün</span></p>
+      <div class="sayi"><div><b id="sT">0</b>A-B çarpışması</div><div><b id="sE">0</b>etkin çarpışma</div><div><b id="sZ">0</b>saniye</div></div>
+    </div>
+    <div>
+      <div class="kutu"><b>Tek değişkeni değiştirin</b>
+        <div class="dort" id="hazir" style="margin-top:8px"><button data-h="0">Başlangıç</button><button data-h="1">Sıcaklığı artır</button><button data-h="2">Derişimi artır</button><button data-h="3">Katalizör ekle</button></div>
+        <label for="t">Sıcaklık: <span id="tY"></span> K</label><input id="t" type="range" min="280" max="420" step="10">
+        <label for="n">A ve B tanecikleri: <span id="nY"></span> + <span id="nY2"></span></label><input id="n" type="range" min="20" max="80" step="10">
+        <label><input id="k" type="checkbox" style="width:22px;height:22px;vertical-align:-5px"> Katalizör var</label>
+        <button id="olc" class="on" style="width:100%;margin-top:12px">Ölç ve tabloya yaz</button>
+        <p class="not">Tepkimenin başlangıcı ölçülür: A ve B sayıları sabit tutulur, 500 denemenin ortalaması alınır.</p>
+      </div>
+      <div class="kutu kay"><table><thead><tr><th>Koşul</th><th>Çarpışma (1 s)</th><th>Etkin (1 s)</th><th>Etkin yüzde</th></tr></thead><tbody id="veri"><tr><td colspan="4" class="not">Önce "Başlangıç" koşulunu ölçün.</td></tr></tbody></table></div>
+      <button data-git="3">Verilerimiz hazır, açıklamaya geç</button>
+    </div>
+  </div>
+</section>
+<section id="a3">
+  <div class="soru">Tahmininiz verilerinizle uyuştu mu?</div>
+  <div class="kutu kay"><table><thead><tr><th>Değişiklik</th><th>Çarpışma sayısı</th><th>Etkin yüzde</th><th>Neden?</th></tr></thead><tbody id="sonuc"></tbody></table></div>
+  <div class="izgara"><div class="kutu"><b>Taneciklerin enerji dağılımı</b><canvas id="dag" width="900" height="460" role="img" aria-label="Kinetik enerji dağılımı ve aktivasyon enerjisi"></canvas>
+  <div class="dort" id="dagB" style="margin-top:10px"><button data-d="0">Başlangıç</button><button data-d="1">Sıcaklık arttı</button><button data-d="2">Derişim arttı</button><button data-d="3">Katalizör eklendi</button></div></div>
+  <div class="kutu"><b id="dagBas"></b><p id="dagYaz"></p><p class="not">Boyalı alan, enerjisi aktivasyon enerjisine eşit ya da ondan büyük olan tanecikleri gösterir.</p>
+  <hr style="border-color:#2b4d70"><b>Derinleştirme</b><p>Bir öğrenci "Derişimi artırırsak eşiği aşan taneciklerin yüzdesi de artar." diyor. Tablonuzdaki hangi iki satır bu düşünceyi sınar?</p></div></div>
+  <p class="not">Bu bir modeldir. Tanecik sayısı ve birimler gerçek değerleri göstermez; değişimin yönünü ve nedenini gösterir.</p>
+</section>
+</main>
+<script>
+'use strict';
+const $=i=>document.getElementById(i), W=900, H=560, R=10, OLCEK=130; // OLCEK: 300 K'deki hız bileşeninin piksel karşılığı
+const EA={yok:2.4,var:1.5}; // kT(300 K) cinsinden eşik
+const KOSUL=[{ad:'Başlangıç',T:300,n:40,k:false},{ad:'Sıcaklık arttı',T:400,n:40,k:false},{ad:'Derişim arttı',T:300,n:80,k:false},{ad:'Katalizör eklendi',T:300,n:40,k:true}];
+let durum={...KOSUL[0]};
+const gauss=()=>Math.sqrt(-2*Math.log(1-Math.random()))*Math.cos(2*Math.PI*Math.random());
+
+// Eş kütleli disklerle esnek çarpışma. Merkezler doğrultusundaki enerji eşiği aşarsa A ve B ürüne dönüşür.
+class Kap{
+  constructor(d,sabit){this.sabit=sabit; this.ea=d.k?EA.var:EA.yok; this.t=0; this.carp=0; this.etkin=0; this.isik=[]; const m=2*d.n, hiz=OLCEK*Math.sqrt(d.T/300);
+    this.p=[]; const sut=Math.ceil(Math.sqrt(m*W/H)), sat=Math.ceil(m/sut), sira=[...Array(m).keys()]; for(let i=m-1;i>0;i--){const j=Math.random()*(i+1)|0;[sira[i],sira[j]]=[sira[j],sira[i]]}
+    for(let i=0;i<m;i++){const s=sira[i]; this.p.push({x:(s%sut+.5)*W/sut,y:((s/sut|0)+.5)*H/sat,vx:gauss()*hiz,vy:gauss()*hiz,c:i<d.n?0:1})}}
+  adim(dt){this.t+=dt; const p=this.p;
+    for(const a of p){a.x+=a.vx*dt;a.y+=a.vy*dt; if(a.x<R){a.x=R;a.vx=Math.abs(a.vx)}else if(a.x>W-R){a.x=W-R;a.vx=-Math.abs(a.vx)} if(a.y<R){a.y=R;a.vy=Math.abs(a.vy)}else if(a.y>H-R){a.y=H-R;a.vy=-Math.abs(a.vy)}}
+    for(let i=0;i<p.length;i++)for(let j=i+1;j<p.length;j++){const a=p[i],b=p[j],dx=b.x-a.x; if(dx>2*R||dx<-2*R)continue; const dy=b.y-a.y,q=dx*dx+dy*dy; if(q>=4*R*R||q===0)continue;
+      const u=Math.sqrt(q),nx=dx/u,ny=dy/u,v=(a.vx-b.vx)*nx+(a.vy-b.vy)*ny; if(v<=0)continue;
+      a.vx-=v*nx;a.vy-=v*ny;b.vx+=v*nx;b.vy+=v*ny;
+      if(a.c+b.c===1&&a.c<2&&b.c<2){this.carp++; if((v/OLCEK)**2/4>=this.ea){this.etkin++;if(this.sabit)continue;a.c=b.c=2;this.isik.push({x:(a.x+b.x)/2,y:(a.y+b.y)/2,t:this.t})}}}}
+}
+function olc(d){let c=0,e=0;const N=500,S=1;for(let i=0;i<N;i++){const k=new Kap(d,true);for(let s=0;s<S*120;s++)k.adim(1/120);c+=k.carp;e+=k.etkin}return{c:c/N/S,e:e/N/S,y:100*e/c}}
+
+// 1. aşama
+const DEG=['Sıcaklığı artırma','Derişimi artırma','Katalizör ekleme'], GERCEK=[['Artar','Artar'],['Artar','Değişmez'],['Değişmez','Artar']], tah=[[null,null],[null,null],[null,null]];
+DEG.forEach((ad,i)=>{const r=document.createElement('tr');r.innerHTML='<td>'+ad+'</td>'+[0,1].map(j=>'<td>'+['Artar','Değişmez','Azalır'].map(s=>`<button data-i="${i}" data-j="${j}">${s}</button>`).join('')+'</td>').join('');$('tahmin').append(r)});
+$('tahmin').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tah[b.dataset.i][b.dataset.j]=b.textContent;b.parentElement.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});
+
+// 2. aşama
+let kap,son=0;const c2=$('kap').getContext('2d'),RENK=['#38bdf8','#fb923c','#4ade80'];
+function kur(){kap=new Kap(durum);$('t').value=durum.T;$('n').value=durum.n;$('k').checked=durum.k;$('tY').textContent=durum.T;$('nY').textContent=$('nY2').textContent=durum.n;
+  $('hazir').querySelectorAll('button').forEach(b=>{const h=KOSUL[b.dataset.h];b.classList.toggle('on',h.T===durum.T&&h.n===durum.n&&h.k===durum.k)})}
+function ad(){const h=KOSUL.find(h=>h.T===durum.T&&h.n===durum.n&&h.k===durum.k);return h?h.ad:`${durum.T} K, ${durum.n}+${durum.n}${durum.k?', katalizörlü':''}`}
+$('hazir').addEventListener('click',e=>{const h=e.target.dataset.h;if(h!=null){durum={...KOSUL[h]};kur()}});
+for(const i of['t','n','k'])$(i).addEventListener('input',()=>{durum={T:+$('t').value,n:+$('n').value,k:$('k').checked};kur()});
+const olcum=new Map(),bir=x=>x.toFixed(1).replace('.',',');
+$('olc').addEventListener('click',()=>{const b=$('olc');b.disabled=true;b.textContent='Ölçülüyor…';setTimeout(()=>{olcum.set(ad(),olc(durum));
+  $('veri').innerHTML='';for(const[a,o]of olcum){const r=document.createElement('tr');for(const x of[a,bir(o.c),bir(o.e),'%'+bir(o.y)]){const d=document.createElement('td');d.textContent=x;r.append(d)}$('veri').append(r)}
+  b.disabled=false;b.textContent='Ölç ve tabloya yaz'},30)});
+function kare(z){requestAnimationFrame(kare);const dt=Math.min(.033,(z-son)/1000);son=z;if(!$('a2').classList.contains('on'))return;
+  if(kap.p.some(a=>a.c===0)){kap.adim(dt/2);kap.adim(dt/2)}
+  c2.clearRect(0,0,W,H);for(const a of kap.p){c2.fillStyle=RENK[a.c];c2.beginPath();c2.arc(a.x,a.y,R,0,7);c2.fill()}
+  kap.isik=kap.isik.filter(s=>kap.t-s.t<.5);for(const s of kap.isik){const g=(kap.t-s.t)/.5;c2.strokeStyle=`rgba(250,204,21,${1-g})`;c2.lineWidth=4;c2.beginPath();c2.arc(s.x,s.y,12+34*g,0,7);c2.stroke()}
+  $('sT').textContent=kap.carp;$('sE').textContent=kap.etkin;$('sZ').textContent=bir(kap.t)}
+
+// 3. aşama
+const NEDEN=['Tanecikler hızlanır. Daha sık çarpışırlar; asıl etki, eşiği aşan taneciklerin oranının artmasıdır.','Tanecikler sıklaşır, daha çok çarpışırlar. Sıcaklık değişmediği için eşiği aşanların oranı aynı kalır.','Tepkime, aktivasyon enerjisi daha düşük bir yoldan ilerler. Aynı çarpışmaların daha büyük bölümü eşiği aşar.'];
+function sonuc(){$('sonuc').innerHTML=DEG.map((a,i)=>'<tr><td>'+a+'</td>'+[0,1].map(j=>{const g=GERCEK[i][j],t=tah[i][j];return`<td>${g}<br><small class="${t===g?'dogru':t?'yanlis':'not'}">${t?(t===g?'Tahmininiz tuttu':'Tahmininiz: '+t):'Tahmin yok'}</small></td>`}).join('')+`<td style="text-align:left">${NEDEN[i]}</td></tr>`).join('')}
+const DY=[['Başlangıç','300 K. Taneciklerin küçük bir bölümü eşiği aşar.'],['Sıcaklık arttı','Eğri yayılır ve tepe noktası alçalır. Eşik aynı yerdedir, eşiği aşanların oranı artar.'],['Derişim arttı','Tanecik sayısı arttığı için eğri yükselir. Eşiği aşanların sayısı artar, toplam içindeki oranı değişmez.'],['Katalizör eklendi','Eğri değişmez. Eşik sola kayar, eşiği aşanların oranı artar.']];
+function dagilim(i){const c=$('dag').getContext('2d'),w=900,h=460,x0=60,y0=400,X=e=>x0+e/6*(w-x0-20),f=(e,T)=>Math.sqrt(e)*Math.exp(-e/T)/T**1.5,Y=v=>y0-v*380;
+  const d=KOSUL[i],T=d.T/300,m=d.n/40,ea=d.k?EA.var:EA.yok;c.clearRect(0,0,w,h);const yol=(T,m,a,b)=>{c.beginPath();for(let e=a;e<=b+1e-9;e+=.02)c.lineTo(X(e),Y(f(e,T)*m))};
+  yol(T,m,ea,6);c.lineTo(X(6),y0);c.lineTo(X(ea),y0);c.fillStyle='rgba(250,204,21,.55)';c.fill();
+  if(i){yol(1,1,0,6);c.setLineDash([8,8]);c.strokeStyle='#a9b8ca';c.lineWidth=3;c.stroke();c.setLineDash([])}
+  yol(T,m,0,6);c.strokeStyle='#38bdf8';c.lineWidth=5;c.stroke();
+  c.strokeStyle='#e6edf5';c.lineWidth=3;c.beginPath();c.moveTo(x0,20);c.lineTo(x0,y0);c.lineTo(w-10,y0);c.stroke();
+  c.strokeStyle='#fb7185';c.lineWidth=4;c.beginPath();c.moveTo(X(ea),130);c.lineTo(X(ea),y0);c.stroke();
+  c.font='600 24px system-ui,sans-serif';c.fillStyle='#fda4af';c.fillText(d.k?'Eşik (katalizörlü)':'Eşik (aktivasyon enerjisi)',X(ea)+10,150);
+  c.fillStyle='#e6edf5';c.textAlign='right';c.fillText('Kinetik enerji',w-14,442);c.textAlign='left';c.save();c.translate(36,330);c.rotate(-Math.PI/2);c.fillText('Tanecik sayısı',0,0);c.restore();
+  $('dagBas').textContent=DY[i][0];$('dagYaz').textContent=DY[i][1];$('dagB').querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.d===i))}
+$('dagB').addEventListener('click',e=>{if(e.target.dataset.d!=null)dagilim(+e.target.dataset.d)});
+function git(n){for(const i of[1,2,3])$('a'+i).classList.toggle('on',i===n);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',+b.dataset.a===n));if(n===2)kur();if(n===3){sonuc();dagilim(0)}scrollTo(0,0)}
+document.querySelector('nav').addEventListener('click',e=>{if(e.target.dataset.a)git(+e.target.dataset.a)});
+document.querySelectorAll('[data-git]').forEach(b=>b.addEventListener('click',()=>git(+b.dataset.git)));
+if(location.protocol==='file:')$('indir').remove();
+kur();requestAnimationFrame(kare);
+</script>
+</body>
+</html>
