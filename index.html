@@ -83,6 +83,8 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 @media(max-width:480px){.aksiyon button,.aksiyon a{font-size:14px;padding:14px 6px}}
 .ana footer{color:#c3d6df;border-color:rgba(255,255,255,.18)}
 @media(min-width:760px){.ana .marka img{width:92px;height:92px}.ana .marka b{font-size:42px}.ana .marka span{font-size:18px}}
+.rol{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 14px;padding:12px 14px;border-radius:14px;background:#fff;color:#16324f;font-weight:600}
+.rol span{flex:1 1 220px}.rol button{font:inherit;font-weight:700;padding:9px 14px;border:0;border-radius:10px;background:#0c5b6b;color:#fff;cursor:pointer}
 </style>
 </head>
 <body class="ana">
@@ -90,6 +92,7 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 <nav class="gezin gizli" id="gezin"><div class="ic"></div></nav>
 <main class="ic">
   <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Konu arayınız: gazlar, iyonik bağ…" aria-label="Konu ara" autocomplete="off"></div>
+  <div class="rol gizli" id="rol"><span>Size uygun dosyaları hazırlayabilmemiz için seçiniz:</span></div>
   <div class="duyuru gizli" id="duyuru"></div>
   <div id="ev"></div>
   <div id="sayfa"></div>
@@ -103,12 +106,23 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 </main>
 <footer><div class="ic">
   © 2026 FaruKimya · <a href="https://www.youtube.com/@FaruKimya" target="_blank" rel="noopener">youtube.com/@FaruKimya</a> · <a href="https://www.instagram.com/dr.chemy/" target="_blank" rel="noopener">instagram.com/dr.chemy</a><br>
-  Üyelik yoktur; adınız ve iletişim bilginiz istenmez.<br>
+  Üyelik yoktur; adınız ve iletişim bilginiz istenmez.<span id="sayimNotu"></span><br>
   Kişisel çalışma ve sınıf içi kullanım içindir. Çoğaltılıp dağıtılması kesinlikle yasaktır.
 </div></footer>
 <script>
 // Bildirim servisi kimliği (OneSignal). Hesap açılınca doldurulur; boşken bildirim düğmesi görünmez.
 const BILDIRIM_APP_ID = '';
+
+// Sayaç (GoatCounter kodu). Çerez ve kişisel veri tutulmaz; boşken hiçbir şey sayılmaz ve rol sorusu görünmez.
+const SAYAC = '';
+const ROLLER = {ogretmen: 'Öğretmenim', ogrenci: 'Öğrenciyim', disaridan: 'Diğer'};
+const rol = () => Object.hasOwn(ROLLER, localStorage.getItem('rol') || '') ? localStorage.getItem('rol') : 'secmedi';
+function say(yol, baslik, olay = true){
+  if(!SAYAC) return;
+  const p = new URLSearchParams({p: yol, t: baslik || yol, r: olay ? '' : document.referrer, s: screen.width, rnd: Math.random().toString(36).slice(2)});
+  if(olay) p.set('e', 'true');
+  navigator.sendBeacon('https://' + SAYAC + '.goatcounter.com/count?' + p);
+}
 
 const $ = id => document.getElementById(id);
 let veri = null;
@@ -126,6 +140,8 @@ const BOLUM = {
     not: 'Ders anlatım modülleri ve denemeler. 9 ve 10. sınıflar için Maarif denemeleri ayrıca verilmiştir.'},
   ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Ders anlatım modülleri', r: '#1558ab', p: '#2f7fe0', sec: x => grubu(x, 'AYT') || x.tur === 'Animasyon' && icinde(x, 'ayt'),
     not: "Ders anlatım modülleri: konu anlatımı, örnekler ve sorular. 2027 YKS'ye girecekler içindir."},
+  cikmis: {im: 'Çı', ad: 'Çıkmış Sorular', alt: 'TYT, AYT, MSÜ', r: '#8a5a00', p: '#b77a08', sec: () => false,
+    not: 'Soru kitapçıkları ve cevap anahtarları ÖSYM\'nin kendi sitesinde açılır. Kimya soruları TYT kitapçığında Fen Bilimleri Testi 8-14, AYT kitapçığında Fen Bilimleri Testi 15-27. sorulardır.'},
   ogretmen: {im: 'Öğ', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#1f3a8a', p: '#3b5fc9', sec: x => icinde(x, 'ogretmen'),
     not: 'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez.'},
   proje: {im: 'Pr', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', p: '#2f9a58', sec: x => grubu(x, 'Proje'),
@@ -134,6 +150,14 @@ const BOLUM = {
     not: 'Telefonda ve akıllı tahtada açılır, internetsiz de çalışır.'},
   video: {im: 'Vi', ad: 'Videolar', alt: 'Ders ve soru çözümü', r: '#4a5568', p: '#6b7890', sec: () => false, vid: () => true}
 };
+// Çıkmış sorular: kitapçık siteye konmaz, yalnız ÖSYM'deki resmî adresine bağlantı verilir (testlerin her hakkı ÖSYM'dedir).
+function cikmisGruplari(){
+  return [['tyt', 'TYT', 'Fen Bilimleri Testi, 8-14. sorular'], ['ayt', 'AYT', 'Fen Bilimleri Testi, 15-27. sorular'], ['msu', 'MSÜ', 'ÖSYM duyuru sayfası']].map(([s, ad, alt]) => ({baslik: ad + ' çıkmış sorular', kisa: ad,
+    govde: el('div', 'kartlar', ...veri.cikmis.filter(x => x[s]).map(x => {
+      const a = el('a', 'kart', el('i', null, ad), el('div', null, el('b', null, x.yil + ' ' + ad), el('span', null, alt)));
+      a.href = x[s]; a.target = '_blank'; a.rel = 'noopener'; a.dataset.say = 'cikmis/' + ad + ' ' + x.yil; a.style.setProperty('--r', BOLUM.cikmis.r); return a;
+    }))}));
+}
 const SINIF_SIRASI = ['Yazılıya hazırlık', 'Animasyon', 'Ders anlatımı'];
 
 function el(tag, cls, ...ic){ const e = document.createElement(tag); if(cls) e.className = cls; e.append(...ic.filter(x => x != null)); return e; }
@@ -144,14 +168,14 @@ const rengi = x => x.tur === 'Animasyon' ? BOLUM.animasyon.r : (Object.keys(BOLU
 // yerli: dosyanın sınıfı da yazılsın mı (arama ve son eklenenler)
 function kart(x, yerli){
   const s = yerli && [].concat(x.sinif).find(n => +n), on = s && !x.baslik.includes(s + '. ') ? s + '. sınıf · ' : '';
-  const a = el('a', 'kart'); a.href = x.yol; a.target = '_blank'; a.rel = 'noopener'; a.style.setProperty('--r', rengi(x));
+  const a = el('a', 'kart'); a.href = x.yol; a.dataset.say = 'indir/' + x.yol.split('/').pop(); a.target = '_blank'; a.rel = 'noopener'; a.style.setProperty('--r', rengi(x));
   const uz = x.yol.split('.').pop().toLowerCase();
   const b = el('b', null, x.baslik); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
   a.append(el('i', null, uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt)));
   return a;
 }
 function video(x){
-  const a = el('a', 'video'); a.href = 'https://www.youtube.com/watch?v=' + x.id; a.target = '_blank'; a.rel = 'noopener';
+  const a = el('a', 'video'); a.href = 'https://www.youtube.com/watch?v=' + x.id; a.dataset.say = 'video/' + x.baslik; a.target = '_blank'; a.rel = 'noopener';
   const im = el('img'); im.loading = 'lazy'; im.alt = ''; im.src = 'https://i.ytimg.com/vi/' + x.id + '/mqdefault.jpg';
   a.append(im, el('div', null, x.baslik)); return a;
 }
@@ -161,7 +185,7 @@ const videolari = b => b.vid ? veri.videolar.filter(x => /^[\w-]{11}$/.test(x.id
 
 function hucre(k){
   const b = BOLUM[k], v = videolari(b).length, n = veri.dosyalar.filter(b.sec).length;
-  const a = el('a', 'hucre', el('small', null, n ? n + ' dosya' : v + ' video'), el('strong', null, b.im), el('b', null, b.kutu || b.ad), el('span', null, b.alt));
+  const a = el('a', 'hucre', el('small', null, k === 'cikmis' ? veri.cikmis.length + ' yıl' : n ? n + ' dosya' : v + ' video'), el('strong', null, b.im), el('b', null, b.kutu || b.ad), el('span', null, b.alt));
   a.href = '#' + k; a.setAttribute('aria-label', b.ad); a.style.setProperty('--r', b.r); a.style.setProperty('--p', b.p); return a;
 }
 const sira = (baslik, ...ks) => el('section', null, el('h2', null, baslik), el('div', 'sira u' + ks.length, ...ks.map(hucre)));
@@ -170,12 +194,13 @@ function evCiz(){
   // Son eklenenler: tarihe göre, aynı bölümden bir dosya
   const gorulen = new Set(), son = [...veri.dosyalar].sort((a, b) => b.tarih.localeCompare(a.tarih)).filter(x => { const g = x.grup.split(' · ')[0]; return !gorulen.has(g) && gorulen.add(g); }).slice(0, 6);
   $('ev').replaceChildren(
-    el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt')),
+    el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
     el('div', 'genis2', sira('Öğretmenler', 'ogretmen', 'proje'), sira('İzleyiniz, deneyiniz', 'animasyon', 'video')),
     el('h2', null, 'Son eklenenler'), liste(son, true));
 }
 
 function gruplar(k){
+  if(k === 'cikmis') return cikmisGruplari();
   const ds = veri.dosyalar.filter(BOLUM[k].sec).sort((a, b) => b.tarih.localeCompare(a.tarih)), sinifMi = /^\d+$/.test(k);
   const ad = x => sinifMi ? x.bolum || SINIF_SIRASI[0] : x.grup;
   if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else { const n = x => k === 'ayt' && x.tur === 'Animasyon' ? 98 : x.sira || 99; ds.sort((a, b) => n(a) - n(b)); } // AYT'de önce modüller
@@ -200,6 +225,10 @@ function sayfaCiz(k){
   });
   goster(null);
   $('sayfa').replaceChildren(bas, suz, yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
+  if(k === 'cikmis'){
+    const a = el('a', null, 'ÖSYM\'nin sitesindeki tüm YKS kitapçıkları'); a.href = 'https://www.osym.gov.tr/SinavGrubu/Menu/323'; a.target = '_blank'; a.rel = 'noopener';
+    $('sayfa').append(el('p', 'bos', 'Soruların her hakkı ÖSYM\'ye aittir. Bu sayfada yalnız resmî bağlantılar verilmiştir. ', a));
+  }
 }
 
 function araCiz(m){
@@ -232,6 +261,25 @@ window.addEventListener('hashchange', () => {
   if(BOLUM[k]){ localStorage.setItem('sinif', k); if(window.OneSignal && OneSignal.User) OneSignal.User.addTag('sinif', k); }
 });
 $('aranan').addEventListener('input', ciz);
+
+// Sayım: sayfa görüntüleme, rol ve açılan dosya. Rol yalnız bu cihazda saklanır, sayaca toplam olarak gider.
+const sayfaSay = () => { const k = location.hash.slice(1); say(BOLUM[k] ? '/' + k : '/', BOLUM[k] ? BOLUM[k].ad : 'Ana sayfa', false); };
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-say]'); if(!a) return;
+  const ad = a.dataset.say; say(ad, a.querySelector('b') ? ad.split('/')[0] + ': ' + a.querySelector('b').firstChild.textContent : ad); say('kim-' + ad.split('/')[0] + '/' + rol());
+});
+if(SAYAC){
+  $('sayimNotu').textContent = ' Çerez kullanılmadan yalnız toplam giriş ve indirme sayısı tutulur.';
+  window.addEventListener('hashchange', sayfaSay); sayfaSay(); say('giris/' + rol());
+  if(rol() === 'secmedi'){
+    Object.entries(ROLLER).forEach(([k, ad]) => {
+      const b = el('button', null, ad); b.type = 'button';
+      b.addEventListener('click', () => { localStorage.setItem('rol', k); say('giris/' + k); $('rol').classList.add('gizli'); });
+      $('rol').append(b);
+    });
+    $('rol').classList.remove('gizli');
+  }
+}
 
 fetch('icerik.json', {cache:'no-cache'}).then(r => r.json()).then(j => { veri = j; ciz(); });
 
