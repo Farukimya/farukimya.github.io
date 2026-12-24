@@ -234,6 +234,20 @@
     "tyt",
     "ogretmen"
    ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat TYT · Temel Kanunlar ve Hesaplamalar",
+   "alt": "Konu anlatımı ve 16 soru, 15 sayfa",
+   "yol": "dosya/TYT_Kimya_Modulu_Temel_Kanunlar_ve_Hesaplamalar.pdf",
+   "tarih": "2026-12-25",
+   "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 2.5,
+   "anahtar": "kütlenin korunumu sabit oranlar katlı oranlar mol avogadro denkleştirme tepkime türleri yanma sentez analiz çökelme sınırlayıcı verim saflık"
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
    "tur": "Deneme",
    "baslik": "Eski müfredat TYT · 15 Tarama Denemesi",
    "alt": "7'şer soru, kolaydan zora, kazanım analizli",
