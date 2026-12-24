@@ -637,6 +637,20 @@
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.5,
    "anahtar": "elektrokimya redoks pil elektroliz Nernst Faraday korozyon galvanik aktiflik derişim pili"
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat AYT · Kimyasal Tepkimelerde Enerji",
+   "alt": "Konu anlatımı ve 58 soru, 23 sayfa",
+   "yol": "dosya/AYT_Kimya_Modulu_Enerji.pdf",
+   "tarih": "2026-12-25",
+   "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 3.5,
+   "anahtar": "entalpi ΔH Hess yasası bağ enerjisi oluşum entalpisi yanma nötrleşme endotermik ekzotermik"
   }
  ],
  "videolar": [
