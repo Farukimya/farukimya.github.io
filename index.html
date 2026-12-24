@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FaruKimya · Yazılılar, Özetler, Soru Çözümleri</title>
 <meta name="description" content="9, 10 ve 11. sınıf kimya yazılı soruları, özet konu anlatımları, TYT-AYT modülleri, öğretmen dosyaları, projeler ve videolar. Her öğrencide bir cevher var.">
-<meta name="theme-color" content="#0b1d33">
+<meta name="theme-color" content="#0c5b6b">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="ikon/amblem192.png">
 <link rel="apple-touch-icon" href="ikon/amblem180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="FaruKimya">
 <style>
-:root{--lac:#0b1d33;--lac2:#12304f;--sari:#facc15;--zemin:#f3f6fa;--kagit:#fff;--yazi:#14263d;--g:#56677d;--cizgi:#d6dfea}
+:root{--lac:#08243a;--lac2:#134a5e;--sari:#facc15;--zemin:#f3f6fa;--kagit:#fff;--yazi:#14263d;--g:#56677d;--cizgi:#d6dfea}
 *{box-sizing:border-box}html,body{margin:0}html{scroll-padding-top:70px}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--zemin);color:var(--yazi);min-height:100vh;line-height:1.4}
 a{color:inherit}button,input{font:inherit}:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
@@ -64,9 +64,28 @@ h2{font-size:17px;margin:22px 0 9px}
 footer{margin-top:34px;padding:18px 0 calc(30px + env(safe-area-inset-bottom));color:var(--g);font-size:13px;border-top:1px solid var(--cizgi)}
 @media(min-width:760px){.genis{display:grid;grid-template-columns:3fr 2fr;gap:0 26px}.genis2{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}.hucre{min-height:132px;padding:11px 14px 13px}.hucre strong{font-size:44px}.hucre b{font-size:17px}header{padding-top:22px}}
 @media(prefers-reduced-motion:reduce){.hucre{transition:none}}
+/* Ana sayfa: YouTube kapağındaki ışın deseni, koyu zeminde canlı hücreler */
+body.ana{background:#08243a;color:#eef6f8}
+body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(120% 70% at 50% 0,rgba(8,36,58,0) 30%,#08243a 88%),
+ repeating-conic-gradient(from 3.75deg at 50% 120px,#0f6f78 0 7.5deg,#0c5b6b 7.5deg 15deg)}
+.ana header{background:none;padding-bottom:42px}
+.ana .marka img{width:76px;height:76px;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.35),0 0 0 2px rgba(255,255,255,.25)}
+.ana .marka b{font-size:34px;letter-spacing:-.4px}.ana .marka span{font-size:16px;color:#fff}
+.ana .ara input{height:56px;border:0;box-shadow:0 8px 26px rgba(0,0,0,.32)}.ana .ara svg{top:18px}
+.ana h2{color:#fff;display:flex;align-items:center;gap:9px}.ana h2::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--sari);transform:rotate(45deg);flex:none}
+.ana .hucre{border-radius:12px;background:linear-gradient(155deg,var(--p) 0,var(--r) 62%);box-shadow:0 6px 18px rgba(0,0,0,.28),inset 0 0 0 1.5px rgba(255,255,255,.22)}
+.ana .hucre:hover{box-shadow:0 10px 26px rgba(0,0,0,.38),inset 0 0 0 2px var(--sari)}
+.ana .kart{border-color:transparent;color:var(--yazi);box-shadow:0 3px 12px rgba(0,0,0,.2)}.ana .kart:hover{border-color:var(--sari)}
+.ana .video{color:var(--yazi)}.ana .bos{color:#cfe0e8}
+.ana .btn-bildir{background:#fff;color:var(--lac)}
+.ana .ios{color:var(--yazi)}.ana .duyuru{color:var(--yazi)}
+@media(max-width:480px){.aksiyon button,.aksiyon a{font-size:14px;padding:14px 6px}}
+.ana footer{color:#c3d6df;border-color:rgba(255,255,255,.18)}
+@media(min-width:760px){.ana .marka img{width:92px;height:92px}.ana .marka b{font-size:42px}.ana .marka span{font-size:18px}}
 </style>
 </head>
-<body>
+<body class="ana">
 <header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem192.png" alt=""><div><b>Faru<i>Kimya</i></b><span>Her öğrencide bir cevher var.</span></div></a></div></header>
 <nav class="gezin gizli" id="gezin"><div class="ic"></div></nav>
 <main class="ic">
@@ -96,24 +115,24 @@ let veri = null;
 
 const icinde = (x, s) => [].concat(x.sinif).map(String).includes(s);
 const grubu = (x, ad) => (x.grup || '').startsWith(ad);
-const sinifSayfasi = (n, r) => ({im: n + '.', ad: n + '. Sınıf', kutu: 'Sınıf', alt: 'Ders ve yazılı', r, sec: x => icinde(x, n), vid: x => icinde(x, n)});
+const sinifSayfasi = (n, r, p) => ({im: n + '.', ad: n + '. Sınıf', kutu: 'Sınıf', alt: 'Ders ve yazılı', r, p, sec: x => icinde(x, n), vid: x => icinde(x, n)});
 // Bölümler. Adres #9, #tyt, #ogretmen gibi doğrudan paylaşılabilir.
-// im: kutudaki simge, sec: bölüme giren dosyalar, vid: bölüme giren videolar
+// r, p: kutunun koyu ve açık rengi, im: kutudaki simge, sec: bölüme giren dosyalar, vid: bölüme giren videolar
 const BOLUM = {
-  9: sinifSayfasi('9', '#0b7a70'),
-  10: sinifSayfasi('10', '#6d3bd1'),
-  11: sinifSayfasi('11', '#c02626'),
-  tyt: {im: 'TYT', ad: 'TYT Kimya', kutu: 'Kimya', alt: 'Modüller, denemeler', r: '#b8480b', sec: x => icinde(x, 'tyt') && !grubu(x, 'AYT'), vid: x => icinde(x, 'tyt'),
+  9: sinifSayfasi('9', '#0a7f63', '#12a37f'),
+  10: sinifSayfasi('10', '#6d3bd1', '#8f63ee'),
+  11: sinifSayfasi('11', '#c02626', '#e2484a'),
+  tyt: {im: 'TYT', ad: 'TYT Kimya', kutu: 'Kimya', alt: 'Modüller, denemeler', r: '#b8480b', p: '#d9660f', sec: x => icinde(x, 'tyt') && !grubu(x, 'AYT'), vid: x => icinde(x, 'tyt'),
     not: 'Ders anlatım modülleri ve denemeler. 9 ve 10. sınıflar için Maarif denemeleri ayrıca verilmiştir.'},
-  ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Ders anlatım modülleri', r: '#1558ab', sec: x => grubu(x, 'AYT') || x.tur === 'Animasyon' && icinde(x, 'ayt'),
+  ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Ders anlatım modülleri', r: '#1558ab', p: '#2f7fe0', sec: x => grubu(x, 'AYT') || x.tur === 'Animasyon' && icinde(x, 'ayt'),
     not: "Ders anlatım modülleri: konu anlatımı, örnekler ve sorular. 2027 YKS'ye girecekler içindir."},
-  ogretmen: {im: 'Öğ', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#0b1d33', sec: x => icinde(x, 'ogretmen'),
+  ogretmen: {im: 'Öğ', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#1f3a8a', p: '#3b5fc9', sec: x => icinde(x, 'ogretmen'),
     not: 'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez.'},
-  proje: {im: 'Pr', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', sec: x => grubu(x, 'Proje'),
+  proje: {im: 'Pr', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', p: '#2f9a58', sec: x => grubu(x, 'Proje'),
     not: 'Konu listesi, görevler, puanlama anahtarı ve öğrenci formu.'},
-  animasyon: {im: 'An', ad: 'Animasyonlar', alt: 'Tahmin et, ölç, açıkla', r: '#a3246e', sec: x => x.tur === 'Animasyon',
+  animasyon: {im: 'An', ad: 'Animasyonlar', alt: 'Tahmin et, ölç, açıkla', r: '#a3246e', p: '#cc3f90', sec: x => x.tur === 'Animasyon',
     not: 'Telefonda ve akıllı tahtada açılır, internetsiz de çalışır.'},
-  video: {im: 'Vi', ad: 'Videolar', alt: 'Ders ve soru çözümü', r: '#4a5568', sec: () => false, vid: () => true}
+  video: {im: 'Vi', ad: 'Videolar', alt: 'Ders ve soru çözümü', r: '#4a5568', p: '#6b7890', sec: () => false, vid: () => true}
 };
 const SINIF_SIRASI = ['Yazılıya hazırlık', 'Animasyon', 'Ders anlatımı'];
 
@@ -143,7 +162,7 @@ const videolari = b => b.vid ? veri.videolar.filter(x => /^[\w-]{11}$/.test(x.id
 function hucre(k){
   const b = BOLUM[k], v = videolari(b).length, n = veri.dosyalar.filter(b.sec).length;
   const a = el('a', 'hucre', el('small', null, n ? n + ' dosya' : v + ' video'), el('strong', null, b.im), el('b', null, b.kutu || b.ad), el('span', null, b.alt));
-  a.href = '#' + k; a.setAttribute('aria-label', b.ad); a.style.setProperty('--r', b.r); return a;
+  a.href = '#' + k; a.setAttribute('aria-label', b.ad); a.style.setProperty('--r', b.r); a.style.setProperty('--p', b.p); return a;
 }
 const sira = (baslik, ...ks) => el('section', null, el('h2', null, baslik), el('div', 'sira u' + ks.length, ...ks.map(hucre)));
 
@@ -193,6 +212,8 @@ function araCiz(m){
 function ciz(){
   if(!veri) return;
   const k = decodeURIComponent(location.hash.slice(1)), b = Object.hasOwn(BOLUM, k) ? BOLUM[k] : null, m = $('aranan').value.trim();
+  document.body.classList.toggle('ana', !b);
+  document.querySelector('meta[name=theme-color]').content = b ? '#08243a' : '#0c5b6b';
   $('ust').classList.toggle('gizli', !!b); $('ara').classList.toggle('gizli', !!b); $('gezin').classList.toggle('gizli', !b);
   $('ev').classList.toggle('gizli', !!b || !!m); $('sayfa').classList.toggle('gizli', !b && !m);
   document.title = b ? b.ad + ' · FaruKimya' : 'FaruKimya · Yazılılar, Özetler, Soru Çözümleri';
