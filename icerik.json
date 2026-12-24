@@ -693,6 +693,20 @@
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.5,
    "anahtar": "organik kimya alkan alken alkin benzen aromatik izomerlik IUPAC adlandırma markovnikov polimer"
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Ders anlatım modülü",
+   "baslik": "Eski müfredat AYT · Fonksiyonel Gruplar",
+   "alt": "Konu anlatımı ve 130 soru, 52 sayfa",
+   "yol": "dosya/AYT_Kimya_Modulu_Fonksiyonel_Gruplar.pdf",
+   "tarih": "2026-12-25",
+   "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
+   "sira": 3.5,
+   "anahtar": "organik kimya alkol eter aldehit keton karboksilik asit ester tollens fehling sabun esterleşme yükseltgenme"
   }
  ],
  "videolar": [
