@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://farukimya.github.io/">
 <meta property="og:title" content="FaruKimya · Kimya öğretmenleri ve öğrencileri için">
 <meta property="og:description" content="TYT-AYT modülleri, denemeler, yazılı çözümleri, BEP yazılıları, proje görevleri ve akıllı tahta animasyonları. Ücretsiz, üyelik gerekmez.">
-<meta property="og:image" content="https://farukimya.github.io/ikon/paylasim.jpg?3">
+<meta property="og:image" content="https://farukimya.github.io/ikon/paylasim.jpg?4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="FaruKimya, Her öğrenci bir cevherdir.">
@@ -33,7 +33,6 @@ header{background:var(--lac);color:#fff;padding:calc(14px + env(safe-area-inset-
 .marka{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
 .marka img{width:58px;height:58px;display:block;flex:none}
 .marka b{display:block;font-size:25px;line-height:1.15}.marka b i{font-style:normal;color:var(--sari)}
-.marka span{font-size:14.5px;color:#d9e3ef}
 .ara{margin-top:-26px;position:relative}
 .ara input{width:100%;height:52px;border-radius:12px;border:1px solid var(--cizgi);background:var(--kagit);padding:0 16px 0 48px;font-size:16.5px;color:var(--yazi);box-shadow:0 4px 14px rgba(11,29,51,.12)}
 .ara input::placeholder{color:#66778c}
@@ -88,7 +87,7 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
  repeating-conic-gradient(from 3.75deg at 50% 120px,#0f6f78 0 7.5deg,#0c5b6b 7.5deg 15deg)}
 .ana header{background:none;padding-bottom:42px}
 .ana .marka img{width:76px;height:76px;border-radius:20px;box-shadow:0 6px 18px rgba(0,0,0,.35),0 0 0 2px rgba(255,255,255,.25)}
-.ana .marka b{font-size:34px;letter-spacing:-.4px}.ana .marka span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ana .marka b{font-size:34px;letter-spacing:-.4px}
 .ana .ara input{height:56px;border:0;box-shadow:0 8px 26px rgba(0,0,0,.32)}.ana .ara svg{top:18px}
 .ana h2{color:#fff;display:flex;align-items:center;gap:9px}.ana h2::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--sari);transform:rotate(45deg);flex:none}
 .ana .hucre{border-radius:12px;background:linear-gradient(155deg,var(--p) 0,var(--r) 62%);box-shadow:0 6px 18px rgba(0,0,0,.28),inset 0 0 0 1.5px rgba(255,255,255,.22)}
@@ -102,11 +101,10 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 @media(min-width:760px){.ana .marka img{width:92px;height:92px}.ana .marka b{font-size:46px}}
 .rol{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 14px;padding:12px 14px;border-radius:14px;background:#fff;color:#16324f;font-weight:600}
 .rol span{flex:1 1 220px}.rol button{font:inherit;font-weight:700;padding:9px 14px;border:0;border-radius:10px;background:#0c5b6b;color:#fff;cursor:pointer}
-/* Söz: taş kesimi yazı (ikon/soz.svg), üzerinden ara sıra ışık geçer */
-.soz{display:none}.ana .soz{display:block;position:relative;max-width:560px;margin:16px 0 4px}.soz img{display:block;width:100%;height:auto}
-.soz::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.75) 50%,transparent 58%) 160% 0/250% 100% no-repeat;-webkit-mask:url(ikon/soz.svg) 0 0/100% 100%;mask:url(ikon/soz.svg) 0 0/100% 100%;animation:isik 7s ease-in-out 1s infinite}
+/* Söz: taş kesimi yazı (ikon/soz.svg?2), üzerinden ara sıra ışık geçer */
+.marka>div{flex:1;min-width:0}.soz{position:relative;max-width:400px;margin-top:3px}.marka .soz img{display:block;width:100%;height:auto;border-radius:0;box-shadow:none}
+.soz::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.75) 50%,transparent 58%) 160% 0/250% 100% no-repeat;-webkit-mask:url(ikon/soz.svg?2) 0 0/100% 100%;mask:url(ikon/soz.svg?2) 0 0/100% 100%;animation:isik 7s ease-in-out 1s infinite}
 @keyframes isik{0%{background-position:160% 0}30%,100%{background-position:-60% 0}}
-@media(min-width:760px){.ana header .ic{display:flex;align-items:center;justify-content:space-between;gap:30px}.ana .soz{flex:0 1 560px;margin:0}}
 @media(prefers-reduced-motion:reduce){.soz::after{display:none}}
 /* Öğretmen isteği */
 .istek{margin:28px 0 0;padding:16px;border-radius:12px;background:var(--kagit);border:1px solid var(--cizgi)}
@@ -122,7 +120,7 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 </style>
 </head>
 <body class="ana">
-<header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem192.png" alt=""><div><b>Faru<i>Kimya</i></b><span>Her öğrenci bir cevherdir.</span></div></a><div class="soz"><img src="ikon/soz.svg" alt="" width="1465" height="334"></div></div></header>
+<header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem192.png" alt=""><div><b>Faru<i>Kimya</i></b><div class="soz"><img src="ikon/soz.svg?2" alt="Her öğrenci bir cevherdir" width="2188" height="236"></div></div></a></div></header>
 <nav class="gezin gizli" id="gezin"><div class="ic"></div></nav>
 <main class="ic">
   <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Konu arayınız: gazlar, iyonik bağ…" aria-label="Konu ara" autocomplete="off"></div>
@@ -180,7 +178,7 @@ const BOLUM = {
   11: sinifSayfasi('11', '#c02626', '#e2484a'),
   tyt: {im: 'TYT', ad: 'TYT Kimya', kutu: 'Kimya', alt: 'Modüller, denemeler', r: '#b8480b', p: '#d9660f', sec: x => icinde(x, 'tyt') && !grubu(x, 'AYT'), vid: x => icinde(x, 'tyt'),
     not: 'Ders anlatım modülleri ve denemeler. 9 ve 10. sınıflar için Maarif denemeleri ayrıca verilmiştir.'},
-  ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Ders anlatım modülleri', r: '#1558ab', p: '#2f7fe0', sec: x => grubu(x, 'AYT') || x.tur === 'Animasyon' && icinde(x, 'ayt'),
+  ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Modüller, testler', r: '#1558ab', p: '#2f7fe0', sec: x => grubu(x, 'AYT') || x.tur === 'Animasyon' && icinde(x, 'ayt'),
     not: "Ders anlatım modülleri: konu anlatımı, örnekler ve sorular. 2027 YKS'ye girecekler içindir."},
   cikmis: {im: 'M6 3h9l4 4v14H6zM15 3v4h4M9 13l2.2 2.2L15.5 11', ad: 'Çıkmış Sorular', alt: 'TYT, AYT, MSÜ', r: '#8a5a00', p: '#b77a08', sec: () => false,
     not: 'Soru kitapçıkları ve cevap anahtarları ÖSYM\'nin kendi sitesinde açılır. Kimya soruları TYT kitapçığında Fen Bilimleri Testi 8-14, AYT kitapçığında Fen Bilimleri Testi 15-27. sorulardır.'},
@@ -279,7 +277,7 @@ function evCiz(){
 }
 
 // Öğretmen Köşesi'nde grupların sırası: önce indirilip hemen kullanılanlar.
-const OGRETMEN_SIRASI = ['Proje ve performans', 'Konu tarama testleri', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
+const OGRETMEN_SIRASI = ['Proje ve performans', 'Konu tarama testleri', 'AYT · Konu tarama', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
 function gruplar(k){
   if(k === 'cikmis') return cikmisGruplari();
   if(k === 'duyuru'){ const ad = [['sinav', 'Sınavlar'], ['okul', 'Okul takvimi'], ['yarisma', 'Yarışmalar']]; return ad.map(([t, baslik]) => ({baslik, kisa: baslik, d: duyurular().filter(x => x.tur === t)})).filter(x => x.d.length).map(x => ({...x, govde: duyuruListesi(x.d)})); }
@@ -288,7 +286,7 @@ function gruplar(k){
   if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else { const n = x => k === 'ayt' && x.tur === 'Animasyon' ? 98 : x.sira || 99; ds.sort((a, b) => n(a) - n(b)); } // AYT'de önce modüller
   if(k === 'ogretmen'){ const n = x => OGRETMEN_SIRASI.findIndex(s => x.grup.startsWith(s)); ds.sort((a, b) => n(a) - n(b)); }
   const g = new Map(); ds.forEach(x => g.set(ad(x), [...(g.get(ad(x)) || []), x]));
-  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0] + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : liste(d), tam: () => liste(d), ozgun: d.every(x => x.ozgun)}));
+  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0].replace(/^AYT$/, /tarama/.test(baslik) ? 'AYT testleri' : 'AYT') + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : liste(d), tam: () => liste(d), ozgun: d.every(x => x.ozgun)}));
   const vs = videolari(BOLUM[k]);
   if(k === 'video') ['9', '10', '11', 'tyt'].forEach(s => { const v = vs.filter(x => [].concat(x.sinif).map(String)[0] === s); if(v.length) o.push({baslik: BOLUM[s].ad, kisa: BOLUM[s].ad, govde: videoListesi(v)}); });
   else if(vs.length) o.push({baslik: 'Videolar', kisa: 'Videolar', govde: videoListesi(vs)});
