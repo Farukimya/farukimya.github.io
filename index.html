@@ -60,6 +60,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .bolum{display:flex;gap:14px;align-items:center;margin:18px 0 4px}
 .bolum i{flex:none;font-style:normal;font-weight:800;font-size:25px;min-width:62px;height:62px;padding:0 9px;border-radius:8px;background:var(--r);color:#fff;display:grid;place-items:center}
 .bolum>div{flex:1;min-width:0}.bolum>button{flex:none;align-self:flex-start;border:0;border-radius:8px;background:#0f766a;color:#fff;font-weight:700;font-size:14.5px;padding:9px 13px;cursor:pointer}
+.ozgun{color:#0a5a4c;font-size:14.5px;font-weight:600}p.ozgun{margin:-2px 0 10px}
 .bolum h1{font-size:23px;margin:0;line-height:1.2}.bolum p{margin:3px 0 0;color:var(--g);font-size:14.5px}
 .suz{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
 .suz button{border:1px solid #b9c6d6;background:var(--kagit);color:var(--yazi);border-radius:8px;padding:8px 12px;font-size:14.5px;font-weight:600;cursor:pointer}
@@ -195,7 +196,9 @@ function cikmisGruplari(){
       a.href = x[s]; a.target = '_blank'; a.rel = 'noopener'; a.dataset.say = 'cikmis/' + ad + ' ' + x.yil; a.style.setProperty('--r', BOLUM.cikmis.r); return a;
     }))}));
 }
-const SINIF_SIRASI = ['Yazılıya hazırlık', 'Animasyon', 'Ders anlatımı'];
+// Yalnız bütün soruları Faruk Akbulut'un defterlerinden gelen dosyalarda (icerik.json "ozgun": true) gösterilir.
+const OZGUN = "Sorular özgündür; Faruk Akbulut'un önceki yıllarda hazırladığı soru bankasından alınmıştır.";
+const SINIF_SIRASI = ['Yazılıya hazırlık', 'Konu tarama testi', 'Animasyon', 'Ders anlatımı'];
 
 function el(tag, cls, ...ic){ const e = document.createElement(tag); if(cls) e.className = cls; e.append(...ic.filter(x => x != null)); return e; }
 // "Yeni" etiketi: siteyle birlikte yüklenen ilk dosyalarda görünmez, sonradan eklenenlerde 14 gün kalır.
@@ -208,12 +211,13 @@ const rengi = x => x.tur === 'Animasyon' ? BOLUM.animasyon.r : (Object.keys(BOLU
 function kart(x, yerli){
   const s = yerli && [].concat(x.sinif).find(n => +n), on = s && !x.baslik.includes(s + '. ') ? s + '. sınıf · ' : '';
   const a = el('a', 'kart'); a.style.setProperty('--r', rengi(x));
-  const uz = x.yol.split('.').pop().toLowerCase(), dosya = x.yol.split('/').pop();
+  const coz = x.yol.startsWith('coz.html#'), uz = x.yol.split('.').pop().toLowerCase(), dosya = x.yol.split('/').pop();
   if(uz === 'fk'){ const n = dosya.slice(0, -3); a.href = 'oku.html#' + n; a.dataset.say = 'oku/' + n; } // ders notları yalnız sitede okunur
+  else if(coz){ a.href = x.yol; a.dataset.say = x.yol.replace('coz.html#', 'coz/'); }
   else { a.href = x.yol; a.dataset.say = 'indir/' + dosya; a.target = '_blank'; a.rel = 'noopener'; }
   // Bölüm sayfasında modülün müfredatı başlıkta yazdığı için kartta yalnız konu adı kalır.
   const b = el('b', null, yerli ? x.baslik : x.baslik.replace(/^Eski müfredat (TYT|AYT) · (?!\d)/, '')); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
-  a.append(el('i', null, uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt)));
+  a.append(el('i', null, coz ? 'Çöz' : uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt), x.ozgun && !yerli && !x.grup.startsWith('AYT') ? el('span', 'ozgun', OZGUN) : null));
   return a;
 }
 function video(x){
@@ -269,7 +273,7 @@ function evCiz(){
 }
 
 // Öğretmen Köşesi'nde grupların sırası: önce indirilip hemen kullanılanlar.
-const OGRETMEN_SIRASI = ['Proje ve performans', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
+const OGRETMEN_SIRASI = ['Proje ve performans', 'Konu tarama testleri', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
 function gruplar(k){
   if(k === 'cikmis') return cikmisGruplari();
   if(k === 'duyuru'){ const ad = [['sinav', 'Sınavlar'], ['okul', 'Okul takvimi'], ['yarisma', 'Yarışmalar']]; return ad.map(([t, baslik]) => ({baslik, kisa: baslik, d: duyurular().filter(x => x.tur === t)})).filter(x => x.d.length).map(x => ({...x, govde: duyuruListesi(x.d)})); }
@@ -278,7 +282,7 @@ function gruplar(k){
   if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else { const n = x => k === 'ayt' && x.tur === 'Animasyon' ? 98 : x.sira || 99; ds.sort((a, b) => n(a) - n(b)); } // AYT'de önce modüller
   if(k === 'ogretmen'){ const n = x => OGRETMEN_SIRASI.findIndex(s => x.grup.startsWith(s)); ds.sort((a, b) => n(a) - n(b)); }
   const g = new Map(); ds.forEach(x => g.set(ad(x), [...(g.get(ad(x)) || []), x]));
-  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0] + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : liste(d), tam: () => liste(d)}));
+  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0] + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : liste(d), tam: () => liste(d), ozgun: d.every(x => x.ozgun)}));
   const vs = videolari(BOLUM[k]);
   if(k === 'video') ['9', '10', '11', 'tyt'].forEach(s => { const v = vs.filter(x => [].concat(x.sinif).map(String)[0] === s); if(v.length) o.push({baslik: BOLUM[s].ad, kisa: BOLUM[s].ad, govde: videoListesi(v)}); });
   else if(vs.length) o.push({baslik: 'Videolar', kisa: 'Videolar', govde: videoListesi(vs)});
@@ -309,7 +313,7 @@ function sayfaCiz(k){
   const b = BOLUM[k], g = gruplar(k), bas = el('div', 'bolum', el('i', null, simge(b.im)), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt)), paylasDugmesi(b.ad));
   bas.style.setProperty('--r', b.r);
   const yer = el('div'), adlar = [...new Set(g.map(x => x.kisa))];
-  const goster = s => yer.replaceChildren(...g.filter(x => !s || x.kisa === s).flatMap(x => [el('h2', null, x.baslik), s && x.tam ? x.tam() : x.govde]));
+  const goster = s => yer.replaceChildren(...g.filter(x => !s || x.kisa === s).flatMap(x => [el('h2', null, x.baslik), x.ozgun ? el('p', 'ozgun', OZGUN) : null, s && x.tam ? x.tam() : x.govde]).filter(Boolean));
   const suz = el('div', 'suz');
   if(adlar.length > 1) ['Tümü', ...adlar].forEach((ad, i) => {
     const d = el('button', i ? null : 'on', ad); d.type = 'button';
