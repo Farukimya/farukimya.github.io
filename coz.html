@@ -96,7 +96,7 @@ function giris(){
     el('div', 'merak', el('small', null, 'Başlamadan önce düşününüz'), t.merak),
     el('p', null, 'Şıkkı seçiniz, sonra cevabınızı kontrol ediniz. Yanlış şıkkın nedeni hemen açıklanır. Test sonunda hangi konuya çalışmanız gerektiği gösterilir.'),
     el('div', 'dug', dug('ana', yarim ? kalan < 0 ? 'Sonucumu göster' : 'Kaldığım yerden devam et' : 'Teste başla', () => { liste = t.sorular.map((_, i) => i); if(!yarim) say('basla'); kalan < 0 ? sonuc() : soru(kalan); }),
-      yarim ? dug('ikinci', 'Baştan çöz', bastan) : null, t.pdf ? bag('ikinci', 'PDF olarak indir', t.pdf, true) : null));
+      yarim ? dug('ikinci', 'Baştan çöz', bastan) : null));
 }
 function bastan(){ d = {c: {}, tekrar: true}; sakla(); liste = t.sorular.map((_, i) => i); soru(0); }
 
@@ -130,7 +130,7 @@ function sonuc(){
   ciz(el('h1', null, 'Sonucunuz'), el('div', 'puan', el('strong', null, dg.length + ' / ' + hepsi.length), el('span', null, yl.length ? 'Önce en çok yanlış yaptığınız konunun ders notunu okuyunuz, sonra yanlış sorularınızı yeniden çözünüz.' : 'Bütün soruları doğru çözdünüz.')),
     el('h2', null, 'Konulara göre'), ...satir.map(x => x[1]),
     yl.length ? el('div', 'yl', el('h2', null, 'Yanlış cevaplarınız'), ...yl.map(i => { const b = dug(null, '', () => { liste = hepsi; soru(i); }); b.append(el('b', null, (i + 1) + '. soru, ' + d.c[i] + ' şıkkı. '), t.sorular[i].yanilgi[d.c[i]]); return b; })) : null,
-    el('div', 'dug', yl.length ? dug('ana', 'Yanlışlarımı yeniden çöz', () => { yl.forEach(i => delete d.c[i]); d.tekrar = true; sakla(); liste = yl; soru(0); }) : null, dug('ikinci', 'Baştan çöz', bastan), paylas, t.pdf ? bag('ikinci', 'PDF olarak indir', t.pdf, true) : null));
+    el('div', 'dug', yl.length ? dug('ana', 'Yanlışlarımı yeniden çöz', () => { yl.forEach(i => delete d.c[i]); d.tekrar = true; sakla(); liste = yl; soru(0); }) : null, dug('ikinci', 'Baştan çöz', bastan), paylas));
 }
 
 addEventListener('hashchange', () => location.reload());
