@@ -65,7 +65,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .bolum{display:flex;gap:14px;align-items:center;margin:18px 0 4px}
 .bolum i{flex:none;font-style:normal;font-weight:800;font-size:25px;min-width:62px;height:62px;padding:0 9px;border-radius:8px;background:var(--r);color:#fff;display:grid;place-items:center}
 .bolum>div{flex:1;min-width:0}.bolum>button{flex:none;align-self:flex-start;border:0;border-radius:8px;background:#0f766a;color:#fff;font-weight:700;font-size:14.5px;padding:9px 13px;cursor:pointer}
-.ozgun{color:#0a5a4c;font-size:14.5px;font-weight:600}p.ozgun{margin:-2px 0 10px}
+.ozgun{color:#0a5a4c;font-size:14.5px;font-weight:600}p.ozgun{margin:-2px 0 10px}p.ozgun+* span.ozgun{display:none}
 .bolum h1{font-size:23px;margin:0;line-height:1.2}.bolum p{margin:3px 0 0;color:var(--g);font-size:14.5px}
 .suz{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
 .suz button{border:1px solid #b9c6d6;background:var(--kagit);color:var(--yazi);border-radius:8px;padding:8px 12px;font-size:14.5px;font-weight:600;cursor:pointer}
@@ -211,7 +211,7 @@ function cikmisGruplari(){
     }))}));
 }
 // Yalnız bütün soruları Faruk Akbulut'un defterlerinden gelen dosyalarda (icerik.json "ozgun": true) gösterilir.
-const OZGUN = "Sorular özgündür; Faruk Akbulut'un önceki yıllarda hazırladığı soru bankasından alınmıştır.";
+const OZGUN = "Sorular ve ders anlatım modülleri özgündür. Büyük bölümü, Faruk Akbulut'un önceki yıllarda derslerinde kullanmak üzere hazırladığı çalışmalardan uyarlanmıştır.";
 const SINIF_SIRASI = ['Yazılıya hazırlık', 'Konu tarama testi', 'Animasyon', 'Ders anlatımı'];
 
 function el(tag, cls, ...ic){ const e = document.createElement(tag); if(cls) e.className = cls; e.append(...ic.filter(x => x != null)); return e; }
