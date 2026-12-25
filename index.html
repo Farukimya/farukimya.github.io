@@ -51,6 +51,12 @@ h2{font-size:17px;margin:22px 0 9px}
 .btn-yukle{background:var(--sari);color:var(--lac)}.btn-bildir{background:var(--lac);color:#fff}.btn-yt{background:#c80028;color:#fff}.btn-ig{background:#a02c86;color:#fff}
 .ios{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;padding:11px 14px;font-size:14.5px;margin-top:10px}
 .btn-paylas{background:#128c7e;color:#fff}
+/* Telefonda çözülen testler: sarı, bütün genişlikte tek kutu */
+.test{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:18px;padding:14px 16px;border-radius:12px;color:#08243a;background:linear-gradient(155deg,#ffe680 0,#facc15 60%);box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.test>a{flex:1 1 330px;display:flex;align-items:center;gap:12px;text-decoration:none}.test .im{flex:none;width:50px;height:50px}
+.test b{display:block;font-size:21px;line-height:1.2}.test span{display:block;font-size:14px;line-height:1.35;margin-top:2px}
+.test nav{flex:1 1 326px;display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.test nav a{display:grid;place-items:center;min-height:54px;border-radius:10px;background:var(--r);color:#fff;font-weight:800;font-size:20px;text-decoration:none;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.25)}.test nav a:hover{box-shadow:inset 0 0 0 2.5px #08243a}
 /* Bölüm sayfası */
 .gezin{position:sticky;top:0;z-index:3;background:var(--lac)}
 .gezin .ic{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}.gezin .ic::-webkit-scrollbar{display:none}
@@ -167,6 +173,7 @@ function say(yol, baslik, olay = true){
 
 const $ = id => document.getElementById(id);
 let veri = null;
+const [bolumu, altBolumu] = [0, 1].map(i => () => decodeURIComponent(location.hash.slice(1)).split('-')[i] || '');
 
 const icinde = (x, s) => [].concat(x.sinif).map(String).includes(s);
 const grubu = (x, ad) => (x.grup || '').startsWith(ad);
@@ -177,6 +184,8 @@ const BOLUM = {
   9: sinifSayfasi('9', '#0a7f63', '#12a37f'),
   10: sinifSayfasi('10', '#6d3bd1', '#8f63ee'),
   11: sinifSayfasi('11', '#c02626', '#e2484a'),
+  coz: {im: 'M7.500 2h9A1.500 1.500 0 0 1 18 3.500v17a1.500 1.500 0 0 1-1.500 1.500h-9A1.500 1.500 0 0 1 6 20.500v-17A1.500 1.500 0 0 1 7.500 2zM10.500 19h3M9 10.500l2.200 2.200L15.200 8.500', ad: 'Telefonda Çöz', alt: 'Yanlış şıkkın nedeni hemen açıklanır, sonunda çalışmanız gereken konu gösterilir.', r: '#0b6e78', p: '#1593a0', sec: x => x.yol.startsWith('coz.html#'),
+    not: 'Şıkkı seçiniz ve cevabınızı kontrol ediniz. Yanlış şıkkın nedeni hemen açıklanır, test sonunda hangi konuya çalışmanız gerektiği gösterilir.'},
   tyt: {im: 'TYT', ad: 'TYT Kimya', kutu: 'Kimya', alt: 'Modüller, denemeler', r: '#b8480b', p: '#d9660f', sec: x => icinde(x, 'tyt') && !grubu(x, 'AYT'), vid: x => icinde(x, 'tyt'),
     not: 'Ders anlatım modülleri ve denemeler. 9 ve 10. sınıflar için Maarif denemeleri ayrıca verilmiştir.'},
   ayt: {im: 'AYT', ad: 'AYT Kimya', kutu: 'Kimya', alt: 'Modüller, testler', r: '#1558ab', p: '#2f7fe0', sec: x => grubu(x, 'AYT') || x.tur === 'Animasyon' && icinde(x, 'ayt'),
@@ -210,7 +219,7 @@ function el(tag, cls, ...ic){ const e = document.createElement(tag); if(cls) e.c
 const ILK_YUKLEME = '2026-12-25';
 const yeniMi = t => t > ILK_YUKLEME && Date.now() - new Date(t).getTime() < 14*864e5;
 const sade = s => s.toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-const rengi = x => x.tur === 'Animasyon' ? BOLUM.animasyon.r : (Object.keys(BOLUM).filter(k => !['ogretmen', 'animasyon', 'video', 'duyuru'].includes(k)).map(k => BOLUM[k]).find(b => b.sec(x)) || BOLUM.ogretmen).r;
+const rengi = x => x.tur === 'Animasyon' ? BOLUM.animasyon.r : (Object.keys(BOLUM).filter(k => !['coz', 'ogretmen', 'animasyon', 'video', 'duyuru'].includes(k)).map(k => BOLUM[k]).find(b => b.sec(x)) || BOLUM.ogretmen).r;
 
 // yerli: dosyanın sınıfı da yazılsın mı (arama ve son eklenenler)
 function kart(x, yerli){
@@ -263,6 +272,15 @@ function duyuruKarti(x){
 const duyuruListesi = ds => el('div', 'kartlar', ...ds.map(duyuruKarti));
 const sira = (baslik, ...ks) => el('section', null, el('h2', null, baslik), el('div', 'sira u' + ks.length, ...ks.map(hucre)));
 
+// Telefonda çözülen testler: ana sayfanın üstünde tek kutu, her sınıf için bir düğme (#coz-9, #coz-tyt gibi)
+const TEST_SINIFI = {9: '9. Sınıf', 10: '10. Sınıf', 11: '11. Sınıf', tyt: 'TYT', ayt: 'AYT ve 12. Sınıf'}, TEST_SIRASI = ['9', '10', '11', 'tyt', 'ayt'];
+const testSinifi = x => TEST_SINIFI[TEST_SIRASI.find(s => icinde(x, s))];
+function testKutusu(){
+  const b = BOLUM.coz, a = el('a', null, simge(b.im), el('div', null, el('b', null, b.ad), el('span', null, b.alt))); a.href = '#coz';
+  const n = el('nav', null, ...TEST_SIRASI.map(k => { const d = el('a', null, BOLUM[k].im); d.href = '#coz-' + k; d.setAttribute('aria-label', TEST_SINIFI[k] + ' testleri'); d.style.setProperty('--r', BOLUM[k].r); return d; }));
+  n.setAttribute('aria-label', 'Test sınıfları'); return el('div', 'test', a, n);
+}
+
 function evCiz(){
   // Son yüklenenler: tarihe göre, aynı bölümden bir dosya
   const gorulen = new Set(), son = [...veri.dosyalar].sort((a, b) => b.tarih.localeCompare(a.tarih)).filter(x => { const g = x.grup.split(' · ')[0]; return !gorulen.has(g) && gorulen.add(g); }).slice(0, 6);
@@ -271,6 +289,7 @@ function evCiz(){
   const ogretmenler = el('div', 'genis2', sira('Öğretmenler', 'ogretmen', 'proje'), sira('İzleyiniz, deneyiniz', 'animasyon', 'video'));
   $('ev').replaceChildren(
     ...(rol() === 'ogretmen' ? [ogretmenler] : []),
+    testKutusu(),
     el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
     ...(rol() === 'ogretmen' ? [] : [ogretmenler]),
     ...(du.length ? [el('h2', null, 'Duyurular'), duyuruListesi(du.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])] : []),
@@ -281,6 +300,7 @@ function evCiz(){
 const OGRETMEN_SIRASI = ['Proje ve performans', 'Konu tarama testleri', 'AYT · Konu tarama', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
 function gruplar(k){
   if(k === 'cikmis') return cikmisGruplari();
+  if(k === 'coz') return TEST_SIRASI.map(s => TEST_SINIFI[s]).map(ad => { const d = veri.dosyalar.filter(x => BOLUM.coz.sec(x) && testSinifi(x) === ad).map(x => ({...x, baslik: x.baslik.replace(' · Telefonda çöz', '')})); return {baslik: ad, kisa: ad, govde: d.length ? liste(d) : el('p', 'bos', 'Bu bölümün testleri hazırlanıyor.'), ozgun: d.length && d.every(x => x.ozgun)}; });
   if(k === 'duyuru'){ const ad = [['sinav', 'Sınavlar'], ['okul', 'Okul takvimi'], ['yarisma', 'Yarışmalar']]; return ad.map(([t, baslik]) => ({baslik, kisa: baslik, d: duyurular().filter(x => x.tur === t)})).filter(x => x.d.length).map(x => ({...x, govde: duyuruListesi(x.d)})); }
   const ds = veri.dosyalar.filter(BOLUM[k].sec).sort((a, b) => b.tarih.localeCompare(a.tarih)), sinifMi = /^\d+$/.test(k);
   const ad = x => sinifMi ? x.bolum || SINIF_SIRASI[0] : x.grup;
@@ -325,7 +345,9 @@ function sayfaCiz(k){
     d.addEventListener('click', () => { suz.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === d)); goster(i ? ad : null); });
     suz.append(d);
   });
-  goster(null);
+  const secili = k === 'coz' ? TEST_SINIFI[altBolumu()] : null;
+  if(secili) suz.querySelectorAll('button').forEach(x => x.classList.toggle('on', x.textContent === secili));
+  goster(secili);
   $('sayfa').replaceChildren(bas, suz, yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
   if(k === 'ogretmen') $('sayfa').append(istekKutusu());
   if(k === 'cikmis'){
@@ -343,7 +365,7 @@ function araCiz(m){
 
 function ciz(){
   if(!veri) return;
-  const k = decodeURIComponent(location.hash.slice(1)), b = Object.hasOwn(BOLUM, k) ? BOLUM[k] : null, m = $('aranan').value.trim();
+  const k = bolumu(), b = Object.hasOwn(BOLUM, k) ? BOLUM[k] : null, m = $('aranan').value.trim();
   document.body.classList.toggle('ana', !b);
   document.querySelector('meta[name=theme-color]').content = b ? '#08243a' : '#0c5b6b';
   $('ust').classList.toggle('gizli', !!b); $('ara').classList.toggle('gizli', !!b); $('gezin').classList.toggle('gizli', !b);
@@ -351,7 +373,7 @@ function ciz(){
   document.title = b ? b.ad + ' · FaruKimya' : 'FaruKimya · Yazılılar, Özetler, Soru Çözümleri';
   if(b){
     const ev = el('a', 'ev', 'Ana sayfa'); ev.href = '#';
-    $('gezin').firstChild.replaceChildren(ev, ...Object.keys(BOLUM).map(x => { const a = el('a', x === k ? 'on' : null, BOLUM[x].ad.replace(' Kimya', '').replace(' Köşesi', '')); a.href = '#' + x; return a; }));
+    $('gezin').firstChild.replaceChildren(ev, ...Object.keys(BOLUM).map(x => { const a = el('a', x === k ? 'on' : null, BOLUM[x].ad.replace(' Kimya', '').replace(' Köşesi', '').replace('Telefonda Çöz', 'Testler').replace('Çıkmış Sorular', 'Çıkmış')); a.href = '#' + x; return a; }));
     const on = $('gezin').querySelector('.on'), kap = $('gezin').firstChild; kap.scrollLeft = on.offsetLeft - 60 - kap.clientWidth / 2 + on.offsetWidth / 2;
     sayfaCiz(k);
   } else if(m) araCiz(m); else evCiz();
@@ -360,19 +382,19 @@ function ciz(){
 }
 window.addEventListener('hashchange', () => {
   $('aranan').value = ''; ciz(); scrollTo(0, 0);
-  const k = location.hash.slice(1);
+  const k = bolumu();
   if(BOLUM[k]){ localStorage.setItem('sinif', k); }
 });
 $('aranan').addEventListener('input', ciz);
 
 // Sayım: sayfa görüntüleme, rol ve açılan dosya. Rol yalnız bu cihazda saklanır, sayaca toplam olarak gider.
-const sayfaSay = () => { const k = location.hash.slice(1); say(BOLUM[k] ? '/' + k : '/', BOLUM[k] ? BOLUM[k].ad : 'Ana sayfa', false); };
+const sayfaSay = () => { const k = bolumu(); say(BOLUM[k] ? '/' + k : '/', BOLUM[k] ? BOLUM[k].ad : 'Ana sayfa', false); };
 document.addEventListener('click', e => {
   const a = e.target.closest('[data-say]'); if(!a) return;
   const ad = a.dataset.say; say(ad, a.querySelector('b') ? ad.split('/')[0] + ': ' + a.querySelector('b').firstChild.textContent : ad); say('kim-' + ad.split('/')[0] + '/' + rol());
 });
 // Rol sorusu yalnız ana sayfada görünür.
-const rolGoster = () => $('rol').classList.toggle('gizli', rol() !== 'secmedi' || !!BOLUM[location.hash.slice(1)]);
+const rolGoster = () => $('rol').classList.toggle('gizli', rol() !== 'secmedi' || !!BOLUM[bolumu()]);
 if(SAYAC){
   $('sayimNotu').textContent = ' Çerez kullanılmadan yalnız toplam giriş ve indirme sayısı tutulur.';
   window.addEventListener('hashchange', sayfaSay); sayfaSay(); say('giris/' + rol());
@@ -388,7 +410,7 @@ if(SAYAC){
 
 fetch('icerik.json', {cache:'no-cache'}).then(r => r.json()).then(j => { veri = j; ciz(); });
 
-$('paylas').addEventListener('click', () => { const k = location.hash.slice(1); paylas(BOLUM[k] ? BOLUM[k].ad : ''); });
+$('paylas').addEventListener('click', () => { const k = bolumu(); paylas(BOLUM[k] ? BOLUM[k].ad : ''); });
 
 // Telefona yükleme
 let istek = null;
