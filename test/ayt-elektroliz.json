@@ -1,0 +1,415 @@
+{
+ "ad": "ayt-elektroliz",
+ "baslik": "Elektroliz ve Korozyon",
+ "sinif": "12. Sınıf ve AYT",
+ "tur": "Konu Tarama Testi",
+ "kod": "12.1.4 · 12.1.5 · 12.1.6",
+ "sure": 20,
+ "pdf": "dosya/FaruKimya_AYT_Konu_Tarama_Elektroliz.pdf",
+ "merak": "Suyun elektrolizinde bir tüpte toplanan gazın hacmi, diğer tüpte toplanan gazın hacminin iki katıdır. Aynı devreden aynı miktarda elektron geçtiği hâlde gaz hacimlerinin farklı olmasının nedeni nedir?",
+ "konular": {
+  "elektroliz": {
+   "ad": "Elektroliz",
+   "not": "oku.html#AYT_Kimya_Modulu_Kimya_ve_Elektrik"
+  },
+  "faraday": {
+   "ad": "Faraday yasaları",
+   "not": "oku.html#AYT_Kimya_Modulu_Kimya_ve_Elektrik"
+  },
+  "korozyon": {
+   "ad": "Korozyon ve lityum iyon pili",
+   "not": "oku.html#AYT_Kimya_Modulu_Kimya_ve_Elektrik"
+  }
+ },
+ "sorular": [
+  {
+   "konu": "elektroliz",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "Sulu çözelti veya eriyiklere dışarıdan elektrik akımı verilerek maddelerin yapısında kimyasal değişim oluşturulmasına elektroliz denir."
+    },
+    {
+     "p": "Buna göre elektrolizle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Elektrolizde kullanılan sıvıya elektrolit denir.",
+    "Üretecin kutuplarına bağlanan elektrotlarda soy metaller tercih edilir.",
+    "\"−\" yüklü anotta yükseltgenme, \"+\" yüklü katotta indirgenme gerçekleşir.",
+    "Elektrik enerjisinin kimyasal enerjiye dönüştüğü istemsiz sistemlerdir.",
+    "Farklı veya aynı hücrelerde gerçekleştirilebilir."
+   ],
+   "neden": "Elektrolizde anot, üretecin (+) kutbuna bağlandığı için (+) yüklü, katot ise (−) yüklüdür. Yükseltgenme anotta, indirgenme katotta gerçekleşir.",
+   "yanilgi": {
+    "A": "Bu ifade doğrudur. Elektrolit, iyonları aracılığıyla elektrik akımını ileten sıvıdır.",
+    "B": "Bu ifade doğrudur. Soy metaller kolay yükseltgenmediği için elektrodun kendisi tepkime vermez.",
+    "D": "Bu ifade doğrudur. Elektroliz kendiliğinden gerçekleşmez ve dışarıdan elektrik enerjisi verilmesini gerektirir.",
+    "E": "Bu ifade doğrudur. İki elektrot aynı kapta veya tuz köprüsüyle bağlanmış ayrı kaplarda bulunabilir."
+   }
+  },
+  {
+   "konu": "elektroliz",
+   "cevap": "A",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Suyun elektrolizinde Hoffman voltametresi kullanılarak H₂ ve O₂ gazları ayrı kaplarda elde edilebilir. Buna göre,"
+    },
+    {
+     "l": [
+      "I. Her iki kapta eşit hacimde H₂ ve O₂ gazları elde edilir.",
+      "II. Yükseltgenme yarı tepkimesi 2H₂O → O₂ + 4H⁺ + 4e⁻ şeklindedir.",
+      "III. Katodun bulunduğu kapta pH değeri 7'den büyüktür."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri **yanlıştır**? (Sıcaklık 25 °C'dir.)"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız III",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "neden": "2H₂O → 2H₂ + O₂ denklemine göre 2 mol H₂ oluşurken 1 mol O₂ oluşur. Bu nedenle aynı koşullarda H₂ gazının hacmi O₂ gazının hacminin iki katıdır.",
+   "yanilgi": {
+    "B": "III. yargı doğrudur. Katotta su indirgenirken OH⁻ iyonu oluşur ve ortam bazik olur.",
+    "C": "I. yargı yanlıştır fakat II. yargı doğrudur. Anotta su yükseltgenerek O₂ gazı ve H⁺ iyonu oluşturur.",
+    "D": "I. yargı yanlıştır fakat III. yargı doğrudur. Katotta oluşan OH⁻ iyonları pH değerini 7'nin üzerine çıkarır.",
+    "E": "II. ve III. yargılar doğrudur. Yanlış olan, gaz hacimlerinin eşit olduğunu belirten I. yargıdır."
+   }
+  },
+  {
+   "konu": "elektroliz",
+   "cevap": "C",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Saf suya 1-2 damla H₂SO₄ eklenerek elektroliz işlemi yapılıyor ve aşağıdaki yarı tepkimeler gerçekleşiyor."
+    },
+    {
+     "tablo": [
+      [
+       "Yarı tepkime",
+       "E° (V)"
+      ],
+      [
+       "2H⁺ + 2e⁻ → H₂",
+       "0,00"
+      ],
+      [
+       "2H₂O → O₂ + 4H⁺ + 4e⁻",
+       "−1,23"
+      ]
+     ]
+    },
+    {
+     "p": "Buna göre,"
+    },
+    {
+     "l": [
+      "I. Suyun elektrolizi için üreteçten uygulanan gerilim 1,23 V'tan büyük olmalıdır.",
+      "II. Anotta 60 cm³ H₂ toplandığında katotta 30 cm³ O₂ toplanır.",
+      "III. O₂'nin oluşumu H₂'nin oluşumuna göre daha çok enerji gerektirir."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "I ve II",
+    "II ve III",
+    "I ve III",
+    "Yalnız III",
+    "I, II ve III"
+   ],
+   "neden": "Toplam potansiyel −1,23 V olduğundan üreteç bundan daha büyük bir gerilim uygulamalıdır. Bu gerilimin gerekmesi suyun yükseltgenmesinden kaynaklanır. H₂ gazı katotta, O₂ gazı ise anotta toplanır.",
+   "yanilgi": {
+    "A": "II. yargıda hacim oranı doğru, elektrotlar ise ters verilmiştir. H₂ gazı katotta, O₂ gazı anotta oluşur.",
+    "B": "II. yargıda anot ve katot karıştırılmıştır. İndirgenme ürünü olan H₂ gazı katotta toplanır.",
+    "D": "III. yargının yanında I. yargı da doğrudur. Hücre potansiyeli −1,23 V olduğu için uygulanan gerilim bu değeri aşmalıdır.",
+    "E": "I. ve III. yargılar doğrudur fakat II. yargıda gazların toplandığı elektrotlar ters verilmiştir."
+   }
+  },
+  {
+   "konu": "elektroliz",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "Bir elektroliz düzeneğinde AgNO₃ çözeltisi elektroliz ediliyor."
+    },
+    {
+     "tablo": [
+      [
+       "Yarı tepkime",
+       "E° (V)"
+      ],
+      [
+       "Ag⁺ + e⁻ → Ag",
+       "+0,80"
+      ],
+      [
+       "2H₂O → O₂ + 4H⁺ + 4e⁻",
+       "−1,23"
+      ]
+     ]
+    },
+    {
+     "p": "Buna göre aşağıdaki yargılardan hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Anotta O₂ gazı açığa çıkar.",
+    "Çözeltinin pH değeri zamanla artar.",
+    "Katot gümüşle kaplanır.",
+    "Sistem enerji tüketir.",
+    "Dışarıdan uygulanan gerilim 0,43 V'tan büyüktür."
+   ],
+   "neden": "Anotta su yükseltgenirken H⁺ iyonu oluşur. H⁺ derişimi arttığı için çözeltinin pH değeri zamanla azalır.",
+   "yanilgi": {
+    "A": "Bu yargı doğrudur. Anotta su yükseltgenir ve O₂ gazı oluşur.",
+    "C": "Bu yargı doğrudur. Ag⁺ iyonları katotta indirgenir ve gümüş olarak birikir.",
+    "D": "Bu yargı doğrudur. Elektroliz istemsiz bir olaydır ve elektrik enerjisi harcanarak gerçekleşir.",
+    "E": "Bu yargı doğrudur. Toplam potansiyel 0,80 − 1,23 = −0,43 V olduğundan daha büyük bir gerilim uygulanmalıdır."
+   }
+  },
+  {
+   "konu": "faraday",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "Faraday yasaları, elektrolizde devreden geçen yük ile açığa çıkan madde miktarı arasındaki ilişkiyi açıklar."
+    },
+    {
+     "p": "Bu yasalara göre aşağıdakilerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Devreden geçen yük miktarı ile elektrotta toplanan madde miktarı doğru orantılıdır.",
+    "96500 kulon, 1 mol elektronun yüküne karşılık gelir.",
+    "Devreden 1 mol elektron geçtiğinde anotta veya katotta 1 eşdeğer-gram madde toplanır.",
+    "CuSO₄ çözeltisinden 1 Faraday yük geçtiğinde katotta 1 mol Cu birikir.",
+    "Seri bağlı elektroliz kaplarından aynı miktarda elektrik yükü geçer."
+   ],
+   "neden": "Cu²⁺ + 2e⁻ → Cu yarı tepkimesine göre 1 mol Cu birikmesi için 2 mol elektron gerekir. 1 Faraday yük geçtiğinde 0,5 mol Cu birikir.",
+   "yanilgi": {
+    "A": "Bu ifade doğrudur. Devreden geçen yük iki katına çıkarıldığında biriken madde miktarı da iki katına çıkar.",
+    "B": "Bu ifade doğrudur. 1 mol elektronun yükü yaklaşık 96500 kulondur ve bu değere 1 Faraday denir.",
+    "C": "Bu ifade doğrudur. Eşdeğer-gram, 1 mol elektron alışverişine karşılık gelen madde kütlesidir.",
+    "E": "Bu ifade doğrudur. Seri bağlı devrede akım bütün kaplarda aynı olduğu için geçen yük de aynıdır."
+   }
+  },
+  {
+   "konu": "faraday",
+   "cevap": "B",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "XCl₃ eriyiğinin elektrolizinde devreden 19300 kulon yük geçtiğinde katotta 1,8 gram X metali toplanmaktadır."
+    },
+    {
+     "p": "Buna göre X'in bağıl atom kütlesi kaçtır? (1 mol e⁻ = 96500 C)"
+    }
+   ],
+   "sik": [
+    "23",
+    "27",
+    "64",
+    "65",
+    "108"
+   ],
+   "neden": "19300 / 96500 = 0,2 mol elektron geçmiştir. X³⁺ + 3e⁻ → X yarı tepkimesine göre 0,2 / 3 mol X birikir. Bağıl atom kütlesi 1,8 / (0,2 / 3) = 27 olur.",
+   "yanilgi": {
+    "A": "Sonuç, 23 bağıl atom kütlesine sahip sodyum metaline uymaz. Bileşiğin formülü XCl₃ olduğu için X iyonunun yükü 3+ alınmalıdır.",
+    "C": "Bu değer verilerle elde edilmez. Önce geçen elektronun mol sayısı bulunmalı, sonra 3'e bölünmelidir.",
+    "D": "Bu değer verilerle elde edilmez. Biriken X metalinin mol sayısı 0,2 / 3 olarak bulunmalıdır.",
+    "E": "Bu değer verilerle elde edilmez. 1,8 gram X metalinin mol sayısı 0,2 / 3 olduğundan bağıl atom kütlesi 27 olur."
+   }
+  },
+  {
+   "konu": "faraday",
+   "cevap": "A",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "0,4 M 400 mL AgNO₃ çözeltisi 100 dakika süreyle elektroliz edildiğinde çözeltideki Ag⁺ iyonu derişimi 0,1 M olarak ölçülmüştür."
+    },
+    {
+     "p": "Buna göre çözeltiden kaç amperlik akım geçirilmiştir? (1 mol e⁻ = 96500 C; çözelti hacminin değişmediği kabul edilecektir.)"
+    }
+   ],
+   "sik": [
+    "1,93",
+    "9,65",
+    "19,3",
+    "96,5",
+    "193"
+   ],
+   "neden": "Ag⁺ iyonunun mol sayısı 0,16'dan 0,04'e düşmüştür. İndirgenen 0,12 mol Ag⁺ için 0,12 mol elektron gerekir. Geçen yük 0,12 · 96500 = 11580 C, akım ise 11580 / 6000 = 1,93 A olur.",
+   "yanilgi": {
+    "B": "İndirgenen Ag⁺ miktarı, derişimdeki değişim ile hacmin çarpımıdır: (0,4 − 0,1) · 0,4 = 0,12 mol. Bu miktar kullanıldığında akım 1,93 A bulunur.",
+    "C": "Sonuç on kat büyüktür. Sürenin saniye cinsinden değeri 100 · 60 = 6000 s'dir.",
+    "D": "Akım, geçen yükün saniye cinsinden süreye bölünmesiyle bulunur. 11580 C yük 6000 s içinde geçmiştir.",
+    "E": "Sonuç yüz kat büyüktür. Yükün 11580 C, sürenin 6000 s olduğuna dikkat ediniz."
+   }
+  },
+  {
+   "konu": "faraday",
+   "cevap": "B",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "0,2 M 400 mL AgNO₃ çözeltisinin elektrolizinde anotta normal koşullarda 0,224 L O₂ gazı açığa çıkmaktadır."
+    },
+    {
+     "p": "Buna göre çözeltideki Ag⁺ derişimi kaç molar olur? (Çözelti hacminin değişmediği kabul edilecektir. İndirgenme eğilimi: Ag⁺ > H⁺)"
+    }
+   ],
+   "sik": [
+    "0,04",
+    "0,1",
+    "0,2",
+    "0,3",
+    "0,4"
+   ],
+   "neden": "0,224 / 22,4 = 0,01 mol O₂ oluşurken 0,04 mol elektron aktarılır ve 0,04 mol Ag⁺ indirgenir. Geriye 0,08 − 0,04 = 0,04 mol Ag⁺ kalır. Derişim 0,04 / 0,4 = 0,1 M olur.",
+   "yanilgi": {
+    "A": "0,04 değeri kalan Ag⁺ iyonunun mol sayısıdır. Derişim için bu değerin 0,4 L'ye bölünmesi gerekir.",
+    "C": "0,2 M başlangıç derişimidir. Katotta gümüş biriktiği için Ag⁺ derişimi azalır.",
+    "D": "Elektroliz sırasında Ag⁺ iyonları indirgendiği için derişim başlangıçtaki 0,2 M değerinin üzerine çıkamaz.",
+    "E": "Elektroliz sırasında Ag⁺ iyonları indirgendiği için derişim artmaz, azalır."
+   }
+  },
+  {
+   "konu": "faraday",
+   "cevap": "D",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Seri bağlı iki elektroliz kabının birincisinde Cu²⁺, ikincisinde Xⁿ⁺ iyonlarını içeren çözeltiler bulunmaktadır. Birinci kapta 1,92 gram Cu açığa çıkarken ikinci kapta 0,02 mol X metali toplanmaktadır."
+    },
+    {
+     "p": "Buna göre X metalinin sülfat tuzunun formülü aşağıdakilerden hangisidir? (Cu: 64)"
+    }
+   ],
+   "sik": [
+    "X₂SO₄",
+    "XSO₄",
+    "X(SO₄)₂",
+    "X₂(SO₄)₃",
+    "XHSO₄"
+   ],
+   "neden": "1,92 / 64 = 0,03 mol Cu için 0,06 mol elektron geçmiştir. Kaplar seri bağlı olduğundan ikinci kaptan da 0,06 mol elektron geçer. n = 0,06 / 0,02 = 3 olduğundan formül X₂(SO₄)₃'tür.",
+   "yanilgi": {
+    "A": "Bu formülde X iyonunun yükü 1+ olur. Bu durumda 0,02 mol X için yalnız 0,02 mol elektron gerekirdi.",
+    "B": "Bu formülde X iyonunun yükü 2+ olur. Bu durumda 0,02 mol X için 0,04 mol elektron gerekirdi, oysa devreden 0,06 mol elektron geçmiştir.",
+    "C": "Bu formülde X iyonunun yükü 4+ olur. Bu durumda 0,02 mol X için 0,08 mol elektron gerekirdi.",
+    "E": "Bu formülde X iyonunun yükü 1+ olur. Hesaplanan yük ise 3+'tır."
+   }
+  },
+  {
+   "konu": "faraday",
+   "cevap": "A",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "100 mL CuSO₄ çözeltisi belirli bir süre elektroliz edildiğinde çözeltinin pH değeri 1 olmaktadır."
+    },
+    {
+     "p": "Buna göre katodun kütlesi kaç gram artar? (Cu: 64; başlangıçta çözelti nötr kabul edilecektir. Elektron alma eğilimi: Cu²⁺ > H⁺)"
+    }
+   ],
+   "sik": [
+    "0,32",
+    "0,64",
+    "3,2",
+    "6,4",
+    "32"
+   ],
+   "neden": "pH = 1 olduğunda [H⁺] = 0,1 M ve H⁺ miktarı 0,1 · 0,1 = 0,01 mol olur. Anotta 0,01 mol H⁺ oluşurken 0,01 mol elektron aktarılır. Katotta 0,005 mol, yani 0,32 gram Cu birikir.",
+   "yanilgi": {
+    "B": "0,01 mol elektron ile 0,01 mol Cu biriktiği kabul edilmiştir. Cu²⁺ iyonu 2 elektron aldığı için biriken miktar 0,005 mol olur.",
+    "C": "Sonuç on kat büyüktür. Çözelti hacmi 0,1 L olduğundan H⁺ miktarı 0,01 moldür.",
+    "D": "H⁺ derişimi (0,1 M) mol sayısı gibi kullanılmıştır. Mol sayısı için derişim, 0,1 L hacimle çarpılmalıdır.",
+    "E": "Sonuç yüz kat büyüktür. 0,01 mol elektron yalnız 0,005 mol Cu biriktirir."
+   }
+  },
+  {
+   "konu": "korozyon",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "Demirin paslanması bir korozyon örneğidir. Paslanmanın ilk aşamasında aşağıdaki tepkime gerçekleşir."
+    },
+    {
+     "l": [
+      "2Fe + O₂ + 4H⁺ → 2Fe²⁺ + 2H₂O"
+     ]
+    },
+    {
+     "p": "Buna göre paslanma olayıyla ilgili aşağıdakilerden hangisi **söylenemez**?"
+    }
+   ],
+   "sik": [
+    "Demir indirgen, O₂ yükseltgen özellik gösterir.",
+    "Metal yüzeyinde katot ve anot bölgeler bulunur.",
+    "Nemsiz (kuru) havada paslanma daha hızlı gerçekleşir.",
+    "Paslanan yüzeyin pH değeri artar.",
+    "Kendiliğinden yürüyen bir tepkimedir."
+   ],
+   "neden": "Paslanma için oksijenin yanında su da gereklidir. Su, iyonların hareket ettiği elektrolit ortamını oluşturur. Bu nedenle kuru havada paslanma çok yavaş gerçekleşir.",
+   "yanilgi": {
+    "A": "Bu ifade doğrudur. Demir elektron vererek yükseltgenir, O₂ elektron alarak indirgenir.",
+    "B": "Bu ifade doğrudur. Demirin yükseltgendiği bölge anot, oksijenin indirgendiği bölge katot görevi görür.",
+    "D": "Bu ifade doğrudur. Tepkimede H⁺ iyonları harcandığı için pH değeri artar.",
+    "E": "Bu ifade doğrudur. Demir, nemli havada dışarıdan enerji verilmeden paslanır."
+   }
+  },
+  {
+   "konu": "korozyon",
+   "cevap": "E",
+   "govde": [
+    {
+     "p": "Lityum iyon pilinde anot, grafit tabakaları arasına yerleşmiş lityum, katot ise CoO₂'dir. Li⁺ iyonları susuz elektrolit içinde hareket eder."
+    },
+    {
+     "tablo": [
+      [
+       "Yarı tepkime",
+       "E° (V)"
+      ],
+      [
+       "Li⁺ + e⁻ → Li",
+       "−3,05"
+      ],
+      [
+       "CoO₂ + e⁻ → CoO₂⁻",
+       "+0,35"
+      ]
+     ]
+    },
+    {
+     "p": "Buna göre aşağıdaki yargılardan hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Pil çalışırken elektronlar grafit elektrottan CoO₂ elektroda doğru hareket eder.",
+    "Başlangıç pil potansiyeli 3,4 V'tur.",
+    "Lityum iyonları tabakalar arasında yer değiştirebilir.",
+    "CoO₂'nin elektron alma eğilimi Li⁺ iyonuna göre daha yüksektir.",
+    "Pil şarj edilirken grafit elektrot anot görevi görür."
+   ],
+   "neden": "Pil şarj edilirken Li⁺ iyonları grafit elektrotta indirgenir. İndirgenme katotta gerçekleştiği için grafit elektrot şarj sırasında katot görevi görür.",
+   "yanilgi": {
+    "A": "Bu yargı doğrudur. Elektronlar dış devrede anottan (grafit) katoda (CoO₂) doğru hareket eder.",
+    "B": "Bu yargı doğrudur. Pil potansiyeli 0,35 − (−3,05) = 3,40 V olur.",
+    "C": "Bu yargı doğrudur. Li⁺ iyonları pil çalışırken ve şarj edilirken iki elektrodun tabakaları arasında hareket eder.",
+    "D": "Bu yargı doğrudur. CoO₂'nin indirgenme potansiyeli (+0,35 V) Li⁺ iyonunun indirgenme potansiyelinden (−3,05 V) büyüktür."
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
-const KAB = 'farukimya-v27';
+const KAB = 'farukimya-v28';
 const DOSYA = 'farukimya-dosya2';   // açılan dosyalar; sürüm değişince silinmez
-const KABUK = ['./', 'index.html', 'icerik.json', 'manifest.webmanifest', 'ikon/amblem192.png', 'ikon/amblem512.png', 'ikon/soz.svg', 'animasyon/tepkime_hizi.html', 'animasyon/kimyasal_denge.html', 'animasyon/gaz_yasalari.html', 'animasyon/cinko_bakir_pili.html', 'animasyon/titrasyon.html', 'animasyon/cozunurluk.html', 'oku.html', 'coz.html', 'test/9-kimyasal-baglar.json', 'gizlilik.html', 'lib/pdf.min.js', 'lib/pdf.worker.min.js'];
+const KABUK = ['./', 'index.html', 'icerik.json', 'manifest.webmanifest', 'ikon/amblem192.png', 'ikon/amblem512.png', 'ikon/soz.svg?2', 'animasyon/tepkime_hizi.html', 'animasyon/kimyasal_denge.html', 'animasyon/gaz_yasalari.html', 'animasyon/cinko_bakir_pili.html', 'animasyon/titrasyon.html', 'animasyon/cozunurluk.html', 'oku.html', 'coz.html', 'test/9-kimyasal-baglar.json', 'test/ayt-elektroliz.json', 'gizlilik.html', 'lib/pdf.min.js', 'lib/pdf.worker.min.js'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(KAB).then(c => c.addAll(KABUK))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== KAB && k !== DOSYA).map(k => caches.delete(k)))));

@@ -702,6 +702,38 @@
   },
   {
    "sinif": [
+    "ayt",
+    "ogretmen"
+   ],
+   "tur": "Konu tarama testi",
+   "tarih": "2026-12-25",
+   "grup": "AYT · Konu tarama testleri",
+   "bolum": "Konu tarama testi",
+   "anahtar": "elektroliz faraday korozyon lityum iyon pili 12. sınıf test soru",
+   "ozgun": true,
+   "baslik": "Elektroliz ve Korozyon · Telefonda çöz",
+   "alt": "12 soru, yanlış şıkların açıklaması ve ders notu bağlantısı",
+   "yol": "coz.html#ayt-elektroliz",
+   "sira": 3.41
+  },
+  {
+   "sinif": [
+    "ayt",
+    "ogretmen"
+   ],
+   "tur": "Konu tarama testi",
+   "tarih": "2026-12-25",
+   "grup": "AYT · Konu tarama testleri",
+   "bolum": "Konu tarama testi",
+   "anahtar": "elektroliz faraday korozyon lityum iyon pili 12. sınıf test soru",
+   "ozgun": true,
+   "baslik": "Elektroliz ve Korozyon · PDF",
+   "alt": "12 soru, 2 sayfa, cevap anahtarlı",
+   "yol": "dosya/FaruKimya_AYT_Konu_Tarama_Elektroliz.pdf",
+   "sira": 3.42
+  },
+  {
+   "sinif": [
     "tyt",
     "ogretmen"
    ],
