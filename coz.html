@@ -135,7 +135,7 @@ function sonuc(){
 
 addEventListener('hashchange', () => location.reload());
 fetch('test/' + ad + '.json', {cache: 'no-cache'}).then(r => { if(!r.ok) throw 0; return r.json(); }).then(j => {
-  t = j; document.title = t.baslik + ' · Konu Tarama Testi · FaruKimya'; $('ad').textContent = t.baslik; $('don').href = './#' + parseInt(t.sinif, 10);
+  t = j; document.title = t.baslik + ' · Konu Tarama Testi · FaruKimya'; $('ad').textContent = t.baslik; $('don').href = './#coz-' + (/^TYT/.test(t.sinif) ? 'tyt' : /AYT|^12/.test(t.sinif) ? 'ayt' : parseInt(t.sinif, 10));
   try { d = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){} if(!d.c) d = {c: {}}; giris();
 }).catch(() => ciz(el('h1', null, 'Test açılamadı'), el('p', null, 'Bağlantınızı kontrol ediniz ya da ana sayfadan yeniden açınız.'), bag('ikinci', 'Ana sayfa', './')));
 </script>

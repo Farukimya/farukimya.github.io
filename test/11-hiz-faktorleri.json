@@ -1,0 +1,434 @@
+{
+ "ad": "11-hiz-faktorleri",
+ "baslik": "Çarpışma Teorisi ve Hıza Etki Eden Faktörler",
+ "sinif": "11. Sınıf",
+ "tur": "Konu Tarama Testi",
+ "kod": "KİM.11.1.5 · 11.1.7 · 11.1.8",
+ "sure": 18,
+ "pdf": "dosya/FaruKimya_11_Konu_Tarama_Hiza_Etki_Eden_Faktorler.pdf",
+ "merak": "Buzdolabında saklanan süt, oda sıcaklığında bekletilen süte göre daha geç bozulur. Her iki durumda da aynı tepkimeler gerçekleştiği hâlde bozulma sürelerinin farklı olmasının nedeni nedir?",
+ "konular": {
+  "carpisma": {
+   "ad": "Çarpışma teorisi ve aktivasyon enerjisi",
+   "not": "oku.html#FaruKimya_11_Enerji5_Gerceklesme_Sartlari"
+  },
+  "faktor": {
+   "ad": "Hıza etki eden faktörler",
+   "not": "oku.html#FaruKimya_11_Hiz2_Hiza_Etki_Eden_Faktorler"
+  },
+  "basamak": {
+   "ad": "Hız denklemi ve çok basamaklı tepkimeler",
+   "not": "oku.html#FaruKimya_11_Hiz4_Cok_Basamakli_Tepkimeler"
+  }
+ },
+ "sorular": [
+  {
+   "konu": "carpisma",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "Kimyasal tepkimelerin gerçekleşebilme koşullarını açıklayan kurama çarpışma teorisi denir."
+    },
+    {
+     "p": "Buna göre aşağıdaki yargılardan hangisine **ulaşılamaz**?"
+    }
+   ],
+   "sik": [
+    "Her çarpışma tepkimeyle sonuçlanmaz.",
+    "Yeterli enerjiye sahip taneciklerin uygun geometrideki çarpışmalarına etkin çarpışma denir.",
+    "Ürün oluşması için aktifleşmiş kompleksin oluşması yeterlidir.",
+    "Etkin çarpışmalar sonucunda kararsız bir aktifleşmiş kompleks oluşur.",
+    "Bütün tepkimelerin gerçekleşebilmesi için aktivasyon enerjisi gerekir."
+   ],
+   "neden": "Aktifleşmiş kompleks ürünlere dönüşebileceği gibi tepkenlere de dönüşebilir. Bu nedenle oluşması, ürün elde edilmesi için yeterli değildir.",
+   "yanilgi": {
+    "A": "Bu yargıya ulaşılabilir. Enerjisi yetersiz ya da geometrisi uygun olmayan çarpışmalar tepkimeyle sonuçlanmaz.",
+    "B": "Bu yargıya ulaşılabilir. Etkin çarpışma için hem yeterli enerji hem de uygun geometri gerekir.",
+    "D": "Bu yargıya ulaşılabilir. Aktifleşmiş kompleks, potansiyel enerjisi yüksek ve kararsız bir ara yapıdır.",
+    "E": "Bu yargıya ulaşılabilir. Ekzotermik tepkimeler de aktivasyon enerjisi gerektirir."
+   }
+  },
+  {
+   "konu": "carpisma",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "Aktivasyon enerjisi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?"
+    }
+   ],
+   "sik": [
+    "Aktifleşmiş kompleksin ürünlere dönüşmesi sırasında açığa çıkan enerjidir.",
+    "Her zaman pozitif bir değere sahiptir.",
+    "İleri aktivasyon enerjisi, geri aktivasyon enerjisine göre her zaman daha büyüktür.",
+    "Yavaş gerçekleşen tepkimelerin aktivasyon enerjisi küçüktür.",
+    "Sıcaklık arttıkça azalır."
+   ],
+   "neden": "Aktivasyon enerjisi, tepkenlerin aktifleşmiş kompleksi oluşturması için aşılması gereken enerji engelidir. Bu nedenle her zaman pozitiftir.",
+   "yanilgi": {
+    "A": "Aktifleşmiş kompleks ürünlere dönüşürken açığa çıkan enerji, geri aktivasyon enerjisine eşittir.",
+    "C": "Bu durum yalnız endotermik tepkimelerde geçerlidir. Ekzotermik tepkimelerde geri aktivasyon enerjisi daha büyüktür.",
+    "D": "Aktivasyon enerjisi büyük olan tepkimelerde etkin çarpışma sayısı azdır. Bu nedenle bu tepkimeler yavaş gerçekleşir.",
+    "E": "Sıcaklık artışı aktivasyon enerjisini değiştirmez. Bu enerjiye sahip taneciklerin sayısını artırır."
+   }
+  },
+  {
+   "konu": "faktor",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "Kimyasal bir tepkimenin hızı ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Sabit hacimli tepkime kabına He gazı eklenmesi tepkime hızını artırır.",
+    "Tepkimenin başlangıç hızı genellikle ortalama hızına göre daha büyüktür.",
+    "İnhibitör kullanıldığında tepkime yavaşlar.",
+    "Hız denklemi, denklemdeki katsayılarla uyuşmuyorsa tepkime çok basamaklıdır.",
+    "Tepkenlerin derişimlerindeki değişme hız sabitini etkilemez."
+   ],
+   "neden": "Sabit hacimli kapta He gazı eklendiğinde toplam basınç artar fakat tepkenlerin derişimi değişmez. Bu nedenle tepkime hızı da değişmez.",
+   "yanilgi": {
+    "B": "Bu ifade doğrudur. Tepkenlerin derişimi zamanla azaldığı için tepkime genellikle başlangıçta daha hızlıdır.",
+    "C": "Bu ifade doğrudur. İnhibitörler tepkimeyi yavaşlatan maddelerdir.",
+    "D": "Bu ifade doğrudur. Tek basamaklı tepkimelerde derişimlerin üsleri denklemdeki katsayılara eşittir.",
+    "E": "Bu ifade doğrudur. Hız sabiti, derişime değil sıcaklığa ve aktivasyon enerjisine bağlıdır."
+   }
+  },
+  {
+   "konu": "faktor",
+   "cevap": "C",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "Katalizörlerle ilgili,"
+    },
+    {
+     "l": [
+      "I. Net tepkimede yer almadıkları hâlde tepkimeye katılırlar.",
+      "II. Tepken, ürün ve katalizörün bir çözeltide karışım hâlinde bulunması homojen katalizdir.",
+      "III. Tepkimenin yönünü ve verimini değiştirirler.",
+      "IV. Çok basamaklı tepkimelerde hız belirleyen basamağın aktivasyon enerjisini düşürürler.",
+      "V. Çok basamaklı tepkimelerde bir basamakta tepken, sonraki basamakta ürün olarak yer alırlar.",
+      "VI. İleri ve geri aktivasyon enerjisini aynı oranda düşürürler."
+     ]
+    },
+    {
+     "p": "ifadelerinden kaç tanesi doğrudur?"
+    }
+   ],
+   "sik": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "neden": "I, II, IV ve V. ifadeler doğrudur. Katalizör tepkimenin yönünü ve verimini değiştirmez. İleri ve geri aktivasyon enerjisini ise aynı oranda değil, aynı miktarda düşürür.",
+   "yanilgi": {
+    "A": "Doğru ifadelerin sayısı 2'den fazladır. I, II, IV ve V. ifadeleri yeniden inceleyiniz.",
+    "B": "Doğru ifadelerden biri gözden kaçmıştır. Homojen katalizin tanımı ile katalizörün basamaklardaki yerini yeniden inceleyiniz.",
+    "D": "Yanlış ifadelerden biri doğru kabul edilmiştir. Katalizör verimi değiştirmez, aktivasyon enerjilerini de aynı oranda değil aynı miktarda düşürür.",
+    "E": "III ve VI. ifadeler yanlıştır. Katalizör verimi değiştirmez, aktivasyon enerjilerini de aynı miktarda düşürür."
+   }
+  },
+  {
+   "konu": "faktor",
+   "cevap": "B",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "H₂(g) + Cl₂(g) → 2HCl(g) + ısı"
+    },
+    {
+     "l": [
+      "I. Tepkenlerin ortalama kinetik enerjisi",
+      "II. Tepkimenin aktivasyon enerjisi",
+      "III. Aktifleşmiş kompleksin potansiyel enerjisi",
+      "IV. Tepkimenin hız sabiti",
+      "V. Tepkimenin verimi"
+     ]
+    },
+    {
+     "p": "Tepkimenin sıcaklığı artırıldığında yukarıdaki niceliklerden kaç tanesi artar?"
+    }
+   ],
+   "sik": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "neden": "Sıcaklık arttığında taneciklerin ortalama kinetik enerjisi ve hız sabiti artar. Aktivasyon enerjisi ve aktifleşmiş kompleksin potansiyel enerjisi değişmez. Ekzotermik tepkimelerde sıcaklık artışı verimi artırmaz.",
+   "yanilgi": {
+    "A": "Kinetik enerjinin yanında hız sabiti de artar. Hız sabitinin değeri sıcaklığa bağlıdır.",
+    "C": "Aktivasyon enerjisi ya da aktifleşmiş kompleksin potansiyel enerjisi artmaz. Yalnız I ve IV. nicelikler artar.",
+    "D": "Sıcaklık artışı aktivasyon enerjisini ve aktifleşmiş kompleksin potansiyel enerjisini değiştirmez.",
+    "E": "Sıcaklık artışı bütün nicelikleri artırmaz. Kinetik enerji ile potansiyel enerjiyi birbirinden ayırınız."
+   }
+  },
+  {
+   "konu": "faktor",
+   "cevap": "D",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Azot ve hidrojenden amonyak eldesi yavaş gerçekleşen bir tepkimedir. Bu tepkimeyi hızlandırmak için iki işlem uygulanıyor. Birinci işlemde hız sabiti artırılıyor, ikinci işlemde ise moleküllerdeki kovalent bağlar bir metal yüzeyinde zayıflatılıyor. Buna göre,"
+    },
+    {
+     "l": [
+      "I. İkinci işlemde katalizör kullanılmıştır.",
+      "II. Birinci işlemde sıcaklık artırılmıştır.",
+      "III. Her iki işlemde de tepkime hızı artmıştır."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri kesinlikle doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız II",
+    "Yalnız III",
+    "I ve III",
+    "II ve III"
+   ],
+   "neden": "Metal yüzeyi, bağları zayıflatarak katalizör görevi görür ve tepkimeyi hızlandırır. Hız sabiti ise sıcaklıkla artabileceği gibi katalizörle de artabilir. Bu nedenle II. yargı kesin değildir.",
+   "yanilgi": {
+    "A": "I. yargı doğrudur fakat hız sabitinin artması ve bağların zayıflaması tepkimeyi hızlandırdığı için III. yargı da doğrudur.",
+    "B": "Hız sabiti katalizör kullanılarak da artırılabilir. Bu nedenle sıcaklığın artırıldığı kesin değildir.",
+    "C": "III. yargı doğrudur fakat bağları zayıflatan metal yüzeyi katalizör olduğundan I. yargı da doğrudur.",
+    "E": "Hız sabitini yalnız sıcaklığın değiştirdiği düşünülmüştür. Katalizör de hız sabitini artırır."
+   }
+  },
+  {
+   "konu": "faktor",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "X(g) + 2Y(g) → XY₂(g) + a kJ"
+    },
+    {
+     "l": [
+      "I. X eklemek",
+      "II. Sıcaklığı artırmak",
+      "III. Y eklemek",
+      "IV. Katalizör kullanmak"
+     ]
+    },
+    {
+     "p": "Yukarıdaki işlemlerden hangileri tepkime entalpisini (a) değiştirir?"
+    }
+   ],
+   "sik": [
+    "Yalnız II",
+    "II ve III",
+    "II ve IV",
+    "I, II ve III",
+    "II, III ve IV"
+   ],
+   "neden": "Denkleme ait tepkime entalpisi, eklenen madde miktarına ve katalizöre bağlı değildir. Sıcaklık değiştiğinde ise tepken ve ürünlerin entalpileri farklı miktarda değiştiği için tepkime entalpisi de değişir.",
+   "yanilgi": {
+    "B": "Y eklendiğinde açığa çıkan toplam ısı artabilir fakat denklemdeki a değeri 1 mol X ile 2 mol Y içindir ve değişmez.",
+    "C": "Katalizör aktivasyon enerjisini düşürür. Tepkenlerin ve ürünlerin enerjisini değiştirmediği için tepkime entalpisi aynı kalır.",
+    "D": "Madde miktarı açığa çıkan toplam ısıyı değiştirebilir fakat denkleme ait tepkime entalpisini değiştirmez.",
+    "E": "Y eklemek ve katalizör kullanmak tepkime entalpisini değiştirmez. Yalnız sıcaklığın etkisi vardır."
+   }
+  },
+  {
+   "konu": "carpisma",
+   "cevap": "E",
+   "govde": [
+    {
+     "p": "Bütün kimyasal tepkimelerin gerçekleşebilmesi için aktivasyon enerjisi gereklidir. Tek basamaklı bir tepkimenin entalpi değişimi ΔH, ileri aktivasyon enerjisi Eₐ(ileri), geri aktivasyon enerjisi Eₐ(geri) ile gösterilmiştir."
+    },
+    {
+     "l": [
+      "I. 0 < ΔH < Eₐ(ileri)",
+      "II. 0 = ΔH < Eₐ(ileri)",
+      "III. Eₐ(ileri) − Eₐ(geri) > ΔH",
+      "IV. Eₐ(ileri) < ΔH < 0"
+     ]
+    },
+    {
+     "p": "Yukarıdaki karşılaştırmalardan hangileri mümkün **değildir**?"
+    }
+   ],
+   "sik": [
+    "I ve III",
+    "I ve IV",
+    "II ve III",
+    "II ve IV",
+    "III ve IV"
+   ],
+   "neden": "Bir tepkimede ΔH = Eₐ(ileri) − Eₐ(geri) olduğundan III. karşılaştırma mümkün değildir. Aktivasyon enerjisi her zaman pozitif olduğundan IV. karşılaştırma da mümkün değildir.",
+   "yanilgi": {
+    "A": "III. karşılaştırma mümkün değildir fakat I. karşılaştırma endotermik tepkimeler için geçerlidir.",
+    "B": "IV. karşılaştırma mümkün değildir fakat I. karşılaştırma endotermik tepkimeler için geçerlidir.",
+    "C": "III. karşılaştırma mümkün değildir fakat II. karşılaştırma, ileri ve geri aktivasyon enerjilerinin eşit olduğu durumu gösterir.",
+    "D": "IV. karşılaştırma mümkün değildir fakat II. karşılaştırma mümkündür. ΔH sıfır olduğunda da aktivasyon enerjisi pozitiftir."
+   }
+  },
+  {
+   "konu": "basamak",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "2N₂O₅(g) → 4NO₂(g) + O₂(g) tepkimesinin farklı sıcaklıklardaki hız sabitleri ve hız denklemi aşağıdaki tabloda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "Sıcaklık (K)",
+       "Hız sabiti (1/s)",
+       "Hız denklemi"
+      ],
+      [
+       "300",
+       "3,5·10⁻⁵",
+       "r = k[N₂O₅]"
+      ],
+      [
+       "320",
+       "1,7·10⁻⁴",
+       "r = k[N₂O₅]"
+      ],
+      [
+       "340",
+       "7,0·10⁻⁴",
+       "r = k[N₂O₅]"
+      ]
+     ]
+    },
+    {
+     "p": "Buna göre tepkime ile ilgili,"
+    },
+    {
+     "l": [
+      "I. Tek basamaklıdır.",
+      "II. Aynı derişimde sıcaklık 300 K'den 340 K'e çıkarıldığında hız 20 katına çıkar.",
+      "III. Sıcaklık artışı hız denklemini değiştirmemiştir."
+     ]
+    },
+    {
+     "p": "yargılarından hangilerine ulaşılabilir?"
+    }
+   ],
+   "sik": [
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "neden": "Hız sabiti 7,0·10⁻⁴ / 3,5·10⁻⁵ = 20 katına çıktığı için hız da 20 katına çıkar. Hız denklemi üç sıcaklıkta da aynıdır. N₂O₅'in katsayısı 2, hız denklemindeki üssü ise 1 olduğundan tepkime tek basamaklı değildir.",
+   "yanilgi": {
+    "A": "II. yargı doğrudur fakat hız denklemi üç sıcaklıkta da aynı olduğu için III. yargı da doğrudur.",
+    "B": "Tepkime tek basamaklı olsaydı hız denklemi r = k[N₂O₅]² olurdu.",
+    "C": "N₂O₅'in hız denklemindeki üssü katsayısına eşit değildir. Bu nedenle tepkime çok basamaklıdır.",
+    "E": "II ve III. yargılar doğrudur fakat hız denklemi katsayılarla uyuşmadığı için tepkime tek basamaklı değildir."
+   }
+  },
+  {
+   "konu": "faktor",
+   "cevap": "E",
+   "govde": [
+    {
+     "p": "İdeal pistonlu bir kapta sabit sıcaklıkta tek basamakta gerçekleşen X(k) + 2Y(g) → Z(k) tepkimesinde, tepkenlerin miktarı 2 katına çıkarılıyor."
+    },
+    {
+     "p": "Buna göre tepkime hızı nasıl değişir?"
+    }
+   ],
+   "sik": [
+    "2 katına çıkar.",
+    "4 katına çıkar.",
+    "8 katına çıkar.",
+    "Yarıya düşer.",
+    "Değişmez."
+   ],
+   "neden": "Tepkimenin hız denklemi r = k[Y]² şeklindedir. İdeal pistonlu kapta Y'nin mol sayısı 2 katına çıktığında hacim de 2 katına çıkar. Y'nin derişimi değişmediği için tepkime hızı da değişmez.",
+   "yanilgi": {
+    "A": "Madde miktarının artması derişimi her zaman artırmaz. Pistonlu kapta hacim de aynı oranda artar.",
+    "B": "Bu sonuç sabit hacimli kapta geçerlidir. Pistonlu kapta hacim arttığı için Y'nin derişimi değişmez.",
+    "C": "Katı hâldeki X hız denkleminde yer almaz. Ayrıca Y'nin derişimi de değişmemiştir.",
+    "D": "Hacim 2 katına çıkar fakat Y'nin mol sayısı da 2 katına çıktığı için derişimi azalmaz."
+   }
+  },
+  {
+   "konu": "basamak",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "Bir tepkimenin basamakları aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "I. A(g) + 2B(k) → 2C(g) + D(g)   (yavaş)",
+      "II. 2C(g) + 2F(g) → 2M(g) + 2B(k)   (hızlı)"
+     ]
+    },
+    {
+     "p": "Bu tepkime ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Birinci dereceden bir tepkimedir.",
+    "B katalizördür.",
+    "II. basamağın aktivasyon enerjisi I. basamağa göre daha büyüktür.",
+    "C ara üründür.",
+    "Hız denkleminde B yer almaz."
+   ],
+   "neden": "Yavaş basamağın aktivasyon enerjisi hızlı basamağa göre daha büyüktür. Bu nedenle II. basamağın aktivasyon enerjisi daha küçüktür.",
+   "yanilgi": {
+    "A": "Bu ifade doğrudur. Hız denklemi yavaş basamağa göre r = k[A] şeklinde yazılır.",
+    "B": "Bu ifade doğrudur. B ilk basamakta harcanır, ikinci basamakta yeniden oluşur.",
+    "D": "Bu ifade doğrudur. C ilk basamakta oluşur, ikinci basamakta harcanır.",
+    "E": "Bu ifade doğrudur. B katı hâlde olduğu için hız denklemine yazılmaz."
+   }
+  },
+  {
+   "konu": "basamak",
+   "cevap": "E",
+   "kol": 2,
+   "govde": [
+    {
+     "p": "Hidrojen peroksidin bozunma basamakları aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "1. H₂O₂(suda) + I⁻(suda) → IO⁻(suda) + H₂O(s)   (yavaş)",
+      "2. H₂O₂(suda) + IO⁻(suda) → I⁻(suda) + H₂O(s) + O₂(g)   (hızlı)"
+     ]
+    },
+    {
+     "p": "Bu tepkime ile ilgili,"
+    },
+    {
+     "l": [
+      "I. Hız denklemi r = k[H₂O₂][I⁻] şeklindedir.",
+      "II. IO⁻ ara üründür.",
+      "III. I⁻ tepkime hızını artırmıştır."
+     ]
+    },
+    {
+     "p": "ifadelerinden hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "neden": "Hız denklemi yavaş basamağa göre yazılır. IO⁻ ilk basamakta oluşup ikinci basamakta harcandığı için ara üründür. I⁻ ise ilk basamakta harcanıp ikinci basamakta yeniden oluştuğu için katalizördür ve tepkimeyi hızlandırır.",
+   "yanilgi": {
+    "A": "II. ifade doğrudur fakat hız denklemi yavaş basamağa göre yazıldığından I. ifade, I⁻ katalizör olduğundan III. ifade de doğrudur.",
+    "B": "I ve II. ifadeler doğrudur. I⁻ net tepkimede yer almaz fakat katalizör olduğu için hızı artırır.",
+    "C": "I ve III. ifadeler doğrudur. IO⁻ da bir basamakta oluşup diğerinde harcandığı için ara üründür.",
+    "D": "II ve III. ifadeler doğrudur. Katalizör sulu çözeltide yavaş basamağın tepkeni olduğu için I⁻ hız denkleminde yer alır."
+   }
+  }
+ ]
+}

@@ -67,6 +67,38 @@
   },
   {
    "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Konu tarama testi",
+   "tarih": "2026-12-25",
+   "bolum": "Konu tarama testi",
+   "ozgun": true,
+   "grup": "Konu tarama testleri",
+   "anahtar": "tepkime hızı katalizör sıcaklık aktivasyon enerjisi hız denklemi 11. sınıf test soru",
+   "baslik": "Çarpışma Teorisi ve Hıza Etki Eden Faktörler · Telefonda çöz",
+   "alt": "12 soru, yanlış şıkların açıklaması ve ders notu bağlantısı",
+   "yol": "coz.html#11-hiz-faktorleri",
+   "sira": 1
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Konu tarama testi",
+   "tarih": "2026-12-25",
+   "bolum": "Konu tarama testi",
+   "ozgun": true,
+   "grup": "Konu tarama testleri",
+   "anahtar": "tepkime hızı katalizör sıcaklık aktivasyon enerjisi hız denklemi 11. sınıf test soru",
+   "baslik": "Çarpışma Teorisi ve Hıza Etki Eden Faktörler · PDF",
+   "alt": "12 soru, 2 sayfa, cevap anahtarlı",
+   "yol": "dosya/FaruKimya_11_Konu_Tarama_Hiza_Etki_Eden_Faktorler.pdf",
+   "sira": 2
+  },
+  {
+   "sinif": [
     "ogretmen"
    ],
    "tur": "Proje ödevi",
@@ -729,6 +761,38 @@
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Konu tarama testi",
+   "tarih": "2026-12-25",
+   "bolum": "Konu tarama testi",
+   "ozgun": true,
+   "grup": "TYT · Konu tarama testleri",
+   "anahtar": "simya element bileşik yaygın kimyasallar alt dallar güvenlik tyt test soru",
+   "baslik": "Kimya Bilimi · Telefonda çöz",
+   "alt": "12 soru, yanlış şıkların açıklaması ve ders notu bağlantısı",
+   "yol": "coz.html#tyt-kimya-bilimi",
+   "sira": 2.41
+  },
+  {
+   "sinif": [
+    "tyt",
+    "ogretmen"
+   ],
+   "tur": "Konu tarama testi",
+   "tarih": "2026-12-25",
+   "bolum": "Konu tarama testi",
+   "ozgun": true,
+   "grup": "TYT · Konu tarama testleri",
+   "anahtar": "simya element bileşik yaygın kimyasallar alt dallar güvenlik tyt test soru",
+   "baslik": "Kimya Bilimi · PDF",
+   "alt": "12 soru, 2 sayfa, cevap anahtarlı",
+   "yol": "dosya/FaruKimya_TYT_Konu_Tarama_Kimya_Bilimi.pdf",
+   "sira": 2.42
   },
   {
    "sinif": [
