@@ -22,7 +22,6 @@
   },
   {
    "sinif": [
-    9,
     "ogretmen"
    ],
    "tur": "Konu tarama testi",
@@ -30,7 +29,7 @@
    "grup": "Konu tarama testleri",
    "bolum": "Konu tarama testi",
    "anahtar": "metalik bağ iyonik bağ kovalent bağ elektronegatiflik polar apolar test soru",
-   "baslik": "Metalik, İyonik ve Kovalent Bağ · PDF",
+   "baslik": "9. Sınıf · Metalik, İyonik ve Kovalent Bağ · PDF",
    "alt": "12 soru, 2 sayfa, cevap anahtarlı",
    "yol": "dosya/FaruKimya_9_Konu_Tarama_Kimyasal_Baglar.pdf",
    "sira": 2
@@ -52,7 +51,6 @@
   },
   {
    "sinif": [
-    10,
     "ogretmen"
    ],
    "tur": "Konu tarama testi",
@@ -60,7 +58,7 @@
    "grup": "Konu tarama testleri",
    "bolum": "Konu tarama testi",
    "anahtar": "mol avogadro sayısı kütle tanecik denkleştirme stokiyometri sınırlayıcı bileşen yüzde verim test soru",
-   "baslik": "Mol ve Stokiyometri · PDF",
+   "baslik": "10. Sınıf · Mol ve Stokiyometri · PDF",
    "alt": "12 soru, 2 sayfa, cevap anahtarlı",
    "yol": "dosya/FaruKimya_10_Konu_Tarama_Mol_ve_Stokiyometri.pdf",
    "sira": 2
@@ -83,7 +81,6 @@
   },
   {
    "sinif": [
-    11,
     "ogretmen"
    ],
    "tur": "Konu tarama testi",
@@ -92,7 +89,7 @@
    "ozgun": true,
    "grup": "Konu tarama testleri",
    "anahtar": "tepkime hızı katalizör sıcaklık aktivasyon enerjisi hız denklemi 11. sınıf test soru",
-   "baslik": "Çarpışma Teorisi ve Hıza Etki Eden Faktörler · PDF",
+   "baslik": "11. Sınıf · Çarpışma Teorisi ve Hıza Etki Eden Faktörler · PDF",
    "alt": "12 soru, 2 sayfa, cevap anahtarlı",
    "yol": "dosya/FaruKimya_11_Konu_Tarama_Hiza_Etki_Eden_Faktorler.pdf",
    "sira": 2
@@ -780,7 +777,6 @@
   },
   {
    "sinif": [
-    "tyt",
     "ogretmen"
    ],
    "tur": "Konu tarama testi",
@@ -812,7 +808,6 @@
   },
   {
    "sinif": [
-    "ayt",
     "ogretmen"
    ],
    "tur": "Konu tarama testi",
