@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Konu Tarama Testi · FaruKimya</title>
+<meta name="description" content="Telefonda çözülen kimya konu tarama testi. Her yanlış şıkkın nedeni açıklanır, eksik konunun ders notu açılır.">
+<meta name="theme-color" content="#08243a"><link rel="icon" href="ikon/amblem192.png">
+<style>
+:root{--lac:#08243a;--petrol:#0c5b6b;--sari:#facc15;--yazi:#14263d;--g:#51627a;--cizgi:#cfd9e4;--dogru:#0a7f4f;--yanlis:#b3261e}
+*{box-sizing:border-box}html,body{margin:0}[hidden]{display:none!important}
+body{font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eef3f7;color:var(--yazi);min-height:100vh;display:flex;flex-direction:column}
+button{font:inherit;cursor:pointer}a{color:var(--petrol)}:focus-visible{outline:3px solid var(--sari);outline-offset:2px}
+header{background:var(--lac);color:#fff;padding:calc(9px + env(safe-area-inset-top)) 14px 9px;position:sticky;top:0;z-index:2}
+.ust{max-width:760px;margin:auto;display:flex;align-items:center;gap:12px}
+.ust a{color:#fff;font-weight:700;text-decoration:none;background:var(--petrol);padding:9px 14px;border-radius:10px;flex:none}
+.ust b{flex:1;min-width:0;line-height:1.25;font-size:16px}
+#sayac{font-weight:700;font-variant-numeric:tabular-nums;flex:none}
+#yol{max-width:760px;margin:9px auto 0;display:flex;gap:4px}
+#yol button{flex:1;height:22px;padding:7px 0;border:0;background:none}
+#yol button::before{content:"";display:block;height:8px;border-radius:4px;background:#48627a}
+#yol .d::before{background:#3ecf8e}#yol .y::before{background:#ff8a7a}#yol .s::before{background:var(--sari)}
+main{max-width:760px;width:100%;margin:0 auto;padding:18px 16px 30px;flex:1}
+h1{font-size:27px;line-height:1.2;margin:4px 0 6px}h2{font-size:20px;margin:26px 0 8px}
+.kk{color:var(--g);font-size:15px;margin:0 0 16px}
+.merak{background:var(--lac);color:#fff;border-radius:14px;padding:18px;font-size:20px;line-height:1.45;font-weight:600;margin:18px 0}
+.merak small{display:block;color:var(--sari);font-size:15px;margin-bottom:6px}
+.ana{border:0;border-radius:12px;background:var(--petrol);color:#fff;font-weight:700;padding:14px 22px;min-height:52px}
+.ana:disabled{background:#9fb1bf}
+.ikinci,.ikinci:visited{display:inline-block;border:1.5px solid #9db0c2;border-radius:12px;background:#fff;color:var(--yazi);font-weight:700;padding:13px 18px;text-decoration:none}
+.dug{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.konu{font-size:15px;color:var(--g);margin:0 0 6px}.konu b{color:var(--petrol)}
+.govde p{margin:0 0 10px;font-size:18px}.govde ul{list-style:none;margin:0 0 12px;padding:0}.govde li{margin:0 0 6px;padding-left:34px;text-indent:-34px}
+.govde ul.yan{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:4px 12px}
+.kay{overflow-x:auto;margin:0 0 12px}table{border-collapse:collapse;background:#fff;font-size:16px}th,td{border:1px solid var(--cizgi);padding:7px 11px;text-align:left}th{background:#e1eaf2}
+.sik{display:grid;gap:9px;margin-top:4px}
+.sik.k{grid-template-columns:repeat(auto-fit,minmax(128px,1fr))}
+.sik button{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;min-height:52px;padding:12px 14px;border:2px solid var(--cizgi);border-radius:12px;background:#fff;color:var(--yazi)}
+.sik button>b{flex:none;width:28px;height:28px;border-radius:50%;background:#e1eaf2;display:grid;place-items:center;font-size:15px}
+.sik span{flex:1}.sik dl{margin:0;flex:1;display:grid;grid-template-columns:auto 1fr;gap:1px 10px}.sik dt{color:var(--g);font-size:14.5px}.sik dd{margin:0}
+.sik .sec{border-color:var(--petrol);background:#e3f2f4}.sik .sec>b{background:var(--petrol);color:#fff}
+.sik .dg{border-color:var(--dogru);background:#e4f6ec}.sik .dg>b{background:var(--dogru);color:#fff}
+.sik .yn{border-color:var(--yanlis);background:#fdecea}.sik .yn>b{background:var(--yanlis);color:#fff}
+.sik button:disabled{cursor:default;color:var(--yazi)}
+.cev{margin-top:16px;border-radius:14px;padding:16px;background:#fff;border:1.5px solid var(--cizgi)}
+.cev h3{margin:0 0 6px;font-size:18px}.cev.d h3{color:var(--dogru)}.cev.y h3{color:var(--yanlis)}.cev p{margin:0 0 10px}.cev p:last-child{margin:0}
+.puan{display:flex;align-items:center;gap:16px;margin:12px 0}.puan strong{white-space:nowrap;font-size:46px;line-height:1}
+.sat{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:13px 15px;margin:0 0 10px}
+.sat .bas{display:flex;justify-content:space-between;font-weight:700}.cub{height:9px;border-radius:5px;background:#dde6ee;margin:8px 0 10px;overflow:hidden}.cub i{display:block;height:100%;background:var(--petrol)}
+.sat a{font-weight:700;margin-right:16px;display:inline-block;padding:5px 0}
+.yl button{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:13px 15px;margin:0 0 9px;color:var(--yazi)}.yl b{color:var(--yanlis)}
+footer{background:var(--lac);color:#c9d7e2;text-align:center;font-size:15px;padding:14px 14px calc(16px + env(safe-area-inset-bottom))}footer a{color:var(--sari);font-weight:700}footer a+a{color:#fff}
+@media(min-width:760px){.govde p{font-size:20px}body{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="ust"><a href="./#9" id="don">Geri</a><b id="ad">Konu Tarama Testi</b><span id="sayac"></span></div><div id="yol" hidden></div></header>
+<main id="ana" aria-live="polite"><p>Yükleniyor…</p></main>
+<footer><a href="https://farukimya.github.io/">farukimya.github.io</a> · <a href="https://www.youtube.com/@FaruKimya" target="_blank" rel="noopener">youtube.com/@FaruKimya</a></footer>
+<script>
+'use strict';
+// Testler test/AD.json dosyasında durur; adres coz.html#AD. Aynı dosyadan PDF de üretilir (app_farukimya/test_kaynak/pdf.py).
+const SAYAC = 'farukimya', $ = i => document.getElementById(i), H = 'ABCDE';
+const ad = (location.hash.slice(1).match(/^[\w-]+/) || [''])[0], KEY = 'test/' + ad;
+let t = null, d = {}, no = -1, liste = [];   // d.c: soru → işaretlenen şık, liste: çözülen soruların sırası
+
+// Sayım: yalnız toplamlar (başlayan, bitiren, işaretlenen şık). Kimlik gönderilmez.
+function say(olay){
+  if(!location.hostname.endsWith('github.io') || !navigator.sendBeacon) return;
+  navigator.sendBeacon('https://' + SAYAC + '.goatcounter.com/count?' + new URLSearchParams({p: KEY + '/' + olay, t: 'Test: ' + (t ? t.baslik : ad) + ' · ' + olay, e: 'true', s: screen.width, rnd: Math.random().toString(36).slice(2)}));
+}
+function el(tag, cls, ...ic){ const e = document.createElement(tag); if(cls) e.className = cls; e.append(...ic.filter(x => x != null)); return e; }
+const dug = (cls, yazi, is) => { const b = el('button', cls, yazi); b.type = 'button'; b.addEventListener('click', is); return b; };
+const bag = (cls, yazi, yol, disari) => { const a = el('a', cls, yazi); a.href = yol; if(disari){ a.target = '_blank'; a.rel = 'noopener'; } return a; };
+const kalin = s => s.split('**').map((x, i) => i % 2 ? el('b', null, x) : x);   // **vurgu**
+const sakla = () => { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch(e){} };
+const ciz = (...ic) => { $('ana').replaceChildren(...ic); scrollTo(0, 0); };
+const dogruMu = i => d.c[i] === t.sorular[i].cevap;
+
+function yolCiz(){
+  $('yol').hidden = no < 0;
+  $('yol').replaceChildren(...liste.map((q, i) => { const b = dug(q === liste[no] ? 's' : d.c[q] ? dogruMu(q) ? 'd' : 'y' : '', '', () => soru(i)); b.setAttribute('aria-label', (q + 1) + '. soruya git'); return b; }));
+  $('sayac').textContent = no < 0 ? '' : (no + 1) + ' / ' + liste.length;
+}
+function tablo(r){
+  const satir = (x, h) => el('tr', null, ...x.map(y => el(h ? 'th' : 'td', null, y)));
+  return el('div', 'kay', el('table', null, satir(r[0], true), ...r.slice(1).map(x => satir(x))));
+}
+const parca = x => x.tablo ? tablo(x.tablo) : x.l ? el('ul', x.yan ? 'yan' : null, ...x.l.map(y => el('li', null, ...kalin(y)))) : el('p', null, ...kalin(x.p));
+function sikMetni(q, s){
+  return q.sikBaslik ? el('dl', null, ...q.sikBaslik.flatMap((b, i) => [el('dt', null, b), el('dd', null, s[i])])) : el('span', null, s);
+}
+
+function giris(){
+  no = -1; yolCiz(); const kalan = t.sorular.findIndex((_, i) => !d.c[i]), yarim = Object.keys(d.c).length > 0;
+  ciz(el('h1', null, t.baslik), el('p', 'kk', t.sinif + ' · ' + t.tur + ' · ' + t.sorular.length + ' soru · ' + t.sure + ' dakika · ' + t.kod),
+    el('div', 'merak', el('small', null, 'Başlamadan önce düşününüz'), t.merak),
+    el('p', null, 'Şıkkı seçiniz, sonra cevabınızı kontrol ediniz. Yanlış şıkkın nedeni hemen açıklanır. Test sonunda hangi konuya çalışmanız gerektiği gösterilir.'),
+    el('div', 'dug', dug('ana', yarim ? kalan < 0 ? 'Sonucumu göster' : 'Kaldığım yerden devam et' : 'Teste başla', () => { liste = t.sorular.map((_, i) => i); if(!yarim) say('basla'); kalan < 0 ? sonuc() : soru(kalan); }),
+      yarim ? dug('ikinci', 'Baştan çöz', bastan) : null, t.pdf ? bag('ikinci', 'PDF olarak indir', t.pdf, true) : null));
+}
+function bastan(){ d = {c: {}, tekrar: true}; sakla(); liste = t.sorular.map((_, i) => i); soru(0); }
+
+function soru(i){
+  no = i; yolCiz(); const n = liste[i], q = t.sorular[n]; let sec = null;
+  const kutu = el('div', 'sik' + (q.kol ? ' k' : '')), cev = el('div'), kontrol = dug('ana', 'Cevabı kontrol et', () => { d.c[n] = sec; sakla(); if(!d.tekrar) say('s' + (n + 1) + '-' + sec); goster(); yolCiz(); cev.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'nearest'}); });
+  kontrol.disabled = true;
+  const ds = q.sik.map((s, j) => { const b = dug(null, '', () => { sec = H[j]; ds.forEach(x => { x.classList.toggle('sec', x === b); x.setAttribute('aria-pressed', x === b); }); kontrol.disabled = false; }); b.append(el('b', null, H[j]), sikMetni(q, s)); b.setAttribute('aria-pressed', 'false'); return b; });
+  kutu.append(...ds);
+  function goster(){
+    const c = d.c[n], dogru = c === q.cevap;
+    ds.forEach((b, j) => { b.disabled = true; b.classList.remove('sec'); if(H[j] === q.cevap) b.classList.add('dg'); else if(H[j] === c) b.classList.add('yn'); });
+    const son = i === liste.length - 1;
+    cev.replaceChildren(el('div', 'cev ' + (dogru ? 'd' : 'y'), el('h3', null, dogru ? 'Doğru' : c + ' şıkkı neden yanlış?'), dogru ? null : el('p', null, q.yanilgi[c]), el('p', null, dogru ? null : el('b', null, 'Doğru cevap ' + q.cevap + '. '), q.neden)),
+      el('div', 'dug', dug('ana', son ? 'Sonucu göster' : 'Sonraki soru', () => son ? sonuc() : soru(i + 1)), i ? dug('ikinci', 'Önceki soru', () => soru(i - 1)) : null));
+  }
+  ciz(el('p', 'konu', el('b', null, 'Soru ' + (n + 1)), ' · ' + t.konular[q.konu].ad), el('div', 'govde', ...q.govde.map(parca)), kutu, cev);
+  if(d.c[n]) goster(); else cev.append(el('div', 'dug', kontrol, i ? dug('ikinci', 'Önceki soru', () => soru(i - 1)) : null));
+}
+
+function sonuc(){
+  const hepsi = t.sorular.map((_, i) => i), bos = hepsi.filter(i => !d.c[i]);
+  if(bos.length){ liste = hepsi; return soru(bos[0]); }
+  no = -1; yolCiz(); if(!d.bitti && !d.tekrar) say('bitti'); d.bitti = true; sakla();
+  const dg = hepsi.filter(dogruMu), yl = hepsi.filter(i => !dogruMu(i));
+  const satir = Object.entries(t.konular).map(([k, x]) => {
+    const s = hepsi.filter(i => t.sorular[i].konu === k), n = s.filter(dogruMu).length, cub = el('i'); cub.style.width = 100 * n / s.length + '%';
+    return [n / s.length, el('div', 'sat', el('div', 'bas', el('span', null, x.ad), el('span', null, n + ' / ' + s.length)), el('div', 'cub', cub), n < s.length ? el('div', null, bag(null, 'Ders notunu oku', x.not), x.video ? bag(null, 'Videoyu izle', 'https://www.youtube.com/watch?v=' + x.video, true) : null) : null)];
+  }).sort((a, b) => a[0] - b[0]);
+  const paylas = dug('ikinci', 'Testi paylaş', () => { const url = 'https://farukimya.github.io/coz.html#' + ad, text = t.sinif + ' · ' + t.baslik + ' konu tarama testi'; say('paylas'); if(navigator.share) navigator.share({title: 'FaruKimya', text, url}).catch(() => {}); else open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener'); });
+  ciz(el('h1', null, 'Sonucunuz'), el('div', 'puan', el('strong', null, dg.length + ' / ' + hepsi.length), el('span', null, yl.length ? 'Önce en çok yanlış yaptığınız konunun ders notunu okuyunuz, sonra yanlış sorularınızı yeniden çözünüz.' : 'Bütün soruları doğru çözdünüz.')),
+    el('h2', null, 'Konulara göre'), ...satir.map(x => x[1]),
+    yl.length ? el('div', 'yl', el('h2', null, 'Yanlış cevaplarınız'), ...yl.map(i => { const b = dug(null, '', () => { liste = hepsi; soru(i); }); b.append(el('b', null, (i + 1) + '. soru, ' + d.c[i] + ' şıkkı. '), t.sorular[i].yanilgi[d.c[i]]); return b; })) : null,
+    el('div', 'dug', yl.length ? dug('ana', 'Yanlışlarımı yeniden çöz', () => { yl.forEach(i => delete d.c[i]); d.tekrar = true; sakla(); liste = yl; soru(0); }) : null, dug('ikinci', 'Baştan çöz', bastan), paylas, t.pdf ? bag('ikinci', 'PDF olarak indir', t.pdf, true) : null));
+}
+
+addEventListener('hashchange', () => location.reload());
+fetch('test/' + ad + '.json', {cache: 'no-cache'}).then(r => { if(!r.ok) throw 0; return r.json(); }).then(j => {
+  t = j; document.title = t.baslik + ' · Konu Tarama Testi · FaruKimya'; $('ad').textContent = t.baslik; $('don').href = './#' + parseInt(t.sinif, 10);
+  try { d = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){} if(!d.c) d = {c: {}}; giris();
+}).catch(() => ciz(el('h1', null, 'Test açılamadı'), el('p', null, 'Bağlantınızı kontrol ediniz ya da ana sayfadan yeniden açınız.'), bag('ikinci', 'Ana sayfa', './')));
+</script>
+</body>
+</html>
