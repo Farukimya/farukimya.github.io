@@ -36,7 +36,7 @@ label b{float:right;color:var(--sari)}
 <nav><button data-a="1" class="on">1. Tahmin</button><button data-a="2">2. Gözlem</button><button data-a="3">3. Açıklama</button></nav>
 <main>
 <section id="a1" class="on">
-  <div class="soru">Bir asit çözeltisine büretten damla damla baz ekleniyor. Uzun süre renk değişmiyor. Sonra tek bir damla, çözeltinin tamamını renklendiriyor. O damlanın diğerlerinden farkı nedir?</div>
+  <div class="soru">İndikatör içeren bir asit çözeltisine büretten damla damla baz ilave ediliyor. Çözeltinin rengi uzun süre değişmiyor fakat son eklenen bir damla, çözeltinin tamamının renk değiştirmesine neden oluyor. Bu damlanın öncekilerden farkı nedir?</div>
   <p>Erlenmayerde 0,1 M 50 mL asit çözeltisi, bürette 0,1 M NaOH çözeltisi vardır. Sıcaklık 25 °C'dir. Bir damlanın hacmi 0,05 mL kabul edilecektir.</p>
   <p>Grubunuzla tartışınız. Tahminlerinizi işaretleyiniz.</p>
   <div class="kutu kay"><table class="sec yigin"><thead><tr><th>Soru</th><th>Tahmininiz</th></tr></thead><tbody id="tahmin"></tbody></table></div>
@@ -62,7 +62,7 @@ label b{float:right;color:var(--sari)}
 </section>
 <section id="a3">
   <div class="soru">Tahmininiz verilerinizle uyuştu mu?</div>
-  <div class="kutu"><b>O damlanın farkı nedir?</b><p style="margin:6px 0 0">Önceki damlalardaki OH⁻ iyonlarını ortamdaki asit harcar. 50 mL'de asit tükenir. Bundan sonra eklenen damladaki OH⁻ iyonları ortamda kalır. Damla aynıdır fakat onu harcayacak asit kalmamıştır. Renk değişimi bundan kaynaklanır.</p></div>
+  <div class="kutu"><b>Son damlanın farkı nedir?</b><p style="margin:6px 0 0">Önceki damlalardaki OH⁻ iyonları ortamdaki asitle tepkime verir. 50 mL NaOH çözeltisi eklendiğinde asit tükenir. Bundan sonra eklenen damladaki OH⁻ iyonlarıyla tepkime verecek asit kalmadığı için çözelti bazik olur ve renk değişir.</p></div>
   <div class="kutu kay"><table class="yigin"><thead><tr><th>Soru</th><th>Sonuç</th><th>Neden?</th></tr></thead><tbody id="sonuc"></tbody></table></div>
   <div class="izgara"><div class="kutu"><b>pH - eklenen NaOH hacmi</b><canvas id="gr" width="900" height="560" role="img" aria-label="HCl ve CH₃COOH titrasyon eğrileri"></canvas><p class="not" style="margin:6px 0 0">Çizgiler hesaplanan değerler, noktalar sizin ölçümlerinizdir. Renkli şeritler indikatörlerin renk değiştirdiği pH aralıklarıdır.</p></div>
   <div><div class="kutu"><b>Eşdeğerlik noktası</b><p style="margin:6px 0 0">n(H⁺) = n(OH⁻)<br><b>M<sub>A</sub> · td · V<sub>A</sub> = M<sub>B</sub> · td · V<sub>B</sub></b><br>0,1 · 1 · 50 = 0,1 · 1 · V<sub>B</sub> ⇒ V<sub>B</sub> = 50 mL</p><p style="margin-bottom:0">Zayıf asitte de aynı hacim gerekir. CH₃COOH moleküllerinin az bir kısmı iyonlaşır fakat OH⁻ iyonları H⁺ iyonlarını harcadıkça denge ürünler yönüne kayar ve asidin tamamı tepkime verir.</p></div>
