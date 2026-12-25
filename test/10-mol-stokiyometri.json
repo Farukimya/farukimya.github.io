@@ -1,0 +1,443 @@
+{
+ "ad": "10-mol-stokiyometri",
+ "baslik": "Mol ve Stokiyometri",
+ "sinif": "10. Sınıf",
+ "tur": "Konu Tarama Testi",
+ "kod": "KİM.10.1.4 · 10.1.5 · 10.1.6 · 10.1.7",
+ "sure": 18,
+ "pdf": "dosya/FaruKimya_10_Konu_Tarama_Mol_ve_Stokiyometri.pdf",
+ "merak": "10 gram hidrojen gazı ile 10 gram altının kütleleri eşit olduğu hâlde içerdikleri atom sayıları birbirinden çok farklıdır. Bu farklılığın nedeni nedir?",
+ "konular": {
+  "mol": {
+   "ad": "Mol, kütle ve tanecik sayısı",
+   "not": "oku.html#FaruKimya_10_Ders1_Kimyasal_Denklemler"
+  },
+  "denklem": {
+   "ad": "Denklem denkleştirme",
+   "not": "oku.html#FaruKimya_10_Ders1_Kimyasal_Denklemler"
+  },
+  "stok": {
+   "ad": "Stokiyometrik hesaplamalar",
+   "not": "oku.html#FaruKimya_10_Ders1_Kimyasal_Denklemler"
+  },
+  "verim": {
+   "ad": "Sınırlayıcı bileşen ve yüzde verim",
+   "not": "oku.html#FaruKimya_10_Ders2_Sinirlayici_Bilesen_ve_Verim"
+  }
+ },
+ "sorular": [
+  {
+   "konu": "mol",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "Bir mutfakta bulunan bazı maddelerin kütleleri aşağıdaki tabloda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "Madde",
+       "Kütle (g)"
+      ],
+      [
+       "Demir (Fe)",
+       "1120"
+      ],
+      [
+       "Şeker (C₁₂H₂₂O₁₁)",
+       "342"
+      ],
+      [
+       "Su (H₂O)",
+       "180"
+      ],
+      [
+       "Tuz (NaCl)",
+       "116"
+      ]
+     ]
+    },
+    {
+     "p": "Bu maddelerin mol sayılarının büyükten küçüğe sıralanışı aşağıdakilerden hangisidir? (H: 1, C: 12, O: 16, Na: 23, Cl: 35, Fe: 56)"
+    }
+   ],
+   "sik": [
+    "Demir > Su > Tuz > Şeker",
+    "Demir > Şeker > Su > Tuz",
+    "Su > Demir > Tuz > Şeker",
+    "Şeker > Demir > Su > Tuz",
+    "Su > Tuz > Demir > Şeker"
+   ],
+   "neden": "Mol sayısı, kütlenin mol kütlesine bölünmesiyle bulunur. Demir 1120 / 56 = 20 mol, su 180 / 18 = 10 mol, tuz 116 / 58 = 2 mol, şeker ise 342 / 342 = 1 moldür.",
+   "yanilgi": {
+    "B": "Bu sıralama maddelerin kütlelerine göre yapılmıştır. Şekerin kütlesi suya göre daha büyüktür fakat mol kütlesi 342 g/mol olduğu için mol sayısı yalnız 1'dir.",
+    "C": "Bu sıralama maddelerin mol kütlelerine göre küçükten büyüğe yapılmıştır. Suyun mol kütlesi en küçüktür fakat demir 20 mol, su ise 10 moldür.",
+    "D": "Bu sıralamada şekerin mol kütlesinin büyük olması dikkate alınmamıştır. 342 g şeker 1 moldür.",
+    "E": "Demirin mol sayısı 1120 / 56 = 20 olduğundan demir ilk sırada yer alır. Su 10 mol, tuz ise 2 moldür."
+   }
+  },
+  {
+   "konu": "mol",
+   "cevap": "B",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "Toplam 1,2 mol atom içeren amonyak (NH₃) örneği kaç moldür?"
+    }
+   ],
+   "sik": [
+    "0,25",
+    "0,3",
+    "0,4",
+    "1,2",
+    "4,8"
+   ],
+   "neden": "1 mol NH₃, 1 mol N ve 3 mol H olmak üzere toplam 4 mol atom içerir. Buna göre 1,2 / 4 = 0,3 mol NH₃ vardır.",
+   "yanilgi": {
+    "A": "0,25 değeri, 1 mol atom içeren NH₃ örneğinin mol sayısıdır. Soruda ise toplam atom miktarı 1,2 moldür.",
+    "C": "1,2 değeri yalnız hidrojen atomlarının sayısı olan 3'e bölünmüştür. Azot atomu da dikkate alınmalıdır.",
+    "D": "Atomların mol sayısı ile moleküllerin mol sayısı eşit kabul edilmiştir. Her NH₃ molekülünde 4 atom vardır.",
+    "E": "Bölme yerine çarpma yapılmıştır. 4,8 mol NH₃ örneği 19,2 mol atom içerir."
+   }
+  },
+  {
+   "konu": "mol",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "Helyum (He), metan (CH₄) ve kükürt dioksit (SO₂) gazlarından 16'şar gram alınıyor."
+    },
+    {
+     "p": "Bu örneklerin mol sayılarının ve toplam atom sayılarının büyükten küçüğe sıralanışı aşağıdakilerden hangisinde doğru verilmiştir? (H: 1, He: 4, C: 12, O: 16, S: 32)"
+    }
+   ],
+   "sikBaslik": [
+    "Mol sayısı",
+    "Toplam atom sayısı"
+   ],
+   "sik": [
+    [
+     "He > CH₄ > SO₂",
+     "He > CH₄ > SO₂"
+    ],
+    [
+     "SO₂ > CH₄ > He",
+     "SO₂ > CH₄ > He"
+    ],
+    [
+     "He > CH₄ > SO₂",
+     "CH₄ > He > SO₂"
+    ],
+    [
+     "He = CH₄ = SO₂",
+     "CH₄ > SO₂ > He"
+    ],
+    [
+     "CH₄ > He > SO₂",
+     "CH₄ > He > SO₂"
+    ]
+   ],
+   "neden": "16 g örneklerde 4 mol He, 1 mol CH₄ ve 0,25 mol SO₂ bulunur. Bir CH₄ molekülünde 5, bir SO₂ molekülünde 3 atom olduğundan atom miktarları sırasıyla 4 mol, 5 mol ve 0,75 moldür.",
+   "yanilgi": {
+    "A": "Mol sayılarının sıralanışı doğrudur fakat metan molekülünde 5 atom bulunduğu için 1 mol CH₄, 4 mol He atomundan daha fazla atom içerir.",
+    "B": "Bu sıralama maddelerin mol kütlelerine göre yapılmıştır. Eşit kütlede alınan maddelerden mol kütlesi büyük olanın mol sayısı daha küçüktür.",
+    "D": "Eşit kütle, eşit mol sayısı anlamına gelmez. Maddelerin mol kütleleri farklı olduğu için mol sayıları da farklıdır.",
+    "E": "Atom sayılarının sıralanışı doğrudur fakat mol sayısı en büyük olan madde, mol kütlesi en küçük olan helyumdur."
+   }
+  },
+  {
+   "konu": "mol",
+   "cevap": "E",
+   "kol": 2,
+   "govde": [
+    {
+     "p": "Efervesan bir C vitamini tabletinde 0,88 g askorbik asit (C₆H₈O₆) bulunmaktadır."
+    },
+    {
+     "p": "Buna göre tabletteki askorbik asit molekülü sayısı kaçtır? (H: 1, C: 12, O: 16; Avogadro sayısı: 6,02·10²³)"
+    }
+   ],
+   "sik": [
+    "0,005",
+    "6,02·10²¹",
+    "1,806·10²²",
+    "3,01·10²³",
+    "3,01·10²¹"
+   ],
+   "neden": "Askorbik asidin mol kütlesi 176 g/mol'dür. 0,88 / 176 = 0,005 mol askorbik asit, 0,005 · 6,02·10²³ = 3,01·10²¹ tane molekül içerir.",
+   "yanilgi": {
+    "A": "0,005 değeri askorbik asidin mol sayısıdır. Molekül sayısı için Avogadro sayısı ile çarpılması gerekir.",
+    "B": "Bu değer 0,01 mol maddedeki molekül sayısıdır. Tablette ise 0,005 mol askorbik asit vardır.",
+    "C": "Bu değer tabletteki karbon atomlarının sayısıdır. Her molekülde 6 karbon atomu bulunur, soruda ise molekül sayısı istenmektedir.",
+    "D": "Bu değer 0,5 mol maddedeki molekül sayısıdır. 0,88 / 176 işleminin sonucu 0,005'tir."
+   }
+  },
+  {
+   "konu": "mol",
+   "cevap": "C",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "0,2 mol X₂O₃ bileşiğinin kütlesi 32 g'dır."
+    },
+    {
+     "p": "Buna göre X elementinin mol kütlesi kaç g/mol'dür? (O: 16)"
+    }
+   ],
+   "sik": [
+    "28",
+    "48",
+    "56",
+    "112",
+    "160"
+   ],
+   "neden": "Bileşiğin mol kütlesi 32 / 0,2 = 160 g/mol'dür. 1 mol bileşikteki oksijenin kütlesi 3 · 16 = 48 g olduğundan 2 mol X atomunun kütlesi 112 g, X'in mol kütlesi ise 56 g/mol'dür.",
+   "yanilgi": {
+    "A": "112 değeri 2 yerine 4'e bölünmüştür. Bileşiğin formülünde 2 tane X atomu vardır.",
+    "B": "48 değeri, 1 mol bileşikteki oksijenin kütlesidir. Bu değerin 160'tan çıkarılması gerekir.",
+    "D": "112 değeri 2 mol X atomunun kütlesidir. Mol kütlesi için 2'ye bölünmesi gerekir.",
+    "E": "160 değeri X₂O₃ bileşiğinin mol kütlesidir. Soruda X elementinin mol kütlesi istenmektedir."
+   }
+  },
+  {
+   "konu": "mol",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "Bakır; kuprit (Cu₂O), tenorit (CuO) ve kovelin (CuS) minerallerinden elde edilebilir."
+    },
+    {
+     "p": "Bu minerallerin her birinden ayrı ayrı 128 g bakır elde etmek için gereken mineral kütleleri arasındaki ilişki aşağıdakilerden hangisidir? (O: 16, S: 32, Cu: 64)"
+    }
+   ],
+   "sik": [
+    "Cu₂O > CuO > CuS",
+    "CuS > CuO > Cu₂O",
+    "CuO > CuS > Cu₂O",
+    "Cu₂O = CuO = CuS",
+    "CuS > Cu₂O > CuO"
+   ],
+   "neden": "128 g bakır 2 moldür. Bunun için 1 mol Cu₂O (144 g), 2 mol CuO (160 g) veya 2 mol CuS (192 g) gerekir.",
+   "yanilgi": {
+    "A": "Cu₂O bileşiğinin mol kütlesi en büyüktür fakat 1 molü 2 mol bakır içerir. Bu nedenle gereken kütle en az Cu₂O'da olur.",
+    "C": "CuO ve CuS bileşiklerinin her birinden 2 mol gerekir. CuS'nin mol kütlesi daha büyük olduğu için gereken kütlesi de daha büyüktür.",
+    "D": "Elde edilen bakır kütlesi eşittir fakat minerallerin kütlece bakır oranları farklı olduğu için gereken mineral kütleleri eşit olmaz.",
+    "E": "CuS en büyük kütleye sahiptir fakat Cu₂O'nun gereken kütlesi (144 g) CuO'nun gereken kütlesinden (160 g) küçüktür."
+   }
+  },
+  {
+   "konu": "denklem",
+   "cevap": "D",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Nitrik asit üretiminin ilk basamağında gerçekleşen tepkime aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)"
+     ]
+    },
+    {
+     "p": "Bu tepkimede,"
+    },
+    {
+     "l": [
+      "I. toplam atom sayısı",
+      "II. toplam molekül sayısı",
+      "III. toplam kütle"
+     ]
+    },
+    {
+     "p": "niceliklerinden hangileri korunur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "neden": "Kimyasal tepkimelerde atomların türü ve sayısı değişmediği için toplam atom sayısı ve toplam kütle korunur. Bu tepkimede 9 molekül harcanırken 10 molekül oluştuğundan molekül sayısı korunmaz.",
+   "yanilgi": {
+    "A": "Atom sayısı korunur fakat atomların türü ve sayısı değişmediği için toplam kütle de korunur.",
+    "B": "Tepkimede 4 + 5 = 9 molekül harcanırken 4 + 6 = 10 molekül oluşur. Bu nedenle molekül sayısı korunmaz.",
+    "C": "Atom sayısı korunur fakat molekül sayısı 9'dan 10'a çıktığı için korunmaz.",
+    "E": "Atom sayısı ve kütle korunur fakat molekül sayısının korunması zorunlu değildir. Bu tepkimede molekül sayısı artar."
+   }
+  },
+  {
+   "konu": "denklem",
+   "cevap": "E",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "2X + 9O₂ → 6CO₂ + 6H₂O"
+    },
+    {
+     "p": "Yukarıda denkleştirilmiş olarak verilen tepkimede X ile gösterilen madde aşağıdakilerden hangisidir?"
+    }
+   ],
+   "sik": [
+    "C₂H₆",
+    "C₃H₈",
+    "C₃H₆O",
+    "C₆H₁₂",
+    "C₃H₆"
+   ],
+   "neden": "Ürünlerde 6 C, 12 H ve 18 O atomu vardır. Girenlerdeki 9 O₂ molekülü 18 O atomu içerdiğinden X oksijen içermez. 2 tane X molekülünde 6 C ve 12 H bulunduğuna göre X, C₃H₆'dır.",
+   "yanilgi": {
+    "A": "C₂H₆ kullanıldığında girenlerde 4 C atomu bulunur. Ürünlerde ise 6 C atomu vardır.",
+    "B": "C₃H₈ kullanıldığında girenlerde 16 H atomu bulunur. Ürünlerde ise 12 H atomu vardır.",
+    "C": "Ürünlerdeki 18 O atomunun tamamı 9 O₂ molekülünden gelir. Bu nedenle X maddesi oksijen içermez.",
+    "D": "C₆H₁₂, 2 tane X molekülündeki toplam atom sayısını gösterir. X'in katsayısı 2 olduğu için atom sayılarının 2'ye bölünmesi gerekir."
+   }
+  },
+  {
+   "konu": "stok",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "Amonyak üretim tepkimesi aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "N₂(g) + 3H₂(g) → 2NH₃(g)"
+     ]
+    },
+    {
+     "p": "Bu denklemle ilgili aşağıdaki yorumlardan hangisi **yanlıştır**? (H: 1, N: 14)"
+    }
+   ],
+   "sik": [
+    "1 molekül N₂, 3 molekül H₂ ile tepkime verir.",
+    "1 g N₂, 3 g H₂ ile tepkime verir.",
+    "28 g N₂, 6 g H₂ ile tepkime verir.",
+    "2 mol NH₃ oluşması için 3 mol H₂ harcanır.",
+    "28 g N₂ tamamen harcandığında 34 g NH₃ oluşur."
+   ],
+   "neden": "Denklemdeki katsayılar kütle oranını değil, molekül ve mol sayılarının oranını gösterir. 1 mol (28 g) N₂, 3 mol (6 g) H₂ ile tepkime verir.",
+   "yanilgi": {
+    "A": "Bu yorum doğrudur. Katsayılar, tepkime veren moleküllerin sayıca oranını gösterir.",
+    "C": "Bu yorum doğrudur. 28 g N₂ 1 mol, 6 g H₂ ise 3 moldür.",
+    "D": "Bu yorum doğrudur. Denklemde 3 mol H₂ harcandığında 2 mol NH₃ oluşur.",
+    "E": "Bu yorum doğrudur. 1 mol N₂ harcandığında 2 mol, yani 34 g NH₃ oluşur."
+   }
+  },
+  {
+   "konu": "stok",
+   "cevap": "C",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "20 g bakır-çinko karışımı yeterli miktarda HCl çözeltisine ekleniyor. Bakır HCl ile tepkime vermez fakat çinko aşağıdaki tepkimeyi verir."
+    },
+    {
+     "l": [
+      "Zn(k) + 2HCl(suda) → ZnCl₂(suda) + H₂(g)"
+     ]
+    },
+    {
+     "p": "Tepkime sonunda 0,2 mol H₂ gazı oluştuğuna göre karışımdaki bakır kaç gramdır? (Zn: 65)"
+    }
+   ],
+   "sik": [
+    "3",
+    "6,5",
+    "7",
+    "13",
+    "20"
+   ],
+   "neden": "Denkleme göre 0,2 mol H₂ oluşması için 0,2 mol Zn harcanır. Çinkonun kütlesi 0,2 · 65 = 13 g olduğundan karışımda 20 − 13 = 7 g bakır vardır.",
+   "yanilgi": {
+    "A": "Çinkonun kütlesi 0,2 · 65 = 13 g'dır. Bu değer 20 g'dan çıkarıldığında 7 g bakır bulunur.",
+    "B": "6,5 g, 0,1 mol çinkonun kütlesidir. Denkleme göre harcanan çinkonun mol sayısı, oluşan H₂'nin mol sayısına eşittir.",
+    "D": "13 g, karışımdaki çinkonun kütlesidir. Soruda bakırın kütlesi istenmektedir.",
+    "E": "20 g karışımın toplam kütlesidir. Gaz çıkışı, karışımda çinko bulunduğunu gösterir."
+   }
+  },
+  {
+   "konu": "verim",
+   "cevap": "D",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "Kapalı bir kapta 0,6 mol SO₂ ve 0,4 mol O₂ gazları aşağıdaki denkleme göre tam verimle tepkime veriyor."
+    },
+    {
+     "l": [
+      "2SO₂(g) + O₂(g) → 2SO₃(g)"
+     ]
+    },
+    {
+     "p": "Buna göre tepkime sonunda kapta toplam kaç mol gaz bulunur?"
+    }
+   ],
+   "sik": [
+    "0,1",
+    "0,4",
+    "0,6",
+    "0,7",
+    "1,0"
+   ],
+   "neden": "0,6 mol SO₂ tamamen harcanırken 0,3 mol O₂ harcanır ve 0,6 mol SO₃ oluşur. Artan 0,1 mol O₂ ile birlikte kapta 0,7 mol gaz bulunur.",
+   "yanilgi": {
+    "A": "0,1 mol yalnız artan O₂ gazının miktarıdır. Oluşan 0,6 mol SO₃ gazı da kapta bulunur.",
+    "B": "0,4 mol başlangıçtaki O₂ miktarıdır. Tepkime sonunda kapta 0,6 mol SO₃ ve 0,1 mol O₂ bulunur.",
+    "C": "0,6 mol yalnız oluşan SO₃ gazının miktarıdır. Artan 0,1 mol O₂ gazı da toplama eklenmelidir.",
+    "E": "1,0 mol başlangıçtaki toplam gaz miktarıdır. Bu tepkimede gaz mol sayısı azalır."
+   }
+  },
+  {
+   "konu": "verim",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "8 g kalsiyum metalinin yeterli miktarda su ile tepkimesinden 0,3 g H₂ gazı elde ediliyor."
+    },
+    {
+     "l": [
+      "Ca(k) + 2H₂O(s) → Ca(OH)₂(suda) + H₂(g)"
+     ]
+    },
+    {
+     "p": "Bu tepkimenin teorik verimi ve yüzde verimi aşağıdakilerden hangisinde doğru verilmiştir? (H: 1, Ca: 40)"
+    }
+   ],
+   "sikBaslik": [
+    "Teorik verim",
+    "Yüzde verim"
+   ],
+   "sik": [
+    [
+     "0,4 g H₂",
+     "%75"
+    ],
+    [
+     "0,3 g H₂",
+     "%100"
+    ],
+    [
+     "0,2 g H₂",
+     "%150"
+    ],
+    [
+     "0,4 g H₂",
+     "%25"
+    ],
+    [
+     "0,8 g H₂",
+     "%37,5"
+    ]
+   ],
+   "neden": "8 / 40 = 0,2 mol Ca tamamen harcandığında 0,2 mol, yani 0,4 g H₂ oluşması beklenir. Yüzde verim (0,3 / 0,4) · 100 = %75 olur.",
+   "yanilgi": {
+    "B": "0,3 g elde edilen miktar, yani gerçek verimdir. Teorik verim denklem kullanılarak hesaplanır.",
+    "C": "0,2 değeri H₂ gazının mol sayısıdır. Kütlesi 0,2 · 2 = 0,4 g'dır.",
+    "D": "Teorik verim doğrudur fakat %25, elde edilemeyen kısmın oranıdır. Yüzde verim 0,3 / 0,4 oranından bulunur.",
+    "E": "Ca ile H₂O arasındaki 1 : 2 oranı H₂ için kullanılmıştır. 1 mol Ca harcandığında 1 mol H₂ oluşur."
+   }
+  }
+ ]
+}
