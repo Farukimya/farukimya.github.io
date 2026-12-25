@@ -1,7 +1,7 @@
 {
   "name": "FaruKimya",
   "short_name": "FaruKimya",
-  "description": "9, 10, 11. sınıf kimya: yazılılar, özetler, soru çözümleri, videolar. Her öğrencide bir cevher var.",
+  "description": "9, 10, 11. sınıf kimya: yazılılar, özetler, soru çözümleri, videolar. Her öğrenci bir cevherdir.",
   "lang": "tr",
   "start_url": "./",
   "scope": "./",
