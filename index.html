@@ -102,7 +102,8 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 .rol{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 14px;padding:12px 14px;border-radius:14px;background:#fff;color:#16324f;font-weight:600}
 .rol span{flex:1 1 220px}.rol button{font:inherit;font-weight:700;padding:9px 14px;border:0;border-radius:10px;background:#0c5b6b;color:#fff;cursor:pointer}
 /* Söz: taş kesimi yazı (ikon/soz.svg?2), üzerinden ara sıra ışık geçer */
-.marka>div{flex:1;min-width:0}.soz{position:relative;max-width:400px;margin-top:3px}.marka .soz img{display:block;width:100%;height:auto;border-radius:0;box-shadow:none}
+.soz{position:relative;max-width:400px;margin:14px auto 0}.soz img{display:block;width:100%;height:auto}
+@media(min-width:680px){.ana header .ic{display:flex;align-items:center;justify-content:space-between;gap:28px}.ana .marka{flex:none}.ana .soz{flex:0 1 470px;margin:0}}
 .soz::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.75) 50%,transparent 58%) 160% 0/250% 100% no-repeat;-webkit-mask:url(ikon/soz.svg?2) 0 0/100% 100%;mask:url(ikon/soz.svg?2) 0 0/100% 100%;animation:isik 7s ease-in-out 1s infinite}
 @keyframes isik{0%{background-position:160% 0}30%,100%{background-position:-60% 0}}
 @media(prefers-reduced-motion:reduce){.soz::after{display:none}}
@@ -120,7 +121,7 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 </style>
 </head>
 <body class="ana">
-<header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem192.png" alt=""><div><b>Faru<i>Kimya</i></b><div class="soz"><img src="ikon/soz.svg?2" alt="Her öğrenci bir cevherdir" width="2188" height="236"></div></div></a></div></header>
+<header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem192.png" alt=""><div><b>Faru<i>Kimya</i></b></div></a><div class="soz"><img src="ikon/soz.svg?2" alt="Her öğrenci bir cevherdir" width="2188" height="236"></div></div></header>
 <nav class="gezin gizli" id="gezin"><div class="ic"></div></nav>
 <main class="ic">
   <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Konu arayınız: gazlar, iyonik bağ…" aria-label="Konu ara" autocomplete="off"></div>
