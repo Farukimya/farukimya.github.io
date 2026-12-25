@@ -88,6 +88,12 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 @media(min-width:760px){.ana .marka img{width:92px;height:92px}.ana .marka b{font-size:42px}.ana .marka span{font-size:18px}}
 .rol{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 14px;padding:12px 14px;border-radius:14px;background:#fff;color:#16324f;font-weight:600}
 .rol span{flex:1 1 220px}.rol button{font:inherit;font-weight:700;padding:9px 14px;border:0;border-radius:10px;background:#0c5b6b;color:#fff;cursor:pointer}
+/* Bildirim izni */
+.izin{margin:14px 0;padding:16px;border-radius:14px;background:#fff;color:#16324f;border:1px solid var(--cizgi);box-shadow:0 4px 16px rgba(8,36,58,.15)}
+.izin>b{font-size:18px}.izin p{margin:4px 0 10px}.izin small{display:block;margin-top:10px;color:#51657a}.izin small a{color:#0c5b6b}
+.izinsec,.izindug{display:flex;flex-wrap:wrap;gap:8px}.izindug{margin-top:12px}
+.izin button{font:inherit;font-weight:700;padding:10px 15px;border-radius:10px;border:2px solid #c9d6e0;background:#fff;color:#16324f;cursor:pointer}
+.izin button.on{border-color:#0c5b6b;background:#e3f2f4}.izin #izinAc{background:#0c5b6b;border-color:#0c5b6b;color:#fff}.izin #izinAc:disabled{opacity:.45;cursor:default}.izin .ikinci{border-color:transparent;font-weight:600}
 </style>
 </head>
 <body class="ana">
@@ -101,20 +107,27 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
   <div id="sayfa"></div>
   <div class="aksiyon" id="aksiyon">
     <button class="btn-yukle gizli" id="yukle">Telefona yükle</button>
-    <button class="btn-bildir gizli" id="bildir">Yeni yazılılardan haberdar ol</button>
+    <button class="btn-bildir gizli" id="bildir">Bildirim al</button>
     <a class="btn-yt" href="https://www.youtube.com/@FaruKimya?sub_confirmation=1" target="_blank" rel="noopener">YouTube'da abone ol</a>
     <a class="btn-ig" href="https://www.instagram.com/dr.chemy/" target="_blank" rel="noopener">Instagram'da takip et</a>
   </div>
-  <div class="ios gizli" id="ios">iPhone'da: Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz.</div>
+  <div class="ios gizli" id="ios">iPhone'da: Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.</div>
+  <div class="izin gizli" id="izin" role="region" aria-labelledby="izinBaslik">
+    <b id="izinBaslik">Yeni dosya ve duyurulardan haberdar olunuz</b>
+    <p id="izinMetin">Haftada en çok bir iki bildirim gönderilir. Size uygun olanı seçiniz:</p>
+    <div class="izinsec" id="izinSec"></div>
+    <div class="izindug"><button id="izinAc" type="button" disabled>Bildirimleri aç</button><button id="izinKapat" type="button" class="ikinci">Şimdi değil</button></div>
+    <small>Adınız ve iletişim bilginiz istenmez, bildirimleri istediğiniz an kapatabilirsiniz. <a href="gizlilik.html">Gizlilik</a></small>
+  </div>
 </main>
 <footer><div class="ic">
   © 2026 FaruKimya · <a href="https://www.youtube.com/@FaruKimya" target="_blank" rel="noopener">youtube.com/@FaruKimya</a> · <a href="https://www.instagram.com/dr.chemy/" target="_blank" rel="noopener">instagram.com/dr.chemy</a><br>
-  Üyelik yoktur; adınız ve iletişim bilginiz istenmez.<span id="sayimNotu"></span><br>
+  Üyelik yoktur; adınız ve iletişim bilginiz istenmez.<span id="sayimNotu"></span> <a href="gizlilik.html">Gizlilik</a><br>
   Kişisel çalışma ve sınıf içi kullanım içindir. Çoğaltılıp dağıtılması kesinlikle yasaktır.
 </div></footer>
 <script>
-// Bildirim servisi kimliği (OneSignal). Hesap açılınca doldurulur; boşken bildirim düğmesi görünmez.
-const BILDIRIM_APP_ID = '';
+// Bildirim servisi kimliği (OneSignal). Boşken bildirim düğmesi görünmez.
+const BILDIRIM_APP_ID = '77448be1-0f48-4fd3-a315-3a4cc62617a4';
 
 // Sayaç (GoatCounter kodu). Çerez ve kişisel veri tutulmaz; boşken hiçbir şey sayılmaz ve rol sorusu görünmez.
 const SAYAC = 'farukimya';
@@ -283,7 +296,7 @@ function ciz(){
 window.addEventListener('hashchange', () => {
   $('aranan').value = ''; ciz(); scrollTo(0, 0);
   const k = location.hash.slice(1);
-  if(BOLUM[k]){ localStorage.setItem('sinif', k); if(window.OneSignal && OneSignal.User) OneSignal.User.addTag('sinif', k); }
+  if(BOLUM[k]){ localStorage.setItem('sinif', k); }
 });
 $('aranan').addEventListener('input', ciz);
 
@@ -316,21 +329,57 @@ const iosCihaz = /iphone|ipad|ipod/i.test(navigator.userAgent);
 const yuklu = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
 if(iosCihaz && !yuklu) $('ios').classList.remove('gizli');
 
-if('serviceWorker' in navigator && !BILDIRIM_APP_ID) navigator.serviceWorker.register('sw.js');
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 
-// Bildirimler: sınıfa göre etiket, yalnız o sınıfın duyurusu gider
-if(BILDIRIM_APP_ID){
-  const sc = document.createElement('script'); sc.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js'; sc.defer = true; document.head.append(sc);
-  window.OneSignalDeferred = window.OneSignalDeferred || [];
-  OneSignalDeferred.push(async OneSignal => {
-    await OneSignal.init({ appId: BILDIRIM_APP_ID, serviceWorkerPath: 'OneSignalSDKWorker.js' });
-    $('bildir').classList.remove('gizli');
-    $('bildir').addEventListener('click', async () => {
-      await OneSignal.Notifications.requestPermission();
-      OneSignal.User.addTag('sinif', localStorage.getItem('sinif') || 'hepsi');
-      $('bildir').textContent = 'Bildirimler açık';
+// Bildirimler: kişi grubunu seçer, yalnız o grubun bildirimi gider (OneSignal etiketi: grup).
+// Servis, kişi seçim yapmadan yüklenmez; istemeyen ziyaretçi için dışarıya istek gitmez.
+const GRUP = {9: '9. sınıf', 10: '10. sınıf', 11: '11. sınıf', yks: 'TYT-AYT', ogretmen: 'Öğretmenim'};
+if(BILDIRIM_APP_ID && 'Notification' in window && 'PushManager' in window && 'serviceWorker' in navigator){
+  let servis = null, secili = localStorage.getItem('bildirimGrubu');
+  const acikMi = () => localStorage.getItem('bildirim') === 'acik' && Notification.permission === 'granted';
+  const servisiYukle = () => servis || (servis = new Promise((tamam, hata) => {
+    const sc = document.createElement('script'); sc.src = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js'; sc.onerror = () => { servis = null; hata(new Error('yüklenemedi')); };
+    window.OneSignalDeferred = window.OneSignalDeferred || [];
+    OneSignalDeferred.push(async S => {
+      try { await S.init({appId: BILDIRIM_APP_ID, serviceWorkerPath: 'push/onesignal/OneSignalSDKWorker.js', serviceWorkerParam: {scope: '/push/onesignal/'}}); tamam(S); } catch(h){ hata(h); }
     });
+    document.head.append(sc);
+  }));
+  const metin = s => { $('izinMetin').textContent = s; };
+  const tazele = () => {
+    const a = acikMi();
+    $('bildir').textContent = a ? 'Bildirimler açık' : 'Bildirim al';
+    $('izinAc').textContent = a ? 'Seçimi kaydet' : 'Bildirimleri aç'; $('izinKapat').textContent = a ? 'Bildirimleri kapat' : 'Şimdi değil';
+    $('izinSec').querySelectorAll('button').forEach(b => { const on = b.dataset.g === secili; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  };
+  const hazirla = async () => {
+    $('izinAc').disabled = true; if(!secili) return;
+    try { await servisiYukle(); $('izinAc').disabled = false; } catch { metin('Bildirim servisine bağlanılamadı. İnternet bağlantınızı ya da reklam engelleyicinizi kontrol ediniz.'); }
+  };
+  const goster = () => { $('izin').classList.remove('gizli'); tazele(); if(secili) hazirla(); };
+  Object.entries(GRUP).sort((a, b) => (a[0] === 'ogretmen') - (b[0] === 'ogretmen')).forEach(([k, ad]) => {
+    const b = el('button', null, ad); b.type = 'button'; b.dataset.g = k; b.addEventListener('click', () => { secili = k; tazele(); hazirla(); }); $('izinSec').append(b);
   });
+  $('izinAc').addEventListener('click', async () => {
+    try {
+      const S = await servisiYukle(); await S.User.PushSubscription.optIn();
+      if(Notification.permission !== 'granted') return metin(Notification.permission === 'denied' ? 'Bildirim izni kapalı. Tarayıcının site ayarlarından izin verebilirsiniz.' : 'İzin verilmedi. Dilediğiniz zaman yeniden deneyebilirsiniz.');
+      S.User.addTag('grup', secili);
+      const yeni = !acikMi(); localStorage.setItem('bildirim', 'acik'); localStorage.setItem('bildirimGrubu', secili); if(yeni) say('bildirim-acik/' + secili);
+      metin('Bildirimler açıldı: ' + GRUP[secili] + '.'); tazele();
+    } catch { metin('Bildirimler açılamadı. Biraz sonra yeniden deneyiniz.'); }
+  });
+  $('izinKapat').addEventListener('click', async () => {
+    if(!acikMi()){ localStorage.setItem('bildirimSoruldu', '1'); return $('izin').classList.add('gizli'); }
+    try { const S = await servisiYukle(); await S.User.PushSubscription.optOut(); localStorage.setItem('bildirim', 'kapali'); say('bildirim-kapali/' + secili); metin('Bildirimler kapatıldı.'); tazele(); }
+    catch { metin('Bildirimler kapatılamadı. Biraz sonra yeniden deneyiniz.'); }
+  });
+  $('bildir').classList.remove('gizli'); tazele();
+  $('bildir').addEventListener('click', () => { goster(); $('izin').scrollIntoView({behavior: 'smooth', block: 'center'}); });
+  // Telefona yüklendikten hemen sonra ya da yüklü uygulamanın ilk açılışında bir kez sorulur.
+  const sor = () => { if(!acikMi() && !localStorage.getItem('bildirimSoruldu') && Notification.permission !== 'denied'){ $('rol').after($('izin')); goster(); } };
+  window.addEventListener('appinstalled', sor); if(yuklu) sor();
+  if(acikMi()) servisiYukle().catch(() => {}); // abonelik kaydı güncel kalsın
 }
 </script>
 </body>
