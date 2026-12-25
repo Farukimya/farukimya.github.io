@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Çözünürlük Animasyonu · FaruKimya</title>
+<meta name="theme-color" content="#0b1d33">
+<style>
+:root{--lac:#0b1d33;--lac2:#12304f;--tur:#14b8a6;--sari:#facc15;--y:#e6edf5;--g:#a9b8ca;--a:#d9773b;--b:#e2e8f0;--u:#4ade80}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--lac);color:var(--y);font-size:17px;line-height:1.45}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px 18px;max-width:1280px;margin:auto}
+header b{color:var(--sari)}h1{font-size:22px;margin:0}a{color:var(--y)}
+nav{display:flex;gap:8px;max-width:1280px;margin:auto;padding:0 18px}
+button{font:inherit;font-weight:700;border:2px solid transparent;border-radius:12px;padding:11px 14px;background:var(--lac2);color:var(--y);cursor:pointer}
+button.on,nav button.on{background:var(--sari);color:var(--lac)}button:focus-visible{outline:3px solid #fff}button:disabled{opacity:.5;cursor:wait}
+nav button{flex:1}
+main{max-width:1280px;margin:auto;padding:14px 18px 30px}section{display:none}section.on{display:block}
+.soru{background:linear-gradient(90deg,#0f766e,#0e5a75);border-radius:14px;padding:14px 16px;font-size:20px;font-weight:600;margin-bottom:14px}
+.izgara{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}@media(max-width:860px){.izgara{grid-template-columns:1fr}nav button{padding:11px 4px;font-size:15px}}
+canvas{width:100%;display:block;border-radius:14px;background:#071526}
+.kutu{background:var(--lac2);border-radius:14px;padding:14px;margin-bottom:14px}
+.dort{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dort button{background:#1d4468}.dort button.on{background:var(--sari)}
+label{display:block;margin:12px 0 2px;font-weight:600}input[type=range]{width:100%;height:28px;accent-color:var(--sari)}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #2b4d70;padding:8px;text-align:center}th{background:#0e2742;font-size:15px}td:first-child,th:first-child{text-align:left}
+.kay{overflow-x:auto}.sec button{padding:7px 10px;margin:2px;background:#1d4468}.sec button.on{background:var(--sari)}
+.lej span{display:inline-block;margin-right:14px}.lej i{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.not{color:var(--g);font-size:15px}.dogru{color:var(--u);font-weight:700}.yanlis{color:#fda4af;font-weight:700}
+.sayi{display:flex;gap:10px;margin-top:10px}.sayi div{flex:1;background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:15px;color:var(--g)}.sayi b{display:block;font-size:26px;color:var(--y)}
+.sik button{display:block;width:100%;text-align:left;margin:6px 0;background:var(--lac2);font-weight:600}.sik button.on{background:var(--sari)}
+.gos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}.gos div{background:var(--lac2);border-radius:12px;padding:8px;text-align:center;font-size:14px;color:var(--g)}.gos b{display:block;font-size:24px;color:var(--y)}@media(max-width:520px){.gos{grid-template-columns:1fr 1fr}}
+label b{float:right;color:var(--sari)}
+@media(max-width:620px){.yigin,.yigin tbody,.yigin tr,.yigin td{display:block;width:100%}.yigin thead{display:none}.yigin tr{border:1px solid #2b4d70;border-radius:10px;margin-bottom:10px;padding:8px}.yigin td{border:0;padding:5px 4px;text-align:left!important}.yigin td:first-child{font-weight:700;color:var(--sari)}.yigin td[data-b]::before{content:attr(data-b) ": ";color:var(--g);font-size:15px;display:block}}
+.uc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:6px 0 12px}.uc button{background:#1d4468;padding:11px 6px;font-size:16px}.uc button.on{background:var(--sari)}.renk{display:inline-block;width:16px;height:16px;border-radius:50%;border:2px solid #cbd5e1;vertical-align:-3px;margin-right:6px}</style>
+</head>
+<body>
+<header><h1>Faru<b>Kimya</b> · Çözünürlük</h1><a id="indir" href="cozunurluk.html" download>Bilgisayara indir (internetsiz açılır)</a></header>
+<nav><button data-a="1" class="on">1. Tahmin</button><button data-a="2">2. Gözlem</button><button data-a="3">3. Açıklama</button></nav>
+<main>
+<section id="a1" class="on">
+  <div class="soru">Sıcak suda daha fazla şeker çözünür. Suyun sıcaklığı artırıldığında bütün katıların çözünürlüğü artar mı?</div>
+  <p>Deneyde üç katı kullanılacaktır: potasyum nitrat (KNO₃), sodyum klorür (NaCl) ve seryum(III) sülfat (Ce₂(SO₄)₃). Çözünürlük, belirli bir sıcaklıkta 100 g suda çözünebilen en fazla madde miktarıdır.</p>
+  <p>Grubunuzla tartışınız. Tahminlerinizi işaretleyiniz.</p>
+  <div class="kutu kay"><table class="sec yigin"><thead><tr><th>Soru</th><th>Tahmininiz</th></tr></thead><tbody id="tahmin"></tbody></table></div>
+  <button class="on" data-git="2" style="margin-top:8px">Tahminimiz hazır, gözleme geç</button>
+</section>
+<section id="a2">
+  <div class="izgara">
+    <div>
+      <canvas id="kap" width="900" height="560" role="img" aria-label="Isıtıcı üzerindeki beherde çözünme ve ölçüm grafiği"></canvas>
+      <div class="gos"><div><b id="sE"></b>Eklenen katı (g)</div><div><b id="sC"></b>Çözünen (g)</div><div><b id="sD"></b>Dipteki katı (g)</div><div><b id="sW"></b>Su (g)</div></div>
+      <p id="sH" aria-live="polite" style="font-weight:700;margin:10px 2px 14px"></p>
+    </div>
+    <div>
+      <div class="kutu"><b>Katı</b><div class="uc" id="kati"><button data-v="kno">KNO₃</button><button data-v="nacl">NaCl</button><button data-v="ce">Ce₂(SO₄)₃</button></div>
+        <b>Behere ekle</b><div class="uc" id="ekle"><button data-e="10">10 g katı</button><button data-e="50">50 g katı</button><button data-s="50">50 g su</button></div>
+        <label for="T">Sıcaklık <b id="sT"></b></label><input type="range" id="T" min="0" max="60" step="10" value="20">
+        <div class="dort" style="margin-top:8px"><button id="kar" aria-pressed="false">Karıştır</button><button id="bas">Baştan başla</button><button id="olc" class="on" style="grid-column:1/3">Ölç ve tabloya yaz</button></div>
+      </div>
+      <div class="kutu kay" style="max-height:290px;overflow-y:auto"><table><thead><tr><th>Katı</th><th>T (°C)</th><th>Su (g)</th><th>Çözünen (g)</th><th>Çözelti</th></tr></thead><tbody id="veri"><tr><td colspan="5" class="not">Dipte katı kalana kadar ekleyiniz. 0, 20, 40 ve 60 °C'de ölçüm alınız.</td></tr></tbody></table></div>
+      <div class="kutu"><b>Gözlem sırasında dikkat ediniz</b><p style="margin:6px 0 0">Karıştırınca çözünme hızı mı, çözünen miktar mı değişti? 60 °C'deki doymuş KNO₃ çözeltisini soğutunuz ve kabın dibini gözlemleyiniz. Aynı işlemi Ce₂(SO₄)₃ ile tekrarlayınız.</p></div>
+      <button data-git="3">Verilerimiz hazır, açıklamaya geç</button>
+    </div>
+  </div>
+</section>
+<section id="a3">
+  <div class="soru">Tahmininiz verilerinizle uyuştu mu?</div>
+  <div class="kutu"><b>Bütün katıların çözünürlüğü sıcaklıkla artar mı?</b><p style="margin:6px 0 0">Hayır. Çözünürlüğün sıcaklıkla nasıl değiştiği, çözünme sırasındaki enerji değişimine bağlıdır. Çözünmesi ısı alan (endotermik) katıların çözünürlüğü sıcaklık arttıkça artar. Çözünmesi ısı veren (ekzotermik) katıların çözünürlüğü sıcaklık arttıkça azalır.</p></div>
+  <div class="kutu kay"><table class="yigin"><thead><tr><th>Soru</th><th>Sonuç</th><th>Neden?</th></tr></thead><tbody id="sonuc"></tbody></table></div>
+  <div class="izgara"><div class="kutu"><b>Çözünürlük - sıcaklık</b><canvas id="gr" width="900" height="560" role="img" aria-label="KNO₃, NaCl ve Ce₂(SO₄)₃ çözünürlük eğrileri"></canvas><p class="not" style="margin:6px 0 0">Çizgiler kaynaklardaki çözünürlük değerleri, noktalar sizin doymuş çözelti ölçümlerinizdir.</p></div>
+  <div><div class="kutu"><b>Soğutmayla kristallenme</b><p style="margin:6px 0 0">40 °C'de 100 g suda 60 g KNO₃ çözünmüştür. Çözelti 20 °C'ye soğutuluyor. 20 °C'de 100 g su en fazla 31,6 g KNO₃ çözer.<br><b>60 − 31,6 = 28,4 g KNO₃ kristallenir.</b></p></div>
+  <div class="kutu"><b>Doymuş çözeltide denge</b><p style="margin:6px 0 0">Dipte katı bulunan doymuş çözeltide çözünme ve kristallenme durmaz. İkisinin hızı eşit olduğu için çözünen miktar değişmez.</p></div>
+  <div class="kutu"><b>Karıştırma ve su ekleme</b><p style="margin:6px 0 0">Karıştırma yalnız çözünme hızını artırır. Su eklendiğinde çözünen toplam miktar artabilir fakat 100 g suda çözünebilen miktar değişmez.</p></div></div></div>
+  <div class="kutu"><b>Derinleştirme</b><p style="margin:6px 0 8px">KNO₃'ün çözünürlüğü 40 °C'de yaklaşık 64 g/100 g su, 20 °C'de yaklaşık 32 g/100 g sudur. 40 °C'de 200 g su ile hazırlanan doymuş KNO₃ çözeltisi 20 °C'ye soğutulursa kaç gram KNO₃ kristallenir?</p>
+    <div class="sik" id="soru"></div><p id="sbil" class="not" aria-live="polite" style="margin-bottom:0"></p></div>
+  <p class="not">Bu bir modeldir. Ara sıcaklıklardaki değerler, bilinen çözünürlük değerleri arasından hesaplanmıştır. Aşırı doymuş çözelti oluşmadığı kabul edilmiştir. Tanecikler gerçek boyut ve sayıda değildir; hidrat oluşumu gösterilmemiştir.</p>
+</section>
+</main>
+<p style="text-align:center;font:600 14px system-ui,sans-serif;margin:22px 12px 16px"><a style="color:inherit" href="https://farukimya.github.io/" target="_blank" rel="noopener">farukimya.github.io</a> · <a style="color:inherit" href="https://www.youtube.com/@FaruKimya" target="_blank" rel="noopener">youtube.com/@FaruKimya</a></p>
+<script>
+'use strict';
+const $=i=>document.getElementById(i),bir=(x,n=1)=>x.toFixed(n).replace('.',','),W=900,H=560;
+const yaz=(k,n)=>Math.round(n*Math.min(1.5,Math.max(1,600/(k.clientWidth||900))));
+// Çözünürlük (g / 100 g su): [sıcaklık, değer]
+const M={kno:{ad:'KNO₃',r:'#38bdf8',k:'#bfe6fb',i:['#a78bfa','#38bdf8'],s:[[0,13.3],[10,20.9],[20,31.6],[30,45.8],[40,63.9],[50,85.5],[60,110]]},
+nacl:{ad:'NaCl',r:'#4ade80',k:'#f1f5f9',i:['#fbbf24','#4ade80'],s:[[0,35.7],[10,35.8],[20,36],[30,36.3],[40,36.6],[50,37],[60,37.3]]},
+ce:{ad:'Ce₂(SO₄)₃',r:'#fb923c',k:'#fde3c4',i:['#fb923c','#fde047'],s:[[0,21.4],[20,9.84],[30,7.24],[40,5.63],[60,3.87]]}};
+function coz(m,T){const s=M[m].s;for(let i=1;i<s.length;i++)if(T<=s[i][0]){const[a,p]=s[i-1],[b,q]=s[i];return p*(q/p)**((T-a)/(b-a))}return s[s.length-1][1]}
+const d={m:'kno',e:0,c:0,su:100,T:20,hT:20,kar:false,aci:0,dus:[]},ENC=240;
+const P=Array.from({length:150},(_,i)=>({x:Math.random(),y:Math.random(),a:Math.random()*7,t:i%2}));
+const doy=()=>coz(d.m,d.T)*d.su/100,hedef=()=>Math.min(d.e,doy()),durgun=()=>Math.abs(d.c-hedef())<.02&&Math.abs(d.T-d.hT)<.01&&!d.dus.length;
+function sifirla(){d.e=d.c=0;d.su=100;d.dus=[];d.T=d.hT;$('kati').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===d.m))}
+$('kati').addEventListener('click',e=>{if(e.target.dataset.v){d.m=e.target.dataset.v;sifirla()}});
+$('bas').addEventListener('click',()=>{$('T').value=d.hT=20;d.kar=false;karis();sifirla()});
+function karis(){$('kar').classList.toggle('on',d.kar);$('kar').setAttribute('aria-pressed',d.kar);$('kar').textContent=d.kar?'Karıştırmayı durdur':'Karıştır'}
+$('kar').addEventListener('click',()=>{d.kar=!d.kar;karis()});
+$('T').addEventListener('input',e=>{d.hT=+e.target.value;$('sT').textContent=d.hT+' °C'});
+$('ekle').addEventListener('click',e=>{const g=+e.target.dataset.e,s=+e.target.dataset.s;if(s)d.su=Math.min(200,d.su+s);else if(g){const n=Math.min(g,ENC-d.e);d.e+=n;for(let i=0;i<n/2;i++)d.dus.push({x:.25+Math.random()*.5,y:-Math.random()*90})}});
+const olcum=[];
+$('olc').addEventListener('click',()=>{if(!durgun()){uyari=2.5;return}if(!d.e)return;const o={m:d.m,T:d.hT,su:d.su,c:d.c,d:d.e-d.c>.05};if(!olcum.some(x=>x.m===o.m&&x.T===o.T&&x.su===o.su&&Math.abs(x.c-o.c)<.05&&x.d===o.d))olcum.push(o);
+  const sr=Object.keys(M);olcum.sort((x,y)=>sr.indexOf(x.m)-sr.indexOf(y.m)||x.T-y.T||x.su-y.su||x.c-y.c);$('veri').innerHTML=olcum.map(o=>`<tr><td>${M[o.m].ad}</td><td>${o.T}</td><td>${o.su}</td><td>${bir(o.c)}</td><td>${o.d?'Doymuş, dipte katı var':'Dipte katı yok'}</td></tr>`).join('')});
+let uyari=0;
+const c=$('kap').getContext('2d');
+function eksen(c,X,Y,F,x0,y0,x1){c.font='600 '+F+'px system-ui,sans-serif';c.lineWidth=1;for(let p=0;p<=120;p+=20){c.strokeStyle='#1d3d5e';c.beginPath();c.moveTo(x0,Y(p));c.lineTo(x1,Y(p));c.stroke();c.fillStyle='#a9b8ca';c.textAlign='right';c.fillText(p,x0-8,Y(p)+F*.35)}for(let v=0;v<=60;v+=20){c.strokeStyle='#1d3d5e';c.beginPath();c.moveTo(X(v),Y(120));c.lineTo(X(v),y0);c.stroke();c.fillStyle='#a9b8ca';c.textAlign='center';c.fillText(v,X(v),y0+F+8)}c.strokeStyle='#e6edf5';c.lineWidth=3;c.beginPath();c.moveTo(x0,Y(120)-12);c.lineTo(x0,y0);c.lineTo(x1+8,y0);c.stroke();c.fillStyle='#e6edf5';c.textAlign='left';c.fillText('g / 100 g su',x0-34,Y(120)-22);c.textAlign='right';c.fillText('Sıcaklık (°C)',x1+8,y0+2*F+18)}
+function nokta(c,o,X,Y,q){c.fillStyle=M[o.m].r;c.strokeStyle='#fff';c.lineWidth=2;c.beginPath();c.arc(X(o.T),Y(o.c*100/o.su),q,0,7);c.fill();c.stroke()}
+const BX=96,BW=250,DIP=440;
+function ciz(t){c.clearRect(0,0,W,H);const F=yaz($('kap'),20),m=M[d.m],ust=DIP-150-(d.su-100)*.95;
+  // Isıtıcı ve termometre
+  c.fillStyle='#475569';c.fillRect(BX-26,DIP+8,BW+52,46);const is=Math.max(0,d.T-20)/40;c.fillStyle=`rgb(${100+is*139},${116-is*48},${139-is*71})`;c.fillRect(BX-14,DIP+4,BW+28,8);
+  c.font='700 '+F+'px system-ui,sans-serif';c.textAlign='center';c.fillStyle='#fff';c.fillText(bir(d.T,0)+' °C',BX+BW/2,DIP+31+F*.35);
+  const tx=42;c.fillStyle='#1d3d5e';c.beginPath();c.roundRect(tx-8,150,16,260,8);c.fill();c.fillStyle='#ef4444';c.beginPath();c.arc(tx,420,15,0,7);c.fill();c.fillRect(tx-4,400-d.T*3.8,8,d.T*3.8+14);
+  // Su
+  c.fillStyle='rgba(56,189,248,.28)';c.beginPath();c.moveTo(BX+3,ust);for(let i=0;i<=30;i++)c.lineTo(BX+3+(BW-6)*i/30,ust+(d.kar?Math.sin(i*.7+t/70)*3-8*Math.sin(Math.PI*i/30)*-1:0));c.lineTo(BX+BW-3,DIP-3);c.lineTo(BX+3,DIP-3);c.fill();
+  // Dipteki katı: her tane 2 g
+  const kn=Math.ceil(Math.max(0,d.e-d.c-d.dus.length*2-.05)/2),sut=17;c.strokeStyle='#64748b';c.lineWidth=1;let kal=kn,sat=0,pos=[];while(kal>0){const n=Math.min(kal,sut-sat);for(let i=0;i<n;i++)pos.push([BX+BW/2+(i-(n-1)/2)*13.4,DIP-10-sat*11]);kal-=n;sat++}
+  c.fillStyle=m.k;for(const[x,y]of pos){c.fillRect(x-6,y-5,12,11);c.strokeRect(x-6,y-5,12,11)}
+  for(const g of d.dus){c.fillRect(BX+g.x*BW-6,g.y-5,12,11);c.strokeRect(BX+g.x*BW-6,g.y-5,12,11)}
+  // Çözünmüş iyonlar
+  const taban=DIP-14-sat*11,n=d.c<=.05?0:Math.min(150,Math.max(2,2*Math.round(d.c/2)));for(let i=0;i<n;i++){const p=P[i];c.fillStyle=m.i[p.t];c.beginPath();c.arc(BX+12+p.x*(BW-24),ust+16+p.y*Math.max(10,taban-ust-22),p.t?6.5:5,0,7);c.fill()}
+  if(d.kar){c.save();c.translate(BX+BW/2,DIP-9);c.fillStyle='#f8fafc';const g=34*Math.abs(Math.cos(d.aci))+5;c.beginPath();c.roundRect(-g,-5,2*g,10,5);c.fill();c.restore()}
+  c.strokeStyle='#e2e8f0';c.lineWidth=4;c.beginPath();c.moveTo(BX-8,150);c.lineTo(BX,160);c.lineTo(BX,DIP);c.lineTo(BX+BW,DIP);c.lineTo(BX+BW,160);c.lineTo(BX+BW+8,150);c.stroke();
+  // İyon açıklaması
+  c.textAlign='left';c.font='600 '+Math.round(F*.92)+'px system-ui,sans-serif';const I={kno:['K⁺','NO₃⁻'],nacl:['Na⁺','Cl⁻'],ce:['Ce³⁺','SO₄²⁻']}[d.m];[0,1].forEach(i=>{const x=BX+20+i*125;c.fillStyle=m.i[i];c.beginPath();c.arc(x,DIP+80,i?8:6.5,0,7);c.fill();c.fillStyle='#e6edf5';c.fillText(I[i],x+16,DIP+80+F*.35)});
+  c.font='700 '+Math.round(F*1.15)+'px system-ui,sans-serif';c.textAlign='center';c.fillStyle=m.r;c.fillText(m.ad,BX+BW/2,46);
+  // Grafik
+  const x0=478,x1=868,y0=464,X=v=>x0+v/60*(x1-x0),Y=p=>y0-p/120*(y0-74);eksen(c,X,Y,F,x0,y0,x1);for(const o of olcum)if(o.m===d.m)nokta(c,o,X,Y,8);
+  c.fillStyle='#fff';c.beginPath();c.arc(X(d.T),Y(d.c*100/d.su),6,0,7);c.fill();
+  $('sE').textContent=bir(d.e,0);$('sC').textContent=bir(d.c);$('sD').textContent=bir(Math.max(0,d.e-d.c));$('sW').textContent=d.su;
+  const s=$('sH'),dk=d.e-d.c>.05;let y,r;if(!d.e){y='Behere katı ekleyiniz.';r='#a9b8ca'}else if(!durgun()){y=uyari>0?'Ölçüm için çözünen miktarın sabit kalmasını bekleyiniz.':d.c>hedef()+.02?'Çözünmüş katı kristalleniyor.':'Katı çözünüyor.';r='#facc15'}else if(dk){y='Çözelti doymuştur. Çözünme hızı kristallenme hızına eşittir.';r='#4ade80'}else{y='Eklenen katının tamamı çözünmüştür.';r='#7dd3fc'}if(s.textContent!==y){s.textContent=y;s.style.color=r}}
+let son=0;
+function kare(z){requestAnimationFrame(kare);const dt=Math.min(.04,(z-son)/1000);son=z;if(!$('a2').classList.contains('on')||dt<=0)return;uyari=Math.max(0,uyari-dt);
+  d.T+=Math.sign(d.hT-d.T)*Math.min(Math.abs(d.hT-d.T),14*dt);d.aci+=dt*9;
+  for(const g of d.dus)g.y+=460*dt;d.dus=d.dus.filter(g=>g.y<DIP-20);
+  const f=hedef()-d.c,h=(d.kar?1.6:.4)*(1+d.T/60);if(!d.dus.length||f<0)d.c+=Math.sign(f)*Math.min(Math.abs(f),(Math.abs(f)+3)*h*dt);
+  const v=.05+d.T/60*.12+(d.kar?.25:0);for(const p of P){p.a+=(Math.random()-.5)*6*dt;p.x+=Math.cos(p.a)*v*dt;p.y+=Math.sin(p.a)*v*1.4*dt;if(p.x<0||p.x>1){p.a=Math.PI-p.a;p.x=Math.min(1,Math.max(0,p.x))}if(p.y<0||p.y>1){p.a=-p.a;p.y=Math.min(1,Math.max(0,p.y))}}
+  ciz(z)}
+// Tahmin ve sonuç
+const S=[["Sıcaklık 20 °C'den 60 °C'ye çıkarılırsa KNO₃'ün çözünürlüğü nasıl değişir?",['Azalır','Değişmez','Artar'],'Artar',"KNO₃'ün çözünmesi endotermiktir. Çözünürlük 31,6 g'dan 110 g'a çıkar."],
+["Sıcaklık 20 °C'den 60 °C'ye çıkarılırsa Ce₂(SO₄)₃'ün çözünürlüğü nasıl değişir?",['Azalır','Değişmez','Artar'],'Azalır',"Ce₂(SO₄)₃'ün çözünmesi ekzotermiktir. Çözünürlük 9,8 g'dan 3,9 g'a düşer."],
+['Dibinde katı bulunan doymuş çözelti sabit sıcaklıkta karıştırılırsa çözünen miktar nasıl değişir?',['Azalır','Değişmez','Artar'],'Değişmez','Karıştırma çözünme hızını artırır. Doymuş çözelti aynı sıcaklıkta daha fazla katı çözmez.'],
+["60 °C'deki doymuş KNO₃ çözeltisi 20 °C'ye soğutulursa ne gözlenir?",['Daha çok katı çözünür','Değişiklik gözlenmez','Dipte katı oluşur'],'Dipte katı oluşur','Çözünürlük azalır. Fazla olan KNO₃ kristallenerek dibe çöker.']];
+const tah={};S.forEach((s,i)=>{const r=document.createElement('tr');r.innerHTML='<td>'+s[0]+'</td><td>'+s[1].map(x=>`<button data-k="${i}">${x}</button>`).join('')+'</td>';$('tahmin').append(r)});
+$('tahmin').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tah[b.dataset.k]=b.textContent;b.parentElement.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});
+function sonuc(){$('sonuc').innerHTML=S.map((s,i)=>{const t=tah[i];return`<tr><td>${s[0]}</td><td>${s[2]}<br><small class="${t===s[2]?'dogru':t?'yanlis':'not'}">${t?(t===s[2]?'Tahmininiz tuttu':'Tahmininiz: '+t):'Tahmin yok'}</small></td><td style="text-align:left">${s[3]}</td></tr>`}).join('')}
+function grafik(){const g=$('gr').getContext('2d'),F=yaz($('gr'),22),x0=84,x1=868,y0=464,X=v=>x0+v/60*(x1-x0),Y=p=>y0-p/120*(y0-74);g.clearRect(0,0,W,H);eksen(g,X,Y,F,x0,y0,x1);
+  for(const m in M){g.strokeStyle=M[m].r;g.lineWidth=5;g.lineJoin='round';g.beginPath();for(let T=0;T<=60;T++)g.lineTo(X(T),Y(coz(m,T)));g.stroke()}
+  g.textAlign='right';g.fillStyle=M.kno.r;g.fillText('KNO₃',X(49),Y(90));g.textAlign='left';g.fillStyle=M.nacl.r;g.fillText('NaCl',X(4),Y(41));g.fillStyle=M.ce.r;g.fillText('Ce₂(SO₄)₃',X(43),Y(11));
+  for(const o of olcum)if(o.d)nokta(g,o,X,Y,9)}
+const SK=['16','32','64','96','128'],IP=["Tekrar düşününüz. Verilen çözünürlük değerleri 100 g su içindir.","Bu miktar 100 g su için bulunur. Çözeltide 200 g su vardır.",'',"Tekrar düşününüz. İki sıcaklıkta çözünen miktarları 200 g su için ayrı ayrı bulunuz.","Bu miktar 40 °C'de çözünen toplam KNO₃'tür. Bir kısmı 20 °C'de çözünmüş kalır."];
+SK.forEach((s,i)=>{const b=document.createElement('button');b.textContent='ABCDE'[i]+') '+s;b.addEventListener('click',()=>{$('soru').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));$('sbil').className=i===2?'dogru':'yanlis';$('sbil').textContent=i===2?"Doğru. 200 g suda 40 °C'de 128 g, 20 °C'de 64 g KNO₃ çözünür. 128 − 64 = 64 g kristallenir.":IP[i]});$('soru').append(b)});
+function git(n){for(const i of[1,2,3])$('a'+i).classList.toggle('on',i===n);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',+b.dataset.a===n));if(n===3){sonuc();grafik()}scrollTo(0,0)}
+document.querySelector('nav').addEventListener('click',e=>{if(e.target.dataset.a)git(+e.target.dataset.a)});
+document.querySelectorAll('[data-git]').forEach(b=>b.addEventListener('click',()=>git(+b.dataset.git)));
+if(location.protocol==='file:')$('indir').remove();
+$('T').value=20;$('sT').textContent='20 °C';sifirla();requestAnimationFrame(kare);
+</script>
+</body>
+</html>

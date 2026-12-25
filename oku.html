@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FaruKimya</title>
+<meta name="theme-color" content="#08243a"><meta name="robots" content="noarchive">
+<link rel="icon" href="ikon/amblem192.png">
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{display:flex;flex-direction:column;font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#dfe6ec;color:#16324f;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+header,.alt{background:#08243a;color:#fff;display:flex;align-items:center;gap:8px;padding:8px 12px;flex:none}
+header a{color:#fff;font-weight:700;text-decoration:none;background:#0c5b6b;padding:9px 13px;border-radius:10px;white-space:nowrap}
+header b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+button{white-space:nowrap;font:inherit;font-weight:700;min-width:44px;height:42px;padding:0 12px;border:0;border-radius:10px;background:#173d59;color:#fff;cursor:pointer}button:disabled{opacity:.4}
+button:focus-visible,a:focus-visible{outline:3px solid #facc15}
+.alt{justify-content:center;padding-bottom:calc(8px + env(safe-area-inset-bottom))}#no{min-width:76px;text-align:center;font-weight:700}
+#kap{position:relative;outline:0;flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+#ic{min-width:min-content;padding:10px;display:flex;flex-direction:column;gap:12px}
+.s{position:relative;background:#fff;margin:0 auto;box-shadow:0 2px 10px rgba(8,36,58,.25);flex:none}
+.s canvas{width:100%;height:100%;display:block;pointer-events:none}.s a{position:absolute}
+#bilgi{padding:40px 16px;text-align:center;font-weight:600}#bilgi a{color:#0c5b6b}
+#yazdir{display:none}@media print{body>*{display:none!important}#yazdir{display:block!important;padding:40px;font-size:20px}}
+@media(max-width:480px){header{padding:7px 8px}.alt{gap:5px}.alt button{padding:0 9px}}
+</style>
+</head>
+<body>
+<header><a href="./" id="don">Geri</a><b id="ad">FaruKimya</b><button id="tam" aria-label="Tam ekran">Tam ekran</button></header>
+<div id="kap" tabindex="0"><p id="bilgi" aria-live="polite">Yükleniyor…</p><div id="ic"></div></div>
+<div class="alt"><button id="once" aria-label="Önceki sayfa">‹</button><span id="no"></span><button id="sonra" aria-label="Sonraki sayfa">›</button><button id="eksi" aria-label="Küçült">−</button><button id="arti" aria-label="Büyüt">+</button><button id="sig">Tüm sayfa</button></div>
+<p id="yazdir">Bu ders notu farukimya.github.io adresinde okunur.</p>
+<script src="lib/pdf.min.js"></script>
+<script>
+'use strict';
+// Ders notları yalnız bu sayfada açılır; dosya sunucuda şifreli durur (kaynak: app_farukimya/kilit/kilitle.py).
+const ANAHTAR = '89de0e2c380aa2208f9764ff5d8ea8927b4ea8b7529c2fef69896c4cf229d83f';
+const $ = i => document.getElementById(i), kap = $('kap'), ad = decodeURIComponent(location.hash.slice(1));
+let sayfalar = [], olcek = 1, mod = 'en', simdi = 0, gozcu = null;
+pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
+
+const bilgi = t => { $('bilgi').hidden = !t; $('bilgi').textContent = t; };
+async function coz(b){
+  const k = await crypto.subtle.importKey('raw', Uint8Array.from(ANAHTAR.match(/../g), x => parseInt(x, 16)), 'AES-GCM', false, ['decrypt']);
+  return crypto.subtle.decrypt({name: 'AES-GCM', iv: b.slice(0, 12)}, k, b.slice(12));
+}
+function genislik(s){
+  const g = kap.clientWidth - 20, y = kap.clientHeight - 20, or = s.h / s.w;
+  return Math.max(120, (mod === 'sayfa' ? Math.min(g, y / or) : Math.min(g, or < 1 ? 1500 : 980)) * olcek);
+}
+function yerlestir(){
+  const eski = sayfalar[simdi], pay = eski ? (kap.scrollTop - eski.e.offsetTop) / (eski.e.offsetHeight || 1) : 0;
+  for(const s of sayfalar){ const g = genislik(s); s.e.style.width = g + 'px'; s.e.style.height = g * s.h / s.w + 'px'; if(s.cizilen && Math.abs(s.cizilen - g) > 2) sil(s); }
+  if(eski) kap.scrollTop = eski.e.offsetTop + pay * eski.e.offsetHeight;
+  if(gozcu) for(const s of sayfalar){ gozcu.unobserve(s.e); gozcu.observe(s.e); }
+}
+function sil(s){ if(s.is) s.is.cancel(); s.is = null; s.cizilen = 0; s.e.replaceChildren(); }
+async function ciz(s){
+  const g = genislik(s); if(s.cizilen === g) return; s.cizilen = g;
+  const p = s.p, nokta = Math.min(Math.max(devicePixelRatio || 1, 1.5), 3), o = Math.min(g * nokta, 2600) / s.w, v = p.getViewport({scale: o}), c = document.createElement('canvas');
+  c.width = Math.floor(v.width); c.height = Math.floor(v.height);
+  const is = s.is = p.render({canvasContext: c.getContext('2d', {alpha: false}), viewport: v});
+  try { await is.promise; } catch { return; }
+  if(s.is !== is) return;
+  s.e.replaceChildren(c);
+  for(const a of await p.getAnnotations()) if(/^https:\/\//.test(a.url || '')){
+    const [x1, y1, x2, y2] = p.getViewport({scale: 1}).convertToViewportRectangle(a.rect), l = document.createElement('a');
+    l.href = a.url; l.target = '_blank'; l.rel = 'noopener'; l.setAttribute('aria-label', a.url);
+    Object.assign(l.style, {left: Math.min(x1, x2) / s.w * 100 + '%', top: Math.min(y1, y2) / s.h * 100 + '%', width: Math.abs(x2 - x1) / s.w * 100 + '%', height: Math.abs(y2 - y1) / s.h * 100 + '%'}); if(s.is === is) s.e.append(l);
+  }
+}
+function durum(){
+  const orta = kap.scrollTop + kap.clientHeight * .4; let i = sayfalar.findIndex(s => s.e.offsetTop + s.e.offsetHeight > orta); simdi = i < 0 ? sayfalar.length - 1 : i;
+  $('no').textContent = simdi + 1 + ' / ' + sayfalar.length; $('once').disabled = !simdi; $('sonra').disabled = simdi === sayfalar.length - 1;
+}
+const git = i => { const s = sayfalar[Math.max(0, Math.min(sayfalar.length - 1, i))]; if(s) kap.scrollTop = s.e.offsetTop - 8; durum(); };
+const buyut = k => { olcek = Math.min(4, Math.max(.5, olcek * k)); yerlestir(); durum(); };
+
+async function ac(){
+  if(!/^[\w-]+$/.test(ad)) return bilgi('Ders notu bulunamadı. Ana sayfadan seçiniz.');
+  fetch('icerik.json').then(r => r.json()).then(j => { const x = j.dosyalar.find(x => x.yol === 'dosya/' + ad + '.fk'); if(x){ $('ad').textContent = x.baslik; document.title = x.baslik + ' · FaruKimya'; } }).catch(() => {});
+  try {
+    const r = await fetch('dosya/' + ad + '.fk'); if(!r.ok) return bilgi('Ders notu bulunamadı. Ana sayfadan seçiniz.');
+    const pdf = await pdfjsLib.getDocument({data: await coz(await r.arrayBuffer()), isEvalSupported: false}).promise;
+    sayfalar = await Promise.all(Array.from({length: pdf.numPages}, async (_, i) => { const p = await pdf.getPage(i + 1), v = p.getViewport({scale: 1}), e = document.createElement('div'); e.className = 's'; return {p, w: v.width, h: v.height, e, cizilen: 0}; }));
+    bilgi(''); $('ic').replaceChildren(...sayfalar.map(s => s.e)); yerlestir();
+    gozcu = new IntersectionObserver(es => { for(const x of es){ const s = sayfalar.find(s => s.e === x.target); if(x.isIntersecting) ciz(s); else sil(s); } }, {root: kap, rootMargin: '900px'});
+    sayfalar.forEach(s => gozcu.observe(s.e)); durum(); kap.focus();
+  } catch(h){ console.error(h); bilgi(navigator.onLine ? 'Ders notu açılamadı. Sayfayı yenileyiniz.' : 'İnternet bağlantınızı kontrol ediniz.'); }
+}
+kap.addEventListener('scroll', durum, {passive: true});
+$('once').addEventListener('click', () => git(simdi - 1)); $('sonra').addEventListener('click', () => git(simdi + 1));
+$('arti').addEventListener('click', () => buyut(1.25)); $('eksi').addEventListener('click', () => buyut(.8));
+$('sig').addEventListener('click', () => { mod = mod === 'en' ? 'sayfa' : 'en'; olcek = 1; $('sig').textContent = mod === 'en' ? 'Tüm sayfa' : 'Geniş'; yerlestir(); git(simdi); });
+if(!document.documentElement.requestFullscreen) $('tam').remove(); else $('tam').addEventListener('click', () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen());
+document.addEventListener('fullscreenchange', () => { if($('tam')) $('tam').textContent = document.fullscreenElement ? 'Küçült' : 'Tam ekran'; });
+$('don').addEventListener('click', e => { if(document.referrer.startsWith(location.origin) && history.length > 1){ e.preventDefault(); history.back(); } });
+let bek; addEventListener('resize', () => { clearTimeout(bek); bek = setTimeout(() => { yerlestir(); durum(); }, 150); });
+addEventListener('hashchange', () => location.reload());
+// İndirme ve yazdırma kapalıdır.
+document.addEventListener('contextmenu', e => e.preventDefault()); document.addEventListener('dragstart', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  if((e.ctrlKey || e.metaKey) && ['p', 's'].includes(e.key.toLowerCase())) return e.preventDefault();
+  if(e.ctrlKey || e.metaKey || e.altKey) return;
+  if(['ArrowRight', 'PageDown'].includes(e.key)){ e.preventDefault(); git(simdi + 1); } else if(['ArrowLeft', 'PageUp'].includes(e.key)){ e.preventDefault(); git(simdi - 1); }
+});
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+ac();
+</script>
+</body>
+</html>
