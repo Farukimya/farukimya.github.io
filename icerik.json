@@ -355,6 +355,32 @@
   },
   {
    "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Yazılı",
+   "baslik": "1. Dönem 2. Yazılı · Tüm Senaryolar Soru Çözümü",
+   "alt": "8 senaryo, 22 soru, adım adım çözüm",
+   "yol": "dosya/10_Sinif_1D_2Yazili_Soru_Cozumu.pdf",
+   "tarih": "2026-12-25",
+   "grup": "10. sınıf · Yazılı ve özet",
+   "sira": 6
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Yazılı",
+   "baslik": "1. Dönem 2. Yazılı · Tüm Senaryolar Soru Çözümü",
+   "alt": "7 senaryo, 20 soru, adım adım çözüm",
+   "yol": "dosya/11_Sinif_1D_2Yazili_Soru_Cozumu.pdf",
+   "tarih": "2026-12-25",
+   "grup": "11. sınıf · Yazılı ve özet",
+   "sira": 7
+  },
+  {
+   "sinif": [
     9,
     "ogretmen"
    ],
