@@ -173,10 +173,12 @@ const rengi = x => x.tur === 'Animasyon' ? BOLUM.animasyon.r : (Object.keys(BOLU
 // yerli: dosyanın sınıfı da yazılsın mı (arama ve son eklenenler)
 function kart(x, yerli){
   const s = yerli && [].concat(x.sinif).find(n => +n), on = s && !x.baslik.includes(s + '. ') ? s + '. sınıf · ' : '';
-  const a = el('a', 'kart'); a.href = x.yol; a.dataset.say = 'indir/' + x.yol.split('/').pop(); a.target = '_blank'; a.rel = 'noopener'; a.style.setProperty('--r', rengi(x));
-  const uz = x.yol.split('.').pop().toLowerCase();
+  const a = el('a', 'kart'); a.style.setProperty('--r', rengi(x));
+  const uz = x.yol.split('.').pop().toLowerCase(), dosya = x.yol.split('/').pop();
+  if(uz === 'fk'){ const n = dosya.slice(0, -3); a.href = 'oku.html#' + n; a.dataset.say = 'oku/' + n; } // ders notları yalnız sitede okunur
+  else { a.href = x.yol; a.dataset.say = 'indir/' + dosya; a.target = '_blank'; a.rel = 'noopener'; }
   const b = el('b', null, x.baslik); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
-  a.append(el('i', null, uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt)));
+  a.append(el('i', null, uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt)));
   return a;
 }
 function video(x){
