@@ -37,6 +37,36 @@
   },
   {
    "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Konu tarama testi",
+   "tarih": "2026-12-25",
+   "grup": "Konu tarama testleri",
+   "bolum": "Konu tarama testi",
+   "anahtar": "mol avogadro sayısı kütle tanecik denkleştirme stokiyometri sınırlayıcı bileşen yüzde verim test soru",
+   "baslik": "Mol ve Stokiyometri · Telefonda çöz",
+   "alt": "12 soru, yanlış şıkların açıklaması ve ders notu bağlantısı",
+   "yol": "coz.html#10-mol-stokiyometri",
+   "sira": 1
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Konu tarama testi",
+   "tarih": "2026-12-25",
+   "grup": "Konu tarama testleri",
+   "bolum": "Konu tarama testi",
+   "anahtar": "mol avogadro sayısı kütle tanecik denkleştirme stokiyometri sınırlayıcı bileşen yüzde verim test soru",
+   "baslik": "Mol ve Stokiyometri · PDF",
+   "alt": "12 soru, 2 sayfa, cevap anahtarlı",
+   "yol": "dosya/FaruKimya_10_Konu_Tarama_Mol_ve_Stokiyometri.pdf",
+   "sira": 2
+  },
+  {
+   "sinif": [
     "ogretmen"
    ],
    "tur": "Proje ödevi",
