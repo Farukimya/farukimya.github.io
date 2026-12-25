@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FaruKimya · Yazılılar, Özetler, Soru Çözümleri</title>
 <meta name="description" content="9, 10 ve 11. sınıf kimya yazılı soruları, özet konu anlatımları, TYT-AYT modülleri, öğretmen dosyaları, projeler ve videolar. Her öğrencide bir cevher var.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FaruKimya">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://farukimya.github.io/">
+<meta property="og:title" content="FaruKimya · Kimya öğretmenleri ve öğrencileri için">
+<meta property="og:description" content="TYT-AYT modülleri, denemeler, yazılı çözümleri, BEP yazılıları, proje görevleri ve akıllı tahta animasyonları. Ücretsiz, üyelik gerekmez.">
+<meta property="og:image" content="https://farukimya.github.io/ikon/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FaruKimya, Her öğrencide bir cevher var.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c5b6b">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="ikon/amblem192.png">
@@ -40,6 +51,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .aksiyon button,.aksiyon a{flex:1;min-width:150px;text-align:center;padding:13px 12px;border-radius:10px;border:0;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
 .btn-yukle{background:var(--sari);color:var(--lac)}.btn-bildir{background:var(--lac);color:#fff}.btn-yt{background:#c80028;color:#fff}.btn-ig{background:#a02c86;color:#fff}
 .ios{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;padding:11px 14px;font-size:14.5px;margin-top:10px}
+.btn-paylas{background:#128c7e;color:#fff}
 /* Bölüm sayfası */
 .gezin{position:sticky;top:0;z-index:3;background:var(--lac)}
 .gezin .ic{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}.gezin .ic::-webkit-scrollbar{display:none}
@@ -47,6 +59,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .gezin a.on{background:var(--sari);color:var(--lac)}.gezin a.ev{background:var(--lac2);position:sticky;left:0;box-shadow:0 0 0 6px var(--lac)}
 .bolum{display:flex;gap:14px;align-items:center;margin:18px 0 4px}
 .bolum i{flex:none;font-style:normal;font-weight:800;font-size:25px;min-width:62px;height:62px;padding:0 9px;border-radius:8px;background:var(--r);color:#fff;display:grid;place-items:center}
+.bolum>div{flex:1;min-width:0}.bolum>button{flex:none;align-self:flex-start;border:0;border-radius:8px;background:#0f766a;color:#fff;font-weight:700;font-size:14.5px;padding:9px 13px;cursor:pointer}
 .bolum h1{font-size:23px;margin:0;line-height:1.2}.bolum p{margin:3px 0 0;color:var(--g);font-size:14.5px}
 .suz{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
 .suz button{border:1px solid #b9c6d6;background:var(--kagit);color:var(--yazi);border-radius:8px;padding:8px 12px;font-size:14.5px;font-weight:600;cursor:pointer}
@@ -88,6 +101,11 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 @media(min-width:760px){.ana .marka img{width:92px;height:92px}.ana .marka b{font-size:42px}.ana .marka span{font-size:18px}}
 .rol{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 14px;padding:12px 14px;border-radius:14px;background:#fff;color:#16324f;font-weight:600}
 .rol span{flex:1 1 220px}.rol button{font:inherit;font-weight:700;padding:9px 14px;border:0;border-radius:10px;background:#0c5b6b;color:#fff;cursor:pointer}
+/* Öğretmen isteği */
+.istek{margin:28px 0 0;padding:16px;border-radius:12px;background:var(--kagit);border:1px solid var(--cizgi)}
+.istek h2{margin:0}.istek p{margin:4px 0 12px;color:var(--g);font-size:14.5px}.istek .suz{margin:0}.istek button:disabled{cursor:default}.istek button.on:disabled{opacity:1}
+.dahasi{display:block;width:100%;margin-top:9px;padding:11px;border:1px solid #b9c6d6;border-radius:10px;background:var(--kagit);color:#0c5b6b;font-weight:700;font-size:14.5px;cursor:pointer}
+@media(min-width:760px){.dahasi{width:auto;padding:10px 18px}.gezin .ic{justify-content:space-between;gap:2px}.gezin a{padding:9px 10px;font-size:14px}}
 /* Bildirim izni */
 .izin{margin:14px 0;padding:16px;border-radius:14px;background:#fff;color:#16324f;border:1px solid var(--cizgi);box-shadow:0 4px 16px rgba(8,36,58,.15)}
 .izin>b{font-size:18px}.izin p{margin:4px 0 10px}.izin small{display:block;margin-top:10px;color:#51657a}.izin small a{color:#0c5b6b}
@@ -108,6 +126,7 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
   <div class="aksiyon" id="aksiyon">
     <button class="btn-yukle gizli" id="yukle">Telefona yükle</button>
     <button class="btn-bildir gizli" id="bildir">Bildirim al</button>
+    <button class="btn-paylas" id="paylas">Paylaş</button>
     <a class="btn-yt" href="https://www.youtube.com/@FaruKimya?sub_confirmation=1" target="_blank" rel="noopener">YouTube'da abone ol</a>
     <a class="btn-ig" href="https://www.instagram.com/dr.chemy/" target="_blank" rel="noopener">Instagram'da takip et</a>
   </div>
@@ -159,7 +178,7 @@ const BOLUM = {
   cikmis: {im: 'M6 3h9l4 4v14H6zM15 3v4h4M9 13l2.2 2.2L15.5 11', ad: 'Çıkmış Sorular', alt: 'TYT, AYT, MSÜ', r: '#8a5a00', p: '#b77a08', sec: () => false,
     not: 'Soru kitapçıkları ve cevap anahtarları ÖSYM\'nin kendi sitesinde açılır. Kimya soruları TYT kitapçığında Fen Bilimleri Testi 8-14, AYT kitapçığında Fen Bilimleri Testi 15-27. sorulardır.'},
   ogretmen: {im: 'M3 4h18v12H3zM12 16v5M8 21h8M7 8h7M7 12h4', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#1f3a8a', p: '#3b5fc9', sec: x => icinde(x, 'ogretmen'),
-    not: 'Derste ve sınavda kullanabileceğiniz hazır dosyalar. Üyelik gerekmez.'},
+    not: 'Proje, BEP, yazılı ve deneme dosyaları indirilir; ders notları ve modüller sitede okunur. Üyelik gerekmez.'},
   proje: {im: 'M9.5 3h5M10.5 3v6L5 19a1.4 1.4 0 0 0 1.2 2h11.6a1.4 1.4 0 0 0 1.2-2L13.5 9V3M7.8 15h8.4', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', p: '#2f9a58', sec: x => grubu(x, 'Proje'),
     not: 'Konu listesi, görevler, puanlama anahtarı ve öğrenci formu.'},
   animasyon: {im: 'M12 13.4a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8M12 16c5.5 0 10-1.8 10-4s-4.500-4-10-4S2 9.800 2 12s4.500 4 10 4M8.500 14c2.800 4.800 6.600 7.700 8.500 6.700s1.300-5.900-1.500-10.700S8.900 2.300 7 3.300 5.700 9.200 8.500 14', ad: 'Animasyonlar', alt: 'Tahmin et, ölç, açıkla', r: '#a3246e', p: '#cc3f90', sec: x => x.tur === 'Animasyon',
@@ -179,7 +198,9 @@ function cikmisGruplari(){
 const SINIF_SIRASI = ['Yazılıya hazırlık', 'Animasyon', 'Ders anlatımı'];
 
 function el(tag, cls, ...ic){ const e = document.createElement(tag); if(cls) e.className = cls; e.append(...ic.filter(x => x != null)); return e; }
-const yeniMi = t => Date.now() - new Date(t).getTime() < 14*864e5;
+// "Yeni" etiketi: siteyle birlikte yüklenen ilk dosyalarda görünmez, sonradan eklenenlerde 14 gün kalır.
+const ILK_YUKLEME = '2026-12-25';
+const yeniMi = t => t > ILK_YUKLEME && Date.now() - new Date(t).getTime() < 14*864e5;
 const sade = s => s.toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const rengi = x => x.tur === 'Animasyon' ? BOLUM.animasyon.r : (Object.keys(BOLUM).filter(k => !['ogretmen', 'animasyon', 'video', 'duyuru'].includes(k)).map(k => BOLUM[k]).find(b => b.sec(x)) || BOLUM.ogretmen).r;
 
@@ -190,7 +211,8 @@ function kart(x, yerli){
   const uz = x.yol.split('.').pop().toLowerCase(), dosya = x.yol.split('/').pop();
   if(uz === 'fk'){ const n = dosya.slice(0, -3); a.href = 'oku.html#' + n; a.dataset.say = 'oku/' + n; } // ders notları yalnız sitede okunur
   else { a.href = x.yol; a.dataset.say = 'indir/' + dosya; a.target = '_blank'; a.rel = 'noopener'; }
-  const b = el('b', null, x.baslik); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
+  // Bölüm sayfasında modülün müfredatı başlıkta yazdığı için kartta yalnız konu adı kalır.
+  const b = el('b', null, yerli ? x.baslik : x.baslik.replace(/^Eski müfredat (TYT|AYT) · (?!\d)/, '')); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
   a.append(el('i', null, uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt)));
   return a;
 }
@@ -200,6 +222,13 @@ function video(x){
   a.append(im, el('div', null, x.baslik)); return a;
 }
 const liste = (ds, yerli) => el('div', 'kartlar', ...ds.map(x => kart(x, yerli)));
+// Uzun gruplarda ilk n dosya görünür, kalanı düğmeyle açılır.
+function kisaListe(ds, n){
+  const l = liste(ds.slice(0, n)); if(ds.length <= n + 1) return liste(ds);
+  const d = el('button', 'dahasi', 'Tümünü göster (' + ds.length + ')'); d.type = 'button';
+  d.addEventListener('click', () => { l.append(...ds.slice(n).map(x => kart(x))); d.remove(); });
+  return el('div', null, l, d);
+}
 const videoListesi = vs => el('div', 'kartlar videolar', ...vs.map(video));
 const videolari = b => b.vid ? veri.videolar.filter(x => /^[\w-]{11}$/.test(x.id) && b.vid(x)) : [];
 
@@ -229,32 +258,58 @@ function evCiz(){
   // Son yüklenenler: tarihe göre, aynı bölümden bir dosya
   const gorulen = new Set(), son = [...veri.dosyalar].sort((a, b) => b.tarih.localeCompare(a.tarih)).filter(x => { const g = x.grup.split(' · ')[0]; return !gorulen.has(g) && gorulen.add(g); }).slice(0, 6);
   const du = duyurular(), hepsi = el('a', 'hepsi', 'Bütün duyurular (' + du.length + ')'); hepsi.href = '#duyuru';
+  // Öğretmen olduğunu belirten ziyaretçide öğretmen satırı en üstte yer alır.
+  const ogretmenler = el('div', 'genis2', sira('Öğretmenler', 'ogretmen', 'proje'), sira('İzleyiniz, deneyiniz', 'animasyon', 'video'));
   $('ev').replaceChildren(
+    ...(rol() === 'ogretmen' ? [ogretmenler] : []),
     el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
-    el('div', 'genis2', sira('Öğretmenler', 'ogretmen', 'proje'), sira('İzleyiniz, deneyiniz', 'animasyon', 'video')),
+    ...(rol() === 'ogretmen' ? [] : [ogretmenler]),
     ...(du.length ? [el('h2', null, 'Duyurular'), duyuruListesi(du.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])] : []),
     el('h2', null, 'Son yüklenenler'), liste(son, true));
 }
 
+// Öğretmen Köşesi'nde grupların sırası: önce indirilip hemen kullanılanlar.
+const OGRETMEN_SIRASI = ['Proje ve performans', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
 function gruplar(k){
   if(k === 'cikmis') return cikmisGruplari();
   if(k === 'duyuru'){ const ad = [['sinav', 'Sınavlar'], ['okul', 'Okul takvimi'], ['yarisma', 'Yarışmalar']]; return ad.map(([t, baslik]) => ({baslik, kisa: baslik, d: duyurular().filter(x => x.tur === t)})).filter(x => x.d.length).map(x => ({...x, govde: duyuruListesi(x.d)})); }
   const ds = veri.dosyalar.filter(BOLUM[k].sec).sort((a, b) => b.tarih.localeCompare(a.tarih)), sinifMi = /^\d+$/.test(k);
   const ad = x => sinifMi ? x.bolum || SINIF_SIRASI[0] : x.grup;
   if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else { const n = x => k === 'ayt' && x.tur === 'Animasyon' ? 98 : x.sira || 99; ds.sort((a, b) => n(a) - n(b)); } // AYT'de önce modüller
+  if(k === 'ogretmen'){ const n = x => OGRETMEN_SIRASI.findIndex(s => x.grup.startsWith(s)); ds.sort((a, b) => n(a) - n(b)); }
   const g = new Map(); ds.forEach(x => g.set(ad(x), [...(g.get(ad(x)) || []), x]));
-  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0] + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: liste(d)}));
+  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0] + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : liste(d), tam: () => liste(d)}));
   const vs = videolari(BOLUM[k]);
   if(k === 'video') ['9', '10', '11', 'tyt'].forEach(s => { const v = vs.filter(x => [].concat(x.sinif).map(String)[0] === s); if(v.length) o.push({baslik: BOLUM[s].ad, kisa: BOLUM[s].ad, govde: videoListesi(v)}); });
   else if(vs.length) o.push({baslik: 'Videolar', kisa: 'Videolar', govde: videoListesi(vs)});
   return o;
 }
 
+// Paylaşma: telefonda paylaşım penceresi, bilgisayarda WhatsApp açılır. Gönderilecek kişiyi ziyaretçi seçer.
+function paylas(ad){
+  const url = 'https://farukimya.github.io/' + location.hash, text = 'FaruKimya' + (ad ? ' · ' + ad : ': kimya modülleri, denemeler, yazılılar ve animasyonlar');
+  say('paylas/' + (ad || 'Ana sayfa'));
+  if(navigator.share) navigator.share({title: 'FaruKimya', text, url}).catch(() => {}); else open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener');
+}
+function paylasDugmesi(ad){ const d = el('button', null, 'Paylaş'); d.type = 'button'; d.setAttribute('aria-label', ad + ' sayfasını paylaş'); d.addEventListener('click', () => paylas(ad)); return d; }
+// Öğretmen isteği: seçim yalnız sayaca toplam olarak gider, kimlik istenmez.
+const ISTEKLER = ['Konu tarama testi', 'Konu föyü', 'Yazılı örneği', 'BEP dosyaları', 'Günlük plan', 'Etkinlik kâğıdı', 'Animasyon'];
+function istekKutusu(){
+  const secili = JSON.parse(localStorage.getItem('istek') || '[]'), d = el('div', 'suz');
+  ISTEKLER.forEach(ad => {
+    const b = el('button', secili.includes(ad) ? 'on' : null, ad); b.type = 'button'; b.disabled = secili.includes(ad);
+    b.addEventListener('click', () => { secili.push(ad); localStorage.setItem('istek', JSON.stringify(secili)); b.className = 'on'; b.disabled = true; say('istek/' + ad); not.textContent = 'Teşekkür ederiz. Seçiminiz iletildi, birden fazla seçim yapabilirsiniz.'; });
+    d.append(b);
+  });
+  const not = el('p', null, 'En çok istenen dosyalara öncelik verilir. Birden fazla seçim yapabilirsiniz; adınız istenmez.'); not.setAttribute('aria-live', 'polite');
+  return el('section', 'istek', el('h2', null, 'Hangi dosyaların hazırlanmasını istersiniz?'), not, d);
+}
+
 function sayfaCiz(k){
-  const b = BOLUM[k], g = gruplar(k), bas = el('div', 'bolum', el('i', null, simge(b.im)), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt)));
+  const b = BOLUM[k], g = gruplar(k), bas = el('div', 'bolum', el('i', null, simge(b.im)), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt)), paylasDugmesi(b.ad));
   bas.style.setProperty('--r', b.r);
   const yer = el('div'), adlar = [...new Set(g.map(x => x.kisa))];
-  const goster = s => yer.replaceChildren(...g.filter(x => !s || x.kisa === s).flatMap(x => [el('h2', null, x.baslik), x.govde]));
+  const goster = s => yer.replaceChildren(...g.filter(x => !s || x.kisa === s).flatMap(x => [el('h2', null, x.baslik), s && x.tam ? x.tam() : x.govde]));
   const suz = el('div', 'suz');
   if(adlar.length > 1) ['Tümü', ...adlar].forEach((ad, i) => {
     const d = el('button', i ? null : 'on', ad); d.type = 'button';
@@ -263,6 +318,7 @@ function sayfaCiz(k){
   });
   goster(null);
   $('sayfa').replaceChildren(bas, suz, yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
+  if(k === 'ogretmen') $('sayfa').append(istekKutusu());
   if(k === 'cikmis'){
     const a = el('a', null, 'ÖSYM\'nin sitesindeki tüm YKS kitapçıkları'); a.href = 'https://www.osym.gov.tr/SinavGrubu/Menu/323'; a.target = '_blank'; a.rel = 'noopener';
     $('sayfa').append(el('p', 'bos', 'Soruların her hakkı ÖSYM\'ye aittir. Bu sayfada yalnız resmî bağlantılar verilmiştir. ', a));
@@ -306,20 +362,24 @@ document.addEventListener('click', e => {
   const a = e.target.closest('[data-say]'); if(!a) return;
   const ad = a.dataset.say; say(ad, a.querySelector('b') ? ad.split('/')[0] + ': ' + a.querySelector('b').firstChild.textContent : ad); say('kim-' + ad.split('/')[0] + '/' + rol());
 });
+// Rol sorusu yalnız ana sayfada görünür.
+const rolGoster = () => $('rol').classList.toggle('gizli', rol() !== 'secmedi' || !!BOLUM[location.hash.slice(1)]);
 if(SAYAC){
   $('sayimNotu').textContent = ' Çerez kullanılmadan yalnız toplam giriş ve indirme sayısı tutulur.';
   window.addEventListener('hashchange', sayfaSay); sayfaSay(); say('giris/' + rol());
   if(rol() === 'secmedi'){
     Object.entries(ROLLER).forEach(([k, ad]) => {
       const b = el('button', null, ad); b.type = 'button';
-      b.addEventListener('click', () => { localStorage.setItem('rol', k); say('giris/' + k); $('rol').classList.add('gizli'); });
+      b.addEventListener('click', () => { localStorage.setItem('rol', k); say('giris/' + k); rolGoster(); if(k === 'ogretmen') location.hash = 'ogretmen'; else ciz(); });
       $('rol').append(b);
     });
-    $('rol').classList.remove('gizli');
+    rolGoster(); window.addEventListener('hashchange', rolGoster);
   }
 }
 
 fetch('icerik.json', {cache:'no-cache'}).then(r => r.json()).then(j => { veri = j; ciz(); });
+
+$('paylas').addEventListener('click', () => { const k = location.hash.slice(1); paylas(BOLUM[k] ? BOLUM[k].ad : ''); });
 
 // Telefona yükleme
 let istek = null;
