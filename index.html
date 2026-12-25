@@ -297,7 +297,7 @@ function evCiz(){
 }
 
 // Öğretmen Köşesi'nde grupların sırası: önce indirilip hemen kullanılanlar.
-const OGRETMEN_SIRASI = ['Proje ve performans', 'Konu tarama testleri', 'AYT · Konu tarama', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
+const OGRETMEN_SIRASI = ['Proje ve performans', 'Konu tarama testleri', 'TYT · Konu tarama', 'AYT · Konu tarama', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
 function gruplar(k){
   if(k === 'cikmis') return cikmisGruplari();
   if(k === 'coz') return TEST_SIRASI.map(s => TEST_SINIFI[s]).map(ad => { const d = veri.dosyalar.filter(x => BOLUM.coz.sec(x) && testSinifi(x) === ad).map(x => ({...x, baslik: x.baslik.replace(' · Telefonda çöz', '')})); return {baslik: ad, kisa: ad, govde: d.length ? liste(d) : el('p', 'bos', 'Bu bölümün testleri hazırlanıyor.'), ozgun: d.length && d.every(x => x.ozgun)}; });
@@ -307,7 +307,7 @@ function gruplar(k){
   if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else { const n = x => k === 'ayt' && x.tur === 'Animasyon' ? 98 : x.sira || 99; ds.sort((a, b) => n(a) - n(b)); } // AYT'de önce modüller
   if(k === 'ogretmen'){ const n = x => OGRETMEN_SIRASI.findIndex(s => x.grup.startsWith(s)); ds.sort((a, b) => n(a) - n(b)); }
   const g = new Map(); ds.forEach(x => g.set(ad(x), [...(g.get(ad(x)) || []), x]));
-  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0].replace(/^AYT$/, /tarama/.test(baslik) ? 'AYT testleri' : 'AYT') + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : liste(d), tam: () => liste(d), ozgun: d.every(x => x.ozgun)}));
+  const o = [...g].map(([baslik, d]) => ({baslik, kisa: k === 'ogretmen' ? baslik.split(' · ')[0].replace(/^(TYT|AYT)$/, /tarama/.test(baslik) ? '$1 testleri' : '$1') + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : liste(d), tam: () => liste(d), ozgun: d.every(x => x.ozgun)}));
   const vs = videolari(BOLUM[k]);
   if(k === 'video') ['9', '10', '11', 'tyt'].forEach(s => { const v = vs.filter(x => [].concat(x.sinif).map(String)[0] === s); if(v.length) o.push({baslik: BOLUM[s].ad, kisa: BOLUM[s].ad, govde: videoListesi(v)}); });
   else if(vs.length) o.push({baslik: 'Videolar', kisa: 'Videolar', govde: videoListesi(vs)});

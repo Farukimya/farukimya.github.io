@@ -1,0 +1,389 @@
+{
+ "ad": "tyt-kimya-bilimi",
+ "baslik": "Kimya Bilimi",
+ "sinif": "TYT",
+ "tur": "Konu Tarama Testi",
+ "kod": "Simya, madde, yaygın kimyasallar, alt dallar",
+ "sure": 15,
+ "pdf": "dosya/FaruKimya_TYT_Konu_Tarama_Kimya_Bilimi.pdf",
+ "merak": "Simyacılar yüzyıllar boyunca değersiz metalleri altına dönüştürmeye çalışmış fakat bunu başaramamıştır. Buna rağmen simyanın kimya biliminin gelişimine katkı sağladığı kabul edilir. Bu katkılar neler olabilir?",
+ "konular": {
+  "simya": {
+   "ad": "Simyadan kimyaya, element kavramı",
+   "not": "oku.html#TYT_Kimya_Modulu_Kimya_Bilimi"
+  },
+  "madde": {
+   "ad": "Element, bileşik ve karışım",
+   "not": "oku.html#TYT_Kimya_Modulu_Kimya_Bilimi"
+  },
+  "yaygin": {
+   "ad": "Yaygın kimyasallar",
+   "not": "oku.html#TYT_Kimya_Modulu_Kimya_Bilimi"
+  },
+  "dal": {
+   "ad": "Kimyanın alt dalları",
+   "not": "oku.html#TYT_Kimya_Modulu_Kimya_Bilimi"
+  },
+  "guvenlik": {
+   "ad": "Laboratuvar güvenliği",
+   "not": "oku.html#TYT_Kimya_Modulu_Kimya_Bilimi"
+  }
+ },
+ "sorular": [
+  {
+   "konu": "simya",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "Geçmişte yapılan bazı çalışmalar şunlardır:"
+    },
+    {
+     "l": [
+      "I. Değersiz madenlerin işlenerek altına dönüştürülmesi",
+      "II. Flojiston teorisiyle yanma olayının açıklanması",
+      "III. Hastalıkları iyileştirme çalışmaları",
+      "IV. Maddelerin imbikle saflaştırılması"
+     ]
+    },
+    {
+     "p": "Yukarıdakilerden hangileri simyacıların kimya bilimine aktardıkları çalışmalardandır?"
+    }
+   ],
+   "sik": [
+    "I ve II",
+    "III ve IV",
+    "I, II ve IV",
+    "I, III ve IV",
+    "II, III ve IV"
+   ],
+   "neden": "Simyacılar hastalıkları iyileştirmek için ilaç hazırlamış ve maddeleri imbikle damıtarak saflaştırmıştır. Bu çalışmalar kimya bilimine aktarılmıştır.",
+   "yanilgi": {
+    "A": "Simyacılar değersiz madenleri altına dönüştürememiştir. Flojiston teorisi ise simyacılara ait değildir ve daha sonra çürütülmüştür.",
+    "C": "Altına dönüştürme amacı gerçekleşmemiştir. Flojiston teorisi de simyacıların kimyaya aktardığı bir çalışma değildir.",
+    "D": "III ve IV doğrudur fakat değersiz madenler altına dönüştürülemediği için I. çalışma kimya bilimine aktarılmamıştır.",
+    "E": "III ve IV doğrudur fakat flojiston teorisi 17. yüzyılın sonunda ortaya atılmış ve Lavoisier'nin çalışmalarıyla çürütülmüştür."
+   }
+  },
+  {
+   "konu": "simya",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "Element kavramıyla ilgili,"
+    },
+    {
+     "l": [
+      "I. Kimyasal olarak bileşenlerine ayrışabilen saf maddelerdir.",
+      "II. 1700'lü yıllarda ayrıştırılamayan bazı bileşikler element olarak kabul edilmiştir.",
+      "III. 1800'lü yıllarda elementler Latince adlarına göre sembolleştirilmiştir."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "neden": "Lavoisier'nin element listesinde kireç gibi o dönemde ayrıştırılamayan bileşikler de vardır. Berzelius ise 1813'te elementleri Latince adlarına göre sembolleştirmiştir. Elementler kimyasal yollarla daha basit maddelere ayrışmaz.",
+   "yanilgi": {
+    "A": "Kimyasal yollarla ayrışabilen saf maddeler element değil, bileşiktir.",
+    "B": "II. yargı doğrudur fakat Berzelius'un 1813'te önerdiği semboller nedeniyle III. yargı da doğrudur.",
+    "C": "III. yargı doğrudur fakat I. yargı elementi değil, bileşiği tanımlamaktadır.",
+    "E": "II ve III. yargılar doğrudur fakat elementler kimyasal yollarla bileşenlerine ayrışmaz."
+   }
+  },
+  {
+   "konu": "madde",
+   "cevap": "E",
+   "kol": 2,
+   "govde": [
+    {
+     "p": "Aynı tür taneciklerden oluşan maddelere saf madde denir."
+    },
+    {
+     "p": "Buna göre aşağıdakilerden hangisi saf madde **değildir**?"
+    }
+   ],
+   "sik": [
+    "C₆H₁₂O₆(k)",
+    "O₂(g)",
+    "F₂(g)",
+    "Br₂(s)",
+    "K₂SO₄(suda)"
+   ],
+   "neden": "Parantez içindeki \"suda\" ifadesi maddenin sulu çözelti olduğunu gösterir. Çözelti; su molekülleri ile K⁺ ve SO₄²⁻ iyonlarını içeren bir karışımdır.",
+   "yanilgi": {
+    "A": "Glikoz bir bileşiktir. Aynı tür moleküllerden oluştuğu için saf maddedir.",
+    "B": "Oksijen gazı bir elementtir. Yalnız O₂ moleküllerinden oluştuğu için saf maddedir.",
+    "C": "Flor gazı bir elementtir. Yalnız F₂ moleküllerinden oluştuğu için saf maddedir.",
+    "D": "Buradaki (s) sıvı hâli gösterir, sulu çözeltiyi değil. Brom sıvısı yalnız Br₂ moleküllerinden oluşur."
+   }
+  },
+  {
+   "konu": "madde",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "X: H₂O,  Y: O₃,  Z: Co"
+    },
+    {
+     "p": "Yukarıdaki maddelerle ilgili,"
+    },
+    {
+     "l": [
+      "I. X ve Y formül, Z ise semboldür.",
+      "II. X farklı tür, Y ve Z aynı tür taneciklerden oluşur.",
+      "III. X ve Y çok atomlu, Z tek atomlu yapıdadır."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız III",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "neden": "H₂O ve O₃ moleküllerinin gösterimi formül, Co ise kobaltın sembolüdür. H₂O farklı tür atomlar içerir fakat bütün tanecikleri aynı tür moleküldür. Bu nedenle II. yargı yanlıştır.",
+   "yanilgi": {
+    "A": "I. yargı doğrudur fakat H₂O ve O₃ üçer atom içerdiği, Co ise tek atomlu olduğu için III. yargı da doğrudur.",
+    "B": "III. yargı doğrudur fakat H₂O ve O₃ formül, Co sembol olduğu için I. yargı da doğrudur.",
+    "D": "H₂O bir saf maddedir ve aynı tür moleküllerden oluşur. Farklı olan, molekülündeki atomların türüdür.",
+    "E": "I ve III. yargılar doğrudur fakat su aynı tür moleküllerden oluştuğu için II. yargı yanlıştır."
+   }
+  },
+  {
+   "konu": "madde",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "Element ve bileşik molekülleri ile ilgili,"
+    },
+    {
+     "l": [
+      "I. Formülle gösterilirler.",
+      "II. Kimyasal yollarla bileşenlerine ayrıştırılabilirler.",
+      "III. Katı, sıvı ya da gaz hâlinde bulunabilirler."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri ikisi için de doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız III",
+    "I ve II",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "neden": "O₂ gibi element molekülleri ve H₂O gibi bileşik molekülleri formülle gösterilir, farklı fiziksel hâllerde bulunabilir. Kimyasal yolla daha basit maddelere ayrışma ise yalnız bileşiklere özgüdür.",
+   "yanilgi": {
+    "A": "I. yargı doğrudur fakat her ikisi de farklı fiziksel hâllerde bulunabildiği için III. yargı da doğrudur.",
+    "B": "III. yargı doğrudur fakat O₂ gibi element molekülleri de formülle gösterildiği için I. yargı da doğrudur.",
+    "C": "Element molekülleri kimyasal yollarla daha basit maddelere ayrışmaz. II. yargı yalnız bileşikler için doğrudur.",
+    "E": "I ve III. yargılar ikisi için de doğrudur fakat II. yargı yalnız bileşikler için geçerlidir."
+   }
+  },
+  {
+   "konu": "yaygin",
+   "cevap": "A",
+   "kol": 2,
+   "govde": [
+    {
+     "p": "Yaygın bir kimyasalın özellikleri şunlardır:"
+    },
+    {
+     "l": [
+      "• Dört tür atom içerir.",
+      "• Formülündeki toplam atom sayısı 6'dır."
+     ]
+    },
+    {
+     "p": "Buna göre bu kimyasal aşağıdakilerden hangisidir?"
+    }
+   ],
+   "sik": [
+    "Yemek sodası",
+    "Çamaşır sodası",
+    "Kireç taşı",
+    "Zaç yağı",
+    "Sudkostik"
+   ],
+   "neden": "Yemek sodasının formülü NaHCO₃'tür. Na, H, C ve O olmak üzere 4 tür ve toplam 6 atom içerir.",
+   "yanilgi": {
+    "B": "Çamaşır sodası Na₂CO₃ formülüyle gösterilir. Toplam 6 atom içerir fakat atom türü sayısı 3'tür.",
+    "C": "Kireç taşı CaCO₃ formülüyle gösterilir. 3 tür ve toplam 5 atom içerir.",
+    "D": "Zaç yağı H₂SO₄ formülüyle gösterilir. 3 tür ve toplam 7 atom içerir.",
+    "E": "Sudkostik NaOH formülüyle gösterilir. 3 tür ve toplam 3 atom içerir."
+   }
+  },
+  {
+   "konu": "yaygin",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "Aşağıdaki kimyasallardan hangisinin formülünde en az sayıda oksijen atomu bulunur?"
+    }
+   ],
+   "sik": [
+    "Kezzap",
+    "Çamaşır suyu",
+    "Zaç yağı",
+    "Sirke asidi",
+    "Çamaşır sodası"
+   ],
+   "neden": "Çamaşır suyunun etken maddesi NaClO bileşiğidir ve formülünde 1 oksijen atomu bulunur.",
+   "yanilgi": {
+    "A": "Kezzap HNO₃ formülüyle gösterilir ve 3 oksijen atomu içerir.",
+    "C": "Zaç yağı H₂SO₄ formülüyle gösterilir ve 4 oksijen atomu içerir.",
+    "D": "Sirke asidi CH₃COOH formülüyle gösterilir ve 2 oksijen atomu içerir.",
+    "E": "Çamaşır sodası Na₂CO₃ formülüyle gösterilir ve 3 oksijen atomu içerir. Çamaşır suyu ile karıştırılmamalıdır."
+   }
+  },
+  {
+   "konu": "yaygin",
+   "cevap": "E",
+   "govde": [
+    {
+     "p": "Bazı yaygın kimyasallar ile ilgili tepkimeler şunlardır:"
+    },
+    {
+     "l": [
+      "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂",
+      "Na₂CO₃ + H₂O → NaHCO₃ + NaOH"
+     ]
+    },
+    {
+     "p": "Yukarıdaki tepkimelere göre aşağıdaki kimyasallardan hangisi elde **edilmemiştir**?"
+    }
+   ],
+   "sik": [
+    "Yemek sodası",
+    "Sudkostik",
+    "Asetilen",
+    "Sönmüş kireç",
+    "Çamaşır sodası"
+   ],
+   "neden": "Çamaşır sodası (Na₂CO₃) ikinci tepkimede oluşan değil, harcanan maddedir.",
+   "yanilgi": {
+    "A": "Yemek sodası (NaHCO₃) ikinci tepkimenin ürünlerindendir.",
+    "B": "Sudkostik (NaOH) ikinci tepkimenin ürünlerindendir.",
+    "C": "Asetilen (C₂H₂) birinci tepkimenin ürünlerindendir.",
+    "D": "Sönmüş kireç Ca(OH)₂ formülüyle gösterilir ve birinci tepkimenin ürünlerindendir."
+   }
+  },
+  {
+   "konu": "dal",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "Aşağıdaki kimya alt dalı ve çalışma alanı eşleştirmelerinden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Organik kimya: Karbon içeren tüm bileşikleri inceler.",
+    "Anorganik kimya: Metal, ametal ve yarı metallerin özelliklerini inceler.",
+    "Fizikokimya: Kimyasal süreçlerdeki enerji dönüşümlerini inceler.",
+    "Analitik kimya: Maddenin bileşenlerini nitel ve nicel olarak inceler.",
+    "Endüstriyel kimya: Ham maddeleri yararlı ürünlere dönüştürme süreçlerini inceler."
+   ],
+   "neden": "CO₂, CaCO₃ ve NaCN gibi bileşikler karbon içerdikleri hâlde anorganiktir. Bu nedenle organik kimya, karbon içeren bileşiklerin tamamını incelemez.",
+   "yanilgi": {
+    "B": "Bu eşleştirme doğrudur. Elementlerin ve anorganik bileşiklerin özellikleri anorganik kimyanın konusudur.",
+    "C": "Bu eşleştirme doğrudur. Enerji değişimleri ve tepkime hızı gibi konular fizikokimyanın çalışma alanındadır.",
+    "D": "Bu eşleştirme doğrudur. Analitik kimya, maddede hangi bileşenlerin ne kadar bulunduğunu belirler.",
+    "E": "Bu eşleştirme doğrudur. Endüstriyel kimya, büyük ölçekli üretim süreçlerini inceler."
+   }
+  },
+  {
+   "konu": "dal",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "Wöhler, 1828'de anorganik bir bileşik olan amonyum siyanatı (NH₄OCN) ısıtarak üre (NH₂–CO–NH₂) elde etmiştir. Bu çalışma, organik bileşiklerin yalnız canlılardan elde edilebileceği görüşünü çürütmüştür."
+    },
+    {
+     "l": [
+      "I. Analitik kimya",
+      "II. Anorganik kimya",
+      "III. Organik kimya",
+      "IV. Biyokimya"
+     ]
+    },
+    {
+     "p": "Wöhler'in çalışması yukarıdaki alt dallardan hangileri ile doğrudan ilişkilidir?"
+    }
+   ],
+   "sik": [
+    "I ve III",
+    "II ve III",
+    "II ve IV",
+    "III ve IV",
+    "I, II, III ve IV"
+   ],
+   "neden": "Tepken olan amonyum siyanat anorganik, ürün olan üre ise organik bir bileşiktir. Bu nedenle çalışma anorganik ve organik kimya ile doğrudan ilişkilidir.",
+   "yanilgi": {
+    "A": "Çalışmada bir maddenin miktarı ya da bileşimi belirlenmemiş, anorganik bir maddeden organik bir bileşik elde edilmiştir.",
+    "C": "Üre canlılarda da bulunur fakat çalışmada canlıdaki bir tepkime değil, laboratuvarda yapılan bir sentez incelenmiştir.",
+    "D": "Tepken anorganik bir bileşik olduğu için anorganik kimya da çalışma ile ilişkilidir. Canlıdaki bir süreç ise incelenmemiştir.",
+    "E": "Çalışma bileşenlerin analizini ya da canlılardaki tepkimeleri konu almamaktadır. Bu nedenle I ve IV ile doğrudan ilişkili değildir."
+   }
+  },
+  {
+   "konu": "guvenlik",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "Aşağıdakilerden hangisi kimya laboratuvarında alınması gereken önlemlerden biri **değildir**?"
+    }
+   ],
+   "sik": [
+    "Asit çözeltisi hazırlanırken asit, suyun üzerine yavaş yavaş eklenmelidir.",
+    "Kimyasal maddeler koklanmamalı ve tadılmamalıdır.",
+    "Zehirli gaz çıkan tepkimeler çeker ocakta gerçekleştirilmelidir.",
+    "Etiketi olmayan kimyasallar kullanılmadan çöpe atılmalıdır.",
+    "Isıtılan deney tüpünün ağzı kimseye doğru tutulmamalıdır."
+   ],
+   "neden": "Etiketi olmayan kimyasallar çöpe atılmaz. Bu kimyasallar öğretmene ya da laboratuvar sorumlusuna teslim edilir ve uygun atık kabında toplanır.",
+   "yanilgi": {
+    "A": "Bu bir önlemdir. Asidin üzerine su eklendiğinde açığa çıkan ısı, asidin sıçramasına neden olabilir.",
+    "B": "Bu bir önlemdir. Kimyasal maddelerin buharı ya da kendisi zehirli olabilir.",
+    "C": "Bu bir önlemdir. Çeker ocak, zehirli gazların laboratuvara yayılmasını önler.",
+    "E": "Bu bir önlemdir. Isıtılan sıvı tüpten aniden sıçrayabilir."
+   }
+  },
+  {
+   "konu": "guvenlik",
+   "cevap": "C",
+   "kol": 2,
+   "govde": [
+    {
+     "p": "Aşağıdaki kimyasallardan hangisinin etiketinde hem oksitleyici hem de aşındırıcı güvenlik işareti bulunur?"
+    }
+   ],
+   "sik": [
+    "HCl çözeltisi",
+    "NaOH",
+    "Derişik HNO₃ çözeltisi",
+    "NaCl",
+    "NH₃ çözeltisi"
+   ],
+   "neden": "Derişik nitrik asit hem dokulara ve metallere zarar veren aşındırıcı hem de güçlü oksitleyici bir maddedir.",
+   "yanilgi": {
+    "A": "HCl çözeltisi aşındırıcıdır fakat oksitleyici işareti taşımaz.",
+    "B": "NaOH aşındırıcıdır fakat oksitleyici işareti taşımaz.",
+    "D": "NaCl yemek tuzudur. Bu iki güvenlik işaretini de taşımaz.",
+    "E": "Derişik NH₃ çözeltisi aşındırıcıdır fakat oksitleyici işareti taşımaz."
+   }
+  }
+ ]
+}
