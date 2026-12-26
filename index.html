@@ -142,6 +142,20 @@ section.grup .kart i{box-shadow:0 2px 6px color-mix(in srgb,var(--r) 40%,transpa
 section.grup .dahasi{background:color-mix(in srgb,var(--r) 10%,#fff);border-color:color-mix(in srgb,var(--r) 35%,#fff);color:color-mix(in srgb,var(--r) 80%,#000)}
 body:not(.ana) .istek{border:0;border-top:5px solid var(--sari);box-shadow:0 4px 16px rgba(8,36,58,.08)}
 @media(prefers-reduced-motion:reduce){section.grup .kart{transition:none}}
+/* Özgünlük notu: kısa rozet ve sade bilgi kutusu */
+p.ozgun{font-weight:500;font-size:13.5px;line-height:1.45;background:#e7f5ef;border:1px solid #bfe3d2;border-radius:9px;padding:8px 11px 8px 34px;position:relative;margin:0 0 12px}
+p.ozgun::before{content:"✓";position:absolute;left:11px;top:7px;width:16px;height:16px;border-radius:50%;background:#0f766a;color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center}
+.kart span.rozet{display:inline-block;margin-top:5px;font-size:12px;font-weight:700;color:#0a5a4c;background:#e1f3ea;border-radius:20px;padding:1px 8px}
+.sayac{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.sayac span{font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:20px;background:rgba(255,255,255,.16);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+.sayac span:first-child{background:var(--sari);color:var(--lac);box-shadow:none}
+section.grup.one{border-top-color:var(--sari);box-shadow:0 0 0 2px #f5d34a,0 8px 22px rgba(176,130,0,.18);background:linear-gradient(180deg,#fffbea 0,#fff 90px)}
+section.grup{position:relative}section.grup>h2 small{position:absolute;top:-13px;right:14px;font-size:11.5px;font-weight:800;letter-spacing:.02em;background:var(--sari);color:var(--lac);padding:4px 11px;border-radius:20px;white-space:nowrap;box-shadow:0 2px 6px rgba(176,130,0,.3)}
+@media(max-width:759px){
+ body:not(.ana) .bolum{flex-wrap:wrap;padding:14px}body:not(.ana) .bolum i{min-width:52px;height:52px}body:not(.ana) .bolum>div{flex:1 1 calc(100% - 70px)}
+ body:not(.ana) .bolum>button{order:3;align-self:auto;margin-left:66px}
+ #sayfa>.suz{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding:2px 16px 4px}#sayfa>.suz::-webkit-scrollbar{display:none}#sayfa>.suz button{flex:none}
+ section.grup{padding:2px 12px 13px}section.grup.one>h2{padding-right:6px}
+}
 @media(min-width:760px){.dahasi{width:auto;padding:10px 18px}.gezin .ic{justify-content:space-between;gap:2px}.gezin a{padding:9px 10px;font-size:14px}}
 /* Bildirim izni */
 .izin{margin:14px 0;padding:16px;border-radius:14px;background:#fff;color:#16324f;border:1px solid var(--cizgi);box-shadow:0 4px 16px rgba(8,36,58,.15)}
@@ -237,6 +251,7 @@ function cikmisGruplari(){
     }))}));
 }
 // Yalnız bütün soruları Faruk Akbulut'un defterlerinden gelen dosyalarda (icerik.json "ozgun": true) gösterilir.
+const rozet = () => { const r = el('span', 'ozgun rozet', '✓ Özgün sorular'); r.title = OZGUN; return r; };
 const OZGUN = "Sorular ve ders anlatım modülleri özgündür. Büyük bölümü, önceki yıllarda derslerde kullanılmak üzere hazırlanan çalışmalardan uyarlanmıştır. Herhangi bir kaynaktan veya yayından alıntı soru bulunmamaktadır.";
 const SINIF_SIRASI = ['Yazılıya hazırlık', 'Konu tarama testi', 'Animasyon', 'Ders anlatımı'];
 
@@ -257,7 +272,7 @@ function kart(x, yerli){
   else { a.href = x.yol; a.dataset.say = 'indir/' + dosya; a.target = '_blank'; a.rel = 'noopener'; }
   // Bölüm sayfasında modülün müfredatı başlıkta yazdığı için kartta yalnız konu adı kalır.
   const b = el('b', null, yerli ? x.baslik : x.baslik.replace(/^Eski müfredat (TYT|AYT) · (?!\d)/, '')); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
-  a.append(el('i', null, coz ? 'Çöz' : uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt), x.ozgun && !yerli && !x.grup.startsWith('AYT') ? el('span', 'ozgun', OZGUN) : null));
+  a.append(el('i', null, coz ? 'Çöz' : uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt), x.ozgun && !yerli && !x.grup.startsWith('AYT') ? rozet(): null));
   return a;
 }
 function video(x){
@@ -376,11 +391,15 @@ function istekKutusu(){
   return el('section', 'istek', el('h2', null, 'Hangi dosyaların hazırlanmasını istersiniz?'), not, d);
 }
 
+function sayac(k){ // başlık bandındaki kısa bilgiler
+  const n = veri.dosyalar.filter(BOLUM[k].sec).length; if(!n) return null;
+  return el('div', 'sayac', ...[n + ' dosya', 'Ücretsiz'].map(t => el('span', null, t)));
+}
 function sayfaCiz(k){
-  const b = BOLUM[k], g = gruplar(k), bas = el('div', 'bolum', el('i', null, simge(b.im)), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt)), paylasDugmesi(b.ad));
+  const b = BOLUM[k], g = gruplar(k), bas = el('div', 'bolum', el('i', null, simge(b.im)), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt), sayac(k)), paylasDugmesi(b.ad));
   bas.style.setProperty('--r', b.r);
   const yer = el('div'), adlar = [...new Set(g.map(x => x.kisa))];
-  const kutu = (x, s) => { const g = el('section', 'grup', ...[el('h2', null, x.baslik), x.ozgun ? el('p', 'ozgun', OZGUN) : null, s && x.tam ? x.tam() : x.govde].filter(Boolean)); const k1 = g.querySelector('.kart'); g.style.setProperty('--r', k1 ? k1.style.getPropertyValue('--r') : b.r); return g; };
+  const kutu = (x, s) => { const one = /^Mesleki/.test(x.baslik), h = el('h2', null, x.baslik); if(one) h.append(el('small', null, 'Öğretmenlere özel')); const g = el('section', one ? 'grup one' : 'grup', ...[h, x.ozgun ? el('p', 'ozgun', OZGUN) : null, s && x.tam ? x.tam() : x.govde].filter(Boolean)); const k1 = g.querySelector('.kart'); g.style.setProperty('--r', k1 ? k1.style.getPropertyValue('--r') : b.r); return g; };
   const goster = s => yer.replaceChildren(...g.filter(x => !s || x.kisa === s).map(x => kutu(x, s)));
   const suz = el('div', 'suz');
   if(adlar.length > 1) ['Tümü', ...adlar].forEach((ad, i) => {
