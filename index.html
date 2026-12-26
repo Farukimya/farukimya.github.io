@@ -52,6 +52,13 @@ h2{font-size:17px;margin:22px 0 9px}
 .ios{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;padding:11px 14px;font-size:14.5px;margin-top:10px}
 .btn-paylas{background:#128c7e;color:#fff}
 /* Telefonda çözülen testler: sarı, bütün genişlikte tek kutu */
+.tanit{display:flex;align-items:center;gap:13px;width:100%;margin-top:14px;padding:10px 14px 10px 10px;border-radius:12px;border:1.5px solid rgba(250,204,21,.6);background:#0b2f4a;color:#fff;font:inherit;text-align:left;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.tanit img{width:46px;height:82px;object-fit:cover;border-radius:7px;flex:none}
+.tanit div{flex:1}.tanit b{display:block;font-size:17px;line-height:1.25}.tanit span{display:block;font-size:13.5px;color:#b9d3e8;margin-top:3px}
+.tanit i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--sari);display:grid;place-items:center}.tanit i:before{content:'';margin-left:4px;border-left:15px solid #08243a;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.oynat{position:fixed;inset:0;z-index:50;background:rgba(3,12,22,.94);display:flex;align-items:center;justify-content:center;padding:14px}
+.oynat video{max-width:100%;max-height:100%;border-radius:12px;background:#000}
+.oynat button{position:absolute;top:calc(10px + env(safe-area-inset-top));right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#08243a;font-size:24px;font-weight:700;cursor:pointer}
 .test{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:18px;padding:14px 16px;border-radius:12px;color:#08243a;background:linear-gradient(155deg,#ffe680 0,#facc15 60%);box-shadow:0 6px 18px rgba(0,0,0,.28)}
 .test>a{flex:1 1 330px;display:flex;align-items:center;gap:12px;text-decoration:none}.test .im{flex:none;width:50px;height:50px}
 .test b{display:block;font-size:21px;line-height:1.2}.test span{display:block;font-size:14px;line-height:1.35;margin-top:2px}
@@ -283,6 +290,21 @@ function testKutusu(){
   n.setAttribute('aria-label', 'Test sınıfları'); return el('div', 'test', a, n);
 }
 
+// Tanıtım videosu: dokununca tam ekran oynatılır; sayfa açılışında indirilmez.
+function tanitimKutusu(){
+  const b = el('button', 'tanit', el('img'), el('div', null, el('b', null, 'Tanıtım videosu'), el('span', null, 'FaruKimya 1,5 dakikada: notlar, testler, animasyonlar')), el('i'));
+  b.type = 'button'; b.firstChild.src = 'video/tanitim.jpg'; b.firstChild.alt = ''; b.setAttribute('aria-label', 'Tanıtım videosunu izle');
+  b.addEventListener('click', () => {
+    say('video/tanitim');
+    const v = el('video'); v.src = 'video/tanitim.mp4'; v.controls = true; v.autoplay = true; v.playsInline = true; v.poster = 'video/tanitim.jpg';
+    const k = el('button', null, '×'); k.type = 'button'; k.setAttribute('aria-label', 'Kapat');
+    const o = el('div', 'oynat', v, k); const kapat = () => { v.pause(); o.remove(); };
+    k.addEventListener('click', kapat); o.addEventListener('click', e => { if(e.target === o) kapat(); });
+    document.body.append(o);
+  });
+  return b;
+}
+
 function evCiz(){
   // Son yüklenenler: tarihe göre, aynı bölümden bir dosya
   const gorulen = new Set(), son = [...veri.dosyalar].sort((a, b) => b.tarih.localeCompare(a.tarih)).filter(x => { const g = x.grup.split(' · ')[0]; return !gorulen.has(g) && gorulen.add(g); }).slice(0, 6);
@@ -292,6 +314,7 @@ function evCiz(){
   $('ev').replaceChildren(
     ...(rol() === 'ogretmen' ? [ogretmenler] : []),
     testKutusu(),
+    tanitimKutusu(),
     el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
     ...(rol() === 'ogretmen' ? [] : [ogretmenler]),
     ...(du.length ? [el('h2', null, 'Duyurular'), duyuruListesi(du.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])] : []),

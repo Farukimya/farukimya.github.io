@@ -1,4 +1,4 @@
-const KAB = 'farukimya-v37';
+const KAB = 'farukimya-v38';
 const DOSYA = 'farukimya-dosya2';   // açılan dosyalar; sürüm değişince silinmez
 const KABUK = ['./', 'index.html', 'icerik.json', 'manifest.webmanifest', 'ikon/amblem192.png', 'ikon/amblem512.png', 'ikon/soz.svg?2', 'animasyon/tepkime_hizi.html', 'animasyon/kimyasal_denge.html', 'animasyon/gaz_yasalari.html', 'animasyon/cinko_bakir_pili.html', 'animasyon/titrasyon.html', 'animasyon/cozunurluk.html', 'oku.html', 'coz.html', 'test/9-kimyasal-baglar.json', 'test/ayt-elektroliz.json', 'test/11-hiz-faktorleri.json', 'test/tyt-kimya-bilimi.json', 'test/10-mol-stokiyometri.json', 'gizlilik.html', 'lib/pdf.min.js', 'lib/pdf.worker.min.js'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(KAB).then(c => c.addAll(KABUK))); self.skipWaiting(); });
@@ -8,7 +8,7 @@ self.addEventListener('activate', e => {
 });
 // İçerik ve sayfa: önce ağ (yeni yazılı hemen görünsün), çevrimdışıysa önbellek. PDF'ler açıldıkça önbelleğe girer.
 self.addEventListener('fetch', e => {
-  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin || /\.mp4$/.test(e.request.url)) return; // video önbelleğe alınmaz
   // Sayfa ve liste her açılışta sunucudan sorulur; PDF'ler normal önbellekle gelir.
   const taze = e.request.mode === 'navigate' || /\.json$/.test(e.request.url);
   e.respondWith((taze ? fetch(e.request.url, {cache: 'no-cache'}) : fetch(e.request)).then(r => {
