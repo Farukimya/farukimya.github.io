@@ -354,7 +354,7 @@ function evCiz(){
 }
 
 // Öğretmen Köşesi'nde grupların sırası: önce indirilip hemen kullanılanlar.
-const OGRETMEN_SIRASI = ['Klasik özet ve test', 'Maarif etkinlik', 'Proje ve performans', 'Mesleki gelişim', 'Konu tarama testleri', 'TYT · Konu tarama', 'AYT · Konu tarama', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
+const OGRETMEN_SIRASI = ['Klasik özet ve test', 'Maarif etkinlik', 'Maarif cevap', 'Proje ve performans', 'Mesleki gelişim', 'Konu tarama testleri', 'TYT · Konu tarama', 'AYT · Konu tarama', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
 function gruplar(k){
   if(k === 'cikmis') return cikmisGruplari();
   if(k === 'coz') return TEST_SIRASI.map(s => TEST_SINIFI[s]).map(ad => { const d = veri.dosyalar.filter(x => BOLUM.coz.sec(x) && testSinifi(x) === ad).map(x => ({...x, baslik: x.baslik.replace(' · Telefonda çöz', '')})); return {baslik: ad, kisa: ad, govde: d.length ? liste(d) : el('p', 'bos', 'Bu bölümün testleri hazırlanıyor.'), ozgun: d.length && d.every(x => x.ozgun)}; });

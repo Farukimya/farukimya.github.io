@@ -1549,6 +1549,266 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1909999999999998,
    "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "9. Sınıf · 1. Yazılıya Hazırlık (5 konu)",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/9_Sinif_1D_1Yazili_Ozet_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.0655
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "9. Sınıf · Ders 1 · Metalik Bağ",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_9_Ders1_Metalik_Bag_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.011
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "9. Sınıf · Ders 2 · İyonik Bağ",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_9_Ders2_Iyonik_Bag_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.021
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "9. Sınıf · Ders 3 · Kovalent Bağ",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_9_Ders3_Kovalent_Bag_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.031
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "9. Sınıf · Ders 4 · Lewis Yapısı ve Polarlık",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_9_Ders4_Lewis_ve_Polarlik_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.041
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "9. Sınıf · Ders 5 · Bileşiklerin Adlandırılması",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_9_Ders5_Bilesiklerin_Adlandirilmasi_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.051
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "9. Sınıf · Ders 6 · Moleküller Arası Etkileşimler",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_9_Ders6_Molekuller_Arasi_Etkilesimler_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.061
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "10. Sınıf · 1. Yazılıya Hazırlık (5 konu)",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/10_Sinif_1D_1Yazili_Ozet_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.0955
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "10. Sınıf · Ders 1 · Kimyasal Denklemler ve Hesaplamalar",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_10_Ders1_Kimyasal_Denklemler_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.081
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "10. Sınıf · Ders 2 · Sınırlayıcı Bileşen ve Yüzde Verim",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_10_Ders2_Sinirlayici_Bilesen_ve_Verim_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.091
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · 1. Yazılıya Hazırlık (5 konu)",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/11_Sinif_1D_1Yazili_Ozet_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1955
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Enerji 1 · Tepkimelerde Enerji",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Enerji1_Tepkimelerde_Enerji_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.111
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Enerji 2 · Maddelerin Enerji Kaynağı Potansiyeli",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Enerji2_Enerji_Kaynagi_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.121
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Enerji 3 · Bağ Enerjisi",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Enerji3_Bag_Enerjisi_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1309999999999998
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Enerji 4 · Standart Oluşum Entalpisi",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Enerji4_Olusum_Entalpisi_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.141
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Enerji 5 · Tepkimelerin Gerçekleşme Şartları",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Enerji5_Gerceklesme_Sartlari_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1509999999999998
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Hız 1 · Tepkime Hızı ve Zamanla Değişimi",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Hiz1_Tepkime_Hizi_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1609999999999998
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Hız 2 · Hıza Etki Eden Faktörler",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Hiz2_Hiza_Etki_Eden_Faktorler_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1709999999999998
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Hız 3 · Hız Denklemi",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Hiz3_Hiz_Denklemi_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1809999999999998
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Hız 4 · Çok Basamaklı Tepkimeler",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Hiz4_Cok_Basamakli_Tepkimeler_Cevap_Kagidi.fk",
+   "tarih": "2026-12-26",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1909999999999998
   }
  ],
  "videolar": [
