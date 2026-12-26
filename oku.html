@@ -72,7 +72,8 @@ function durum(){
   $('no').textContent = simdi + 1 + ' / ' + sayfalar.length; $('once').disabled = !simdi; $('sonra').disabled = simdi === sayfalar.length - 1;
 }
 const git = i => { const s = sayfalar[Math.max(0, Math.min(sayfalar.length - 1, i))]; if(s) kap.scrollTop = s.e.offsetTop - 8; durum(); };
-const buyut = k => { olcek = Math.min(4, Math.max(.5, olcek * k)); yerlestir(); durum(); };
+const sakla = () => sayfalar[0] && localStorage.setItem('okuBoyut' + (sayfalar[0].w > sayfalar[0].h ? 'Y' : 'D'), JSON.stringify({mod, olcek}));
+const buyut = k => { olcek = Math.min(4, Math.max(.5, olcek * k)); yerlestir(); durum(); sakla(); };
 
 async function ac(){
   if(!/^[\w-]+$/.test(ad)) return bilgi('Ders notu bulunamadı. Ana sayfadan seçiniz.');
@@ -81,6 +82,9 @@ async function ac(){
     const r = await fetch('dosya/' + ad + '.fk'); if(!r.ok) return bilgi('Ders notu bulunamadı. Ana sayfadan seçiniz.');
     const pdf = await pdfjsLib.getDocument({data: await coz(await r.arrayBuffer()), isEvalSupported: false}).promise;
     sayfalar = await Promise.all(Array.from({length: pdf.numPages}, async (_, i) => { const p = await pdf.getPage(i + 1), v = p.getViewport({scale: 1}), e = document.createElement('div'); e.className = 's'; return {p, w: v.width, h: v.height, e, cizilen: 0}; }));
+    // Yatay sayfalar (sunumdan üretilen ders notları) ekrana tam sığar; öğretmenin seçtiği boyut bu cihazda saklanır.
+    const yatay = sayfalar[0].w > sayfalar[0].h, kayit = JSON.parse(localStorage.getItem('okuBoyut' + (yatay ? 'Y' : 'D')) || 'null');
+    mod = kayit ? kayit.mod : yatay ? 'sayfa' : 'en'; olcek = kayit ? kayit.olcek : 1; $('sig').textContent = mod === 'en' ? 'Tüm sayfa' : 'Geniş';
     bilgi(''); $('ic').replaceChildren(...sayfalar.map(s => s.e)); yerlestir();
     gozcu = new IntersectionObserver(es => { for(const x of es){ const s = sayfalar.find(s => s.e === x.target); if(x.isIntersecting) ciz(s); else sil(s); } }, {root: kap, rootMargin: '900px'});
     sayfalar.forEach(s => gozcu.observe(s.e)); durum(); kap.focus();
@@ -89,7 +93,7 @@ async function ac(){
 kap.addEventListener('scroll', durum, {passive: true});
 $('once').addEventListener('click', () => git(simdi - 1)); $('sonra').addEventListener('click', () => git(simdi + 1));
 $('arti').addEventListener('click', () => buyut(1.25)); $('eksi').addEventListener('click', () => buyut(.8));
-$('sig').addEventListener('click', () => { mod = mod === 'en' ? 'sayfa' : 'en'; olcek = 1; $('sig').textContent = mod === 'en' ? 'Tüm sayfa' : 'Geniş'; yerlestir(); git(simdi); });
+$('sig').addEventListener('click', () => { mod = mod === 'en' ? 'sayfa' : 'en'; olcek = 1; $('sig').textContent = mod === 'en' ? 'Tüm sayfa' : 'Geniş'; yerlestir(); git(simdi); sakla(); });
 if(!document.documentElement.requestFullscreen) $('tam').remove(); else $('tam').addEventListener('click', () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen());
 document.addEventListener('fullscreenchange', () => { if($('tam')) $('tam').textContent = document.fullscreenElement ? 'Küçült' : 'Tam ekran'; });
 $('don').addEventListener('click', e => { if(document.referrer.startsWith(location.origin) && history.length > 1){ e.preventDefault(); history.back(); } });
