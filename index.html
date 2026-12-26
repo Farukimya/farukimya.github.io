@@ -293,10 +293,10 @@ function testKutusu(){
 // Tanıtım videosu: dokununca tam ekran oynatılır; sayfa açılışında indirilmez.
 function tanitimKutusu(){
   const b = el('button', 'tanit', el('img'), el('div', null, el('b', null, 'Tanıtım videosu'), el('span', null, 'FaruKimya 1,5 dakikada: notlar, testler, animasyonlar')), el('i'));
-  b.type = 'button'; b.firstChild.src = 'video/tanitim.jpg'; b.firstChild.alt = ''; b.setAttribute('aria-label', 'Tanıtım videosunu izle');
+  b.type = 'button'; b.firstChild.src = 'video/tanitim2.jpg'; b.firstChild.alt = ''; b.setAttribute('aria-label', 'Tanıtım videosunu izle');
   b.addEventListener('click', () => {
     say('video/tanitim');
-    const v = el('video'); v.src = 'video/tanitim.mp4'; v.controls = true; v.autoplay = true; v.playsInline = true; v.poster = 'video/tanitim.jpg';
+    const v = el('video'); v.src = 'video/tanitim2.mp4'; v.controls = true; v.autoplay = true; v.playsInline = true; v.poster = 'video/tanitim2.jpg';
     const k = el('button', null, '×'); k.type = 'button'; k.setAttribute('aria-label', 'Kapat');
     const o = el('div', 'oynat', v, k); const kapat = () => { v.pause(); o.remove(); };
     k.addEventListener('click', kapat); o.addEventListener('click', e => { if(e.target === o) kapat(); });
