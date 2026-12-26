@@ -997,6 +997,18 @@
    "sira": 3.62,
    "anahtar": "organik kimya alkol eter aldehit keton karboksilik asit ester tollens fehling sabun esterleşme yükseltgenme",
    "ozgun": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Ara Ürün ve Katalizör · Hız denklemi nasıl yazılır?",
+   "alt": "Yavaş basamak sırası, ara ürünün yerine yazılan maddeler, otokataliz, yanılgılar",
+   "yol": "dosya/FaruKimya_Ogretmen_Ara_Urun_ve_Katalizor.fk",
+   "tarih": "2026-12-26",
+   "grup": "Mesleki gelişim · Konuyu derinleştiren notlar",
+   "sira": 1
   }
  ],
  "videolar": [
