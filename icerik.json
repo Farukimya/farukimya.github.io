@@ -1995,6 +1995,171 @@
    "anahtar": "asit baz ph poh tampon titrasyon nötrleşme zayıf asit ka kb ayt test soru",
    "ozgun": true,
    "sira": 3.61
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Kimyasal Denge · Konu Testi 1 · Denge Kavramı ve Denge Sabiti",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Denge_Konu_Testi_1.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "kimyasal denge kc kp le chatelier denge kesri qc ayt test soru",
+   "ozgun": true,
+   "sira": 3.611
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Kimyasal Denge · Konu Testi 2 · Denge Hesaplamaları",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Denge_Konu_Testi_2.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "kimyasal denge kc kp le chatelier denge kesri qc ayt test soru",
+   "ozgun": true,
+   "sira": 3.612
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Kimyasal Denge · Konu Testi 3 · Denge Sabitinin Türetilmesi ve Denge Kesri",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Denge_Konu_Testi_3.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "kimyasal denge kc kp le chatelier denge kesri qc ayt test soru",
+   "ozgun": true,
+   "sira": 3.613
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Kimyasal Denge · Konu Testi 4 · Dengeyi Etkileyen Faktörler",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Denge_Konu_Testi_4.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "kimyasal denge kc kp le chatelier denge kesri qc ayt test soru",
+   "ozgun": true,
+   "sira": 3.614
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Tarama testi",
+   "baslik": "Kimyasal Denge · Tarama Testi",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Denge_Tarama_Testi.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "kimyasal denge kc kp le chatelier denge kesri qc ayt test soru",
+   "ozgun": true,
+   "sira": 3.615
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap anahtarı",
+   "baslik": "Kimyasal Denge · Cevap Anahtarı ve Kısa Çözümler",
+   "alt": "Beş testin anahtarı, kısa çözümü ve çeldiricilerin yakaladığı yanılgılar",
+   "yol": "dosya/FaruKimya_AYT_Denge_Cevap_Anahtari.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "kimyasal denge kc kp le chatelier denge kesri qc ayt test soru",
+   "ozgun": true,
+   "sira": 3.616
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Çözünürlük Dengesi · Konu Testi 1 · Çözünürlük Dengesi ve Kçç",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Cozunurluk_Dengesi_Konu_Testi_1.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "çözünürlük dengesi kçç çözünürlük çarpımı ortak iyon çökelme qçç ayt test soru",
+   "ozgun": true,
+   "sira": 3.617
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Çözünürlük Dengesi · Konu Testi 2 · Çözünürlüğe Etki Eden Faktörler",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Cozunurluk_Dengesi_Konu_Testi_2.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "çözünürlük dengesi kçç çözünürlük çarpımı ortak iyon çökelme qçç ayt test soru",
+   "ozgun": true,
+   "sira": 3.618
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Çözünürlük Dengesi · Konu Testi 3 · Çökelme ve Qçç",
+   "alt": "11 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Cozunurluk_Dengesi_Konu_Testi_3.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "çözünürlük dengesi kçç çözünürlük çarpımı ortak iyon çökelme qçç ayt test soru",
+   "ozgun": true,
+   "sira": 3.619
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Tarama testi",
+   "baslik": "Çözünürlük Dengesi · Tarama Testi",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Cozunurluk_Dengesi_Tarama_Testi.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "çözünürlük dengesi kçç çözünürlük çarpımı ortak iyon çökelme qçç ayt test soru",
+   "ozgun": true,
+   "sira": 3.62
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap anahtarı",
+   "baslik": "Çözünürlük Dengesi · Cevap Anahtarı ve Kısa Çözümler",
+   "alt": "Dört testin anahtarı, kısa çözümü ve çeldiricilerin yakaladığı yanılgılar",
+   "yol": "dosya/FaruKimya_AYT_Cozunurluk_Dengesi_Cevap_Anahtari.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "çözünürlük dengesi kçç çözünürlük çarpımı ortak iyon çökelme qçç ayt test soru",
+   "ozgun": true,
+   "sira": 3.621
   }
  ],
  "videolar": [
@@ -2274,6 +2439,6 @@
   "tuz": "PRc0PMHOlmW8swE6SlYZNg==",
   "tur": 600000,
   "kontrol": "ZeZ+0Lk+6WzOMI6ku178T8QbrDkjg2vgFJLMcdSDkfBBLOuEnw==",
-  "yazililar": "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"
+  "yazililar": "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"
  }
 }
