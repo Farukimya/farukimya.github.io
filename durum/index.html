@@ -1,0 +1,78 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Durumda paylaş · FaruKimya</title>
+<meta name="description" content="FaruKimya'yı WhatsApp durumunda paylaşmak için hazır görseller.">
+<meta property="og:title" content="FaruKimya · Durumda paylaş"><meta property="og:description" content="Bir görsel seçin, tek dokunuşla WhatsApp durumunuzda paylaşın.">
+<meta property="og:image" content="https://farukimya.github.io/ikon/paylasim.jpg"><meta property="og:url" content="https://farukimya.github.io/durum/">
+<link rel="icon" href="../ikon/amblem192.png"><meta name="theme-color" content="#0c5b6b">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eef5f6;color:#14303f}
+header{background:linear-gradient(135deg,#0c5b6b,#08243a);color:#fff;padding:22px 18px 26px;text-align:center}
+header a.geri{color:#cfe9ec;text-decoration:none;font-size:15px;display:inline-flex;align-items:center;gap:8px}header a.geri img{width:30px;height:30px;border-radius:8px}
+h1{margin:12px 0 6px;font-size:28px}header p{margin:0 auto;max-width:520px;color:#d8eef0;font-size:16px;line-height:1.45}
+.tarif{max-width:880px;margin:18px auto 0;padding:0 14px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tarif div{background:#fff;border-radius:14px;padding:12px 10px;text-align:center;font-size:14px;line-height:1.35;box-shadow:0 2px 8px rgba(8,36,58,.08)}
+.tarif b{display:flex;width:30px;height:30px;border-radius:50%;background:#facc15;color:#08243a;align-items:center;justify-content:center;margin:0 auto 6px;font-size:16px}
+main{max-width:880px;margin:18px auto 40px;padding:0 14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.k{background:#fff;border-radius:18px;padding:12px;box-shadow:0 3px 12px rgba(8,36,58,.1);display:flex;flex-direction:column;gap:10px}
+.k img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;display:block}
+.k h2{margin:2px 4px 0;font-size:17px}.k p{margin:0 4px;font-size:14px;color:#4a6472;line-height:1.4}
+.d{display:flex;gap:8px}.d button{flex:1;border:0;border-radius:12px;background:#25d366;color:#fff;font-weight:700;font-size:16px;padding:13px 10px;cursor:pointer}
+.d a{border-radius:12px;background:#e3eef0;color:#0c5b6b;font-weight:700;font-size:15px;padding:13px 14px;text-decoration:none}
+#bilgi{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#08243a;color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;max-width:92vw;text-align:center;opacity:0;transition:opacity .3s;pointer-events:none}
+#bilgi.on{opacity:1}footer{text-align:center;font-size:14px;color:#4a6472;padding:0 14px 30px}footer a{color:#0c5b6b}
+@media(max-width:520px){.tarif{grid-template-columns:1fr}.tarif div{display:flex;gap:10px;align-items:center;text-align:left}.tarif b{margin:0;flex:none}}
+</style></head><body>
+<header><a class="geri" href="../"><img src="../ikon/amblem192.png" alt="">farukimya.github.io</a>
+<h1>Durumda paylaş</h1><p>Kimyanın daha geniş kitlelere ulaşması için paylaşımlarınızı bekliyoruz. Bir görsel seçin, tek dokunuşla WhatsApp durumunuza ekleyin.</p></header>
+<section class="tarif" aria-label="Nasıl paylaşılır">
+<div><b>1</b><span>Görselin altındaki <strong>Paylaş</strong> düğmesine dokunun.</span></div>
+<div><b>2</b><span>Açılan listede <strong>WhatsApp</strong>, sonra en üstteki <strong>Durumum</strong>'u seçin.</span></div>
+<div><b>3</b><span>Site adresi kopyalandı. Yazı alanına <strong>basılı tutup yapıştırın</strong>, gönderin.</span></div>
+</section>
+<main id="liste"></main>
+<footer>Görseller her dönem yenilenir. · <a href="../">Ana sayfaya dön</a></footer>
+<div id="bilgi" role="status" aria-live="polite"></div>
+<script>
+const SAYAC = 'farukimya';
+function say(yol){ try{ const p = new URLSearchParams({p: yol, t: yol, e: 'true', s: screen.width, rnd: Math.random().toString(36).slice(2)}); navigator.sendBeacon('https://' + SAYAC + '.goatcounter.com/count?' + p); }catch(e){} }
+const ADRES = 'https://farukimya.github.io';
+const GORSEL = [
+  {ad: 'ogretmen', baslik: 'Öğretmenlere', alt: 'Testler, yazılı örnekleri, projeler', yazi: 'Kimya öğretmenlerine ücretsiz testler, yazılı örnekleri ve proje dosyaları 👇'},
+  {ad: 'ogrenci', baslik: '9, 10, 11. sınıflara', alt: 'Ders anlatımı ve telefonda test', yazi: 'Kimya yazılısına telefondan hazırlan: ders anlatımları ve çözümlü testler 👇'},
+  {ad: 'yks', baslik: 'TYT ve AYT', alt: 'Modüller, sorular, denemeler', yazi: 'YKS kimya tek adreste: ders anlatım modülleri, özgün sorular ve denemeler 👇'},
+  {ad: 'gunun-sorusu', baslik: 'Günün Sorusu', alt: 'Her gün yeni bir soru', yazi: 'Her gün bir kimya sorusu. Bugünkünü çözebilecek misin? 👇'},
+  {ad: 'animasyon', baslik: 'Animasyonlar', alt: 'Tahmin et, gözle, açıkla', yazi: 'Kimyayı izleyerek öğren: tepkime hızı, denge, gazlar ve pil animasyonları 👇'},
+  {ad: 'merak', baslik: 'Merak sorusu', alt: 'Altın incelir, tuz parçalanır', yazi: 'Altın dövülünce incelir, tuz parçalanır. Neden? Cevabı burada 👇'},
+];
+const bilgi = m => { const b = document.getElementById('bilgi'); b.textContent = m; b.classList.add('on'); clearTimeout(bilgi.t); bilgi.t = setTimeout(() => b.classList.remove('on'), 4200); };
+async function kopyala(t){ try{ await navigator.clipboard.writeText(t); return true; }catch(e){ return false; } }
+async function paylas(g, dugme){
+  const metin = g.yazi + '\n' + ADRES, yol = 'FaruKimya_Durum_' + g.ad + '.jpg';
+  say('durum/paylas/' + g.ad);
+  const kop = await kopyala(metin);
+  dugme.disabled = true;
+  try{
+    const dosya = new File([await (await fetch(yol)).blob()], yol, {type: 'image/jpeg'});
+    if(navigator.canShare && navigator.canShare({files: [dosya]})){
+      if(kop) bilgi('Yazı kopyalandı. WhatsApp\'ta Durumum\'u seçin, yazı alanına yapıştırın.');
+      await navigator.share({files: [dosya], text: metin});
+    } else {
+      const a = document.createElement('a'); a.href = yol; a.download = yol; a.click();
+      bilgi('Görsel indirildi' + (kop ? ', yazı kopyalandı. ' : '. ') + 'Telefonunuzdan WhatsApp durumunuza ekleyebilirsiniz.');
+    }
+  }catch(e){ if(e.name !== 'AbortError') bilgi('Paylaşım açılamadı. "İndir" ile görseli kaydedip durumunuza ekleyebilirsiniz.'); }
+  dugme.disabled = false;
+}
+const liste = document.getElementById('liste');
+for(const g of GORSEL){
+  const k = document.createElement('article'); k.className = 'k';
+  const img = document.createElement('img'); img.src = 'FaruKimya_Durum_' + g.ad + '.jpg'; img.alt = g.baslik + ' durum görseli'; img.loading = 'lazy';
+  const h = document.createElement('h2'); h.textContent = g.baslik;
+  const p = document.createElement('p'); p.textContent = g.alt;
+  const d = document.createElement('div'); d.className = 'd';
+  const b = document.createElement('button'); b.type = 'button'; b.textContent = 'Paylaş'; b.addEventListener('click', () => paylas(g, b));
+  const a = document.createElement('a'); a.href = img.src; a.download = ''; a.textContent = 'İndir'; a.addEventListener('click', () => { say('durum/indir/' + g.ad); kopyala(g.yazi + '\n' + ADRES); });
+  d.append(b, a); k.append(img, h, p, d); liste.append(k);
+}
+say('durum');
+</script></body></html>
