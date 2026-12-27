@@ -2445,6 +2445,306 @@
    "anahtar": "elektrokimya redoks pil elektrot potansiyeli nernst elektroliz faraday korozyon ayt test soru",
    "ozgun": true,
    "sira": 3.64
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Karbon Kimyasına Giriş · Konu Testi 1 · Organik Bileşikler ve Formül Bulma",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Karbon_Kimyasi_Konu_Testi_1.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "karbon kimyası organik hidrokarbon alkan alken alkin aromatik fonksiyonel grup ayt test soru",
+   "ozgun": true,
+   "sira": 3.641
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Karbon Kimyasına Giriş · Konu Testi 2 · Lewis Yapıları, Bağlar ve Hibritleşme",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Karbon_Kimyasi_Konu_Testi_2.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "karbon kimyası organik hidrokarbon alkan alken alkin aromatik fonksiyonel grup ayt test soru",
+   "ozgun": true,
+   "sira": 3.642
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Karbon Kimyasına Giriş · Konu Testi 3 · Hibritleşme ve VSEPR",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Karbon_Kimyasi_Konu_Testi_3.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "karbon kimyası organik hidrokarbon alkan alken alkin aromatik fonksiyonel grup ayt test soru",
+   "ozgun": true,
+   "sira": 3.643
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Karbon Kimyasına Giriş · Konu Testi 4 · Molekül Yapısı ve Özellikleri",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Karbon_Kimyasi_Konu_Testi_4.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "karbon kimyası organik hidrokarbon alkan alken alkin aromatik fonksiyonel grup ayt test soru",
+   "ozgun": true,
+   "sira": 3.644
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Tarama testi",
+   "baslik": "Karbon Kimyasına Giriş · Tarama Testi",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Karbon_Kimyasi_Tarama_Testi.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "karbon kimyası organik hidrokarbon alkan alken alkin aromatik fonksiyonel grup ayt test soru",
+   "ozgun": true,
+   "sira": 3.645
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap anahtarı",
+   "baslik": "Karbon Kimyasına Giriş · Cevap Anahtarı ve Kısa Çözümler",
+   "alt": "Beş testin anahtarı, kısa çözümü ve çeldiricilerin yakaladığı yanılgılar",
+   "yol": "dosya/FaruKimya_AYT_Karbon_Kimyasi_Cevap_Anahtari.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "karbon kimyası organik hidrokarbon alkan alken alkin aromatik fonksiyonel grup ayt test soru",
+   "ozgun": true,
+   "sira": 3.646
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Hidrokarbonlar · Konu Testi 1 · Alkanlar",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Hidrokarbonlar_Konu_Testi_1.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "hidrokarbonlar ayt test soru",
+   "ozgun": true,
+   "sira": 3.647
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Hidrokarbonlar · Konu Testi 2 · Sikloalkanlar, Alkenler ve İzomerlik",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Hidrokarbonlar_Konu_Testi_2.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "hidrokarbonlar ayt test soru",
+   "ozgun": true,
+   "sira": 3.648
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Hidrokarbonlar · Konu Testi 3 · Alkenlerin Tepkimeleri",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Hidrokarbonlar_Konu_Testi_3.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "hidrokarbonlar ayt test soru",
+   "ozgun": true,
+   "sira": 3.649
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Hidrokarbonlar · Konu Testi 4 · Alkinler",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Hidrokarbonlar_Konu_Testi_4.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "hidrokarbonlar ayt test soru",
+   "ozgun": true,
+   "sira": 3.65
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Hidrokarbonlar · Konu Testi 5 · Aromatik Bileşikler",
+   "alt": "11 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Hidrokarbonlar_Konu_Testi_5.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "hidrokarbonlar ayt test soru",
+   "ozgun": true,
+   "sira": 3.651
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Tarama testi",
+   "baslik": "Hidrokarbonlar · Tarama Testi",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Hidrokarbonlar_Tarama_Testi.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "hidrokarbonlar ayt test soru",
+   "ozgun": true,
+   "sira": 3.652
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap anahtarı",
+   "baslik": "Hidrokarbonlar · Cevap Anahtarı ve Kısa Çözümler",
+   "alt": "Altı testin anahtarı, kısa çözümü ve çeldiricilerin yakaladığı yanılgılar",
+   "yol": "dosya/FaruKimya_AYT_Hidrokarbonlar_Cevap_Anahtari.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "hidrokarbonlar ayt test soru",
+   "ozgun": true,
+   "sira": 3.653
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Fonksiyonel Gruplar · Konu Testi 1 · Fonksiyonel Gruplar ve Alkoller",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Fonksiyonel_Gruplar_Konu_Testi_1.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "fonksiyonel gruplar ayt test soru",
+   "ozgun": true,
+   "sira": 3.654
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Fonksiyonel Gruplar · Konu Testi 2 · Alkollerin Özellikleri ve Tepkimeleri",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Fonksiyonel_Gruplar_Konu_Testi_2.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "fonksiyonel gruplar ayt test soru",
+   "ozgun": true,
+   "sira": 3.655
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Fonksiyonel Gruplar · Konu Testi 3 · Eterler",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Fonksiyonel_Gruplar_Konu_Testi_3.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "fonksiyonel gruplar ayt test soru",
+   "ozgun": true,
+   "sira": 3.656
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Fonksiyonel Gruplar · Konu Testi 4 · Aldehitler ve Ketonlar",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Fonksiyonel_Gruplar_Konu_Testi_4.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "fonksiyonel gruplar ayt test soru",
+   "ozgun": true,
+   "sira": 3.657
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Fonksiyonel Gruplar · Konu Testi 5 · Karboksilik Asitler ve Esterler",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Fonksiyonel_Gruplar_Konu_Testi_5.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "fonksiyonel gruplar ayt test soru",
+   "ozgun": true,
+   "sira": 3.658
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Tarama testi",
+   "baslik": "Fonksiyonel Gruplar · Tarama Testi",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Fonksiyonel_Gruplar_Tarama_Testi.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "fonksiyonel gruplar ayt test soru",
+   "ozgun": true,
+   "sira": 3.659
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap anahtarı",
+   "baslik": "Fonksiyonel Gruplar · Cevap Anahtarı ve Kısa Çözümler",
+   "alt": "Altı testin anahtarı, kısa çözümü ve çeldiricilerin yakaladığı yanılgılar",
+   "yol": "dosya/FaruKimya_AYT_Fonksiyonel_Gruplar_Cevap_Anahtari.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "fonksiyonel gruplar ayt test soru",
+   "ozgun": true,
+   "sira": 3.66
   }
  ],
  "videolar": [
@@ -2724,6 +3024,6 @@
   "tuz": "PRc0PMHOlmW8swE6SlYZNg==",
   "tur": 600000,
   "kontrol": "ZeZ+0Lk+6WzOMI6ku178T8QbrDkjg2vgFJLMcdSDkfBBLOuEnw==",
-  "yazililar": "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"
+  "yazililar": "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"
  }
 }
