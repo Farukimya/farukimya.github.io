@@ -14,7 +14,7 @@ h1{margin:12px 0 6px;font-size:28px}header p{margin:0 auto;max-width:520px;color
 .tarif b{display:flex;width:30px;height:30px;border-radius:50%;background:#facc15;color:#08243a;align-items:center;justify-content:center;margin:0 auto 6px;font-size:16px}
 main{max-width:880px;margin:18px auto 40px;padding:0 14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
 .k{background:#fff;border-radius:18px;padding:12px;box-shadow:0 3px 12px rgba(8,36,58,.1);display:flex;flex-direction:column;gap:10px}
-.k img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;display:block}
+.k img,.k video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;display:block;background:#08243a}
 .k h2{margin:2px 4px 0;font-size:17px}.k p{margin:0 4px;font-size:14px;color:#4a6472;line-height:1.4}
 .d{display:flex;gap:8px}.d button{flex:1;border:0;border-radius:12px;background:#25d366;color:#fff;font-weight:700;font-size:16px;padding:13px 10px;cursor:pointer}
 .d a{border-radius:12px;background:#e3eef0;color:#0c5b6b;font-weight:700;font-size:15px;padding:13px 14px;text-decoration:none}
@@ -25,7 +25,7 @@ main{max-width:880px;margin:18px auto 40px;padding:0 14px;display:grid;grid-temp
 <header><a class="geri" href="../"><img src="../ikon/amblem192.png" alt="">farukimya.github.io</a>
 <h1>Durumda paylaş</h1><p>Kimyanın daha geniş kitlelere ulaşması için paylaşımlarınızı bekliyoruz. Bir görsel seçin, tek dokunuşla WhatsApp durumunuza ekleyin.</p></header>
 <section class="tarif" aria-label="Nasıl paylaşılır">
-<div><b>1</b><span>Görselin altındaki <strong>Paylaş</strong> düğmesine dokunun.</span></div>
+<div><b>1</b><span>Görselin ya da videonun altındaki <strong>Paylaş</strong> düğmesine dokunun.</span></div>
 <div><b>2</b><span>Açılan listede <strong>WhatsApp</strong>, sonra en üstteki <strong>Durumum</strong>'u seçin.</span></div>
 <div><b>3</b><span>Site adresi kopyalandı. Yazı alanına <strong>basılı tutup yapıştırın</strong>, gönderin.</span></div>
 </section>
@@ -42,17 +42,20 @@ const GORSEL = [
   {ad: 'yks', baslik: 'TYT ve AYT', alt: 'Modüller, sorular, denemeler', yazi: 'YKS kimya tek adreste: ders anlatım modülleri, özgün sorular ve denemeler 👇'},
   {ad: 'gunun-sorusu', baslik: 'Günün Sorusu', alt: 'Her gün yeni bir soru', yazi: 'Her gün bir kimya sorusu. Bugünkünü çözebilecek misin? 👇'},
   {ad: 'animasyon', baslik: 'Animasyonlar', alt: 'Tahmin et, gözle, açıkla', yazi: 'Kimyayı izleyerek öğren: tepkime hızı, denge, gazlar ve pil animasyonları 👇'},
+  {ad: 'telefonda-coz', video: true, baslik: 'Video · Telefonda çöz', alt: '30 saniyelik kısa tanıtım', yazi: 'Kimya testini telefonda çöz, yanlış şıkkın nedenini hemen öğren 👇'},
+  {ad: 'animasyon-video', video: true, baslik: 'Video · Animasyon', alt: 'Tepkime hızını gözle gör', yazi: 'Sıcaklık, derişim, katalizör: tepkime hızını ekranda gör 👇'},
+  {ad: 'yks-video', video: true, baslik: 'Video · TYT-AYT ve öğretmen', alt: 'Modüller ve Öğretmen Köşesi', yazi: 'TYT-AYT kimya modülleri ve öğretmenlere özel dosyalar, hepsi ücretsiz 👇'},
   {ad: 'merak', baslik: 'Merak sorusu', alt: 'Altın incelir, tuz parçalanır', yazi: 'Altın dövülünce incelir, tuz parçalanır. Neden? Cevabı burada 👇'},
 ];
 const bilgi = m => { const b = document.getElementById('bilgi'); b.textContent = m; b.classList.add('on'); clearTimeout(bilgi.t); bilgi.t = setTimeout(() => b.classList.remove('on'), 4200); };
 async function kopyala(t){ try{ await navigator.clipboard.writeText(t); return true; }catch(e){ return false; } }
 async function paylas(g, dugme){
-  const metin = g.yazi + '\n' + ADRES, yol = 'FaruKimya_Durum_' + g.ad + '.jpg';
+  const metin = g.yazi + '\n' + ADRES, yol = 'FaruKimya_Durum_' + g.ad + (g.video ? '.mp4' : '.jpg');
   say('durum/paylas/' + g.ad);
   const kop = await kopyala(metin);
   dugme.disabled = true;
   try{
-    const dosya = new File([await (await fetch(yol)).blob()], yol, {type: 'image/jpeg'});
+    const dosya = new File([await (await fetch(yol)).blob()], yol, {type: g.video ? 'video/mp4' : 'image/jpeg'});
     if(navigator.canShare && navigator.canShare({files: [dosya]})){
       if(kop) bilgi('Yazı kopyalandı. WhatsApp\'ta Durumum\'u seçin, yazı alanına yapıştırın.');
       await navigator.share({files: [dosya], text: metin});
@@ -66,7 +69,9 @@ async function paylas(g, dugme){
 const liste = document.getElementById('liste');
 for(const g of GORSEL){
   const k = document.createElement('article'); k.className = 'k';
-  const img = document.createElement('img'); img.src = 'FaruKimya_Durum_' + g.ad + '.jpg'; img.alt = g.baslik + ' durum görseli'; img.loading = 'lazy';
+  let img;
+  if(g.video){ img = document.createElement('video'); img.src = 'FaruKimya_Durum_' + g.ad + '.mp4'; img.poster = 'FaruKimya_Durum_' + g.ad + '.jpg'; img.controls = true; img.playsInline = true; img.preload = 'none'; }
+  else { img = document.createElement('img'); img.src = 'FaruKimya_Durum_' + g.ad + '.jpg'; img.alt = g.baslik + ' durum görseli'; img.loading = 'lazy'; }
   const h = document.createElement('h2'); h.textContent = g.baslik;
   const p = document.createElement('p'); p.textContent = g.alt;
   const d = document.createElement('div'); d.className = 'd';
