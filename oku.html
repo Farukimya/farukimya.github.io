@@ -29,11 +29,12 @@ button:focus-visible,a:focus-visible{outline:3px solid #facc15}
 <div class="alt"><button id="once" aria-label="Önceki sayfa">‹</button><span id="no"></span><button id="sonra" aria-label="Sonraki sayfa">›</button><button id="eksi" aria-label="Küçült">−</button><button id="arti" aria-label="Büyüt">+</button><button id="sig">Tüm sayfa</button></div>
 <p id="yazdir">Bu ders notu farukimya.github.io adresinde okunur.</p>
 <script src="lib/pdf.min.js"></script>
+<script src="ogretmen.js"></script>
 <script>
 'use strict';
 // Ders notları yalnız bu sayfada açılır; dosya sunucuda şifreli durur (kaynak: app_farukimya/kilit/kilitle.py).
 const ANAHTAR = '89de0e2c380aa2208f9764ff5d8ea8927b4ea8b7529c2fef69896c4cf229d83f';
-const $ = i => document.getElementById(i), kap = $('kap'), ad = decodeURIComponent(location.hash.slice(1));
+const $ = i => document.getElementById(i), kap = $('kap'), og = location.hash.endsWith('.og'), ad = decodeURIComponent(location.hash.slice(1)).replace(/\.og$/, '');
 let sayfalar = [], olcek = 1, mod = 'en', simdi = 0, gozcu = null;
 pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
 
@@ -77,10 +78,14 @@ const buyut = k => { olcek = Math.min(4, Math.max(.5, olcek * k)); yerlestir(); 
 
 async function ac(){
   if(!/^[\w-]+$/.test(ad)) return bilgi('Ders notu bulunamadı. Ana sayfadan seçiniz.');
-  fetch('icerik.json').then(r => r.json()).then(j => { const x = j.dosyalar.find(x => x.yol === 'dosya/' + ad + '.fk'); if(x){ $('ad').textContent = x.baslik; document.title = x.baslik + ' · FaruKimya'; } }).catch(() => {});
+  fetch('icerik.json').then(r => r.json()).then(j => { const x = j.dosyalar.find(x => x.yol === 'dosya/' + ad + (og ? '.pdf.og' : '.fk')); if(x){ $('ad').textContent = x.baslik; document.title = x.baslik + ' · FaruKimya'; } }).catch(() => {});
+  if(og && !Ogretmen.acik()) return location.replace('./#ogretmen');
   try {
-    const r = await fetch('dosya/' + ad + '.fk'); if(!r.ok) return bilgi('Ders notu bulunamadı. Ana sayfadan seçiniz.');
-    const pdf = await pdfjsLib.getDocument({data: await coz(await r.arrayBuffer()), isEvalSupported: false}).promise;
+    const r = await fetch('dosya/' + ad + (og ? '.pdf.og' : '.fk'));
+    if(!r.ok){ // eski bağlantı, sonradan öğretmen köşesine alınan dosya
+      const j = await fetch('icerik.json').then(r => r.json()); if(!og && j.dosyalar.some(x => x.yol === 'dosya/' + ad + '.pdf.og')) return location.replace('./#ogretmen');
+      return bilgi('Ders notu bulunamadı. Ana sayfadan seçiniz.'); }
+    const pdf = await pdfjsLib.getDocument({data: await (og ? Ogretmen.coz : coz)(await r.arrayBuffer()), isEvalSupported: false}).promise;
     sayfalar = await Promise.all(Array.from({length: pdf.numPages}, async (_, i) => { const p = await pdf.getPage(i + 1), v = p.getViewport({scale: 1}), e = document.createElement('div'); e.className = 's'; return {p, w: v.width, h: v.height, e, cizilen: 0}; }));
     // Yatay sayfalar (sunumdan üretilen ders notları) ekrana tam sığar; öğretmenin seçtiği boyut bu cihazda saklanır.
     const yatay = sayfalar[0].w > sayfalar[0].h, kayit = JSON.parse(localStorage.getItem('okuBoyut' + (yatay ? 'Y' : 'D')) || 'null');

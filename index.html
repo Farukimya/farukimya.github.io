@@ -122,6 +122,7 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 @keyframes isik{0%{background-position:160% 0}30%,100%{background-position:-60% 0}}
 @media(prefers-reduced-motion:reduce){.soz::after{display:none}}
 /* Öğretmen isteği */
+.sifre{margin:18px 0 0;padding:18px 16px;border-radius:14px;background:var(--kagit);border:1px solid var(--cizgi);border-top:5px solid #1f3a8a}.sifre h2{margin:0}.sifre p{margin:6px 0 12px;color:var(--g)}.sifre div{display:flex;gap:8px;max-width:420px}.sifre input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #b9c6d6;border-radius:9px;background:#fff;color:#16324f}.sifre button{font:inherit;font-weight:700;padding:10px 20px;border:0;border-radius:9px;background:#1f3a8a;color:#fff;cursor:pointer}
 .istek{margin:28px 0 0;padding:16px;border-radius:12px;background:var(--kagit);border:1px solid var(--cizgi)}
 .istek h2{margin:0}.istek p{margin:4px 0 12px;color:var(--g);font-size:14.5px}.istek .suz{margin:0}.istek button:disabled{cursor:default}.istek button.on:disabled{opacity:1}
 .dahasi{display:block;width:100%;margin-top:9px;padding:11px;border:1px solid #b9c6d6;border-radius:10px;background:var(--kagit);color:#0c5b6b;font-weight:700;font-size:14.5px;cursor:pointer}
@@ -196,6 +197,7 @@ section.grup{position:relative}section.grup>h2 small{position:absolute;top:-13px
   Üyelik yoktur; adınız ve iletişim bilginiz istenmez.<span id="sayimNotu"></span> <a href="gizlilik.html">Gizlilik</a><br>
   Kişisel çalışma ve sınıf içi kullanım içindir. İzinsiz çoğaltılıp dağıtılması kesinlikle yasaktır.
 </div></footer>
+<script src="ogretmen.js"></script>
 <script>
 // Bildirim servisi kimliği (OneSignal). Boşken bildirim düğmesi görünmez.
 const BILDIRIM_APP_ID = '77448be1-0f48-4fd3-a315-3a4cc62617a4';
@@ -213,6 +215,7 @@ function say(yol, baslik, olay = true){
 
 const $ = id => document.getElementById(id);
 let veri = null;
+// Parola ayarı sayfa yenilenmeden değişirse eski anahtar geçersiz olur.
 const [bolumu, altBolumu] = [0, 1].map(i => () => decodeURIComponent(location.hash.slice(1)).split('-')[i] || '');
 
 const icinde = (x, s) => [].concat(x.sinif).map(String).includes(s);
@@ -233,7 +236,7 @@ const BOLUM = {
   cikmis: {im: 'M6 3h9l4 4v14H6zM15 3v4h4M9 13l2.2 2.2L15.5 11', ad: 'Çıkmış Sorular', alt: 'TYT, AYT, MSÜ', r: '#8a5a00', p: '#b77a08', sec: () => false,
     not: 'Soru kitapçıkları ve cevap anahtarları ÖSYM\'nin kendi sitesinde açılır. Kimya soruları TYT kitapçığında Fen Bilimleri Testi 8-14, AYT kitapçığında Fen Bilimleri Testi 15-27. sorulardır.'},
   ogretmen: {im: 'M3 4h18v12H3zM12 16v5M8 21h8M7 8h7M7 12h4', ad: 'Öğretmen Köşesi', alt: 'Derste hazır dosyalar', r: '#1f3a8a', p: '#3b5fc9', sec: x => icinde(x, 'ogretmen'),
-    not: 'Proje, BEP, yazılı, deneme dosyaları ile çalışma ve etkinlik kâğıtları indirilir; ders notları ve modüller sitede okunur. Üyelik gerekmez.'},
+    not: 'Proje, BEP, yazılı, deneme dosyaları ile çalışma ve etkinlik kâğıtları indirilir; ders notları ve modüller sitede okunur. Köşe, öğretmenlere verilen şifreyle açılır.'},
   proje: {im: 'M9.5 3h5M10.5 3v6L5 19a1.4 1.4 0 0 0 1.2 2h11.6a1.4 1.4 0 0 0 1.2-2L13.5 9V3M7.8 15h8.4', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', p: '#2f9a58', sec: x => grubu(x, 'Proje'),
     not: 'Konu listesi, görevler, puanlama anahtarı ve öğrenci formu.'},
   animasyon: {im: 'M12 13.4a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8M12 16c5.5 0 10-1.8 10-4s-4.500-4-10-4S2 9.800 2 12s4.500 4 10 4M8.500 14c2.800 4.800 6.600 7.700 8.500 6.700s1.300-5.900-1.500-10.700S8.900 2.300 7 3.300 5.700 9.200 8.500 14', ad: 'Animasyonlar', alt: 'Tahmin et, ölç, açıkla', r: '#a3246e', p: '#cc3f90', sec: x => x.tur === 'Animasyon',
@@ -267,12 +270,16 @@ function kart(x, yerli){
   const s = yerli && [].concat(x.sinif).find(n => +n), on = s && !x.baslik.includes(s + '. ') ? s + '. sınıf · ' : '';
   const a = el('a', 'kart'); a.style.setProperty('--r', rengi(x));
   const coz = x.yol.startsWith('coz.html#'), uz = x.yol.split('.').pop().toLowerCase(), dosya = x.yol.split('/').pop();
-  if(uz === 'fk'){ const n = dosya.slice(0, -3); a.href = 'oku.html#' + n; a.dataset.say = 'oku/' + n; } // ders notları yalnız sitede okunur
+  const og = uz === 'og', icUz = og ? dosya.split('.').slice(-2)[0].toLowerCase() : uz;
+  if(og && x.oku){ a.href = 'oku.html#' + dosya.replace(/\.pdf\.og$/, '') + '.og'; a.dataset.say = 'oku/' + dosya.replace(/\.pdf\.og$/, ''); }
+  else if(og){ a.href = '#ogretmen'; a.dataset.say = 'indir/' + dosya.replace(/\.og$/, '');
+    a.addEventListener('click', e => { e.preventDefault(); if(!Ogretmen.acik()){ location.hash = 'ogretmen'; scrollTo(0, 0); return; } Ogretmen.indir(x.yol).catch(() => alert('Dosya açılamadı. Öğretmen Köşesi şifresini yeniden giriniz.')); }); }
+  else if(uz === 'fk'){ const n = dosya.slice(0, -3); a.href = 'oku.html#' + n; a.dataset.say = 'oku/' + n; } // ders notları yalnız sitede okunur
   else if(coz){ a.href = x.yol; a.dataset.say = x.yol.replace('coz.html#', 'coz/'); }
   else { a.href = x.yol; a.dataset.say = 'indir/' + dosya; a.target = '_blank'; a.rel = 'noopener'; }
   // Bölüm sayfasında modülün müfredatı başlıkta yazdığı için kartta yalnız konu adı kalır.
   const b = el('b', null, yerli ? x.baslik : x.baslik.replace(/^Eski müfredat (TYT|AYT) · (?!\d)/, '')); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
-  a.append(el('i', null, coz ? 'Çöz' : uz === 'html' ? '▶' : uz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt), x.ozgun && !yerli && !x.grup.startsWith('AYT') ? rozet(): null));
+  a.append(el('i', null, coz ? 'Çöz' : uz === 'html' ? '▶' : og && x.oku ? 'Oku' : icUz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt), x.ozgun && !yerli && !x.grup.startsWith('AYT') ? rozet(): null));
   return a;
 }
 function video(x){
@@ -396,7 +403,7 @@ function sayac(k){ // başlık bandındaki kısa bilgiler
   return el('div', 'sayac', ...[n + ' dosya', 'Ücretsiz'].map(t => el('span', null, t)));
 }
 function sayfaCiz(k){
-  const b = BOLUM[k], g = gruplar(k), bas = el('div', 'bolum', el('i', null, simge(b.im)), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt), sayac(k)), paylasDugmesi(b.ad));
+  const b = BOLUM[k], kapali = k === 'ogretmen' && veri.ogretmen && !Ogretmen.acik(), g = kapali ? [] : gruplar(k), bas = el('div', 'bolum', el('i', null, simge(b.im)), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt), sayac(k)), paylasDugmesi(b.ad));
   bas.style.setProperty('--r', b.r);
   const yer = el('div'), adlar = [...new Set(g.map(x => x.kisa))];
   const kutu = (x, s) => { const one = /^Mesleki/.test(x.baslik), h = el('h2', null, x.baslik); if(one) h.append(el('small', null, 'Öğretmenlere özel')); const g = el('section', one ? 'grup one' : 'grup', ...[h, x.ozgun ? el('p', 'ozgun', OZGUN) : null, s && x.tam ? x.tam() : x.govde].filter(Boolean)); const k1 = g.querySelector('.kart'); g.style.setProperty('--r', k1 ? k1.style.getPropertyValue('--r') : b.r); return g; };
@@ -410,12 +417,28 @@ function sayfaCiz(k){
   const secili = k === 'coz' ? TEST_SINIFI[altBolumu()] : null;
   if(secili) suz.querySelectorAll('button').forEach(x => x.classList.toggle('on', x.textContent === secili));
   goster(secili);
-  $('sayfa').replaceChildren(bas, suz, yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
-  if(k === 'ogretmen') $('sayfa').append(istekKutusu());
+  $('sayfa').replaceChildren(bas, suz, kapali ? sifreKutusu() : yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
+  if(k === 'ogretmen' && !kapali){
+    const d = el('button', 'dahasi', 'Bu cihazda köşeyi kilitle'); d.type = 'button'; d.addEventListener('click', () => { Ogretmen.kilitle(); ciz(); scrollTo(0, 0); });
+    $('sayfa').append(d, istekKutusu());
+  }
   if(k === 'cikmis'){
     const a = el('a', null, 'ÖSYM\'nin sitesindeki tüm YKS kitapçıkları'); a.href = 'https://www.osym.gov.tr/SinavGrubu/Menu/323'; a.target = '_blank'; a.rel = 'noopener';
     $('sayfa').append(el('p', 'bos', 'Soruların her hakkı ÖSYM\'ye aittir. Bu sayfada yalnız resmî bağlantılar verilmiştir. ', a));
   }
+}
+
+// Öğretmen Köşesi şifreyle açılır (ogretmen.js). Sınıf sayfalarındaki dosyalar herkese açıktır.
+function sifreKutusu(){
+  const i = el('input'); i.type = 'password'; i.autocomplete = 'current-password'; i.placeholder = 'Öğretmen şifresi'; i.setAttribute('aria-label', 'Öğretmen şifresi');
+  const g = el('button', null, 'Aç'); g.type = 'submit';
+  const not = el('p', null, 'Bu köşe öğretmenlere özeldir. Şifreyi bir kez girmeniz yeterlidir, bu cihaz hatırlar.'); not.setAttribute('aria-live', 'polite');
+  const f = el('form', 'sifre', el('h2', null, 'Şifreyi giriniz'), not, el('div', null, i, g));
+  f.addEventListener('submit', async e => {
+    e.preventDefault(); if(!i.value.trim()) return; g.disabled = true; not.textContent = 'Kontrol ediliyor…';
+    if(await Ogretmen.dene(i.value, veri.ogretmen)){ say('ogretmen/acildi'); ciz(); } else { g.disabled = false; not.textContent = 'Şifre yanlış. Yeniden deneyiniz.'; i.select(); }
+  });
+  return f;
 }
 
 function araCiz(m){
