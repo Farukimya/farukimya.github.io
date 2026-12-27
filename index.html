@@ -123,6 +123,7 @@ body.ana::before{content:"";position:fixed;inset:0;z-index:-1;background:
 @media(prefers-reduced-motion:reduce){.soz::after{display:none}}
 /* Öğretmen isteği */
 .sifre{margin:18px 0 0;padding:18px 16px;border-radius:14px;background:var(--kagit);border:1px solid var(--cizgi);border-top:5px solid #1f3a8a}.sifre h2{margin:0}.sifre p{margin:6px 0 12px;color:var(--g)}.sifre div{display:flex;gap:8px;max-width:420px}.sifre input{flex:1;min-width:0;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #b9c6d6;border-radius:9px;background:#fff;color:#16324f}.sifre button{font:inherit;font-weight:700;padding:10px 20px;border:0;border-radius:9px;background:#1f3a8a;color:#fff;cursor:pointer}
+details.yazili>summary{cursor:pointer;font-weight:800;padding:10px 0;font-size:16px}
 .istek{margin:28px 0 0;padding:16px;border-radius:12px;background:var(--kagit);border:1px solid var(--cizgi)}
 .istek h2{margin:0}.istek p{margin:4px 0 12px;color:var(--g);font-size:14.5px}.istek .suz{margin:0}.istek button:disabled{cursor:default}.istek button.on:disabled{opacity:1}
 .dahasi{display:block;width:100%;margin-top:9px;padding:11px;border:1px solid #b9c6d6;border-radius:10px;background:var(--kagit);color:#0c5b6b;font-weight:700;font-size:14.5px;cursor:pointer}
@@ -405,6 +406,7 @@ function sayac(k){ // başlık bandındaki kısa bilgiler
 function sayfaCiz(k){
   const b = BOLUM[k], kapali = k === 'ogretmen' && veri.ogretmen && !Ogretmen.acik(), g = kapali ? [] : gruplar(k), bas = el('div', 'bolum', el('i', null, simge(b.im)), el('div', null, el('h1', null, b.ad), el('p', null, b.not || b.alt), sayac(k)), paylasDugmesi(b.ad));
   bas.style.setProperty('--r', b.r);
+  if(k === 'ogretmen' && !kapali && veri.ogretmen){ if(yazililar) g.unshift(yaziliGrubu()); else yazililariAc(); }
   const yer = el('div'), adlar = [...new Set(g.map(x => x.kisa))];
   const kutu = (x, s) => { const one = /^Mesleki/.test(x.baslik), h = el('h2', null, x.baslik); if(one) h.append(el('small', null, 'Öğretmenlere özel')); const g = el('section', one ? 'grup one' : 'grup', ...[h, x.ozgun ? el('p', 'ozgun', OZGUN) : null, s && x.tam ? x.tam() : x.govde].filter(Boolean)); const k1 = g.querySelector('.kart'); g.style.setProperty('--r', k1 ? k1.style.getPropertyValue('--r') : b.r); return g; };
   const goster = s => yer.replaceChildren(...g.filter(x => !s || x.kisa === s).map(x => kutu(x, s)));
@@ -419,7 +421,7 @@ function sayfaCiz(k){
   goster(secili);
   $('sayfa').replaceChildren(bas, suz, kapali ? sifreKutusu() : yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
   if(k === 'ogretmen' && !kapali){
-    const d = el('button', 'dahasi', 'Bu cihazda köşeyi kilitle'); d.type = 'button'; d.addEventListener('click', () => { Ogretmen.kilitle(); ciz(); scrollTo(0, 0); });
+    const d = el('button', 'dahasi', 'Bu cihazda köşeyi kilitle'); d.type = 'button'; d.addEventListener('click', () => { Ogretmen.kilitle(); yazililar = null; ciz(); scrollTo(0, 0); });
     $('sayfa').append(d, istekKutusu());
   }
   if(k === 'cikmis'){
@@ -429,6 +431,24 @@ function sayfaCiz(k){
 }
 
 // Öğretmen Köşesi şifreyle açılır (ogretmen.js). Sınıf sayfalarındaki dosyalar herkese açıktır.
+let yazililar = null; // şifre girildikten sonra çözülen Drive listesi
+function yazililariAc(){
+  Ogretmen.coz(Uint8Array.from(atob(veri.ogretmen.yazililar), c => c.charCodeAt(0)))
+    .then(b => { yazililar = JSON.parse(new TextDecoder().decode(b)); ciz(); })
+    .catch(() => { Ogretmen.kilitle(); ciz(); }); // şifre değiştiyse yeniden sorulur
+}
+function yaziliGrubu(){
+  const govde = el('div');
+  yazililar.bolumler.forEach((b, i) => {
+    const l = el('div', 'kartlar', ...b.dosyalar.map(([sinif, ad, id, kod]) => {
+      const a = el('a', 'kart', el('i', null, /Word/.test(ad) ? 'Word' : 'PDF'), el('div', null, el('b', null, sinif + ' · ' + ad.replace(' (Word)', '')), el('span', null, b.baslik)));
+      a.href = 'https://drive.google.com/file/d/' + id + '/view'; a.target = '_blank'; a.rel = 'noopener'; a.dataset.say = 'drive-ac/' + b.ad + '/' + kod; a.style.setProperty('--r', '#8a3b12'); return a;
+    }));
+    const k = el('details', 'yazili', el('summary', null, b.baslik + ' (' + b.dosyalar.length + ' dosya)'), l); k.open = !i; govde.append(k);
+  });
+  return {baslik: 'Yazılı örnekleri ve cevap anahtarları', kisa: 'Yazılı örnekleri', govde, ozgun: false};
+}
+
 function sifreKutusu(){
   const i = el('input'); i.type = 'password'; i.autocomplete = 'current-password'; i.placeholder = 'Öğretmen şifresi'; i.setAttribute('aria-label', 'Öğretmen şifresi');
   const g = el('button', null, 'Aç'); g.type = 'submit';
