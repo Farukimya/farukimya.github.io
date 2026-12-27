@@ -420,7 +420,7 @@ function sayfaCiz(k){
   const secili = k === 'coz' ? TEST_SINIFI[altBolumu()] : null;
   if(secili) suz.querySelectorAll('button').forEach(x => x.classList.toggle('on', x.textContent === secili));
   goster(secili);
-  $('sayfa').replaceChildren(bas, ...(k === 'ogretmen' ? [el('p', 'ithaf', 'Bu köşe, değerli öğretmenim Y. Altun’a ithaf edilmiştir.')] : []), suz, kapali ? sifreKutusu() : yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
+  $('sayfa').replaceChildren(bas, ...(k === 'ogretmen' ? [el('p', 'ithaf', 'Bu köşe, değerli hocam Y. Altun’a ithaf edilmiştir.')] : []), suz, kapali ? sifreKutusu() : yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
   if(k === 'ogretmen' && !kapali){
     const d = el('button', 'dahasi', 'Bu cihazda köşeyi kilitle'); d.type = 'button'; d.addEventListener('click', () => { Ogretmen.kilitle(); yazililar = null; ciz(); scrollTo(0, 0); });
     $('sayfa').append(d, istekKutusu());
