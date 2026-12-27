@@ -1,0 +1,27 @@
+{
+ "not": "Günün sorusu: her gün tarihi bugün olan ya da bugünden önceki en son soru gösterilir; bir önceki soru 'Dünkü soru' olarak açık kalır. Yalnız Ömer'in onayladığı sorular girer.",
+ "sorular": [
+  {
+   "tarih": "2026-12-27",
+   "duzey": "AYT",
+   "konu": "Modern atom teorisi · Küresel simetri",
+   "giris": "Bazı tanecik çiftleri aşağıda verilmiştir.",
+   "oncul": ["I. ₂₈Ni – ₃₀Zn²⁺", "II. ₃₂Ge⁴⁺ – ₂₉Cu⁺", "III. ₂₄Cr³⁺ – ₂₅Mn⁴⁺"],
+   "kok": "Bu çiftlerden hangilerinde tanecikler izoelektronik olup her ikisi de küresel simetriktir?",
+   "siklar": {"A": "Yalnız I", "B": "Yalnız II", "C": "I ve II", "D": "II ve III", "E": "I, II ve III"},
+   "cevap": "B",
+   "aciklama": [
+    "I. ₂₈Ni: [Ar] 4s² 3d⁸, ₃₀Zn²⁺: [Ar] 3d¹⁰. Elektron sayıları eşittir (28) ama dizilimleri farklıdır. Ni, 3d⁸ ile bittiği için küresel simetrik değildir.",
+    "II. Ge atomu [Ar] 4s² 3d¹⁰ 4p² dizilimindedir; iyon oluşurken önce 4p, sonra 4s elektronları verilir: Ge⁴⁺ [Ar] 3d¹⁰. ₂₉Cu atomu [Ar] 4s¹ 3d¹⁰ olduğundan Cu⁺ da [Ar] 3d¹⁰ olur. Dizilimler aynı, 3d tam doludur: izoelektronik ve küresel simetrik.",
+    "III. Cr³⁺ ve Mn⁴⁺ iyonlarının ikisi de 21 elektronlu, [Ar] 3d³ dizilimlidir. İzoelektroniktirler ama 3d³ ne yarı dolu (d⁵) ne tam dolu (d¹⁰) olduğundan küresel simetrik değildirler."
+   ],
+   "ipucu": "Küresel simetri: dizilim s¹, s², p³, p⁶, d⁵ veya d¹⁰ ile biter. İyon oluşurken elektron önce en dıştaki 4s ve 4p orbitallerinden verilir, 3d'den değil.",
+   "yanlis": {
+    "A": "Ni ile Zn²⁺ aynı sayıda elektron taşır ama Ni'nin dizilimi 3d⁸ ile biter; küresel simetrik değildir.",
+    "C": "I. çiftte Ni küresel simetrik değildir (3d⁸). Yalnız elektron sayısına bakmak yetmez.",
+    "D": "Cr atomu 4s¹ 3d⁵ ile küresel simetriktir ama Cr³⁺ iyonu 3d³ olur. Atomun simetrisi iyona taşınmaz.",
+    "E": "I. çiftte Ni (3d⁸), III. çiftte iki iyon da (3d³) küresel simetrik değildir."
+   }
+  }
+ ]
+}
