@@ -6,9 +6,19 @@
    "duzey": "AYT",
    "konu": "Modern atom teorisi · Küresel simetri",
    "giris": "Bazı tanecik çiftleri aşağıda verilmiştir.",
-   "oncul": ["I. ₂₈Ni – ₃₀Zn²⁺", "II. ₃₂Ge⁴⁺ – ₂₉Cu⁺", "III. ₂₄Cr³⁺ – ₂₅Mn⁴⁺"],
+   "oncul": [
+    "I. ₂₈Ni – ₃₀Zn²⁺",
+    "II. ₃₂Ge⁴⁺ – ₂₉Cu⁺",
+    "III. ₂₄Cr³⁺ – ₂₅Mn⁴⁺"
+   ],
    "kok": "Bu çiftlerden hangilerinde tanecikler izoelektronik olup her ikisi de küresel simetriktir?",
-   "siklar": {"A": "Yalnız I", "B": "Yalnız II", "C": "I ve II", "D": "II ve III", "E": "I, II ve III"},
+   "siklar": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
    "cevap": "B",
    "aciklama": [
     "I. ₂₈Ni: [Ar] 4s² 3d⁸, ₃₀Zn²⁺: [Ar] 3d¹⁰. Elektron sayıları eşittir (28) ama dizilimleri farklıdır. Ni, 3d⁸ ile bittiği için küresel simetrik değildir.",
