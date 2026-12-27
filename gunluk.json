@@ -32,6 +32,60 @@
     "D": "Cr atomu 4s¹ 3d⁵ ile küresel simetriktir ama Cr³⁺ iyonu 3d³ olur. Atomun simetrisi iyona taşınmaz.",
     "E": "I. çiftte Ni (3d⁸), III. çiftte iki iyon da (3d³) küresel simetrik değildir."
    }
+  },
+  {
+   "tarih": "2026-12-28",
+   "duzey": "AYT",
+   "konu": "Tepkime hızları · Mekanizma",
+   "giris": "Gaz fazında ve sabit sıcaklıkta gerçekleşen bir tepkimenin mekanizması:",
+   "tablo": [
+    [
+     "1. adım",
+     "X + 2Y → 2T + K",
+     "yavaş",
+     "ΔH > 0"
+    ],
+    [
+     "2. adım",
+     "T + M → Y + S",
+     "hızlı",
+     "ΔH < 0"
+    ]
+   ],
+   "ara": "Net tepkime ekzotermiktir (ΔH < 0). Buna göre,",
+   "oncul": [
+    "I. T ara ürün, Y katalizördür.",
+    "II. Kabın hacmi yarıya indirilirse başlangıç hızı 8 katına çıkar.",
+    "III. M'nin derişimi 2 katına çıkarılırsa başlangıç hızı 4 katına çıkar.",
+    "IV. Potansiyel enerji – tepkime koordinatı grafiği aşağıdaki gibi olabilir."
+   ],
+   "gorsel": {
+    "src": "gunluk/2026-12-28.png",
+    "yer": "oncul",
+    "alt": "Potansiyel enerji – tepkime koordinatı grafiği: birinci tepe yüksek, ara çukur girenlerin üstünde, ikinci tepe daha alçak, ürünler girenlerin altında"
+   },
+   "kok": "yargılarından hangileri doğrudur?",
+   "siklar": {
+    "A": "I ve II",
+    "B": "I ve IV",
+    "C": "II ve III",
+    "D": "I, II ve IV",
+    "E": "I, III ve IV"
+   },
+   "cevap": "D",
+   "aciklama": [
+    "I doğru: 2. adım 2 ile çarpılınca T önce oluşup sonra harcanır (ara ürün), Y önce harcanıp geri oluşur (katalizör). Net tepkime: X + 2M → K + 2S.",
+    "II doğru: Hız yavaş adıma göre yazılır: TH = k·[X]·[Y]², toplam 3. derece. Hacim yarıya inince her derişim 2 katına çıkar, hız 2³ = 8 katına çıkar.",
+    "III yanlış: M hızlı adımdadır, hız ifadesinde yer almaz; derişimi hızı etkilemez.",
+    "IV doğru: Yavaş olan 1. adımın aktifleşme enerjisi büyüktür (birinci tepe yüksek), 1. adım endotermik olduğundan ara ürün çukuru girenlerin üstündedir, net tepkime ekzotermik olduğundan ürünler girenlerin altındadır."
+   ],
+   "ipucu": "Hız ifadesi yavaş adımdan yazılır. Katalizör hız ifadesinde yer alabilir, ara ürün net denklemde yer almaz.",
+   "yanlis": {
+    "A": "IV de doğrudur: grafikte yavaş adımın tepesi daha yüksek, ürünler girenlerin altındadır.",
+    "B": "II de doğrudur: Y'nin üssü 2 olduğundan hız 3. derecedir, hacim yarıya inince 8 katına çıkar.",
+    "C": "M hızlı adımda yer alır, hızı etkilemez; III yanlıştır.",
+    "E": "M hızlı adımda yer alır, hızı etkilemez; III yanlıştır. II ise doğrudur."
+   }
   }
  ]
 }
