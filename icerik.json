@@ -2745,6 +2745,96 @@
    "anahtar": "fonksiyonel gruplar ayt test soru",
    "ozgun": true,
    "sira": 3.66
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Modern Atom Teorisi · Konu Testi 1 · Modern Atom Teorisi ve Kuantum Sayıları",
+   "alt": "10 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Modern_Atom_Konu_Testi_1.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "modern atom teorisi ayt test soru",
+   "ozgun": true,
+   "sira": 3.661
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Modern Atom Teorisi · Konu Testi 2 · Orbitaller ve Elektron Dizilimi",
+   "alt": "11 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Modern_Atom_Konu_Testi_2.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "modern atom teorisi ayt test soru",
+   "ozgun": true,
+   "sira": 3.662
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Modern Atom Teorisi · Konu Testi 3 · Elektron Dizilimi ve Kuantum Sayılarıyla Hesaplamalar",
+   "alt": "11 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Modern_Atom_Konu_Testi_3.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "modern atom teorisi ayt test soru",
+   "ozgun": true,
+   "sira": 3.663
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Konu testi",
+   "baslik": "Modern Atom Teorisi · Konu Testi 4 · Periyodik Özellikler ve Yükseltgenme Basamakları",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Modern_Atom_Konu_Testi_4.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "modern atom teorisi ayt test soru",
+   "ozgun": true,
+   "sira": 3.664
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Tarama testi",
+   "baslik": "Modern Atom Teorisi · Tarama Testi",
+   "alt": "12 soru, 2 sayfa, kâğıtta anahtar yok",
+   "yol": "dosya/FaruKimya_AYT_Modern_Atom_Tarama_Testi.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "modern atom teorisi ayt test soru",
+   "ozgun": true,
+   "sira": 3.665
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap anahtarı",
+   "baslik": "Modern Atom Teorisi · Cevap Anahtarı ve Kısa Çözümler",
+   "alt": "Beş testin anahtarı, kısa çözümü ve çeldiricilerin yakaladığı yanılgılar",
+   "yol": "dosya/FaruKimya_AYT_Modern_Atom_Cevap_Anahtari.pdf.og",
+   "tarih": "2026-12-27",
+   "grup": "Konu testleri · AYT (sınıfta çoğaltılıp dağıtılabilir)",
+   "bolum": "AYT konu testi",
+   "anahtar": "modern atom teorisi ayt test soru",
+   "ozgun": true,
+   "sira": 3.666
   }
  ],
  "videolar": [
@@ -3024,6 +3114,6 @@
   "tuz": "PRc0PMHOlmW8swE6SlYZNg==",
   "tur": 600000,
   "kontrol": "ZeZ+0Lk+6WzOMI6ku178T8QbrDkjg2vgFJLMcdSDkfBBLOuEnw==",
-  "yazililar": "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"
+  "yazililar": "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"
  }
 }
