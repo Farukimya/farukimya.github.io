@@ -2961,13 +2961,28 @@
    ],
    "tur": "Animasyon",
    "baslik": "İyonik, Kovalent ve Metalik Bağ",
-   "alt": "Bakır, sofra tuzu ve şekerde iletkenlik, dövme, eritme, çözme",
+   "alt": "Bakır, sodyum, tuz ve şekerde iletkenlik, dövme, eritme, suya atma",
    "yol": "animasyon/bag_turleri.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 9. sınıf · Kimyasal bağlar",
+   "grup": "Akıllı tahta · 9. sınıf · Kimyasal bağlar ve zayıf etkileşimler",
    "sira": 2.01,
    "bolum": "Animasyon",
    "anahtar": "kimyasal bağ iyonik kovalent metalik iletkenlik elektron denizi kırılganlık"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    9
+   ],
+   "tur": "Animasyon",
+   "baslik": "Çözünme ve Zayıf Etkileşimler",
+   "alt": "İyon-dipol, hidrojen bağı ve London kuvvetleri: tuz, şeker, iyot",
+   "yol": "animasyon/cozunme_etkilesim.html",
+   "tarih": "2026-12-28",
+   "grup": "Akıllı tahta · 9. sınıf · Kimyasal bağlar ve zayıf etkileşimler",
+   "sira": 2.02,
+   "bolum": "Animasyon",
+   "anahtar": "çözünme iyon-dipol hidrojen bağı London kuvvetleri polar apolar hekzan benzer benzeri çözer"
   }
  ],
  "videolar": [
