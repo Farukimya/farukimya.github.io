@@ -86,6 +86,48 @@
     "C": "M hızlı adımda yer alır, hızı etkilemez; III yanlıştır.",
     "E": "M hızlı adımda yer alır, hızı etkilemez; III yanlıştır. II ise doğrudur."
    }
+  },
+  {
+   "tarih": "2026-12-29",
+   "duzey": "TYT",
+   "konu": "Çözünürlük – sıcaklık",
+   "giris": "X katısının sudaki çözünürlüğünün sıcaklıkla değişimi grafikteki gibidir.",
+   "gorsel": {
+    "src": "gunluk/2026-12-29.png",
+    "yer": "giris",
+    "alt": "Çözünürlük (g X / 100 g su) – sıcaklık grafiği: 10 °C'de 15, 20 °C'de 25, 40 °C'de 50"
+   },
+   "ara": "20 °C'de X ile hazırlanan kütlece %20'lik 500 g sulu çözelti için,",
+   "oncul": [
+    "I. Doygundur.",
+    "II. 40 °C'ye ısıtılırsa kütlece yüzde derişimi artar.",
+    "III. 10 °C'ye soğutulup yeterli süre beklenirse 40 g X çöker.",
+    "IV. 20 °C'de 40 g X eklenirse çözeltinin kütlesi 540 g olur."
+   ],
+   "kok": "yargılarından hangileri doğrudur?",
+   "siklar": {
+    "A": "Yalnız I",
+    "B": "I ve III",
+    "C": "II ve IV",
+    "D": "I, II ve III",
+    "E": "I, III ve IV"
+   },
+   "cevap": "B",
+   "aciklama": [
+    "Çözeltide 500 × 0,20 = 100 g X ve 400 g su vardır.",
+    "I doğru: 20 °C'de 100 g su 25 g X çözer, 400 g su en çok 100 g X çözer. Çözelti doygundur.",
+    "II yanlış: Isıtınca çözünen X ve su miktarı değişmez, derişim %20 kalır. Çözelti yalnızca doymamış olur.",
+    "III doğru: 10 °C'de 400 g su 60 g X çözer; 100 − 60 = 40 g X çöker.",
+    "IV yanlış: Çözelti doygun olduğundan eklenen 40 g X çözünmez, dipte kalır. Çözeltinin kütlesi 500 g kalır."
+   ],
+   "ipucu": "Çözünürlük artınca çözelti doymamış hâle gelir ama derişim, çözünen madde eklenmedikçe değişmez.",
+   "yanlis": {
+    "A": "III de doğrudur: 10 °C'de 400 g su 60 g X çözer, 40 g X çöker.",
+    "C": "Isıtmak derişimi değiştirmez (II); doygun çözeltiye eklenen katı çözünmez (IV).",
+    "D": "II yanlıştır: ısıtınca çözünürlük artar ama çözünen X miktarı değişmez, derişim %20 kalır.",
+    "E": "IV yanlıştır: doygun çözeltiye eklenen X çözünmez, çözeltinin kütlesi 500 g kalır."
+   },
+   "dipnot": "(Suyun buharlaşması ihmal edilecektir.)"
   }
  ]
 }
