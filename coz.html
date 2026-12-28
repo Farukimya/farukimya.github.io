@@ -124,10 +124,10 @@ function sonuc(){
   const dg = hepsi.filter(dogruMu), yl = hepsi.filter(i => !dogruMu(i));
   const satir = Object.entries(t.konular).map(([k, x]) => {
     const s = hepsi.filter(i => t.sorular[i].konu === k), n = s.filter(dogruMu).length, cub = el('i'); cub.style.width = 100 * n / s.length + '%';
-    return [n / s.length, el('div', 'sat', el('div', 'bas', el('span', null, x.ad), el('span', null, n + ' / ' + s.length)), el('div', 'cub', cub), n < s.length ? el('div', null, bag(null, 'Ders notunu oku', x.not), x.video ? bag(null, 'Videoyu izle', 'https://www.youtube.com/watch?v=' + x.video, true) : null) : null)];
+    return [n / s.length, el('div', 'sat', el('div', 'bas', el('span', null, x.ad), el('span', null, n + ' / ' + s.length)), el('div', 'cub', cub), n < s.length ? el('div', null, bag(null, x.notAd || 'Ders notunu oku', x.not), x.video ? bag(null, 'Videoyu izle', 'https://www.youtube.com/watch?v=' + x.video, true) : null) : null)];
   }).sort((a, b) => a[0] - b[0]);
   const paylas = dug('ikinci', 'Testi paylaş', () => { const url = 'https://farukimya.github.io/coz.html#' + ad, text = t.sinif + ' · ' + t.baslik + ' konu tarama testi'; say('paylas'); if(navigator.share) navigator.share({title: 'FaruKimya', text, url}).catch(() => {}); else open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener'); });
-  ciz(el('h1', null, 'Sonucunuz'), el('div', 'puan', el('strong', null, dg.length + ' / ' + hepsi.length), el('span', null, yl.length ? 'Önce en çok yanlış yaptığınız konunun ders notunu okuyunuz, sonra yanlış sorularınızı yeniden çözünüz.' : 'Bütün soruları doğru çözdünüz.')),
+  ciz(el('h1', null, 'Sonucunuz'), el('div', 'puan', el('strong', null, dg.length + ' / ' + hepsi.length), el('span', null, yl.length ? 'Önce en çok yanlış yaptığınız konuya çalışınız, sonra yanlış sorularınızı yeniden çözünüz.' : 'Bütün soruları doğru çözdünüz.')),
     el('h2', null, 'Konulara göre'), ...satir.map(x => x[1]),
     yl.length ? el('div', 'yl', el('h2', null, 'Yanlış cevaplarınız'), ...yl.map(i => { const b = dug(null, '', () => { liste = hepsi; soru(i); }); b.append(el('b', null, (i + 1) + '. soru, ' + d.c[i] + ' şıkkı. '), t.sorular[i].yanilgi[d.c[i]]); return b; })) : null,
     el('div', 'dug', yl.length ? dug('ana', 'Yanlışlarımı yeniden çöz', () => { yl.forEach(i => delete d.c[i]); d.tekrar = true; sakla(); liste = yl; soru(0); }) : null, dug('ikinci', 'Baştan çöz', bastan), paylas));

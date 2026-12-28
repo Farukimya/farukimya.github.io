@@ -1,0 +1,448 @@
+{
+ "ad": "9-periyodik-yer-iyon",
+ "baslik": "Periyodik Sistem ve İyon Oluşumu",
+ "sinif": "9. Sınıf",
+ "tur": "Konu Tarama Testi",
+ "kod": "KİM.9.1.6 · 9.1.7",
+ "sure": 18,
+ "pdf": "dosya/FaruKimya_9_Konu_Tarama_Periyodik_Sistem_ve_Iyon.pdf",
+ "merak": "Sodyum metali suyla şiddetli tepkime verir fakat sofra tuzundaki sodyum iyonları suda tepkime vermeden çözünür. Aynı elementin atomu ile iyonunun farklı davranmasının nedeni nedir?",
+ "konular": {
+  "yer": {
+   "ad": "Periyodik sistemde yer bulma ve element sınıfları",
+   "not": "dosya/9_Sinif_1D_2Yazili_Soru_Cozumu.pdf",
+   "notAd": "Soru çözümünü aç",
+   "video": "VjWCON5kH1A"
+  },
+  "iyon": {
+   "ad": "İyon oluşumu ve izoelektronik tanecikler",
+   "not": "dosya/9_Sinif_1D_2Yazili_Soru_Cozumu.pdf",
+   "notAd": "Soru çözümünü aç",
+   "video": "VjWCON5kH1A"
+  }
+ },
+ "sorular": [
+  {
+   "konu": "yer",
+   "cevap": "A",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Periyodik sistemle ilgili bazı bilgiler aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "I. Elementler artan nükleon sayısına göre düzenlenmiştir.",
+      "II. s bloğunda metaller, p bloğunda ametaller bulunur.",
+      "III. Aynı gruptaki elementler genellikle benzer kimyasal özellik gösterir."
+     ]
+    },
+    {
+     "p": "Bu bilgilerden hangileri **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "I ve II",
+    "Yalnız II",
+    "I ve III",
+    "I, II ve III",
+    "Yalnız III"
+   ],
+   "neden": "Elementler artan atom numarasına (proton sayısına) göre düzenlenmiştir. s bloğundaki hidrojen ve helyum ametal özelliği gösterir, p bloğunda ise ametallerin yanında alüminyum gibi metaller ve yarı metaller de bulunur. Bu nedenle I ve II yanlıştır.",
+   "yanilgi": {
+    "B": "I. bilgi de yanlıştır. Nükleon sayısı proton ve nötronların toplamıdır, düzenleme ise yalnız proton sayısına göre yapılır.",
+    "C": "III. bilgi doğrudur. Aynı gruptaki elementlerin değerlik elektron sayıları genellikle eşit olduğundan kimyasal özellikleri benzerdir.",
+    "D": "III. bilgi doğrudur. Örneğin 1. gruptaki lityum, sodyum ve potasyum suyla benzer tepkimeler verir.",
+    "E": "III. bilgi doğru, I ve II. bilgiler ise yanlıştır."
+   }
+  },
+  {
+   "konu": "yer",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "Nötr X, Y ve Z atomlarının elektron dizilimleri aşağıdaki gibi sonlanmaktadır."
+    },
+    {
+     "l": [
+      "X: … 3s² 3p³",
+      "Y: … 4s² 3d⁶",
+      "Z: … 3p⁶ 4s¹"
+     ]
+    },
+    {
+     "p": "X, Y ve Z'nin periyodik tablodaki yerleri aşağıdakilerden hangisinde doğru verilmiştir?"
+    }
+   ],
+   "sikBaslik": [
+    "X",
+    "Y",
+    "Z"
+   ],
+   "sik": [
+    [
+     "3. periyot 5A",
+     "4. periyot 2A",
+     "4. periyot 1A"
+    ],
+    [
+     "3. periyot 3A",
+     "4. periyot 8B",
+     "4. periyot 1A"
+    ],
+    [
+     "3. periyot 5A",
+     "4. periyot 8B",
+     "4. periyot 1A"
+    ],
+    [
+     "3. periyot 5A",
+     "3. periyot 8B",
+     "4. periyot 1A"
+    ],
+    [
+     "3. periyot 5A",
+     "4. periyot 6B",
+     "4. periyot 1A"
+    ]
+   ],
+   "neden": "Periyot numarası, elektron içeren en yüksek enerji düzeyine eşittir. X'in değerlik elektron sayısı 2 + 3 = 5 olduğundan X, 3. periyot 5A grubundadır. Y'nin dizilimi d orbitaliyle sonlanır ve 4s ile 3d orbitallerinde toplam 8 elektron bulunur. Bu nedenle Y, 4. periyot 8B grubundadır. Z ise 4. periyot 1A grubundadır.",
+   "yanilgi": {
+    "A": "Y için yalnız 4s² dikkate alınmıştır. Dizilim 3d⁶ ile sonlandığından Y bir B grubu elementidir.",
+    "B": "X için yalnız 3p orbitallerindeki 3 elektron sayılmıştır. 3s orbitalindeki 2 elektron da değerlik elektronudur.",
+    "D": "Y'nin periyodu 3d orbitaline bakılarak belirlenmiştir. En yüksek enerji düzeyi 4 olduğu için Y, 4. periyottadır.",
+    "E": "Y için yalnız 3d orbitallerindeki 6 elektron sayılmıştır. 4s orbitalindeki 2 elektron da eklenmelidir."
+   }
+  },
+  {
+   "konu": "yer",
+   "cevap": "E",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "₁₆S elementi ile ilgili aşağıdaki yargılar verilmiştir."
+    },
+    {
+     "l": [
+      "I. 3. periyot 16. grup elementidir.",
+      "II. Doğada çok atomlu moleküller hâlinde bulunur.",
+      "III. Oksijenli bileşiklerinin sulu çözeltisi asidiktir."
+     ]
+    },
+    {
+     "p": "Bu yargılardan hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "I ve II",
+    "Yalnız I",
+    "II ve III",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "neden": "Kükürdün elektron dizilimi 3s² 3p⁴ ile sonlandığından yeri 3. periyot 16. gruptur. Kükürt, sekiz atomlu S₈ molekülleri hâlinde bulunur. SO₂ ve SO₃ gibi oksijenli bileşikleri suda asit oluşturur.",
+   "yanilgi": {
+    "A": "III. yargı da doğrudur. SO₂ ve SO₃ ametal oksididir ve suda çözündüklerinde asidik çözelti oluşturur.",
+    "B": "Kükürt tek atomlu değildir, S₈ molekülleri hâlinde bulunur. Oksijenli bileşikleri de suda asidik çözelti oluşturur.",
+    "C": "I. yargı da doğrudur. ₁₆S: 1s² 2s² 2p⁶ 3s² 3p⁴ diziliminde en yüksek enerji düzeyi 3, değerlik elektron sayısı 6'dır.",
+    "D": "II. yargı da doğrudur. Kükürt atomları doğada sekizli halkalar (S₈) oluşturur."
+   }
+  },
+  {
+   "konu": "yer",
+   "cevap": "D",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Baş grup elementleriyle ilgili bazı yargılar aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "I. s, p ve d bloklarında yer alırlar.",
+      "II. Yarı metaller p bloğunda bulunur.",
+      "III. Her grupta eşit sayıda element vardır."
+     ]
+    },
+    {
+     "p": "Bu yargılardan hangileri **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "I ve II",
+    "Yalnız II",
+    "Yalnız III",
+    "I ve III",
+    "I, II ve III"
+   ],
+   "neden": "Baş grup elementleri yalnız s ve p bloklarında yer alır. Gruplardaki element sayıları da farklıdır. Örneğin 1. grupta 7, 2. grupta 6 element bulunur. Bu nedenle I ve III yanlıştır.",
+   "yanilgi": {
+    "A": "II. yargı doğrudur. Bor, silisyum ve germanyum gibi yarı metaller p bloğundadır.",
+    "B": "II. yargı doğrudur. Yarı metallerin tamamı p bloğunda bulunur.",
+    "C": "I. yargı da yanlıştır. d bloğunda baş grup elementleri değil, geçiş elementleri bulunur.",
+    "E": "II. yargı doğru olduğundan üç yargının tamamı yanlış olamaz."
+   }
+  },
+  {
+   "konu": "yer",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "Aşağıdaki yargılardan hangisi d bloğu elementleri için **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Sekiz sütundan oluşurlar.",
+    "Bileşiklerinde farklı \"+\" değerlikler alabilirler.",
+    "Kendi aralarında alaşım oluşturabilirler.",
+    "Temel hâl elektron dizilimleri d orbitaliyle sonlanır.",
+    "Son katmanlarında genellikle 2 elektron bulunur."
+   ],
+   "neden": "d orbitalleri en fazla 10 elektron alabildiğinden d bloğu 10 sütundan oluşur. B gruplarının sekize kadar numaralandırılması, sütun sayısının da sekiz olduğu anlamına gelmez. 8B grubu üç sütun içerir.",
+   "yanilgi": {
+    "B": "Bu yargı doğrudur. Örneğin demir, bileşiklerinde +2 ve +3 değerlik alabilir.",
+    "C": "Bu yargı doğrudur. d bloğu elementlerinin tamamı metaldir ve alaşım oluşturabilir. Bakır ve çinkodan oluşan pirinç buna örnektir.",
+    "D": "Bu yargı doğrudur. Örneğin ₂₆Fe atomunun elektron dizilimi 4s² 3d⁶ ile sonlanır.",
+    "E": "Bu yargı doğrudur. Krom ve bakır gibi bazı elementlerde ise son katmanda 1 elektron bulunur."
+   }
+  },
+  {
+   "konu": "yer",
+   "cevap": "E",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Periyodik sistemdeki halojenler ile ilgili bazı ifadeler aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "I. Bütün bileşiklerinde negatif değerlik alırlar.",
+      "II. Element hâlleri iki atomlu moleküllerden oluşur.",
+      "III. Hidrojenli bileşiklerinin sulu çözeltisi asidiktir."
+     ]
+    },
+    {
+     "p": "Bu ifadelerden hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız III",
+    "I ve II",
+    "I ve III",
+    "I, II ve III",
+    "II ve III"
+   ],
+   "neden": "Halojenler F₂, Cl₂, Br₂ ve I₂ gibi iki atomlu moleküller hâlinde bulunur. HF, HCl, HBr ve HI bileşiklerinin sulu çözeltileri asidiktir. Flor dışındaki halojenler oksijenli bileşiklerinde pozitif değerlik alabildiği için I. ifade yanlıştır.",
+   "yanilgi": {
+    "A": "II. ifade de doğrudur. Halojen atomları aralarında bir elektron çifti ortaklaşarak iki atomlu moleküller oluşturur.",
+    "B": "I. ifade yalnız flor için geçerlidir. Klor, oksijenli bileşiklerinde pozitif değerlik alabilir.",
+    "C": "I. ifade bütün halojenler için doğru değildir. Örneğin HClO₄ bileşiğinde klor +7 değerlik alır.",
+    "D": "I. ifade yanlıştır. Flor dışındaki halojenler pozitif değerlik de alabilir."
+   }
+  },
+  {
+   "konu": "iyon",
+   "cevap": "C",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Gaz hâlindeki X ve Y atomlarının iyon oluşturması aşağıdaki denklemlerle gösterilmiştir."
+    },
+    {
+     "l": [
+      "X(g) + e⁻ → X⁻(g)",
+      "Y(g) → Y⁺(g) + e⁻"
+     ]
+    },
+    {
+     "p": "Bu olaylarla ilgili,"
+    },
+    {
+     "l": [
+      "I. X taneciğinin yarıçapı artmıştır.",
+      "II. X ve Y iyon hâline geçmiştir.",
+      "III. X⁻ ve Y⁺ taneciklerinin proton sayıları değişmiştir."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "I ve III",
+    "Yalnız II",
+    "I ve II",
+    "Yalnız I",
+    "I, II ve III"
+   ],
+   "neden": "X atomu elektron alarak anyona, Y atomu elektron vererek katyona dönüşmüştür. Elektron alan taneciğin yarıçapı artar. İyon oluşumunda yalnız elektron sayısı değiştiği için III. yargı yanlıştır.",
+   "yanilgi": {
+    "A": "III. yargı yanlıştır. İyon oluşumunda çekirdek değişmez, bu nedenle proton sayısı aynı kalır.",
+    "B": "I. yargı da doğrudur. X atomu elektron aldığında elektronlar arasındaki itme artar ve yarıçap büyür.",
+    "D": "II. yargı da doğrudur. Yük kazanan X⁻ ve Y⁺ tanecikleri iyondur.",
+    "E": "Proton sayısı değişseydi oluşan tanecik başka bir elemente ait olurdu. Bu nedenle III. yargı yanlıştır."
+   }
+  },
+  {
+   "konu": "iyon",
+   "cevap": "A",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "X ve Y nötr atomlarının ve Z⁺ iyonunun katmanlardaki elektron sayıları aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "X: 2) 2)",
+      "Y: 2) 1) 1)",
+      "Z⁺: 2) 1)"
+     ]
+    },
+    {
+     "p": "Buna göre,"
+    },
+    {
+     "l": [
+      "I. Y, X'in uyarılmış hâlidir.",
+      "II. Kimyasal özellikleri aynıdır.",
+      "III. Çekirdeklerindeki + yük sayıları eşittir."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "I ve III",
+    "I ve II",
+    "Yalnız I",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "neden": "X ve Y atomlarında 4 elektron vardır. Z⁺ iyonunda 3 elektron bulunduğundan Z atomunun elektron sayısı da 4'tür. Üç taneciğin proton sayısı 4 olduğu için tanecikler aynı elemente aittir. Y'de bir elektron üst katmana geçtiğinden Y, X'in uyarılmış hâlidir. Elektron sayısı farklı olan Z⁺ iyonunun kimyasal özellikleri ise nötr atomdan farklıdır.",
+   "yanilgi": {
+    "B": "II. yargı yanlıştır. Kimyasal özellikler elektron sayısına ve dizilimine bağlıdır, Z⁺ iyonunun elektron sayısı ise nötr atomdan farklıdır.",
+    "C": "III. yargı da doğrudur. Z⁺ iyonu bir elektron vermiş olduğundan proton sayısı 3 + 1 = 4'tür.",
+    "D": "I. yargı doğru, II. yargı ise yanlıştır. Nötr atom ile iyonun kimyasal özellikleri farklıdır.",
+    "E": "II. yargı yanlıştır. Proton sayılarının eşit olması kimyasal özelliklerin aynı olması için yeterli değildir."
+   }
+  },
+  {
+   "konu": "iyon",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "₁₃Al³⁺, ₁₀Ne ve ₈O²⁻ tanecikleriyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Tanecik yarıçapları O²⁻ > Ne > Al³⁺ şeklindedir.",
+    "Elektron koparmak için en fazla enerji Ne için harcanır.",
+    "Elektron başına düşen en büyük çekim kuvveti Al³⁺ iyonundadır.",
+    "O, periyodik sistemin 16. grup elementidir.",
+    "İzoelektronik taneciklerdir."
+   ],
+   "neden": "Üç tanecikte de 10 elektron bulunur. Proton sayısı en büyük olan Al³⁺ iyonunda elektronlar çekirdek tarafından daha kuvvetli çekilir. Bu nedenle elektron koparmak için en fazla enerji Al³⁺ iyonunda gerekir.",
+   "yanilgi": {
+    "A": "Bu ifade doğrudur. Elektron sayıları eşit olan taneciklerde proton sayısı arttıkça yarıçap küçülür.",
+    "C": "Bu ifade doğrudur. Eşit sayıda elektron, Al³⁺ iyonunda 13 proton tarafından çekilir.",
+    "D": "Bu ifade doğrudur. ₈O atomunun elektron dizilimi 2s² 2p⁴ ile sonlanır.",
+    "E": "Bu ifade doğrudur. Üç taneciğin elektron dizilimi de 1s² 2s² 2p⁶ şeklindedir."
+   }
+  },
+  {
+   "konu": "iyon",
+   "cevap": "D",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Çekirdek yükleri farklı, elektron dizilimleri aynı olan taneciklere izoelektronik tanecikler denir. Bazı tanecik çiftleri aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "I. ₂₅Mn²⁺ – ₂₃V",
+      "II. ₂₄Cr³⁺ – ₂₅Mn⁴⁺",
+      "III. ₁₁Na⁺ – ₉F⁻"
+     ]
+    },
+    {
+     "p": "Bu tanecik çiftlerinden hangileri izoelektroniktir?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "neden": "Cr³⁺ ve Mn⁴⁺ iyonlarının elektron dizilimi [Ar] 3d³, Na⁺ ve F⁻ iyonlarının elektron dizilimi ise 1s² 2s² 2p⁶ şeklindedir. Mn²⁺ iyonu ile V atomunda 23'er elektron bulunur fakat dizilimleri farklıdır.",
+   "yanilgi": {
+    "A": "Mn²⁺ iyonunun dizilimi [Ar] 3d⁵, V atomunun dizilimi ise [Ar] 4s² 3d³ şeklindedir. Elektron sayılarının eşit olması yeterli değildir.",
+    "B": "III. çift de izoelektroniktir. Na⁺ ve F⁻ iyonlarının ikisi de 10 elektronludur ve dizilimleri aynıdır.",
+    "C": "I. çiftte elektron sayıları eşit fakat dizilimler farklıdır. II. çiftteki iyonların dizilimleri ise aynıdır.",
+    "E": "I. çift izoelektronik değildir. Mn atomundan elektronlar öncelikle 4s orbitalinden koparılır, V atomunun 4s orbitali ise doludur."
+   }
+  },
+  {
+   "konu": "iyon",
+   "cevap": "B",
+   "kol": 2,
+   "govde": [
+    {
+     "p": "X₂O₃ bileşiğinde toplam 78 proton vardır."
+    },
+    {
+     "p": "Buna göre bileşikteki X iyonunun elektron dizilimi aşağıdakilerden hangisidir? (₈O)"
+    }
+   ],
+   "sik": [
+    "[₁₈Ar] 4s² 3d⁴",
+    "[₁₈Ar] 3d⁶",
+    "[₁₈Ar] 4s¹ 3d⁵",
+    "[₁₈Ar] 4s² 3d⁷",
+    "[₁₈Ar] 3d⁷"
+   ],
+   "neden": "Üç oksijen atomunda 24 proton bulunur. X'in atom numarası (78 − 24) / 2 = 27'dir. Bileşikte X³⁺ iyonu 24 elektron içerir. ₂₇X atomunun dizilimi [Ar] 4s² 3d⁷ olduğundan önce 4s orbitalindeki 2 elektron, sonra 3d orbitallerinden 1 elektron kopar ve dizilim [Ar] 3d⁶ olur.",
+   "yanilgi": {
+    "A": "Bu dizilimde elektronlar yalnız 3d orbitallerinden koparılmıştır. Elektronlar öncelikle en dış katmandaki 4s orbitalinden kopar.",
+    "C": "Bu dizilimde de 24 elektron vardır fakat 4s orbitalinde elektron bırakılmıştır. İyon oluşurken önce 4s orbitali boşalır.",
+    "D": "Bu dizilim nötr X atomuna aittir. Bileşikteki X taneciği ise 3 elektron vermiştir.",
+    "E": "Bu dizilim X²⁺ iyonuna aittir. X₂O₃ bileşiğinde X'in yükü 3+'tır."
+   }
+  },
+  {
+   "konu": "iyon",
+   "cevap": "D",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "₃₀Zn²⁺ iyonunun elektron içeren son katmanı ile ilgili aşağıdaki yargılar verilmiştir."
+    },
+    {
+     "l": [
+      "I. 4. katmandır.",
+      "II. 18 elektron içerir.",
+      "III. Bu katmandaki orbitallerin hepsi tam doludur."
+     ]
+    },
+    {
+     "p": "Bu yargılardan hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "I ve II",
+    "I ve III",
+    "Yalnız II",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "neden": "₃₀Zn atomu 4s orbitalindeki 2 elektronunu vererek Zn²⁺ iyonuna dönüşür. İyonun dizilimi 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ olduğundan son katmanı 3. katmandır. Bu katmandaki 3s, 3p ve 3d orbitalleri tam doludur ve toplam 18 elektron içerir.",
+   "yanilgi": {
+    "A": "I. yargı nötr çinko atomu için doğrudur. İyon oluşurken 4s orbitali boşaldığı için son katman 3. katman olur.",
+    "B": "I. yargı yanlış, II. yargı ise doğrudur. 3. katmanda 2 + 6 + 10 = 18 elektron bulunur.",
+    "C": "III. yargı da doğrudur. 3s², 3p⁶ ve 3d¹⁰ orbitallerinin tamamı doludur.",
+    "E": "I. yargı yanlıştır. Zn²⁺ iyonunun 4. katmanında elektron bulunmaz."
+   }
+  }
+ ]
+}
