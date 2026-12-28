@@ -82,6 +82,15 @@ h2{font-size:17px;margin:22px 0 9px}
 .gezin .ic{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}.gezin .ic::-webkit-scrollbar{display:none}
 .gezin a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;padding:9px 13px;border-radius:8px;white-space:nowrap}
 .gezin a.on{background:var(--sari);color:var(--lac)}.gezin a.ev{background:var(--lac2);position:sticky;left:0;box-shadow:0 0 0 6px var(--lac)}
+.rehber{margin:12px 0 4px;border-radius:12px;background:#fff;border:1.5px solid color-mix(in srgb,var(--r) 35%,#fff);box-shadow:0 2px 10px rgba(8,36,58,.07)}
+.rehber summary{cursor:pointer;padding:11px 14px;font-weight:800;color:var(--r);list-style:none;display:flex;align-items:center;gap:8px}.rehber summary::-webkit-details-marker{display:none}
+.rehber summary:before{content:"?";flex:none;width:22px;height:22px;border-radius:50%;background:var(--r);color:#fff;display:grid;place-items:center;font-size:14px}
+.rehber summary:after{content:"▾";margin-left:auto;transition:transform .2s}.rehber[open] summary:after{transform:rotate(180deg)}
+.rehber ol{margin:0;padding:0 14px 12px 14px;list-style:none;counter-reset:a;display:grid;gap:8px}
+.rehber li{counter-increment:a;display:flex;gap:10px;font-size:14.5px;line-height:1.4;color:#14303f}.rehber li:before{content:counter(a);flex:none;width:22px;height:22px;border-radius:50%;background:color-mix(in srgb,var(--r) 14%,#fff);color:var(--r);font-weight:800;display:grid;place-items:center;font-size:13px}
+.rehber li a{color:var(--r);font-weight:700}.rehber li b{color:#08243a}
+.rehber.ana{--r:#0c5b6b;margin-top:14px}.rehber.ana li:before{display:none}.rehber.ana li{display:block!important}.rehber.ana li span{display:inline!important;margin:0!important}.rehber.ana li span.rol{display:inline-block!important;margin-right:6px!important}.rehber.ana ol{gap:10px}
+.rehber.ana .rol{display:inline-block;min-width:0;font-weight:800;color:#fff;background:var(--r);border-radius:6px;padding:1px 7px;margin-right:6px;font-size:13px}
 .bolum{display:flex;gap:14px;align-items:center;margin:18px 0 4px}
 .bolum i{flex:none;font-style:normal;font-weight:800;font-size:25px;min-width:62px;height:62px;padding:0 9px;border-radius:8px;background:var(--r);color:#fff;display:grid;place-items:center}
 .bolum>div{flex:1;min-width:0}.bolum>button{flex:none;align-self:flex-start;border:0;border-radius:8px;background:#0f766a;color:#fff;font-weight:700;font-size:14.5px;padding:9px 13px;cursor:pointer}
@@ -396,6 +405,35 @@ function gununSorusu(){
   return kutu;
 }
 
+// Nasıl kullanılır? Bölümün ilk iki ziyaretinde açık, sonra kapalı gelir.
+const REHBER = {
+  sinif: ['<b>Ders anlatımı</b> bölümünden konuyu sitede okuyunuz.', '<b>Konu tarama testi</b>ni telefonda çözünüz. Yanlış şıkkın nedeni hemen açıklanır, test sonunda çalışmanız gereken konu gösterilir.', 'Yazılıdan önce <b>Yazılıya hazırlık</b> dosyalarıyla tekrar ediniz. Sınav ve çözüm dosyaları indirilebilir.'],
+  coz: ['Sınıfınızı ya da TYT/AYT düğmesini seçiniz.', 'Her soruda şıkkı işaretleyip <b>Cevabı kontrol et</b> düğmesine dokununuz. Yanlışsa nedenini okuyunuz.', 'Test sonunda gösterilen konuya ders anlatımından dönünüz.'],
+  tyt: ['<b>Ders anlatım modülleri</b> konu sırasıyla verilmiştir. Konuyu okuyup sonundaki soruları çözünüz.', '<b>Denemeler</b>le kendinizi ölçünüz; cevap anahtarı ayrı dosyadadır.', 'Eski müfredat dosyaları 2027 YKS, Maarif dosyaları 2028 YKS ve sonrası içindir.'],
+  ayt: ['<b>Ders anlatım modülleri</b> ünite sırasıyla verilmiştir. Konuyu okuyup sonundaki soruları çözünüz.', 'Animasyonlarla konuyu ekranda gözleyiniz.', 'Her gün ana sayfadaki <b>Günün Sorusu</b>nu çözünüz.'],
+  ogretmen: ['Köşe, öğretmenlere verilen şifreyle açılır. Şifre bu cihazda saklanır, bir kez girmeniz yeterlidir.', 'Yazılı, BEP, proje, deneme ve konu testleri <b>indirilir</b>; sınıfta çoğaltılıp dağıtılabilir.', 'Ders notları ve <b>Mesleki gelişim</b> yazıları sitede okunur. Sayfa sonundaki kutudan yeni dosya isteyebilirsiniz.']
+};
+function rehber(k){
+  const m = /^\d+$/.test(k) ? REHBER.sinif : REHBER[k]; if(!m) return null;
+  const ad = 'rehber-' + (/^\d+$/.test(k) ? 'sinif' : k), n = +(localStorage.getItem(ad) || 0); localStorage.setItem(ad, n + 1);
+  const ol = el('ol'); m.forEach(t => { const m1 = el('span'); m1.innerHTML = t; ol.append(el('li', null, m1)); });
+  const d = el('details', 'rehber', el('summary', null, 'Bu bölüm nasıl kullanılır?'), ol); d.open = n < 2; d.style.setProperty('--r', BOLUM[k].r);
+  d.addEventListener('toggle', () => { if(d.open) say('rehber/' + k); });
+  return d;
+}
+function anaRehber(){
+  const n = +(localStorage.getItem('rehber-ana') || 0); localStorage.setItem('rehber-ana', n + 1);
+  const satir = (rol, html) => { const m1 = el('span'); m1.innerHTML = html; return el('li', null, el('span', 'rol', rol), m1); };
+  const ol = el('ol', null,
+    satir('Öğrenciyim', '<a href="#9">9</a>, <a href="#10">10</a> ya da <a href="#11">11. sınıf</a> kutusuna giriniz. Konuyu ders anlatımından okuyunuz, <a href="#coz">Telefonda Çöz</a> testleriyle kendinizi sınayınız, yazılıdan önce çözümlü dosyalarla tekrar ediniz.'),
+    satir('YKS', '<a href="#tyt">TYT</a> ve <a href="#ayt">AYT</a> kutularında ders anlatım modülleri ve denemeler, <a href="#cikmis">Çıkmış Sorular</a>da ÖSYM kitapçıkları vardır. Her gün <b>Günün Sorusu</b>nu çözünüz.'),
+    satir('Öğretmenim', '<a href="#ogretmen">Öğretmen Köşesi</a> şifreyle açılır. Yazılı, BEP, proje ve konu testleri indirilir; ders notları sitede okunur.'),
+    satir('İpucu', '<b>Telefona yükle</b> düğmesiyle site uygulama gibi açılır. Bütün dosyalar ücretsizdir, üyelik istenmez.'));
+  const d = el('details', 'rehber ana', el('summary', null, 'Site nasıl kullanılır?'), ol); d.open = n < 3;
+  d.addEventListener('toggle', () => { if(d.open) say('rehber/ana'); });
+  return d;
+}
+
 function evCiz(){
   // Son yüklenenler: tarihe göre, aynı bölümden bir dosya
   const gorulen = new Set(), son = [...veri.dosyalar].sort((a, b) => b.tarih.localeCompare(a.tarih)).filter(x => { const g = x.grup.split(' · ')[0]; return !gorulen.has(g) && gorulen.add(g); }).slice(0, 6);
@@ -404,6 +442,7 @@ function evCiz(){
   const ogretmenler = el('div', 'genis2', sira('Öğretmenler', 'ogretmen', 'proje'), sira('İzleyiniz, deneyiniz', 'animasyon', 'video'));
   $('ev').replaceChildren(
     ...(rol() === 'ogretmen' ? [ogretmenler] : []),
+    anaRehber(),
     gunluk ? gununSorusu() : Object.assign(el('div', 'gizli'), {id: 'gunun'}),
     testKutusu(),
     tanitimKutusu(),
@@ -471,7 +510,7 @@ function sayfaCiz(k){
   const secili = k === 'coz' ? TEST_SINIFI[altBolumu()] : null;
   if(secili) suz.querySelectorAll('button').forEach(x => x.classList.toggle('on', x.textContent === secili));
   goster(secili);
-  $('sayfa').replaceChildren(bas, ...(k === 'ogretmen' ? [el('p', 'ithaf', 'Bu köşe, değerli hocam Y. Altun’a ithaf edilmiştir.')] : []), suz, kapali ? sifreKutusu() : yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
+  $('sayfa').replaceChildren(bas, ...(k === 'ogretmen' ? [el('p', 'ithaf', 'Bu köşe, değerli hocam Y. Altun’a ithaf edilmiştir.')] : []), ...[rehber(k)].filter(Boolean), suz, kapali ? sifreKutusu() : yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
   if(k === 'ogretmen' && !kapali){
     const d = el('button', 'dahasi', 'Bu cihazda köşeyi kilitle'); d.type = 'button'; d.addEventListener('click', () => { Ogretmen.kilitle(); yazililar = null; ciz(); scrollTo(0, 0); });
     $('sayfa').append(d, istekKutusu());
