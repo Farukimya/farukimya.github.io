@@ -319,7 +319,7 @@
    "baslik": "Eski müfredat TYT · Kimya Bilimi",
    "alt": "Konu anlatımı ve 61 soru, 23 sayfa",
    "yol": "dosya/TYT_Kimya_Modulu_Kimya_Bilimi.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 2.51,
    "ozgun": true
@@ -386,7 +386,7 @@
    ],
    "tur": "Ders anlatım modülü",
    "baslik": "Eski müfredat TYT · Karışımlar",
-   "alt": "Konu anlatımı ve 15 soru, 15 sayfa",
+   "alt": "Konu anlatımı ve 15 soru, 16 sayfa",
    "yol": "dosya/TYT_Kimya_Modulu_Karisimlar.fk",
    "tarih": "2026-12-29",
    "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
@@ -402,7 +402,7 @@
    "baslik": "Eski müfredat TYT · Asitler, Bazlar ve Tuzlar",
    "alt": "Konu anlatımı ve 12 soru, 14 sayfa",
    "yol": "dosya/TYT_Kimya_Modulu_Asitler_Bazlar_ve_Tuzlar.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 2.57,
    "anahtar": "asit baz tuz pH turnusol nötrleşme amfoter metal oksit asit yağmuru kral suyu tesir değerliği"
@@ -416,7 +416,7 @@
    "baslik": "Eski müfredat TYT · Kimya Her Yerde",
    "alt": "Konu anlatımı ve 5 soru, 9 sayfa",
    "yol": "dosya/TYT_Kimya_Modulu_Kimya_Her_Yerde.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 2.58,
    "anahtar": "sabun deterjan sert su polimer plastik geri dönüşüm kozmetik ilaç gıda yağ temizlik"
@@ -945,7 +945,7 @@
    ],
    "tur": "Ders anlatım modülü",
    "baslik": "Eski müfredat AYT · Kimya ve Elektrik",
-   "alt": "Konu anlatımı ve 103 soru, 49 sayfa",
+   "alt": "Konu anlatımı ve 103 soru, 50 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Kimya_ve_Elektrik.fk",
    "tarih": "2026-12-29",
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
@@ -1007,7 +1007,7 @@
    "baslik": "Eski müfredat AYT · Hidrokarbonlar",
    "alt": "Konu anlatımı ve 104 soru, 42 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Hidrokarbonlar.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.61,
    "anahtar": "organik kimya alkan alken alkin benzen aromatik izomerlik IUPAC adlandırma markovnikov polimer",
@@ -1022,7 +1022,7 @@
    "baslik": "Eski müfredat AYT · Fonksiyonel Gruplar",
    "alt": "Konu anlatımı ve 130 soru, 49 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Fonksiyonel_Gruplar.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.62,
    "anahtar": "organik kimya alkol eter aldehit keton karboksilik asit ester tollens fehling sabun esterleşme yükseltgenme",
@@ -3366,6 +3366,6 @@
   "tuz": "PRc0PMHOlmW8swE6SlYZNg==",
   "tur": 600000,
   "kontrol": "ZeZ+0Lk+6WzOMI6ku178T8QbrDkjg2vgFJLMcdSDkfBBLOuEnw==",
-  "yazililar": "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"
+  "yazililar": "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"
  }
 }
