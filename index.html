@@ -388,7 +388,7 @@ function soruGovdesi(q, acik){
     b.addEventListener('click', () => { localStorage.setItem('gs-' + q.tarih, h); say('gunun/' + q.tarih + '/' + (h === q.cevap ? 'dogru' : 'yanlis'), 'Günün sorusu ' + q.tarih); goster(h); }); sk.append(b); });
   const gor = yer => q.gorsel && q.gorsel.yer === yer ? Object.assign(el('img', 'gimg'), {src: q.gorsel.src, alt: q.gorsel.alt || '', loading: 'lazy'}) : null;
   const tab = q.tablo ? el('table', 'gtab', ...q.tablo.map(r => el('tr', null, ...r.map(c => el('td', null, c))))) : null;
-  const g = el('div', 'gv', q.giris ? el('p', null, q.giris) : null, gor('giris'), tab, q.ara ? el('p', null, q.ara) : null, q.oncul ? el('ul', null, ...q.oncul.map(t => el('li', null, t))) : null, gor('oncul'), el('p', 'kk', q.kok), q.dipnot ? el('p', 'dn', q.dipnot) : null, sk, ac);
+  const g = el('div', 'gv', ...[].concat(q.giris || []).map(t => el('p', null, t)), gor('giris'), tab, q.ara ? el('p', null, q.ara) : null, q.oncul ? el('ul', null, ...q.oncul.map(t => el('li', null, t))) : null, gor('oncul'), el('p', 'kk', q.kok), q.dipnot ? el('p', 'dn', q.dipnot) : null, sk, ac);
   const onceki = localStorage.getItem('gs-' + q.tarih); if(onceki || acik) goster(onceki);
   return g;
 }
