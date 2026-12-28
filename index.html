@@ -74,7 +74,8 @@ h2{font-size:17px;margin:22px 0 9px}
 .gs .sk .dg{background:#dcf5e3;border-color:#1f9d55}.gs .sk .yn{background:#fde2e2;border-color:#d64545}
 .gs .ac{margin-top:12px;padding:11px 13px;border-radius:9px;background:#eef6f8;border-left:4px solid #0b6e78;font-size:15px}.gs .ac p{margin:0 0 7px}.gs .ac .hk{font-weight:800}.gs .ac .ip{color:#0b5560;font-style:italic;margin:0}
 .gs .alt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}.gs .alt button{padding:7px 12px;border-radius:8px;border:0;background:#0b6e78;color:#fff;font-weight:700;cursor:pointer}.gs .alt button.ik{background:#e3ecf4;color:#14263d}
-.gs .gimg{display:block;width:100%;max-width:440px;height:auto;margin:6px auto 10px}.gs .gtab{border-collapse:collapse;margin:4px 0 10px;background:#eef3f9;border:1px solid #c9d6e4;border-radius:8px;font-size:15.5px}.gs .gtab td{padding:5px 10px;white-space:nowrap}.gs .gtab td:first-child{font-weight:700;color:#134a5e}
+.gs .gimg{display:block;width:100%;max-width:440px;height:auto;margin:6px auto 10px}.gs .gtab{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:4px 0 10px;background:#eef3f9;border:1px solid #c9d6e4;border-radius:8px;font-size:15.5px}.gs .gtab td{padding:5px 8px;white-space:nowrap}@media(max-width:480px){.gs .gtab{font-size:13.5px}.gs .gtab td{padding:4px 5px}}.gs .gtab td:first-child{font-weight:700;color:#134a5e}
+.gs .sk:has(.sg){grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.gs .sk .sg{flex-direction:column;align-items:flex-start;padding:6px 8px;background:#fff}.gs .sk .sg img{width:100%;height:auto}
 .gs .dn{font-size:13.5px;color:#56677d;margin-top:-4px}
 .gs details{border-top:1px solid #e3ecf4}.gs summary{padding:9px 15px;cursor:pointer;font-weight:700;color:#0b6e78}
 /* Bölüm sayfası */
@@ -383,7 +384,7 @@ function soruGovdesi(q, acik){
       ...q.aciklama.map(t => el('p', null, t)), q.ipucu ? el('p', 'ip', q.ipucu) : null);
     ac.classList.remove('gizli');
   };
-  Object.entries(q.siklar).forEach(([h, t]) => { const b = el('button', null, el('i', null, h + ')'), t); b.type = 'button'; b.dataset.h = h;
+  Object.entries(q.siklar).forEach(([h, t]) => { const sg = q.sik_gorsel && q.sik_gorsel[h], b = el('button', sg ? 'sg' : null, el('i', null, h + ')'), sg ? Object.assign(el('img'), {src: sg, alt: h + ' grafiği', loading: 'lazy'}) : t); b.type = 'button'; b.dataset.h = h;
     b.addEventListener('click', () => { localStorage.setItem('gs-' + q.tarih, h); say('gunun/' + q.tarih + '/' + (h === q.cevap ? 'dogru' : 'yanlis'), 'Günün sorusu ' + q.tarih); goster(h); }); sk.append(b); });
   const gor = yer => q.gorsel && q.gorsel.yer === yer ? Object.assign(el('img', 'gimg'), {src: q.gorsel.src, alt: q.gorsel.alt || '', loading: 'lazy'}) : null;
   const tab = q.tablo ? el('table', 'gtab', ...q.tablo.map(r => el('tr', null, ...r.map(c => el('td', null, c))))) : null;
