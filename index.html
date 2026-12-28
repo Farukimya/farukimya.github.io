@@ -265,7 +265,7 @@ const BOLUM = {
   proje: {im: 'M9.5 3h5M10.5 3v6L5 19a1.4 1.4 0 0 0 1.2 2h11.6a1.4 1.4 0 0 0 1.2-2L13.5 9V3M7.8 15h8.4', ad: 'Projeler', alt: 'Proje ve performans', r: '#1b7340', p: '#2f9a58', sec: x => grubu(x, 'Proje'),
     not: 'Konu listesi, görevler, puanlama anahtarı ve öğrenci formu.'},
   animasyon: {im: 'M12 13.4a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8M12 16c5.5 0 10-1.8 10-4s-4.500-4-10-4S2 9.800 2 12s4.500 4 10 4M8.500 14c2.800 4.800 6.600 7.700 8.500 6.700s1.300-5.900-1.500-10.700S8.900 2.300 7 3.300 5.700 9.200 8.500 14', ad: 'Animasyonlar', alt: 'Tahmin et, ölç, açıkla', r: '#a3246e', p: '#cc3f90', sec: x => x.tur === 'Animasyon',
-    not: 'Telefonda ve akıllı tahtada açılır. Öğretmenlerimize not: Animasyonu okulda bir kez internet varken açınız; aynı tahtada ve aynı tarayıcıda sonra internetsiz de açılır.'},
+    not: 'Telefonda ve akıllı tahtada açılır. İnternet varken bir kez açınız; aynı telefonda ya da tahtada, aynı tarayıcıyla sonra internetsiz de açılır.'},
   duyuru: {im: 'M4 10v4h3l8 4.500v-13L7 10zM18.500 9.500a4 4 0 0 1 0 5M8 14l1.500 6h2.500l-1.200-4.200', ad: 'Duyurular', alt: 'Sınav ve okul takvimi', r: '#0c5b6b', p: '#12808f', sec: () => false,
     not: 'MEB, ÖSYM ve TÜBİTAK duyuruları. Duyuruya dokununca kurumun resmî sayfası açılır.'},
   video: {im: 'M2.500 5h19v14h-19zM10 9v6l5-3z', ad: 'Videolar', alt: 'Ders ve soru çözümü', r: '#4a5568', p: '#6b7890', sec: () => false, vid: () => true}
@@ -411,7 +411,7 @@ const REHBER = {
   coz: ['Sınıfınızı ya da TYT/AYT düğmesini seçiniz.', 'Her soruda şıkkı işaretleyip <b>Cevabı kontrol et</b> düğmesine dokununuz. Yanlışsa nedenini okuyunuz.', 'Test sonunda gösterilen konuya ders anlatımından dönünüz.'],
   tyt: ['<b>Ders anlatım modülleri</b> konu sırasıyla verilmiştir. Konuyu okuyup sonundaki soruları çözünüz.', '<b>Denemeler</b>le kendinizi ölçünüz; cevap anahtarı ayrı dosyadadır.', 'Eski müfredat dosyaları 2027 YKS, Maarif dosyaları 2028 YKS ve sonrası içindir.'],
   ayt: ['<b>Ders anlatım modülleri</b> ünite sırasıyla verilmiştir. Konuyu okuyup sonundaki soruları çözünüz.', 'Animasyonlarla konuyu ekranda gözleyiniz.', 'Her gün ana sayfadaki <b>Günün Sorusu</b>nu çözünüz.'],
-  ogretmen: ['Köşe, öğretmenlere verilen şifreyle açılır. Şifre bu cihazda saklanır, bir kez girmeniz yeterlidir.', 'Yazılı, BEP, proje, deneme ve konu testleri <b>indirilir</b>; sınıfta çoğaltılıp dağıtılabilir.', 'Ders notları ve <b>Mesleki gelişim</b> yazıları sitede okunur. Sayfa sonundaki kutudan yeni dosya isteyebilirsiniz.', '<b>Animasyonları</b> okulda bir kez internet varken açınız; aynı tahtada ve aynı tarayıcıda sonra internetsiz de açılır.']
+  ogretmen: ['Köşe, öğretmenlere verilen şifreyle açılır. Şifre bu cihazda saklanır, bir kez girmeniz yeterlidir.', 'Yazılı, BEP, proje, deneme ve konu testleri <b>indirilir</b>; sınıfta çoğaltılıp dağıtılabilir.', 'Ders notları ve <b>Mesleki gelişim</b> yazıları sitede okunur. Sayfa sonundaki kutudan yeni dosya isteyebilirsiniz.', '<b>Animasyonları</b> internet varken bir kez açınız; aynı telefonda ya da akıllı tahtada, aynı tarayıcıyla sonra internetsiz de açılır.']
 };
 function rehber(k){
   const m = /^\d+$/.test(k) ? REHBER.sinif : REHBER[k]; if(!m) return null;
