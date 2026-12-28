@@ -346,7 +346,7 @@
    "baslik": "Eski müfredat TYT · Kimyasal Türler Arası Etkileşimler",
    "alt": "Konu anlatımı ve 20 soru, 22 sayfa",
    "yol": "dosya/TYT_Kimya_Modulu_Kimyasal_Turler_Arasi_Etkilesimler.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 2.53,
    "anahtar": "iyonik kovalent metalik bağ lewis adlandırma polarlık zayıf etkileşim hidrojen bağı london dipol fiziksel kimyasal değişim"
@@ -360,7 +360,7 @@
    "baslik": "Eski müfredat TYT · Maddenin Hâlleri",
    "alt": "Konu anlatımı ve 13 soru, 14 sayfa",
    "yol": "dosya/TYT_Kimya_Modulu_Maddenin_Halleri.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 2.54,
    "anahtar": "katı sıvı gaz plazma hâl değişimi amorf kristal viskozite buhar basıncı kaynama buharlaşma bağıl nem"
@@ -374,7 +374,7 @@
    "baslik": "Eski müfredat TYT · Temel Kanunlar ve Hesaplamalar",
    "alt": "Konu anlatımı ve 16 soru, 16 sayfa",
    "yol": "dosya/TYT_Kimya_Modulu_Temel_Kanunlar_ve_Hesaplamalar.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 2.55,
    "anahtar": "kütlenin korunumu sabit oranlar katlı oranlar mol avogadro denkleştirme tepkime türleri yanma sentez analiz çökelme sınırlayıcı verim saflık"
@@ -388,7 +388,7 @@
    "baslik": "Eski müfredat TYT · Karışımlar",
    "alt": "Konu anlatımı ve 15 soru, 15 sayfa",
    "yol": "dosya/TYT_Kimya_Modulu_Karisimlar.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "TYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 2.56,
    "anahtar": "homojen heterojen çözelti süspansiyon emülsiyon aerosol koloit tyndall derişim yüzde ppm koligatif damıtma süzme ayırma hunisi"
@@ -560,7 +560,7 @@
    "baslik": "Ders 1 · Metalik Bağ",
    "alt": "Ders modülü · konu anlatımı, çözümlü örnek, 7 soru",
    "yol": "dosya/FaruKimya_9_Ders1_Metalik_Bag.fk",
-   "tarih": "2026-12-26",
+   "tarih": "2026-12-29",
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 5.5
@@ -574,7 +574,7 @@
    "baslik": "Ders 2 · İyonik Bağ",
    "alt": "Ders modülü · konu anlatımı, 8 soru",
    "yol": "dosya/FaruKimya_9_Ders2_Iyonik_Bag.fk",
-   "tarih": "2026-12-26",
+   "tarih": "2026-12-29",
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 5.5
@@ -602,7 +602,7 @@
    "baslik": "Ders 4 · Lewis Yapısı ve Polarlık",
    "alt": "Ders modülü · konu anlatımı, 8 soru",
    "yol": "dosya/FaruKimya_9_Ders4_Lewis_ve_Polarlik.fk",
-   "tarih": "2026-12-26",
+   "tarih": "2026-12-29",
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 5.5
@@ -630,7 +630,7 @@
    "baslik": "Ders 6 · Moleküller Arası Etkileşimler",
    "alt": "Ders modülü · konu anlatımı, 8 soru",
    "yol": "dosya/FaruKimya_9_Ders6_Molekuller_Arasi_Etkilesimler.fk",
-   "tarih": "2026-12-26",
+   "tarih": "2026-12-29",
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 5.5
@@ -658,7 +658,7 @@
    "baslik": "Ders 2 · Sınırlayıcı Bileşen ve Yüzde Verim",
    "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 7 alıştırma",
    "yol": "dosya/FaruKimya_10_Ders2_Sinirlayici_Bilesen_ve_Verim.fk",
-   "tarih": "2026-12-26",
+   "tarih": "2026-12-29",
    "grup": "10. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 6.5
@@ -672,7 +672,7 @@
    "baslik": "Enerji 1 · Tepkimelerde Enerji",
    "alt": "Ders modülü · konu anlatımı, deney tasarımı, çözümlü örnekler",
    "yol": "dosya/FaruKimya_11_Enerji1_Tepkimelerde_Enerji.fk",
-   "tarih": "2026-12-26",
+   "tarih": "2026-12-29",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5
@@ -700,7 +700,7 @@
    "baslik": "Enerji 3 · Bağ Enerjisi",
    "alt": "Ders modülü · konu anlatımı, tümevarım, çözümlü örnekler",
    "yol": "dosya/FaruKimya_11_Enerji3_Bag_Enerjisi.fk",
-   "tarih": "2026-12-26",
+   "tarih": "2026-12-29",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5
@@ -742,7 +742,7 @@
    "baslik": "Hız 1 · Tepkime Hızı ve Zamanla Değişimi",
    "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 7 soru",
    "yol": "dosya/FaruKimya_11_Hiz1_Tepkime_Hizi.fk",
-   "tarih": "2026-12-26",
+   "tarih": "2026-12-29",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5
@@ -756,7 +756,7 @@
    "baslik": "Hız 2 · Hıza Etki Eden Faktörler",
    "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 6 soru",
    "yol": "dosya/FaruKimya_11_Hiz2_Hiza_Etki_Eden_Faktorler.fk",
-   "tarih": "2026-12-26",
+   "tarih": "2026-12-29",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5
@@ -916,9 +916,9 @@
    ],
    "tur": "Ders anlatım modülü",
    "baslik": "Eski müfredat AYT · Karbon Kimyasına Giriş",
-   "alt": "Konu anlatımı ve 69 soru, 34 sayfa",
+   "alt": "Konu anlatımı ve 69 soru, 35 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Karbon_Kimyasina_Giris.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.6,
    "ozgun": true
@@ -947,7 +947,7 @@
    "baslik": "Eski müfredat AYT · Kimya ve Elektrik",
    "alt": "Konu anlatımı ve 103 soru, 49 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Kimya_ve_Elektrik.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.59,
    "anahtar": "elektrokimya redoks pil elektroliz Nernst Faraday korozyon galvanik aktiflik derişim pili",
@@ -962,7 +962,7 @@
    "baslik": "Eski müfredat AYT · Kimyasal Tepkimelerde Enerji",
    "alt": "Konu anlatımı ve 58 soru, 24 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Enerji.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.54,
    "anahtar": "entalpi ΔH Hess yasası bağ enerjisi oluşum entalpisi yanma nötrleşme endotermik ekzotermik",
@@ -992,7 +992,7 @@
    "baslik": "Eski müfredat AYT · Modern Atom Teorisi",
    "alt": "Konu anlatımı ve 56 soru, 26 sayfa",
    "yol": "dosya/AYT_Kimya_Modulu_Modern_Atom_Teorisi.fk",
-   "tarih": "2026-12-28",
+   "tarih": "2026-12-29",
    "grup": "AYT · Ders anlatım modülleri (eski müfredat, 2027 YKS)",
    "sira": 3.51,
    "anahtar": "kuantum sayıları orbital elektron dizilimi aufbau pauli hund küresel simetri izoelektronik iyonlaşma enerjisi yükseltgenme basamağı",
@@ -3366,6 +3366,6 @@
   "tuz": "PRc0PMHOlmW8swE6SlYZNg==",
   "tur": 600000,
   "kontrol": "ZeZ+0Lk+6WzOMI6ku178T8QbrDkjg2vgFJLMcdSDkfBBLOuEnw==",
-  "yazililar": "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"
+  "yazililar": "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"
  }
 }
