@@ -230,7 +230,7 @@
    "alt": "Sıcaklık, derişim ve katalizörün çarpışma sayısına etkisi",
    "yol": "animasyon/tepkime_hizi.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 11. sınıf · Tepkime hızı ve kimyasal denge",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı ve kimyasal denge",
    "sira": 2.21,
    "bolum": "Animasyon"
   },
@@ -245,7 +245,7 @@
    "alt": "NO₂ - N₂O₄ dengesinde hacim ve sıcaklık değişimi",
    "yol": "animasyon/kimyasal_denge.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 11. sınıf · Tepkime hızı ve kimyasal denge",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı ve kimyasal denge",
    "sira": 2.22,
    "bolum": "Animasyon"
   },
@@ -2999,6 +2999,22 @@
    "sira": 2.1,
    "bolum": "Animasyon",
    "anahtar": "sınırlayıcı bileşen yüzde verim artan madde mol stokiyometri tepkime hesaplamaları artanlı artansız"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    11,
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Tepkimelerde Enerji",
+   "alt": "Kalorimetrede ısı alışverişi, bağların kırılması ve oluşması, ΔH = K − O",
+   "yol": "animasyon/tepkime_enerji.html",
+   "tarih": "2026-12-28",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı ve kimyasal denge",
+   "sira": 2.2,
+   "bolum": "Animasyon",
+   "anahtar": "ekzotermik endotermik entalpi kalorimetre bağ enerjisi ısı sıcaklık çözünme"
   }
  ],
  "videolar": [
