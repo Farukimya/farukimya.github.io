@@ -2878,6 +2878,21 @@
    "anahtar": "modern atom teorisi ayt test soru",
    "ozgun": true,
    "sira": 3.666
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    9
+   ],
+   "tur": "Animasyon",
+   "baslik": "Molekül Şekli ve Polarlık",
+   "alt": "Ortaklanmamış çift, bağ açısı, bağ ve molekül polarlığı",
+   "yol": "animasyon/molekul_sekli.html",
+   "tarih": "2026-12-28",
+   "grup": "Akıllı tahta · 9. sınıf · Kimyasal bağlar",
+   "sira": 2.01,
+   "bolum": "Animasyon",
+   "anahtar": "molekül geometrisi VSEPR bağ açısı polar apolar dipol ortaklanmamış elektron çifti Lewis"
   }
  ],
  "videolar": [
