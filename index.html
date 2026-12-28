@@ -464,6 +464,7 @@ function gruplar(k){
   if(k === 'ogretmen'){ const n = x => OGRETMEN_SIRASI.findIndex(s => x.grup.startsWith(s)); ds.sort((a, b) => n(a) - n(b)); }
   const g = new Map(); ds.forEach(x => g.set(ad(x), [...(g.get(ad(x)) || []), x]));
   const o = [...g].map(([baslik, d]) => ({baslik, kisa: /^Akıllı tahta · /.test(baslik) ? (k === 'ogretmen' ? 'Animasyon ' : '') + baslik.split(' · ')[1] : k === 'ogretmen' ? /^Konu testleri · AYT/.test(baslik) ? 'AYT konu testleri' : baslik.split(' · ')[0].split(' (sınıfta')[0].replace(/^(TYT|AYT)$/, /tarama/.test(baslik) ? '$1 testleri' : '$1') + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : liste(d), tam: () => liste(d), ozgun: d.every(x => x.ozgun)}));
+  if(k === 'animasyon') ['9', '10', '11', '12'].forEach((s, i) => { if(!o.some(x => x.kisa.startsWith(s + '.'))) o.splice(i, 0, {baslik: 'Akıllı tahta · ' + s + '. sınıf', kisa: s + '. sınıf', govde: el('p', 'bos', 'Bu sınıfın animasyonları hazırlanıyor.')}); });
   const vs = videolari(BOLUM[k]);
   if(k === 'video') ['9', '10', '11', 'tyt'].forEach(s => { const v = vs.filter(x => [].concat(x.sinif).map(String)[0] === s); if(v.length) o.push({baslik: BOLUM[s].ad, kisa: BOLUM[s].ad, govde: videoListesi(v)}); });
   else if(vs.length) o.push({baslik: 'Videolar', kisa: 'Videolar', govde: videoListesi(vs)});

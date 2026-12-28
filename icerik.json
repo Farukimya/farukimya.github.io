@@ -260,7 +260,7 @@
    "alt": "Piston, sıcaklık ve tanecik sayısıyla basınç-hacim ölçümü",
    "yol": "animasyon/gaz_yasalari.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 10. sınıf · Gazlar ve çözeltiler",
+   "grup": "Akıllı tahta · 10. sınıf · Gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.11,
    "bolum": "Animasyon"
   },
@@ -274,13 +274,14 @@
    "alt": "Elektron akışı, tuz köprüsü ve elektrot kütleleri",
    "yol": "animasyon/cinko_bakir_pili.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 12. sınıf ve AYT · Elektrokimya, asitler ve bazlar",
+   "grup": "Akıllı tahta · 12. sınıf · Elektrokimya",
    "sira": 2.31,
    "bolum": "Animasyon"
   },
   {
    "sinif": [
     "ogretmen",
+    10,
     "ayt"
    ],
    "tur": "Animasyon",
@@ -288,8 +289,8 @@
    "alt": "Kuvvetli ve zayıf asitte pH eğrisi, indikatör seçimi",
    "yol": "animasyon/titrasyon.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 12. sınıf ve AYT · Elektrokimya, asitler ve bazlar",
-   "sira": 2.32,
+   "grup": "Akıllı tahta · 10. sınıf · Gazlar, çözeltiler, asitler ve bazlar",
+   "sira": 2.13,
    "bolum": "Animasyon",
    "anahtar": "asit baz pH indikatör nötrleşme tampon"
   },
@@ -304,7 +305,7 @@
    "alt": "KNO₃, NaCl ve Ce₂(SO₄)₃ için sıcaklık-çözünürlük verisi",
    "yol": "animasyon/cozunurluk.html",
    "tarih": "2026-12-25",
-   "grup": "Akıllı tahta · 10. sınıf · Gazlar ve çözeltiler",
+   "grup": "Akıllı tahta · 10. sınıf · Gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.12,
    "bolum": "Animasyon",
    "anahtar": "çözünürlük doymuş çözelti kristallenme sıcaklık endotermik ekzotermik KNO3"
