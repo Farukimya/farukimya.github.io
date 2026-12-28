@@ -3062,6 +3062,22 @@
    "sira": 2.03,
    "bolum": "Animasyon",
    "anahtar": "sıvılar buharlaşma denge buhar basıncı kaynama noktası viskozite dış basınç düdüklü tencere"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    9,
+    "tyt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Yüzey Gerilimi ve Kılcallık",
+   "alt": "Ataş neden batmaz? Damla, kılcal boru, adezyon ve kohezyon",
+   "yol": "animasyon/yuzey_gerilimi.html",
+   "tarih": "2026-12-28",
+   "grup": "Akıllı tahta · 9. sınıf · Periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "sira": 2.04,
+   "bolum": "Animasyon",
+   "anahtar": "yüzey gerilimi adezyon kohezyon kılcallık ıslatma sabun deterjan cıva sıvılar"
   }
  ],
  "videolar": [
