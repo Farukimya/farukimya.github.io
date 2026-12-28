@@ -2953,6 +2953,21 @@
    "tarih": "2026-12-28",
    "grup": "AYT · MEB'in resmî kaynakları (MEBİ)",
    "sira": 90.3
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    9
+   ],
+   "tur": "Animasyon",
+   "baslik": "İyonik, Kovalent ve Metalik Bağ",
+   "alt": "Bakır, sofra tuzu ve şekerde iletkenlik, dövme, eritme, çözme",
+   "yol": "animasyon/bag_turleri.html",
+   "tarih": "2026-12-28",
+   "grup": "Akıllı tahta · 9. sınıf · Kimyasal bağlar",
+   "sira": 2.01,
+   "bolum": "Animasyon",
+   "anahtar": "kimyasal bağ iyonik kovalent metalik iletkenlik elektron denizi kırılganlık"
   }
  ],
  "videolar": [
