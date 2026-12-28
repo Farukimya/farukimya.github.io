@@ -3015,6 +3015,21 @@
    "sira": 2.2,
    "bolum": "Animasyon",
    "anahtar": "ekzotermik endotermik entalpi kalorimetre bağ enerjisi ısı sıcaklık çözünme"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Elektroliz",
+   "alt": "Su, NaCl eriyiği ve çözeltisi, CuSO₄: hangi elektrotta ne, ne kadar oluşur?",
+   "yol": "animasyon/elektroliz.html",
+   "tarih": "2026-12-28",
+   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi ve elektrokimya",
+   "sira": 2.32,
+   "bolum": "Animasyon",
+   "anahtar": "elektroliz anot katot faraday kaplama suyun elektrolizi eriyik üreteç redoks"
   }
  ],
  "videolar": [
