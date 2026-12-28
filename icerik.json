@@ -260,7 +260,7 @@
    "alt": "Piston, sıcaklık ve tanecik sayısıyla basınç-hacim ölçümü",
    "yol": "animasyon/gaz_yasalari.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 10. sınıf · Gazlar, çözeltiler, asitler ve bazlar",
+   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.11,
    "bolum": "Animasyon"
   },
@@ -289,7 +289,7 @@
    "alt": "Kuvvetli ve zayıf asitte pH eğrisi, indikatör seçimi",
    "yol": "animasyon/titrasyon.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 10. sınıf · Gazlar, çözeltiler, asitler ve bazlar",
+   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.13,
    "bolum": "Animasyon",
    "anahtar": "asit baz pH indikatör nötrleşme tampon"
@@ -305,7 +305,7 @@
    "alt": "KNO₃, NaCl ve Ce₂(SO₄)₃ için sıcaklık-çözünürlük verisi",
    "yol": "animasyon/cozunurluk.html",
    "tarih": "2026-12-25",
-   "grup": "Akıllı tahta · 10. sınıf · Gazlar, çözeltiler, asitler ve bazlar",
+   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.12,
    "bolum": "Animasyon",
    "anahtar": "çözünürlük doymuş çözelti kristallenme sıcaklık endotermik ekzotermik KNO3"
@@ -2983,6 +2983,22 @@
    "sira": 2.02,
    "bolum": "Animasyon",
    "anahtar": "çözünme iyon-dipol hidrojen bağı London kuvvetleri polar apolar hekzan benzer benzeri çözer"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    10,
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Sınırlayıcı Bileşen ve Verim",
+   "alt": "Hangi madde önce tükenir, ne kadar ürün oluşur, ne artar?",
+   "yol": "animasyon/sinirlayici_bilesen.html",
+   "tarih": "2026-12-28",
+   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "sira": 2.1,
+   "bolum": "Animasyon",
+   "anahtar": "sınırlayıcı bileşen yüzde verim artan madde mol stokiyometri tepkime hesaplamaları artanlı artansız"
   }
  ],
  "videolar": [
