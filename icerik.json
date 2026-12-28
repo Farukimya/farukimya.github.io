@@ -2893,6 +2893,66 @@
    "sira": 2.01,
    "bolum": "Animasyon",
    "anahtar": "molekül geometrisi VSEPR bağ açısı polar apolar dipol ortaklanmamış elektron çifti Lewis"
+  },
+  {
+   "sinif": [
+    "tyt"
+   ],
+   "tur": "MEB kaynağı",
+   "baslik": "MEBİ TYT Kimya Tarama Testleri",
+   "alt": "Konu konu tarama testleri, karekodla video çözüm · MEB resmî PDF",
+   "yol": "https://ogm-large-cdn.eba.gov.tr/ogm-materyal/tarama/tyt-kimya/tyt-kimya.pdf",
+   "tarih": "2026-12-28",
+   "grup": "TYT · MEB'in resmî kaynakları (MEBİ)",
+   "sira": 60.1
+  },
+  {
+   "sinif": [
+    "tyt"
+   ],
+   "tur": "MEB kaynağı",
+   "baslik": "MEBİ YKS Denemeleri",
+   "alt": "TYT 1. ve 2. deneme, AYT sayısal · MEB resmî sayfası",
+   "yol": "https://ogmmateryal.eba.gov.tr/mebi-yks-denemeleri",
+   "tarih": "2026-12-28",
+   "grup": "TYT · MEB'in resmî kaynakları (MEBİ)",
+   "sira": 60.2
+  },
+  {
+   "sinif": [
+    "ayt"
+   ],
+   "tur": "MEB kaynağı",
+   "baslik": "MEBİ AYT Kimya Tarama Testleri",
+   "alt": "Konu konu tarama testleri, karekodla video çözüm · MEB resmî PDF",
+   "yol": "https://ogm-large-cdn.eba.gov.tr/ogm-materyal/tarama/ayt-kimya/ayt-kimya.pdf",
+   "tarih": "2026-12-28",
+   "grup": "AYT · MEB'in resmî kaynakları (MEBİ)",
+   "sira": 90.1
+  },
+  {
+   "sinif": [
+    "ayt"
+   ],
+   "tur": "MEB kaynağı",
+   "baslik": "MEBİ YKS Denemeleri",
+   "alt": "AYT sayısal ve TYT denemeleri · MEB resmî sayfası",
+   "yol": "https://ogmmateryal.eba.gov.tr/mebi-yks-denemeleri",
+   "tarih": "2026-12-28",
+   "grup": "AYT · MEB'in resmî kaynakları (MEBİ)",
+   "sira": 90.2
+  },
+  {
+   "sinif": [
+    "ayt"
+   ],
+   "tur": "MEB kaynağı",
+   "baslik": "MEBİ Tarama Testi Kitapları",
+   "alt": "Bütün dersler, TYT ve AYT · MEB resmî sayfası",
+   "yol": "https://ogmmateryal.eba.gov.tr/mebi-tarama-testi-kitaplari",
+   "tarih": "2026-12-28",
+   "grup": "AYT · MEB'in resmî kaynakları (MEBİ)",
+   "sira": 90.3
   }
  ],
  "videolar": [

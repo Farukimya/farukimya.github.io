@@ -304,7 +304,7 @@ function kart(x, yerli){
   else { a.href = x.yol; a.dataset.say = 'indir/' + dosya; a.target = '_blank'; a.rel = 'noopener'; }
   // Bölüm sayfasında modülün müfredatı başlıkta yazdığı için kartta yalnız konu adı kalır.
   const b = el('b', null, yerli ? x.baslik : x.baslik.replace(/^Eski müfredat (TYT|AYT) · (?!\d)/, '')); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
-  a.append(el('i', null, coz ? 'Çöz' : uz === 'html' ? '▶' : og && x.oku ? 'Oku' : icUz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt), x.ozgun && !yerli && !x.grup.startsWith('AYT') ? rozet(): null));
+  a.append(el('i', null, /^https?:/.test(x.yol) && uz !== 'pdf' ? '↗' : coz ? 'Çöz' : uz === 'html' ? '▶' : og && x.oku ? 'Oku' : icUz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt), x.ozgun && !yerli && !x.grup.startsWith('AYT') ? rozet(): null));
   return a;
 }
 function video(x){
