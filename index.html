@@ -617,9 +617,9 @@ const yuklu = window.matchMedia('(display-mode: standalone)').matches || navigat
 let yuklendi = !!yuklu;
 // Kutu ana sayfanın en üstündedir. Tarayıcı yükleme penceresi sunmuyorsa telefonda elle yükleme yolu yazılır.
 function yukGoster(){
-  $('yukKutu').classList.toggle('gizli', yuklendi || !(istek || iosCihaz || androidCihaz) || !!BOLUM[bolumu()] || !!$('aranan').value.trim());
+  $('yukKutu').classList.toggle('gizli', yuklendi || !!BOLUM[bolumu()] || !!$('aranan').value.trim());
   $('yukle').classList.toggle('gizli', !istek);
-  $('yukMetin').textContent = istek ? 'Site, uygulama gibi tek dokunuşla açılır. Ücretsizdir, üyelik istenmez.' : iosCihaz ? 'iPhone\'da: Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.' : 'Sayfayı Chrome\'da açınız, sağ üstteki ⋮ menüsünden "Ana ekrana ekle"yi seçiniz.';
+  $('yukMetin').textContent = istek ? 'Site, uygulama gibi tek dokunuşla açılır. Ücretsizdir, üyelik istenmez.' : iosCihaz ? 'iPhone\'da: Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.' : !androidCihaz ? 'Telefonunuzda Chrome\'dan farukimya.github.io adresini açınız, ⋮ menüsünden "Ana ekrana ekle"yi seçiniz.' : 'Sayfayı Chrome\'da açınız, sağ üstteki ⋮ menüsünden "Ana ekrana ekle"yi seçiniz.';
 }
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); istek = e; yukGoster(); });
 window.addEventListener('appinstalled', () => { yuklendi = true; yukGoster(); });
