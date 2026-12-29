@@ -618,12 +618,12 @@ let yuklendi = !!yuklu, yukYol = false;   // yukYol: elle yükleme adımları g�
 // Kutu ana sayfanın en üstündedir. Tarayıcı yükleme penceresi sunmuyorsa düğme elle yükleme adımlarını gösterir.
 function yukGoster(){
   const evde = !BOLUM[bolumu()] && !$('aranan').value.trim();
-  $('yukKutu').classList.toggle('gizli', !evde); $('altDurum').classList.toggle('gizli', evde); $('yukle').classList.toggle('gizli', yuklendi);
+  $('yukKutu').classList.toggle('gizli', !evde); $('altDurum').classList.toggle('gizli', evde);
   const telefon = iosCihaz || androidCihaz;
-  if(yuklendi){ $('yukBaslik').textContent = "FaruKimya'yı arkadaşlarınızla paylaşınız"; $('yukMetin').textContent = 'WhatsApp durumunuz için hazır görsel ve videolar vardır.'; return; }
   $('yukBaslik').textContent = telefon ? "FaruKimya'yı telefonunuza yükleyiniz" : "FaruKimya'yı bilgisayarınıza yükleyiniz";
   $('yukAd').textContent = telefon ? 'Telefona yükle' : 'Bilgisayara yükle';
-  $('yukMetin').textContent = !yukYol ? 'Site, uygulama gibi tek dokunuşla açılır. Ücretsizdir, üyelik istenmez.'
+  if(yuklendi) $('yukBaslik').textContent = "FaruKimya'yı yükleyiniz, paylaşınız";
+  $('yukMetin').textContent = yuklendi && yukYol ? 'Uygulama bu cihazda yüklü. Başka bir cihaza yüklemek için o cihazda farukimya.github.io adresini açınız.' : !yukYol ? 'Site, uygulama gibi tek dokunuşla açılır. Ücretsizdir, üyelik istenmez.'
     : iosCihaz ? 'Safari\'de Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.'
     : androidCihaz ? 'Sayfayı Chrome\'da açınız, sağ üstteki ⋮ menüsünden "Ana ekrana ekle"yi seçiniz.'
     : 'Sayfayı Chrome ya da Edge\'de açınız, adres çubuğunun sağındaki yükleme simgesine tıklayınız. Telefonunuza yüklemek için telefonda farukimya.github.io adresini açınız.';
@@ -633,7 +633,12 @@ window.addEventListener('appinstalled', () => { yuklendi = true; yukGoster(); })
 window.addEventListener('hashchange', yukGoster); $('aranan').addEventListener('input', yukGoster); yukGoster();
 $('yukle').addEventListener('click', async () => { if(!istek){ yukYol = true; yukGoster(); return; } istek.prompt(); await istek.userChoice; istek = null; yukGoster(); });
 
-if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+if('serviceWorker' in navigator){
+  // Yüklü uygulama arka planda açık kalınca eski sayfa ekranda durur: öne gelince yeni sürüm sorulur, gelirse ana sayfa bir kez yenilenir.
+  const eskiden = !!navigator.serviceWorker.controller; let yenilendi = false;
+  navigator.serviceWorker.register('sw.js').then(k => document.addEventListener('visibilitychange', () => { if(!document.hidden) k.update().catch(() => {}); }));
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if(!eskiden || yenilendi || bolumu() || $('aranan').value.trim() || !$('izin').classList.contains('gizli')) return; yenilendi = true; location.reload(); });
+}
 
 // Bildirimler: kişi grubunu seçer, yalnız o grubun bildirimi gider (OneSignal etiketi: grup).
 // Servis, kişi seçim yapmadan yüklenmez; istemeyen ziyaretçi için dışarıya istek gitmez.
