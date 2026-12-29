@@ -1,0 +1,490 @@
+{
+ "ad": "10-tepkime-turleri",
+ "baslik": "Kimyasal Tepkime Türleri",
+ "sinif": "10. Sınıf",
+ "tur": "Konu Tarama Testi",
+ "kod": "KİM.10.1.3",
+ "sure": 18,
+ "pdf": "dosya/FaruKimya_10_Konu_Tarama_Tepkime_Turleri.pdf",
+ "merak": "Çaydanlıkta biriken kireç, sirkeyle temizlenirken kabarcıklar oluşur. Demir çivi ise nemli havada bekletildiğinde paslanır. Her ikisi de kimyasal tepkime olan bu olayların farklı tepkime türlerinde yer almasının nedeni nedir?",
+ "konular": {
+  "cokelme": {
+   "ad": "Çökelme ve net iyon denklemi",
+   "not": "oku.html#10_Sinif_1D_1Yazili_Ozet",
+   "video": "TueKPpqHgNA"
+  },
+  "redoks": {
+   "ad": "İndirgenme-yükseltgenme tepkimeleri",
+   "not": "oku.html#10_Sinif_1D_1Yazili_Ozet",
+   "video": "TueKPpqHgNA"
+  },
+  "asit": {
+   "ad": "Asit-baz tepkimeleri",
+   "not": "oku.html#10_Sinif_1D_1Yazili_Ozet",
+   "video": "TueKPpqHgNA"
+  },
+  "degisim": {
+   "ad": "Fiziksel ve kimyasal değişim",
+   "not": "oku.html#10_Sinif_1D_1Yazili_Ozet",
+   "video": "TueKPpqHgNA"
+  }
+ },
+ "sorular": [
+  {
+   "konu": "cokelme",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "Kurşun(II) nitrat ve potasyum iyodür çözeltileri karıştırıldığında sarı renkli kurşun(II) iyodür katısı oluşur."
+    },
+    {
+     "l": [
+      "Pb(NO₃)₂(suda) + 2KI(suda) → PbI₂(k) + 2KNO₃(suda)"
+     ]
+    },
+    {
+     "p": "Bu tepkimenin net iyon denklemi aşağıdakilerden hangisidir?"
+    }
+   ],
+   "sik": [
+    "K⁺(suda) + NO₃⁻(suda) → KNO₃(k)",
+    "Pb²⁺(suda) + 2NO₃⁻(suda) → Pb(NO₃)₂(k)",
+    "Pb²⁺(suda) + 2I⁻(suda) → PbI₂(k)",
+    "2K⁺(suda) + 2I⁻(suda) → 2KI(k)",
+    "Pb(NO₃)₂(suda) + 2KI(suda) → PbI₂(k) + 2KNO₃(suda)"
+   ],
+   "neden": "Net iyon denkleminde yalnız tepkimeye katılan iyonlar gösterilir. Katıyı Pb²⁺ ve I⁻ iyonları oluşturur. K⁺ ve NO₃⁻ iyonları çözeltide değişmeden kaldığından seyirci iyondur.",
+   "yanilgi": {
+    "A": "K⁺ ve NO₃⁻ seyirci iyonlardır. KNO₃ suda çözünmüş hâlde kalır, katı oluşturmaz.",
+    "B": "Pb(NO₃)₂ başlangıçta çözeltide bulunan maddedir. Oluşan katı PbI₂'dir.",
+    "D": "K⁺ iyonu seyirci iyondur. KI, çözeltide iyonları hâlinde bulunur.",
+    "E": "Bu denklem tepkimenin molekül denklemidir. Net iyon denkleminde seyirci iyonlar yer almaz."
+   }
+  },
+  {
+   "konu": "redoks",
+   "cevap": "E",
+   "govde": [
+    {
+     "p": "Metaller, bazı metal iyonlarını içeren çözeltilerde tepkime verir. Çinko levha renksiz gümüş nitrat çözeltisine batırıldığında levhanın yüzeyi gri renkli gümüşle kaplanır. Tepkimenin net iyon denklemi aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "Zn(k) + 2Ag⁺(suda) → Zn²⁺(suda) + 2Ag(k)"
+     ]
+    },
+    {
+     "p": "Bu tepkimeyle ilgili aşağıdaki ifadelerden hangisi doğrudur?"
+    }
+   ],
+   "sik": [
+    "Elektron alışverişi iyonlar arasında gerçekleşir.",
+    "Gümüş iyonları elektron vererek yükseltgenir.",
+    "İkili yer değiştirme tepkimesidir.",
+    "Çözünme-çökelme tepkimesidir.",
+    "Bir çinko atomunun verdiği elektronları iki gümüş iyonu alır."
+   ],
+   "neden": "Zn atomu 2 elektron vererek Zn²⁺ iyonuna dönüşür. Her Ag⁺ iyonu 1 elektron aldığından bir çinko atomunun verdiği elektronları iki gümüş iyonu alır.",
+   "yanilgi": {
+    "A": "Elektron alışverişi çinko atomları ile gümüş iyonları arasında gerçekleşir. Tepkenlerden çinko, iyon hâlinde değildir.",
+    "B": "Gümüş iyonları elektron alarak indirgenir. Elektron veren ve yükseltgenen tanecik çinko atomudur.",
+    "C": "Tepkimede yalnız çinko ile gümüş yer değiştirmiştir. Bu tepkime tekli yer değiştirme tepkimesidir.",
+    "D": "Çözünme-çökelme tepkimelerinde katı, iyonların birleşmesiyle oluşur. Bu tepkimede ise gümüş iyonları elektron alarak metale dönüşmüştür."
+   }
+  },
+  {
+   "konu": "redoks",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "Magnezyum şerit, kurşun(II) nitrat çözeltisine batırıldığında şeridin yüzeyi gri renkli kurşunla kaplanır."
+    },
+    {
+     "l": [
+      "Mg(k) + Pb(NO₃)₂(suda) → Mg(NO₃)₂(suda) + Pb(k)"
+     ]
+    },
+    {
+     "p": "Bu tepkimede yükseltgenen tanecik, indirgenen tanecik ve seyirci iyon aşağıdakilerden hangisinde doğru verilmiştir?"
+    }
+   ],
+   "sikBaslik": [
+    "Yükseltgenen",
+    "İndirgenen",
+    "Seyirci iyon"
+   ],
+   "sik": [
+    [
+     "Mg",
+     "Pb²⁺",
+     "NO₃⁻"
+    ],
+    [
+     "Pb²⁺",
+     "Mg",
+     "NO₃⁻"
+    ],
+    [
+     "Mg",
+     "NO₃⁻",
+     "Pb²⁺"
+    ],
+    [
+     "Mg",
+     "Pb²⁺",
+     "Mg²⁺"
+    ],
+    [
+     "Pb",
+     "Mg²⁺",
+     "NO₃⁻"
+    ]
+   ],
+   "neden": "Mg atomu elektron vererek yükseltgenir ve Mg²⁺ iyonuna dönüşür. Pb²⁺ iyonu elektron alarak indirgenir. NO₃⁻ iyonu tepkime sırasında değişmediği için seyirci iyondur.",
+   "yanilgi": {
+    "B": "Yükseltgenme ile indirgenme karıştırılmıştır. Elektron veren tanecik yükseltgenir, elektron alan tanecik indirgenir.",
+    "C": "NO₃⁻ iyonu elektron alışverişine katılmaz. Elektron alan tanecik, kurşun metaline dönüşen Pb²⁺ iyonudur.",
+    "D": "Mg²⁺ iyonu tepkime sonucunda oluşan bir üründür. Seyirci iyon, tepkime öncesinde ve sonrasında aynı kalan iyondur.",
+    "E": "Pb ve Mg²⁺ tepkimenin ürünleridir. Yükseltgenen ve indirgenen tanecikler tepkenler arasından belirlenir."
+   }
+  },
+  {
+   "konu": "asit",
+   "cevap": "E",
+   "govde": [
+    {
+     "p": "Asitlerle bazlar arasındaki tepkimelere günlük hayatta ve laboratuvarda sıkça rastlanır."
+    },
+    {
+     "p": "Aşağıdaki tepkimelerden hangisi nötralleşme tepkimesi **değildir**?"
+    }
+   ],
+   "sik": [
+    "HCl(suda) + KOH(suda) → KCl(suda) + H₂O(s)",
+    "Mg(OH)₂(k) + 2HCl(suda) → MgCl₂(suda) + 2H₂O(s)",
+    "CH₃COOH(suda) + NaOH(suda) → CH₃COONa(suda) + H₂O(s)",
+    "2HCl(suda) + Ca(OH)₂(suda) → CaCl₂(suda) + 2H₂O(s)",
+    "CH₃COOH(s) + C₂H₅OH(s) → CH₃COOC₂H₅(s) + H₂O(s)"
+   ],
+   "neden": "Nötralleşme, bir asit ile bir bazın tuz ve su oluşturduğu tepkimedir. C₂H₅OH bir alkoldür ve suda OH⁻ iyonu oluşturmaz. Bu nedenle E şıkkındaki tepkime su oluştuğu hâlde nötralleşme tepkimesi değildir.",
+   "yanilgi": {
+    "A": "HCl asit, KOH ise bazdır. Tepkimede tuz ve su oluştuğu için bu bir nötralleşme tepkimesidir.",
+    "B": "Mg(OH)₂ katı hâlde olsa da bazdır ve HCl ile tepkimesinden tuz ve su oluşur.",
+    "C": "CH₃COOH asit, NaOH ise bazdır. Oluşan CH₃COONa bir tuzdur.",
+    "D": "HCl asit, Ca(OH)₂ ise bazdır. Oluşan CaCl₂ bir tuzdur."
+   }
+  },
+  {
+   "konu": "asit",
+   "cevap": "C",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Bir maddenin asit ya da baz olarak sınıflandırılması, suda çözündüğünde oluşturduğu iyonlara göre yapılır. Aşağıda dört madde verilmiştir."
+    },
+    {
+     "l": [
+      "I. CH₃OH",
+      "II. Ca(OH)₂",
+      "III. CH₃COOH",
+      "IV. NH₃"
+     ],
+     "yan": true
+    },
+    {
+     "p": "Arrhenius'e göre bu maddelerden hangileri baz olarak tanımlanır?"
+    }
+   ],
+   "sik": [
+    "Yalnız II",
+    "I ve II",
+    "II ve IV",
+    "I, II ve IV",
+    "II, III ve IV"
+   ],
+   "neden": "Arrhenius'e göre suda çözündüğünde OH⁻ iyonu oluşturan maddeler bazdır. Ca(OH)₂ suda iyonlaşarak OH⁻ verir. NH₃ ise formülünde OH bulunmadığı hâlde suyla etkileşerek OH⁻ iyonu oluşturur.",
+   "yanilgi": {
+    "A": "NH₃ de suda OH⁻ iyonu oluşturduğundan bazdır. Bir maddenin baz olması için formülünde OH bulunması gerekmez.",
+    "B": "CH₃OH bir alkoldür. Formülündeki OH grubu suda iyon hâline geçmediği için CH₃OH baz değildir.",
+    "D": "CH₃OH suda OH⁻ iyonu oluşturmaz. Diğer iki madde ise bazdır.",
+    "E": "CH₃COOH suda H⁺ iyonu oluşturan bir asittir. Formülünde OH bulunması onu baz yapmaz."
+   }
+  },
+  {
+   "konu": "redoks",
+   "cevap": "B",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Asitler bazı metallerle ve karbonatlı bileşiklerle tepkime verir. Özdeş iki deney tüpündeki eşit hacimli HCl çözeltilerinden birincisine magnezyum şerit, ikincisine mermer (CaCO₃) parçası ekleniyor. İki tüpte de gaz çıkışı gözleniyor."
+    },
+    {
+     "p": "Buna göre,"
+    },
+    {
+     "l": [
+      "I. İki tüpte açığa çıkan gaz aynıdır.",
+      "II. 1. tüpte indirgenme-yükseltgenme, 2. tüpte asit-baz tepkimesi gerçekleşir.",
+      "III. Gaz çıkışı ile gerçekleşen tüm tepkimeler indirgenme-yükseltgenme tepkimesidir."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "neden": "1. tüpte magnezyum atomları elektron verir ve H₂ gazı açığa çıkar. 2. tüpte karbonat, asitle tepkime vererek CO₂ gazı oluşturur ve elektron alışverişi gerçekleşmez. Bu nedenle yalnız II. yargı doğrudur.",
+   "yanilgi": {
+    "A": "1. tüpte H₂, 2. tüpte ise CO₂ gazı açığa çıkar. Gaz çıkışının gözlenmesi, gazların aynı olduğunu göstermez.",
+    "C": "I. yargı yanlıştır. Açığa çıkan gazlar H₂ ve CO₂'dir.",
+    "D": "I. yargı yanlıştır. III. yargı da yanlıştır çünkü CaCO₃ ile HCl tepkimesinde gaz çıkışı olduğu hâlde elektron alışverişi yoktur.",
+    "E": "III. yargı yanlıştır. 2. tüpteki tepkime, gaz çıkışı ile gerçekleşen bir asit-baz tepkimesidir."
+   }
+  },
+  {
+   "konu": "asit",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "Baryum hidroksit çözeltisine sülfürik asit çözeltisi damla damla ekleniyor. Karışımda beyaz bir katı oluşuyor ve karışımın sıcaklığı artıyor."
+    },
+    {
+     "l": [
+      "Ba(OH)₂(suda) + H₂SO₄(suda) → BaSO₄(k) + 2H₂O(s)"
+     ]
+    },
+    {
+     "p": "Bu tepkimeyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Nötralleşme tepkimesidir.",
+    "Çökelme tepkimesidir.",
+    "Tepkimede anyon ve katyonlar yer değiştirmiştir.",
+    "Oluşan tuz, karışımda serbest iyonları hâlinde bulunur.",
+    "Tepkimede seyirci iyon yoktur."
+   ],
+   "neden": "Tepkimede oluşan BaSO₄ tuzu suda çok az çözünür ve katı hâlde çöker. Bu nedenle karışımda serbest iyonları hâlinde bulunmaz.",
+   "yanilgi": {
+    "A": "Bu ifade doğrudur. Asit ile baz tepkime vererek tuz ve su oluşturmuştur.",
+    "B": "Bu ifade doğrudur. BaSO₄ katı hâlde çökmüştür. Bir tepkime hem nötralleşme hem de çökelme tepkimesi olabilir.",
+    "C": "Bu ifade doğrudur. Ba²⁺ iyonu SO₄²⁻ ile, H⁺ iyonu ise OH⁻ ile birleşmiştir.",
+    "E": "Bu ifade doğrudur. Çözeltideki iyonların tamamı BaSO₄ ya da H₂O oluşumuna katılmıştır."
+   }
+  },
+  {
+   "konu": "asit",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "Eşit sayıda HNO₃ ve KOH çözünmüş seyreltik çözeltiler karıştırılıyor."
+    },
+    {
+     "p": "Karıştırma öncesine göre karıştırma sonrasında kaptaki K⁺ iyonu sayısı, OH⁻ iyonu sayısı ve H₂O molekülü sayısı nasıl değişir?"
+    }
+   ],
+   "sikBaslik": [
+    "K⁺ iyonu",
+    "OH⁻ iyonu",
+    "H₂O molekülü"
+   ],
+   "sik": [
+    [
+     "Değişmez",
+     "Azalır",
+     "Artar"
+    ],
+    [
+     "Azalır",
+     "Azalır",
+     "Artar"
+    ],
+    [
+     "Değişmez",
+     "Değişmez",
+     "Artar"
+    ],
+    [
+     "Değişmez",
+     "Azalır",
+     "Değişmez"
+    ],
+    [
+     "Artar",
+     "Azalır",
+     "Artar"
+    ]
+   ],
+   "neden": "Tepkimenin net iyon denklemi H⁺(suda) + OH⁻(suda) → H₂O(s) şeklindedir. OH⁻ iyonları harcanır ve H₂O molekülleri oluşur. K⁺ seyirci iyon olduğundan sayısı değişmez.",
+   "yanilgi": {
+    "B": "K⁺ iyonu NO₃⁻ ile birleşerek katı oluşturmaz. KNO₃ suda çözünmüş hâlde kaldığı için K⁺ sayısı değişmez.",
+    "C": "OH⁻ iyonları, asitten gelen H⁺ iyonlarıyla tepkime vererek harcanır. Bu nedenle sayıları azalır.",
+    "D": "H⁺ ve OH⁻ iyonlarının tepkimesinden yeni su molekülleri oluşur. Bu nedenle H₂O sayısı artar.",
+    "E": "Tepkimede K⁺ iyonu oluşmaz. K⁺ seyirci iyon olduğundan sayısı aynı kalır."
+   }
+  },
+  {
+   "konu": "asit",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "Sulu ortamda gerçekleşen farklı tepkimelerin net iyon denklemleri birbirinden farklı olabilir."
+    },
+    {
+     "p": "Net iyon denklemi H⁺(suda) + OH⁻(suda) → H₂O(s) olan tepkime aşağıdakilerden hangisidir?"
+    }
+   ],
+   "sik": [
+    "MgCl₂(suda) + 2NaOH(suda) → Mg(OH)₂(k) + 2NaCl(suda)",
+    "Zn(k) + 2HCl(suda) → ZnCl₂(suda) + H₂(g)",
+    "Fe(OH)₃(k) + 3HCl(suda) → FeCl₃(suda) + 3H₂O(s)",
+    "2HNO₃(suda) + Ca(OH)₂(suda) → Ca(NO₃)₂(suda) + 2H₂O(s)",
+    "Na₂CO₃(suda) + 2HCl(suda) → 2NaCl(suda) + H₂O(s) + CO₂(g)"
+   ],
+   "neden": "D şıkkındaki tepkimede asit, baz ve tuz suda iyonları hâlinde bulunur. Ca²⁺ ve NO₃⁻ seyirci iyonlardır. Geriye H⁺ ve OH⁻ iyonlarının su oluşturduğu denklem kalır.",
+   "yanilgi": {
+    "A": "Bu tepkimede Mg²⁺ ve OH⁻ iyonları Mg(OH)₂ katısını oluşturur. Su oluşmaz.",
+    "B": "Bu tepkimede çinko elektron verir ve H⁺ iyonları H₂ gazına dönüşür. OH⁻ iyonu yer almaz.",
+    "C": "Fe(OH)₃ katı hâldedir, bu nedenle net iyon denkleminde Fe(OH)₃(k) olarak yer alır.",
+    "E": "Bu tepkimenin net iyon denkleminde CO₃²⁻ iyonu ve CO₂ gazı da yer alır."
+   }
+  },
+  {
+   "konu": "asit",
+   "cevap": "B",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Derişimi bilinen bir çözelti kullanılarak başka bir çözeltinin nötralleştirilmesi işlemine titrasyon denir. Birkaç damla fenolftalein (bazik ortamda pembe renk verir) eklenmiş HCl çözeltisi, KOH çözeltisi ile titre ediliyor. Çözeltide kalıcı pembe renk sağlandığında titrasyon işlemi durduruluyor."
+    },
+    {
+     "p": "Buna göre,"
+    },
+    {
+     "l": [
+      "I. Karışımın pH değeri başlangıca göre artmıştır.",
+      "II. Titrasyon işlemi durdurulduğunda çözeltide H⁺ iyonu kalmaz.",
+      "III. Renk değişiminin nedeni H⁺(suda) + OH⁻(suda) → H₂O(s) tepkimesidir.",
+      "IV. Fenolftalein içeren saf suya KOH eklenirse çözelti pembe renk olur."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "I ve IV",
+    "II ve III",
+    "I, III ve IV",
+    "II, III ve IV"
+   ],
+   "neden": "Asidik çözeltiye baz eklendikçe pH artar. Pembe renk, ortamın bazik olmasından kaynaklanır. Bu nedenle fenolftalein içeren saf suya KOH eklendiğinde de pembe renk gözlenir. Bazik çözeltilerde az sayıda da olsa H⁺ iyonu bulunduğundan II. yargı yanlıştır.",
+   "yanilgi": {
+    "A": "IV. yargı da doğrudur. KOH eklenen saf su bazik özellik kazanır ve fenolftalein pembe renk verir.",
+    "C": "Sulu çözeltilerin tamamında H⁺ ve OH⁻ iyonları birlikte bulunur. Renk değişimi ise nötralleşme tepkimesinden değil, ortamın bazik olmasından kaynaklanır.",
+    "D": "III. yargı yanlıştır. Nötralleşme tepkimesi işlemin başından itibaren gerçekleşir fakat pembe renk ortam bazik olduğunda kalıcı hâle gelir.",
+    "E": "II. yargı yanlıştır. Bazik çözeltilerde de çok az sayıda H⁺ iyonu bulunur."
+   }
+  },
+  {
+   "konu": "degisim",
+   "cevap": "A",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Özdeş iki kaba eşit miktarda saf su ekleniyor. Daha sonra 1. kaba şeker, 2. kaba yemek sodası (NaHCO₃) ilave edilip kaplar kaynayıncaya kadar ısıtılıyor. İki kapta da kabarcık oluşuyor. 2. kapta gerçekleşen tepkimelerden biri aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "2NaHCO₃(suda) → Na₂CO₃(suda) + H₂O(s) + CO₂(g)"
+     ]
+    },
+    {
+     "p": "Buna göre,"
+    },
+    {
+     "l": [
+      "I. 1. kaptaki kabarcıklarda buhar hâlinde H₂O molekülleri vardır.",
+      "II. 2. kaptaki kabarcıkların tamamı karbon dioksit gazından oluşur.",
+      "III. Kabarcık oluşumu iki kapta da kimyasal değişimin kanıtıdır."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "neden": "1. kapta şekerli su kaynadığından kabarcıklar su buharı içerir. 2. kaptaki su da kaynadığı için kabarcıklarda CO₂ ile birlikte su buharı bulunur. Kaynama fiziksel bir değişim olduğundan kabarcık oluşumu tek başına kimyasal değişimin kanıtı değildir.",
+   "yanilgi": {
+    "B": "2. kapta çözelti kaynadığı için kabarcıklarda CO₂ gazının yanında su buharı da bulunur.",
+    "C": "II. yargı yanlıştır. 2. kaptaki su da buharlaşarak kabarcıklara katılır.",
+    "D": "III. yargı yanlıştır. 1. kaptaki kabarcıklar kaynamadan kaynaklanır, kaynama ise fiziksel bir değişimdir.",
+    "E": "II ve III. yargılar yanlıştır. 1. kapta kabarcık oluştuğu hâlde yeni bir madde oluşmamıştır."
+   }
+  },
+  {
+   "konu": "cokelme",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "Gümüş nitrat çözeltisine NaCl çözeltisi damla damla ilave ediliyor. Çözeltideki Ag⁺ iyonlarının tamamı AgCl hâlinde çöktüğü anda işlem durduruluyor."
+    },
+    {
+     "p": "Başlangıca göre son durumda çözeltideki NO₃⁻ iyonu sayısı, Na⁺ iyonu sayısı ve toplam iyon sayısı nasıl değişir?"
+    }
+   ],
+   "sikBaslik": [
+    "NO₃⁻ sayısı",
+    "Na⁺ sayısı",
+    "Toplam iyon"
+   ],
+   "sik": [
+    [
+     "Değişmez",
+     "Artar",
+     "Azalır"
+    ],
+    [
+     "Değişmez",
+     "Artar",
+     "Değişmez"
+    ],
+    [
+     "Azalır",
+     "Artar",
+     "Değişmez"
+    ],
+    [
+     "Değişmez",
+     "Değişmez",
+     "Azalır"
+    ],
+    [
+     "Artar",
+     "Artar",
+     "Artar"
+    ]
+   ],
+   "neden": "NO₃⁻ seyirci iyon olduğundan sayısı değişmez. İlave edilen NaCl çözeltisiyle Na⁺ iyonu sayısı artar. Çöken her Ag⁺ iyonunun yerine çözeltiye bir Na⁺ iyonu geldiği için toplam iyon sayısı değişmez.",
+   "yanilgi": {
+    "A": "Ag⁺ iyonları çökerken aynı sayıda Na⁺ iyonu çözeltiye eklenir. Bu nedenle toplam iyon sayısı azalmaz.",
+    "C": "NO₃⁻ iyonu çökelek oluşumuna katılmaz. Çöken madde AgCl olduğundan NO₃⁻ sayısı değişmez.",
+    "D": "Na⁺ iyonları ilave edilen NaCl çözeltisinden gelir. Bu nedenle çözeltideki sayıları artar.",
+    "E": "NO₃⁻ iyonu yalnız başlangıçtaki AgNO₃ çözeltisinde bulunur, NaCl çözeltisiyle NO₃⁻ eklenmez."
+   }
+  }
+ ]
+}
