@@ -48,7 +48,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .duyuru{background:#fff6cf;border:1px solid #e9c63c;border-radius:10px;padding:11px 14px;margin:16px 0 0;font-weight:600}
 .aksiyon{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 0}
 .aksiyon button,.aksiyon a{flex:1;min-width:150px;text-align:center;padding:13px 12px;border-radius:10px;border:0;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
-.yukkutu{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--lac);color:#fff;border-radius:14px;padding:12px 14px;margin:-26px 0 14px;position:relative;box-shadow:0 6px 18px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18)}.yukkutu:not(.gizli)+.ara{margin-top:0}.yukkutu img{width:44px;height:44px;object-fit:contain;border-radius:9px}.yukkutu div{flex:1;min-width:190px}.yukkutu b{display:block;font-size:16px}.yukkutu span{display:block;font-size:14px;line-height:1.4;color:#d5e1ee}.yukkutu button{border:0;border-radius:10px;padding:13px 20px;font:inherit;font-weight:700;cursor:pointer}@media(max-width:480px){.yukkutu button{width:100%}}
+.yukkutu{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--lac);color:#fff;border-radius:14px;padding:12px 14px;margin:-26px 0 14px;position:relative;box-shadow:0 6px 18px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18)}.yukkutu:not(.gizli)+.ara{margin-top:0}.yukkutu img{width:44px;height:44px;object-fit:contain;border-radius:9px}.yukkutu div{flex:1;min-width:190px}.yukkutu b{display:block;font-size:16px}.yukkutu span{display:block;font-size:14px;line-height:1.4;color:#d5e1ee}.yukkutu button,.yukkutu a{display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:12px;padding:14px 24px;font:inherit;font-size:19px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #b88f00}.yukkutu a{text-decoration:none;background:#128c4a;box-shadow:0 4px 0 #0b5c30}.yukkutu button:active,.yukkutu a:active{transform:translateY(3px);box-shadow:none}.yukkutu i{font-style:normal}.yukkutu svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}@media(max-width:480px){.yukkutu button,.yukkutu a{width:100%;box-sizing:border-box}}
 .btn-yukle{background:var(--sari);color:var(--lac)}.btn-bildir{background:var(--lac);color:#fff}.btn-yt{background:#c80028;color:#fff}.btn-ig{background:#a02c86;color:#fff}.btn-durum{background:#25d366;color:#fff}
 .ios{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;padding:11px 14px;font-size:14.5px;margin-top:10px}
 .btn-paylas{background:#128c7e;color:#fff}
@@ -196,7 +196,7 @@ section.grup{position:relative}section.grup>h2 small{position:absolute;top:-13px
 <header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem_yazili.png" alt="FaruKimya amblemi"><div><b>Faru<i>Kimya</i></b></div></a><div class="soz"><img src="ikon/soz.svg?2" alt="Her öğrenci bir cevherdir" width="2188" height="236"></div></div></header>
 <nav class="gezin gizli" id="gezin"><div class="ic"></div></nav>
 <main class="ic">
-  <div class="yukkutu gizli" id="yukKutu"><img src="ikon/amblem_yazili.png" alt=""><div><b>FaruKimya'yı telefonunuza yükleyiniz</b><span id="yukMetin"></span></div><button class="btn-yukle gizli" id="yukle">Telefona yükle</button></div>
+  <div class="yukkutu gizli" id="yukKutu"><img src="ikon/amblem_yazili.png" alt=""><div><b id="yukBaslik"></b><span id="yukMetin"></span></div><button class="btn-yukle" id="yukle" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.500 10 12 15.500 17.500 10M4 20.500h16"/></svg><i id="yukAd"></i></button><a class="btn-durum" id="ustDurum" href="durum/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.200 3.100z"/><path d="M9 8.5c0 4 2.5 6.5 6.5 6.5l.5-2-2-1-1 1c-1-.5-1.800-1.300-2.300-2.300l1-1-1-2z" style="fill:currentColor;stroke-width:.5"/></svg><i>WhatsApp'ta paylaş</i></a></div>
   <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Konu arayınız: gazlar, iyonik bağ…" aria-label="Konu ara" autocomplete="off"></div>
   <div class="rol gizli" id="rol"><span>Size uygun dosyaları hazırlayabilmemiz için seçiniz:</span></div>
   <div class="duyuru gizli" id="uyari"></div>
@@ -205,7 +205,7 @@ section.grup{position:relative}section.grup>h2 small{position:absolute;top:-13px
   <div class="aksiyon" id="aksiyon">
     <button class="btn-bildir gizli" id="bildir">Bildirim al</button>
     <button class="btn-paylas" id="paylas">Paylaş</button>
-    <a class="btn-durum" href="durum/">WhatsApp durumunda paylaş</a>
+    <a class="btn-durum" id="altDurum" href="durum/">WhatsApp durumunda paylaş</a>
     <a class="btn-yt" href="https://www.youtube.com/@FaruKimya?sub_confirmation=1" target="_blank" rel="noopener">YouTube'da abone ol</a>
     <a class="btn-ig" href="https://www.instagram.com/dr.chemy/" target="_blank" rel="noopener">Instagram'da takip et</a>
   </div>
@@ -429,7 +429,7 @@ function anaRehber(){
     satir('Öğrenciyim', '<a href="#9">9</a>, <a href="#10">10</a> ya da <a href="#11">11. sınıf</a> kutusuna giriniz. Konuyu ders anlatımından okuyunuz, <a href="#coz">Telefonda Çöz</a> testleriyle kendinizi sınayınız, yazılıdan önce çözümlü dosyalarla tekrar ediniz.'),
     satir('YKS', '<a href="#tyt">TYT</a> ve <a href="#ayt">AYT</a> kutularında ders anlatım modülleri ve denemeler, <a href="#cikmis">Çıkmış Sorular</a>da ÖSYM kitapçıkları vardır. Her gün <b>Günün Sorusu</b>nu çözünüz.'),
     satir('Öğretmenim', '<a href="#ogretmen">Öğretmen Köşesi</a> şifreyle açılır. Yazılı, BEP, proje ve konu testleri indirilir; ders notları sitede okunur.'),
-    satir('İpucu', '<b>Telefona yükle</b> düğmesiyle site uygulama gibi açılır. Bütün dosyalar ücretsizdir, üyelik istenmez.'));
+    satir('İpucu', 'En üstteki <b>yükle</b> düğmesiyle site uygulama gibi açılır. Bütün dosyalar ücretsizdir, üyelik istenmez.'));
   const d = el('details', 'rehber ana', el('summary', null, 'Site nasıl kullanılır?'), ol); d.open = n < 3;
   d.addEventListener('toggle', () => { if(d.open) say('rehber/ana'); });
   return d;
@@ -614,17 +614,24 @@ $('paylas').addEventListener('click', () => { const k = bolumu(); paylas(BOLUM[k
 let istek = null;
 const iosCihaz = /iphone|ipad|ipod/i.test(navigator.userAgent), androidCihaz = /android/i.test(navigator.userAgent);
 const yuklu = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-let yuklendi = !!yuklu;
-// Kutu ana sayfanın en üstündedir. Tarayıcı yükleme penceresi sunmuyorsa telefonda elle yükleme yolu yazılır.
+let yuklendi = !!yuklu, yukYol = false;   // yukYol: elle yükleme adımları gösterilir
+// Kutu ana sayfanın en üstündedir. Tarayıcı yükleme penceresi sunmuyorsa düğme elle yükleme adımlarını gösterir.
 function yukGoster(){
-  $('yukKutu').classList.toggle('gizli', yuklendi || !!BOLUM[bolumu()] || !!$('aranan').value.trim());
-  $('yukle').classList.toggle('gizli', !istek);
-  $('yukMetin').textContent = istek ? 'Site, uygulama gibi tek dokunuşla açılır. Ücretsizdir, üyelik istenmez.' : iosCihaz ? 'iPhone\'da: Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.' : !androidCihaz ? 'Telefonunuzda Chrome\'dan farukimya.github.io adresini açınız, ⋮ menüsünden "Ana ekrana ekle"yi seçiniz.' : 'Sayfayı Chrome\'da açınız, sağ üstteki ⋮ menüsünden "Ana ekrana ekle"yi seçiniz.';
+  const evde = !BOLUM[bolumu()] && !$('aranan').value.trim();
+  $('yukKutu').classList.toggle('gizli', !evde); $('altDurum').classList.toggle('gizli', evde); $('yukle').classList.toggle('gizli', yuklendi);
+  const telefon = iosCihaz || androidCihaz;
+  if(yuklendi){ $('yukBaslik').textContent = "FaruKimya'yı arkadaşlarınızla paylaşınız"; $('yukMetin').textContent = 'WhatsApp durumunuz için hazır görsel ve videolar vardır.'; return; }
+  $('yukBaslik').textContent = telefon ? "FaruKimya'yı telefonunuza yükleyiniz" : "FaruKimya'yı bilgisayarınıza yükleyiniz";
+  $('yukAd').textContent = telefon ? 'Telefona yükle' : 'Bilgisayara yükle';
+  $('yukMetin').textContent = !yukYol ? 'Site, uygulama gibi tek dokunuşla açılır. Ücretsizdir, üyelik istenmez.'
+    : iosCihaz ? 'Safari\'de Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.'
+    : androidCihaz ? 'Sayfayı Chrome\'da açınız, sağ üstteki ⋮ menüsünden "Ana ekrana ekle"yi seçiniz.'
+    : 'Sayfayı Chrome ya da Edge\'de açınız, adres çubuğunun sağındaki yükleme simgesine tıklayınız. Telefonunuza yüklemek için telefonda farukimya.github.io adresini açınız.';
 }
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); istek = e; yukGoster(); });
 window.addEventListener('appinstalled', () => { yuklendi = true; yukGoster(); });
 window.addEventListener('hashchange', yukGoster); $('aranan').addEventListener('input', yukGoster); yukGoster();
-$('yukle').addEventListener('click', async () => { if(!istek) return; istek.prompt(); await istek.userChoice; istek = null; yukGoster(); });
+$('yukle').addEventListener('click', async () => { if(!istek){ yukYol = true; yukGoster(); return; } istek.prompt(); await istek.userChoice; istek = null; yukGoster(); });
 
 if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 
