@@ -48,6 +48,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .duyuru{background:#fff6cf;border:1px solid #e9c63c;border-radius:10px;padding:11px 14px;margin:16px 0 0;font-weight:600}
 .aksiyon{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 0}
 .aksiyon button,.aksiyon a{flex:1;min-width:150px;text-align:center;padding:13px 12px;border-radius:10px;border:0;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
+.yukkutu{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--lac);color:#fff;border-radius:14px;padding:12px 14px;margin:-26px 0 14px;position:relative;box-shadow:0 6px 18px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18)}.yukkutu:not(.gizli)+.ara{margin-top:0}.yukkutu img{width:44px;height:44px;object-fit:contain;border-radius:9px}.yukkutu div{flex:1;min-width:190px}.yukkutu b{display:block;font-size:16px}.yukkutu span{display:block;font-size:14px;line-height:1.4;color:#d5e1ee}.yukkutu button{border:0;border-radius:10px;padding:13px 20px;font:inherit;font-weight:700;cursor:pointer}@media(max-width:480px){.yukkutu button{width:100%}}
 .btn-yukle{background:var(--sari);color:var(--lac)}.btn-bildir{background:var(--lac);color:#fff}.btn-yt{background:#c80028;color:#fff}.btn-ig{background:#a02c86;color:#fff}.btn-durum{background:#25d366;color:#fff}
 .ios{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;padding:11px 14px;font-size:14.5px;margin-top:10px}
 .btn-paylas{background:#128c7e;color:#fff}
@@ -195,20 +196,19 @@ section.grup{position:relative}section.grup>h2 small{position:absolute;top:-13px
 <header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem_yazili.png" alt="FaruKimya amblemi"><div><b>Faru<i>Kimya</i></b></div></a><div class="soz"><img src="ikon/soz.svg?2" alt="Her öğrenci bir cevherdir" width="2188" height="236"></div></div></header>
 <nav class="gezin gizli" id="gezin"><div class="ic"></div></nav>
 <main class="ic">
+  <div class="yukkutu gizli" id="yukKutu"><img src="ikon/amblem_yazili.png" alt=""><div><b>FaruKimya'yı telefonunuza yükleyiniz</b><span id="yukMetin"></span></div><button class="btn-yukle gizli" id="yukle">Telefona yükle</button></div>
   <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Konu arayınız: gazlar, iyonik bağ…" aria-label="Konu ara" autocomplete="off"></div>
   <div class="rol gizli" id="rol"><span>Size uygun dosyaları hazırlayabilmemiz için seçiniz:</span></div>
   <div class="duyuru gizli" id="uyari"></div>
   <div id="ev"></div>
   <div id="sayfa"></div>
   <div class="aksiyon" id="aksiyon">
-    <button class="btn-yukle gizli" id="yukle">Telefona yükle</button>
     <button class="btn-bildir gizli" id="bildir">Bildirim al</button>
     <button class="btn-paylas" id="paylas">Paylaş</button>
     <a class="btn-durum" href="durum/">WhatsApp durumunda paylaş</a>
     <a class="btn-yt" href="https://www.youtube.com/@FaruKimya?sub_confirmation=1" target="_blank" rel="noopener">YouTube'da abone ol</a>
     <a class="btn-ig" href="https://www.instagram.com/dr.chemy/" target="_blank" rel="noopener">Instagram'da takip et</a>
   </div>
-  <div class="ios gizli" id="ios">iPhone'da: Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.</div>
   <div class="izin gizli" id="izin" role="region" aria-labelledby="izinBaslik">
     <b id="izinBaslik">Yeni dosya ve duyurulardan haberdar olunuz</b>
     <p id="izinMetin">Haftada en çok bir iki bildirim gönderilir. Size uygun olanı seçiniz:</p>
@@ -612,11 +612,19 @@ $('paylas').addEventListener('click', () => { const k = bolumu(); paylas(BOLUM[k
 
 // Telefona yükleme
 let istek = null;
-window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); istek = e; $('yukle').classList.remove('gizli'); });
-$('yukle').addEventListener('click', async () => { if(!istek) return; istek.prompt(); await istek.userChoice; istek = null; $('yukle').classList.add('gizli'); });
-const iosCihaz = /iphone|ipad|ipod/i.test(navigator.userAgent);
+const iosCihaz = /iphone|ipad|ipod/i.test(navigator.userAgent), androidCihaz = /android/i.test(navigator.userAgent);
 const yuklu = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-if(iosCihaz && !yuklu) $('ios').classList.remove('gizli');
+let yuklendi = !!yuklu;
+// Kutu ana sayfanın en üstündedir. Tarayıcı yükleme penceresi sunmuyorsa telefonda elle yükleme yolu yazılır.
+function yukGoster(){
+  $('yukKutu').classList.toggle('gizli', yuklendi || !(istek || iosCihaz || androidCihaz) || !!BOLUM[bolumu()] || !!$('aranan').value.trim());
+  $('yukle').classList.toggle('gizli', !istek);
+  $('yukMetin').textContent = istek ? 'Site, uygulama gibi tek dokunuşla açılır. Ücretsizdir, üyelik istenmez.' : iosCihaz ? 'iPhone\'da: Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.' : 'Sayfayı Chrome\'da açınız, sağ üstteki ⋮ menüsünden "Ana ekrana ekle"yi seçiniz.';
+}
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); istek = e; yukGoster(); });
+window.addEventListener('appinstalled', () => { yuklendi = true; yukGoster(); });
+window.addEventListener('hashchange', yukGoster); $('aranan').addEventListener('input', yukGoster); yukGoster();
+$('yukle').addEventListener('click', async () => { if(!istek) return; istek.prompt(); await istek.userChoice; istek = null; yukGoster(); });
 
 if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 
