@@ -128,6 +128,57 @@
     "E": "IV yanlıştır: doygun çözeltiye eklenen X çözünmez, çözeltinin kütlesi 500 g kalır."
    },
    "dipnot": "(Suyun buharlaşması ihmal edilecektir.)"
+  },
+  {
+   "tarih": "2026-12-30",
+   "duzey": "AYT",
+   "konu": "Tepkime hızları · Enerji grafiği",
+   "giris": "Sabit sıcaklıkta iki adımda gerçekleşen bir tepkimenin mekanizması:",
+   "tablo": [
+    [
+     "1. adım",
+     "A + B → C + D",
+     "hızlı",
+     "ΔH = +30 kJ"
+    ],
+    [
+     "2. adım",
+     "2C + M → 2B + K",
+     "yavaş",
+     "ΔH = −40 kJ"
+    ]
+   ],
+   "ara": "B ve C maddeleri net tepkime denkleminde yer almamaktadır. Grafiklerde çukurda yazan harf ara ürünü göstermektedir.",
+   "kok": "Buna göre, bu tepkimeye ait potansiyel enerji (PE) – tepkime koordinatı (TK) grafiği aşağıdakilerden hangisi olabilir?",
+   "siklar": {
+    "A": "",
+    "B": "",
+    "C": "",
+    "D": "",
+    "E": ""
+   },
+   "sik_gorsel": {
+    "A": "gunluk/2026-12-30-A.png",
+    "B": "gunluk/2026-12-30-B.png",
+    "C": "gunluk/2026-12-30-C.png",
+    "D": "gunluk/2026-12-30-D.png",
+    "E": "gunluk/2026-12-30-E.png"
+   },
+   "cevap": "E",
+   "aciklama": [
+    "C önce oluşup sonra harcandığı için ara ürün, B önce harcanıp geri oluştuğu için katalizördür.",
+    "C'nin denkleşmesi için 1. adım 2 ile çarpılır: 2A + 2B → 2C + 2D, ΔH = +60 kJ. Ara ürün çukuru 60 kJ'dedir.",
+    "2. adımda 40 kJ açığa çıkar: ürünler 60 − 40 = 20 kJ'dedir. Net tepkime 2A + M → 2D + K, ΔH = +20 kJ.",
+    "2. adım yavaş olduğundan aktifleşme enerjisi daha büyüktür: ikinci tepe daha yüksektir."
+   ],
+   "ipucu": "Ara ürün net denklemden düşecekse adımlar uygun katsayıyla çarpılır; ΔH de aynı sayıyla çarpılır.",
+   "yanlis": {
+    "A": "Bu grafikte birinci tepe daha yüksek; oysa yavaş olan 2. adımdır, onun tepesi yüksek olmalı.",
+    "B": "1. adım 2 ile çarpılmamış: çukur 30 kJ değil 60 kJ'de olmalı.",
+    "C": "Çukurdaki tür B olarak gösterilmiş; B katalizördür, ara ürün C'dir.",
+    "D": "Hem 2 ile çarpma unutulmuş hem de katalizör B ara ürün sanılmış."
+   },
+   "onay": true
   }
  ]
 }
