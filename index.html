@@ -48,7 +48,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .duyuru{background:#fff6cf;border:1px solid #e9c63c;border-radius:10px;padding:11px 14px;margin:16px 0 0;font-weight:600}
 .aksiyon{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 0}
 .aksiyon button,.aksiyon a{flex:1;min-width:150px;text-align:center;padding:13px 12px;border-radius:10px;border:0;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
-.yukkutu{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--lac);color:#fff;border-radius:14px;padding:12px 14px;margin:-26px 0 14px;position:relative;box-shadow:0 6px 18px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18)}.yukkutu:not(.gizli)+.ara{margin-top:0}.yukkutu img{width:44px;height:44px;object-fit:contain;border-radius:9px}.yukkutu div{flex:1;min-width:190px}.yukkutu b{display:block;font-size:16px}.yukkutu span{display:block;font-size:14px;line-height:1.4;color:#d5e1ee}.yukkutu button,.yukkutu a{display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:12px;padding:14px 24px;font:inherit;font-size:19px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #b88f00}.yukkutu a{text-decoration:none;background:#128c4a;box-shadow:0 4px 0 #0b5c30}.yukkutu button:active,.yukkutu a:active{transform:translateY(3px);box-shadow:none}.yukkutu i{font-style:normal}.yukkutu svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}@media(max-width:480px){.yukkutu button,.yukkutu a{width:100%;box-sizing:border-box}}
+.yukkutu{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--lac);color:#fff;border-radius:14px;padding:12px 14px;margin:-26px 0 14px;position:relative;box-shadow:0 6px 18px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18)}.yukkutu:not(.gizli)+.ara{margin-top:0}.yukkutu img{width:44px;height:44px;object-fit:contain;border-radius:9px}.yukkutu div{flex:1;min-width:190px}.yukkutu b{display:block;font-size:16px}.yukkutu span{display:block;font-size:14px;line-height:1.4;color:#d5e1ee}.yukkutu span.yol{background:#fff7d6;color:#0b1d33;border-radius:10px;padding:9px 11px;margin-top:7px;font-size:15px;font-weight:600}.yukkutu button,.yukkutu a{display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:12px;padding:14px 24px;font:inherit;font-size:19px;font-weight:800;cursor:pointer;box-shadow:0 4px 0 #b88f00}.yukkutu a{text-decoration:none;background:#128c4a;box-shadow:0 4px 0 #0b5c30}.yukkutu button:active,.yukkutu a:active{transform:translateY(3px);box-shadow:none}.yukkutu i{font-style:normal}.yukkutu svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}@media(max-width:480px){.yukkutu button,.yukkutu a{width:100%;box-sizing:border-box}}
 .btn-yukle{background:var(--sari);color:var(--lac)}.btn-bildir{background:var(--lac);color:#fff}.btn-yt{background:#c80028;color:#fff}.btn-ig{background:#a02c86;color:#fff}.btn-durum{background:#25d366;color:#fff}
 .ios{background:var(--kagit);border:1px solid var(--cizgi);border-radius:10px;padding:11px 14px;font-size:14.5px;margin-top:10px}
 .btn-paylas{background:#128c7e;color:#fff}
@@ -614,6 +614,8 @@ $('paylas').addEventListener('click', () => { const k = bolumu(); paylas(BOLUM[k
 let istek = null;
 const iosCihaz = /iphone|ipad|ipod/i.test(navigator.userAgent), androidCihaz = /android/i.test(navigator.userAgent);
 const yuklu = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+// WhatsApp, Instagram gibi uygulamaların içindeki tarayıcılar ve bazı telefon tarayıcıları site yükleyemez.
+const icTarayici = /; wv\)|FBAN|FBAV|Instagram|WhatsApp|MiuiBrowser|HuaweiBrowser|HeyTapBrowser|VivoBrowser|OPR\/|YaBrowser|Firefox|DuckDuckGo|GSA\//i.test(navigator.userAgent);
 let yuklendi = !!yuklu, yukYol = false;   // yukYol: elle yükleme adımları gösterilir
 // Kutu ana sayfanın en üstündedir. Tarayıcı yükleme penceresi sunmuyorsa düğme elle yükleme adımlarını gösterir.
 function yukGoster(){
@@ -623,15 +625,18 @@ function yukGoster(){
   $('yukBaslik').textContent = telefon ? "FaruKimya'yı telefonunuza yükleyiniz" : "FaruKimya'yı bilgisayarınıza yükleyiniz";
   $('yukAd').textContent = telefon ? 'Telefona yükle' : 'Bilgisayara yükle';
   if(yuklendi) $('yukBaslik').textContent = "FaruKimya'yı yükleyiniz, paylaşınız";
+  $('yukMetin').classList.toggle('yol', yukYol);
   $('yukMetin').textContent = yuklendi && yukYol ? 'Uygulama bu cihazda yüklü. Başka bir cihaza yüklemek için o cihazda farukimya.github.io adresini açınız.' : !yukYol ? 'Site, uygulama gibi tek dokunuşla açılır. Ücretsizdir, üyelik istenmez.'
-    : iosCihaz ? 'Safari\'de Paylaş düğmesine dokununuz, "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.'
-    : androidCihaz ? 'Sayfayı Chrome\'da açınız, sağ üstteki ⋮ menüsünden "Ana ekrana ekle"yi seçiniz.'
+    : iosCihaz ? (icTarayici ? '1) Bu tarayıcı yükleme yapamıyor, farukimya.github.io adresini Safari\'de açınız. ' : '1) Safari\'de açınız. ') + '2) Paylaş düğmesine (yukarı oklu kare) dokununuz. 3) Listeyi aşağı kaydırıp "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.'
+    : androidCihaz ? (icTarayici ? '1) Bu tarayıcı yükleme yapamıyor, sayfa Chrome\'da açılıyor. Açılmazsa farukimya.github.io adresini Chrome\'a yazınız. 2) Orada "Telefona yükle"ye yeniden dokununuz.' : '1) Sağ üstteki ⋮ menüsüne dokununuz. 2) "Ana ekrana ekle"yi ya da "Uygulamayı yükle"yi seçiniz. Menüde "Uygulamayı aç" yazıyorsa uygulama zaten yüklüdür.')
     : 'Sayfayı Chrome ya da Edge\'de açınız, adres çubuğunun sağındaki yükleme simgesine tıklayınız. Telefonunuza yüklemek için telefonda farukimya.github.io adresini açınız.';
 }
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); istek = e; yukGoster(); });
 window.addEventListener('appinstalled', () => { yuklendi = true; yukGoster(); });
 window.addEventListener('hashchange', yukGoster); $('aranan').addEventListener('input', yukGoster); yukGoster();
-$('yukle').addEventListener('click', async () => { if(!istek){ yukYol = true; yukGoster(); return; } istek.prompt(); await istek.userChoice; istek = null; yukGoster(); });
+$('yukle').addEventListener('click', async () => { if(!istek){ yukYol = true; yukGoster();
+  if(androidCihaz && icTarayici && !yuklendi) location.href = 'intent://farukimya.github.io/#Intent;scheme=https;package=com.android.chrome;end';
+  return; } istek.prompt(); await istek.userChoice; istek = null; yukGoster(); });
 
 if('serviceWorker' in navigator){
   // Yüklü uygulama arka planda açık kalınca eski sayfa ekranda durur: öne gelince yeni sürüm sorulur, gelirse ana sayfa bir kez yenilenir.
