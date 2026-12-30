@@ -133,7 +133,7 @@
    "tarih": "2026-12-30",
    "duzey": "AYT",
    "konu": "Tepkime hızları · Enerji grafiği",
-   "giris": "Sabit sıcaklıkta iki adımda gerçekleşen bir tepkimenin mekanizması:",
+   "giris": "Sabit sıcaklıkta iki adımda gerçekleşen bir tepkimenin mekanizması aşağıda verilmiştir.",
    "tablo": [
     [
      "1. adım",
@@ -148,7 +148,6 @@
      "ΔH = −40 kJ"
     ]
    ],
-   "ara": "B ve C maddeleri net tepkime denkleminde yer almamaktadır. Grafiklerde çukurda yazan harf ara ürünü göstermektedir.",
    "kok": "Buna göre, bu tepkimeye ait potansiyel enerji (PE) – tepkime koordinatı (TK) grafiği aşağıdakilerden hangisi olabilir?",
    "siklar": {
     "A": "",
