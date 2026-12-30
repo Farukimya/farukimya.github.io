@@ -178,6 +178,62 @@
     "D": "Hem 2 ile çarpma unutulmuş hem de katalizör B ara ürün sanılmış."
    },
    "onay": true
+  },
+  {
+   "tarih": "2026-12-31",
+   "duzey": "TYT",
+   "konu": "Maddenin hâlleri · Hâl değişimi",
+   "giris": "Katı hâldeki saf X maddesi 1 atm'de sabit hızla ısıtılıyor. Ölçülen sıcaklıklar aşağıda verilmiştir.",
+   "tablo": [
+    [
+     "Zaman (dk)",
+     "0",
+     "2",
+     "4",
+     "6",
+     "8",
+     "10"
+    ],
+    [
+     "Sıcaklık (°C)",
+     "−20",
+     "−8",
+     "−8",
+     "−8",
+     "15",
+     "40"
+    ]
+   ],
+   "oncul": [
+    "I. X'in erime noktası −8 °C'dir.",
+    "II. 4. dakikada X'in katı ve sıvı hâlleri bir arada bulunur.",
+    "III. 8. dakikada X tamamen sıvı hâldedir.",
+    "IV. Erime 2. dakikada başlamıştır."
+   ],
+   "kok": "yargılarından hangileri kesinlikle doğrudur?",
+   "siklar": {
+    "A": "Yalnız I",
+    "B": "I ve II",
+    "C": "I ve IV",
+    "D": "II ve III",
+    "E": "I, II ve IV"
+   },
+   "cevap": "B",
+   "aciklama": [
+    "I doğru: Saf katı ısıtılırken sıcaklığın sabit kaldığı −8 °C erime noktasıdır.",
+    "II doğru: 2. ve 6. dakikalarda sıcaklık −8 °C olduğuna göre 4. dakikada erime sürmektedir; katı ve sıvı bir aradadır.",
+    "III kesin değil: 6. ve 8. dakikalar arasında ölçüm yoktur. Kaynama noktası 15 °C'nin altındaysa X bu aralıkta kaynamış, 8. dakikada gaz hâline geçmiş olabilir.",
+    "IV kesin değil: 0. ve 2. dakikalar arasında ölçüm yoktur; erime 2. dakikadan önce başlamış olabilir."
+   ],
+   "ipucu": "Aralıklı ölçümlerde iki ölçüm arasında ne olduğu bilinmez. \"Kesinlikle\" diyorsan yalnız ölçülen değerlerden çıkanı seç.",
+   "yanlis": {
+    "A": "II de kesindir: 2. ve 6. dakikalar arasında sıcaklık sabit kaldığına göre 4. dakikada erime sürmektedir.",
+    "C": "Erimenin ne zaman başladığı bilinemez; 0. ve 2. dakikalar arasında ölçüm yoktur.",
+    "D": "8. dakikada X gaz da olabilir: kaynama 6. ve 8. dakikalar arasında gerçekleşmiş olabilir.",
+    "E": "Erimenin 2. dakikadan önce başlamadığını gösteren bir ölçüm yoktur."
+   },
+   "onay": true,
+   "kaynak": "Claude (tyt_aday)"
   }
  ]
 }
