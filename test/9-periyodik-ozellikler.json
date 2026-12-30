@@ -1,0 +1,502 @@
+{
+ "ad": "9-periyodik-ozellikler",
+ "baslik": "Periyodik Özellikler",
+ "sinif": "9. Sınıf",
+ "tur": "Konu Tarama Testi",
+ "kod": "KİM.9.1.8",
+ "sure": 18,
+ "pdf": "dosya/FaruKimya_9_Konu_Tarama_Periyodik_Ozellikler.pdf",
+ "merak": "Sodyum, bıçakla kesilebilen yumuşak bir metaldir ve suyla şiddetli tepkime verir. Sodyumla aynı periyotta bulunan klor ise oda koşullarında gaz hâlindedir ve ametal özelliği gösterir. Aynı periyotta bulunan bu elementlerin farklı özellikler göstermesinin nedeni nedir?",
+ "konular": {
+  "yaricap": {
+   "ad": "Atom ve iyon yarıçapı",
+   "not": "animasyon/periyodik_ozellikler.html",
+   "notAd": "Animasyonu aç",
+   "video": "VjWCON5kH1A"
+  },
+  "ie": {
+   "ad": "İyonlaşma enerjisi",
+   "not": "animasyon/periyodik_ozellikler.html",
+   "notAd": "Animasyonu aç",
+   "video": "VjWCON5kH1A"
+  },
+  "en": {
+   "ad": "Elektronegatiflik, metalik ve ametalik özellik",
+   "not": "animasyon/periyodik_ozellikler.html",
+   "notAd": "Animasyonu aç",
+   "video": "VjWCON5kH1A"
+  }
+ },
+ "sorular": [
+  {
+   "konu": "yaricap",
+   "cevap": "E",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Atom ve iyon yarıçapı ile ilgili,"
+    },
+    {
+     "l": [
+      "I. Bir atom elektron verdiğinde, çekirdeğin elektron başına uyguladığı çekim kuvveti artar.",
+      "II. ₁₁Na⁺ iyonu ile ₁₀Ne atomunun yarıçapları eşittir.",
+      "III. ₂₆Fe³⁺ iyonunun yarıçapı ₂₆Fe²⁺ iyonuna göre daha küçüktür."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I, II ve III",
+    "I ve III"
+   ],
+   "neden": "Atom elektron verdiğinde proton sayısı değişmez, elektron sayısı azalır. Bu nedenle elektron başına düşen çekim artar ve yarıçap küçülür. Fe³⁺ iyonunun elektron sayısı Fe²⁺ iyonundan az olduğu için yarıçapı daha küçüktür.",
+   "yanilgi": {
+    "A": "III. yargı da doğrudur. Aynı elementin iyonlarında elektron sayısı azaldıkça yarıçap küçülür.",
+    "B": "II. yargı yanlıştır. Na⁺ ve Ne'nin elektron sayıları eşittir fakat Na⁺ iyonunun proton sayısı daha büyük olduğundan yarıçapı daha küçüktür.",
+    "C": "II. yargı yanlış, I. yargı ise doğrudur. Elektron sayıları eşit olan taneciklerde yarıçapı proton sayısı belirler.",
+    "D": "II. yargı yanlıştır. Elektron sayılarının eşit olması yarıçapların da eşit olduğu anlamına gelmez."
+   }
+  },
+  {
+   "konu": "yaricap",
+   "cevap": "C",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Bazı atom ve iyonların yarıçapları (pm) tabloda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "Atom",
+       "Yarıçap",
+       "İyon",
+       "Yarıçap"
+      ],
+      [
+       "Na",
+       "186",
+       "Na⁺",
+       "95"
+      ],
+      [
+       "Mg",
+       "160",
+       "Mg²⁺",
+       "65"
+      ],
+      [
+       "Cl",
+       "99",
+       "Cl⁻",
+       "181"
+      ]
+     ]
+    },
+    {
+     "l": [
+      "I. Na ve Mg atomları katyon oluştururken yarıçapları küçülmüştür.",
+      "II. Cl⁻ iyonu atoma dönüşürken yarıçapı küçülür.",
+      "III. Bir taneciğin iyon yükü arttıkça yarıçapı her zaman küçülür."
+     ]
+    },
+    {
+     "p": "Yalnız bu verilere göre yukarıdaki yargılardan hangilerine varılabilir?"
+    }
+   ],
+   "sik": [
+    "I, II ve III",
+    "I ve III",
+    "I ve II",
+    "Yalnız III",
+    "Yalnız II"
+   ],
+   "neden": "Tabloda Na⁺ ve Mg²⁺ iyonlarının yarıçapları atomlarına göre daha küçük, Cl⁻ iyonunun yarıçapı ise Cl atomuna göre daha büyüktür. Aynı elementin farklı yüklü iyonları verilmediği için III. yargıya varılamaz.",
+   "yanilgi": {
+    "A": "Na⁺ ve Mg²⁺ farklı elementlerin iyonlarıdır. Aynı elementin farklı yüklü iyonları verilmeden III. yargıya varılamaz.",
+    "B": "III. yargı için tabloda yeterli veri yoktur. II. yargıya ise Cl ve Cl⁻ değerlerinden varılabilir.",
+    "D": "I ve II. yargılara tablodaki değerlerden doğrudan varılabilir. III. yargı ise bu verilerle genellenemez.",
+    "E": "I. yargıya da varılabilir. Yarıçap Na için 186'dan 95'e, Mg için 160'tan 65'e düşmüştür."
+   }
+  },
+  {
+   "konu": "yaricap",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "₁₇Cl⁻ iyonunun yarıçapı 181 pm'dir."
+    },
+    {
+     "p": "₁₆S²⁻, ₁₉K⁺ ve ₁₇Cl⁻ tanecikleriyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "İzoelektronik taneciklerdir.",
+    "Atomdan iyon hâline geçerken üçünün de yarıçapı büyür.",
+    "S²⁻ iyonunun yarıçapı 184 pm, K⁺ iyonunun yarıçapı 133 pm olabilir.",
+    "Atom hâllerinde yarıçapları K > S > Cl şeklindedir.",
+    "Periyodik sistemde grup numarası en büyük olan Cl elementidir."
+   ],
+   "neden": "S ve Cl atomları elektron alarak anyona dönüştüğünde yarıçapları büyür. K atomu ise elektron vererek K⁺ iyonuna dönüşür ve yarıçapı küçülür.",
+   "yanilgi": {
+    "A": "Bu ifade doğrudur. Üç tanecikte de 18 elektron bulunur ve elektron dizilimleri aynıdır.",
+    "C": "Bu ifade doğrudur. Elektron sayıları eşit olduğundan proton sayısı en küçük olan S²⁻ en büyük, proton sayısı en büyük olan K⁺ en küçük yarıçapa sahiptir.",
+    "D": "Bu ifade doğrudur. K, 4. periyottadır. Aynı periyotta bulunan S ve Cl'den proton sayısı büyük olan Cl'nin yarıçapı daha küçüktür.",
+    "E": "Bu ifade doğrudur. Cl 17., S 16., K ise 1. gruptadır."
+   }
+  },
+  {
+   "konu": "en",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "₁₁X, ₉Y ve ₈Z atomları ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Atom yarıçapı en büyük olan X'tir.",
+    "X bileşiklerinde +1, Y ise −1 değerlik alır.",
+    "Birinci iyonlaşma enerjisi en büyük olan Y'dir.",
+    "X₂Z bileşiğinin sulu çözeltisi asidiktir.",
+    "XY bileşiğindeki iyonların elektron dizilimleri aynıdır."
+   ],
+   "neden": "X sodyum, Y flor, Z ise oksijendir. X₂Z bileşiği olan Na₂O bir metal oksittir. Suda çözündüğünde NaOH oluşturduğu için çözeltisi baziktir.",
+   "yanilgi": {
+    "A": "Bu ifade doğrudur. X 3. periyotta, Y ve Z ise 2. periyottadır.",
+    "B": "Bu ifade doğrudur. X, 1. grup metali olan sodyumdur. Y ise bileşiklerinde yalnız −1 değerlik alan flordur.",
+    "C": "Bu ifade doğrudur. Yarıçapı en küçük ve çekirdeğin değerlik elektronlarını en kuvvetli çektiği atom Y'dir.",
+    "E": "Bu ifade doğrudur. X⁺ ve Y⁻ iyonlarının ikisinde de 10 elektron bulunur."
+   }
+  },
+  {
+   "konu": "ie",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "İyonlaşma enerjisi ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Gaz hâlindeki izole bir atomdan elektron koparmak için harcanan enerjidir.",
+    "Küresel simetrik elektron dağılımına sahip atomlardan elektron koparmak, komşularına göre daha çok enerji gerektirir.",
+    "Bir atomun değerlik elektron sayısı kadar iyonlaşma enerjisi değeri vardır.",
+    "İyonlaşma, endotermik (ısı alan) bir olaydır.",
+    "Soy gazların birinci iyonlaşma enerjisi, bulundukları periyotta en büyüktür."
+   ],
+   "neden": "Bir atomdan yalnız değerlik elektronları değil, bütün elektronlar sırayla koparılabilir. Bu nedenle bir atomun elektron sayısı kadar iyonlaşma enerjisi değeri vardır.",
+   "yanilgi": {
+    "A": "Bu ifade doğrudur. İyonlaşma enerjisi gaz hâlindeki taneciklerden elektron koparılması için tanımlanır.",
+    "B": "Bu ifade doğrudur. Örneğin 2A grubundaki Mg'nin birinci iyonlaşma enerjisi, 3A grubundaki Al'den daha büyüktür.",
+    "D": "Bu ifade doğrudur. Elektronu çekirdeğin çekiminden kurtarmak için enerji verilmelidir.",
+    "E": "Bu ifade doğrudur. Soy gaz atomlarında değerlik elektronları çekirdek tarafından kuvvetle çekilir."
+   }
+  },
+  {
+   "konu": "ie",
+   "cevap": "D",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "A grubu elementi X'in ilk üç iyonlaşma enerjisi (kJ/mol) aşağıda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "İE₁",
+       "İE₂",
+       "İE₃"
+      ],
+      [
+       "744",
+       "1457",
+       "7456"
+      ]
+     ]
+    },
+    {
+     "p": "Buna göre,"
+    },
+    {
+     "l": [
+      "I. X²⁺(g) + 7456 kJ → X³⁺(g) + e⁻",
+      "II. X(g) + 2201 kJ → X²⁺(g) + 2e⁻",
+      "III. X(k) + 744 kJ → X⁺(g) + e⁻"
+     ]
+    },
+    {
+     "p": "tepkimelerinden hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "I ve III",
+    "Yalnız II",
+    "Yalnız I",
+    "I ve II",
+    "I, II ve III"
+   ],
+   "neden": "Üçüncü elektron X²⁺ iyonundan koparıldığı için I. tepkime doğrudur. İlk iki elektronu koparmak için 744 + 1457 = 2201 kJ enerji gerekir. İyonlaşma enerjisi gaz hâlindeki tanecikler için tanımlandığından III. tepkime yanlıştır.",
+   "yanilgi": {
+    "A": "III. tepkimede X katı hâldedir. İyonlaşma enerjisi ise gaz hâlindeki tanecikler için tanımlanır.",
+    "B": "I. tepkime de doğrudur. Üçüncü iyonlaşma enerjisi, X²⁺ iyonundan bir elektron koparmak için gereken enerjidir.",
+    "C": "II. tepkime de doğrudur. İki elektronun birlikte koparılması için ilk iki iyonlaşma enerjisinin toplamı kadar enerji gerekir.",
+    "E": "III. tepkime yanlıştır. Katı hâldeki X'in önce gaz hâline geçmesi için de enerji gerekir."
+   }
+  },
+  {
+   "konu": "ie",
+   "cevap": "B",
+   "govde": [
+    {
+     "p": "A gruplarında bulunan bazı elementlerin ilk dört iyonlaşma enerjisi (kJ/mol) tabloda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "",
+       "İE₁",
+       "İE₂",
+       "İE₃",
+       "İE₄"
+      ],
+      [
+       "X",
+       "899",
+       "1757",
+       "14849",
+       "21007"
+      ],
+      [
+       "Y",
+       "520",
+       "7298",
+       "11815",
+       "—"
+      ],
+      [
+       "Z",
+       "738",
+       "1451",
+       "7733",
+       "10541"
+      ],
+      [
+       "T",
+       "1086",
+       "2353",
+       "4621",
+       "6223"
+      ]
+     ]
+    },
+    {
+     "p": "Buna göre aşağıdaki değerlendirmelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Y elementi ₃Li olabilir.",
+    "X, Z'ye göre daha aktif bir metaldir.",
+    "T, 14. grup elementi olabilir.",
+    "Z'nin değerlik elektron sayısı 2'dir.",
+    "İkinci iyonlaşma enerjisi en büyük olan Y'dir."
+   ],
+   "neden": "X ve Z'nin üçüncü iyonlaşma enerjilerinde büyük bir artış vardır. Bu nedenle ikisi de 2. gruptadır. Z'nin birinci iyonlaşma enerjisi daha küçük olduğundan Z daha kolay elektron verir ve daha aktif bir metaldir.",
+   "yanilgi": {
+    "A": "Bu değerlendirme doğrudur. Y'nin üç iyonlaşma enerjisi değeri vardır, bu nedenle atomunda 3 elektron bulunur.",
+    "C": "Bu değerlendirme doğrudur. T'nin ilk dört iyonlaşma enerjisinde ani bir artış yoktur, bu nedenle en az 4 değerlik elektronu olabilir.",
+    "D": "Bu değerlendirme doğrudur. Z'de ani artış üçüncü elektronun koparılmasında görülür.",
+    "E": "Bu değerlendirme doğrudur. Y⁺ iyonu soy gaz elektron düzeninde olduğundan ikinci elektronun koparılması çok zordur."
+   }
+  },
+  {
+   "konu": "ie",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "Baş grup elementi X için aşağıdaki denklemler verilmiştir."
+    },
+    {
+     "l": [
+      "X(k) + Q₁ → X(g)",
+      "X(g) + Q₂ → X⁺(g) + e⁻",
+      "X⁺(g) + Q₃ → X²⁺(g) + e⁻",
+      "X(g) + Q₄ → X²⁺(g) + 2e⁻"
+     ]
+    },
+    {
+     "p": "Buna göre aşağıdaki yargılardan hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Q₄, X'in ikinci iyonlaşma enerjisine eşittir.",
+    "Q₂ + Q₃ = Q₄'tür.",
+    "Q₁, X'in birinci iyonlaşma enerjisi değildir.",
+    "X²⁺ iyonundan elektron koparmak, X⁺ iyonundan elektron koparmaya göre daha zordur.",
+    "Verilen enerjilerden Q₂, Q₃ ve Q₄ arasında en büyük olan Q₄'tür."
+   ],
+   "neden": "İkinci iyonlaşma enerjisi, X⁺ iyonundan bir elektron koparmak için gereken Q₃ enerjisidir. Q₄ ise ilk iki iyonlaşma enerjisinin toplamıdır.",
+   "yanilgi": {
+    "B": "Bu yargı doğrudur. X atomundan iki elektronun koparılması, ikinci ve üçüncü denklemlerin toplamıdır.",
+    "C": "Bu yargı doğrudur. Q₁, katı hâldeki X'i gaz hâline geçirmek için gereken enerjidir.",
+    "D": "Bu yargı doğrudur. Elektron koptukça elektron başına düşen çekim arttığı için bir sonraki elektronu koparmak zorlaşır.",
+    "E": "Bu yargı doğrudur. Q₄, Q₂ ile Q₃'ün toplamına eşit olduğundan ikisinden de büyüktür."
+   }
+  },
+  {
+   "konu": "en",
+   "cevap": "A",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Periyodik özelliklerle ilgili bazı ifadeler aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "I. Elementlerin elektronegatiflik değerlerine bakılarak metalik ve ametalik özellikleri karşılaştırılabilir.",
+      "II. Elektronegatiflik, gaz hâlindeki bir atomun elektron alabilme eğilimidir.",
+      "III. Metallerin hidroksitli bileşiklerinin bazlık kuvveti, metalik özellikle doğru orantılıdır."
+     ]
+    },
+    {
+     "p": "Bu ifadelerden hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "I ve III",
+    "I, II ve III",
+    "Yalnız II",
+    "Yalnız III",
+    "I ve II"
+   ],
+   "neden": "Elektronegatiflik, bir atomun kimyasal bağdaki elektronları çekme yeteneğidir. Serbest hâldeki bir atomun elektron almasıyla ilgili bir tanım değildir. Bu nedenle yalnız II. ifade yanlıştır.",
+   "yanilgi": {
+    "B": "II. ifade yanlıştır. Elektronegatiflik gaz hâlindeki tek bir atom için değil, bağ yapmış atomlar için kullanılır.",
+    "C": "II. ifade yanlıştır. Elektronegatiflik, bağ elektronlarının çekilmesiyle ilgilidir.",
+    "D": "I. ifade de doğrudur. Elektronegatiflik azaldıkça metalik özellik, arttıkça ametalik özellik genellikle artar.",
+    "E": "II. ifade yanlış, III. ifade ise doğrudur. Örneğin 1. grupta yukarıdan aşağıya metalik özellik ve hidroksitlerin bazlık kuvveti artar."
+   }
+  },
+  {
+   "konu": "en",
+   "cevap": "B",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "Bir elementin bazı özellikleri aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "• Bulunduğu periyotta elektronegatifliği en büyük elementtir.",
+      "• Değerlik elektronları 3. katmandadır.",
+      "• Oda koşullarında iki atomlu moleküllerden oluşan bir gazdır."
+     ]
+    },
+    {
+     "p": "Bu element aşağıdakilerden hangisidir?"
+    }
+   ],
+   "sik": [
+    "₇N",
+    "₁₇Cl",
+    "₉F",
+    "₈O",
+    "₃₅Br"
+   ],
+   "neden": "Değerlik elektronları 3. katmanda olan element 3. periyottadır. Bu periyotta elektronegatifliği en büyük element klordur. Klor, oda koşullarında Cl₂ moleküllerinden oluşan bir gazdır.",
+   "yanilgi": {
+    "A": "Azotun değerlik elektronları 2. katmandadır. 2. periyotta elektronegatifliği en büyük element de azot değil, flordur.",
+    "C": "Flor, bulunduğu periyotta elektronegatifliği en büyük elementtir ve gazdır fakat değerlik elektronları 2. katmandadır.",
+    "D": "Oksijen iki atomlu moleküllerden oluşan bir gazdır fakat değerlik elektronları 2. katmandadır.",
+    "E": "Bromun değerlik elektronları 4. katmandadır. Ayrıca brom oda koşullarında sıvı hâldedir."
+   }
+  },
+  {
+   "konu": "en",
+   "cevap": "E",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "X, Y ve Z atomlarının elektronegatiflik değerleri tabloda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "X",
+       "Y",
+       "Z"
+      ],
+      [
+       "4,0",
+       "2,8",
+       "3,5"
+      ]
+     ]
+    },
+    {
+     "l": [
+      "I. Ametalik aktiflikleri X > Z > Y şeklindedir.",
+      "II. Metalik özelliği en büyük olan Y'dir.",
+      "III. Birinci iyonlaşma enerjisi en büyük olan X'tir.",
+      "IV. Kimyasal bağdaki elektronları çekme yeteneği en düşük olan Y'dir."
+     ]
+    },
+    {
+     "p": "Yalnız bu verilere göre yukarıdaki yargılardan hangilerine **ulaşılamaz**?"
+    }
+   ],
+   "sik": [
+    "II ve III",
+    "Yalnız IV",
+    "Yalnız II",
+    "II ve IV",
+    "Yalnız III"
+   ],
+   "neden": "Elektronegatiflik değerleri ametalik ve metalik özelliklerin karşılaştırılmasında kullanılabilir. İyonlaşma enerjisi ise yalnız elektronegatiflikten çıkarılamaz. Örneğin oksijenin elektronegatifliği azottan büyük, birinci iyonlaşma enerjisi azottan küçüktür.",
+   "yanilgi": {
+    "A": "II. yargıya ulaşılabilir. Elektronegatifliği en küçük olan Y'nin metalik özelliği diğerlerine göre daha fazladır.",
+    "B": "IV. yargı elektronegatifliğin tanımıdır. Değeri en küçük olan Y'nin bağ elektronlarını çekme yeteneği de en düşüktür.",
+    "C": "II. yargıya ulaşılabilir. Elektronegatiflik azaldıkça metalik özellik artar.",
+    "D": "II ve IV. yargılara ulaşılabilir. Ulaşılamayan yargı iyonlaşma enerjisiyle ilgilidir."
+   }
+  },
+  {
+   "konu": "en",
+   "cevap": "C",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "₅X(g), ₁₆Y(g) ve ₁₇Z(g) atomlarıyla ilgili bazı nicelikler aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "I. Bir elektron koparmak için gereken enerji",
+      "II. Elektronegatiflik",
+      "III. Çekirdek ile değerlik elektronları arasındaki uzaklık",
+      "IV. Değerlik elektron sayısı"
+     ]
+    },
+    {
+     "p": "Bu niceliklerin hangilerinde Z > Y > X sıralaması vardır?"
+    }
+   ],
+   "sik": [
+    "I ve III",
+    "II ve IV",
+    "I, II ve IV",
+    "II, III ve IV",
+    "I, II, III ve IV"
+   ],
+   "neden": "X bor, Y kükürt, Z ise klordur. Birinci iyonlaşma enerjisi, elektronegatiflik ve değerlik elektron sayısı (3, 6, 7) bor, kükürt ve klor sırasıyla artar. Yarıçap sıralaması ise Y > Z > X şeklindedir.",
+   "yanilgi": {
+    "A": "III. nicelikte sıralama farklıdır. 3. periyotta soldan sağa yarıçap küçüldüğünden Y'nin yarıçapı Z'den büyüktür.",
+    "B": "I. nicelikte de aynı sıralama vardır. Birinci iyonlaşma enerjisi yaklaşık olarak B için 801, S için 1000, Cl için 1251 kJ/mol'dür.",
+    "D": "Değerlik elektronları 2. katmanda olan X'in yarıçapı en küçüktür fakat Y'nin yarıçapı Z'den büyüktür. Bu nedenle III. nicelik sıralamaya uymaz.",
+    "E": "III. nicelikte sıralama Y > Z > X şeklindedir."
+   }
+  }
+ ]
+}
