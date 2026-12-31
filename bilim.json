@@ -405,5 +405,191 @@
    "yolAd": "9. sınıf sayfası"
   }
  ],
- "biliyor": []
+ "biliyor": [
+  {
+   "gun": "2026-12-31",
+   "tarih": "",
+   "kim": "Antoine Lavoisier",
+   "vurucu": "Başını kesmek bir an sürdü. Yerine bir benzerini yetiştirmeye yüz yıl yetmeyebilirdi.",
+   "soru": "Kütlenin korunumunu gösteren Lavoisier neden idam edildi?",
+   "metin": [
+    "Kütlenin korunumunu gösteren Lavoisier'nin iki işi vardı: kimya ve vergi. Laboratuvarda maddeyi tartıyor, dışarıda ise büyük bir vergi şirketinin ortağı olarak çalışıyordu.",
+    "Şirket kral adına vergi topluyordu ve halk bu şirketten nefret ediyordu. Fransız Devrimi'nde şirketin ortaklarının tutuklanması emredildi. Suçlamalardan biri de satılan tütüne su katılmasıydı. Duruşma bir günden kısa sürdü. Lavoisier 8 Mayıs 1794'te, 27 kişiyle birlikte aynı gün giyotinle idam edildi. 50 yaşındaydı.",
+    "Yargıcın “Cumhuriyetin bilginlere ihtiyacı yok.” dediği çok anlatılır, fakat tarihçiler bu sözün söylendiğine dair belge olmadığını belirtir. Matematikçi Lagrange'a ait olduğu aktarılan söz ise şöyledir: “O başı kesmek bir an sürdü, benzerini yetiştirmeye yüz yıl yetmeyebilir.”",
+    "Yaklaşık bir buçuk yıl sonra devlet onu akladı. Bugün her denklem denkleştirdiğimizde onun ilkesini uyguluyoruz."
+   ],
+   "yol": "#10",
+   "yolAd": "10. sınıf sayfası"
+  },
+  {
+   "gun": "2027-01-07",
+   "tarih": "",
+   "kim": "Henry Moseley",
+   "vurucu": "Periyodik tablonun sırrını çözdü. İki yıl sonra Çanakkale'de bir kurşunla öldü. 27 yaşındaydı.",
+   "soru": "Atom numarasının anlamını bulan bilim insanı neden Çanakkale'de hayatını kaybetti?",
+   "metin": [
+    "1913'te İngiltere'de genç bir fizikçi, elementlerin yaydığı X ışınlarını inceliyordu. Mendeleyev'in tablosundaki sıralamanın neden bazı yerlerde aksadığını buldu: Elementleri atom kütlesi değil, çekirdeğin yükü sıralıyordu. Atom numarası artık yalnız bir sıra numarası değil, ölçülebilen bir büyüklüktü.",
+    "Moseley tabloda 43, 61, 72 ve 75 numaralı yerlerin boş olduğunu da gösterdi. Dördü de sonradan bulundu: teknesyum, prometyum, hafniyum ve renyum.",
+    "Birinci Dünya Savaşı başlayınca Oxford'daki iş önerisini geri çevirdi ve orduya yazıldı. Haberleşme subayı olarak Gelibolu'ya gönderildi. 10 Ağustos 1915'te bir keskin nişancının kurşunuyla öldü. 27 yaşındaydı.",
+    "Rutherford, yaşasaydı Nobel alacağına inanıyordu. Yazar Asimov ise onun ölümünü, savaşın insanlığa en pahalıya mal olan tek ölümü olarak değerlendirdi.",
+    "Çanakkale'de her iki taraftan yarım kalan binlerce hayattan biri de onunkiydi. Periyodik tabloya her baktığımızda onun sıralamasını görüyoruz."
+   ],
+   "yol": "animasyon/periyodik_ozellikler.html",
+   "yolAd": "Periyodik özellikler animasyonu"
+  },
+  {
+   "gun": "2027-01-14",
+   "tarih": "",
+   "kim": "Saklanan Nobel madalyaları",
+   "vurucu": "İki altın Nobel madalyası işgal altındaki laboratuvarda kayboldu. Aslında rafta duran sıvının içindeydiler.",
+   "soru": "İki altın madalya, işgal altındaki bir şehirde nasıl görünmez oldu?",
+   "metin": [
+    "Alman fizikçiler Max von Laue ve James Franck, Nazilerin el koymasından korktukları altın Nobel madalyalarını Kopenhag'a, Niels Bohr'un enstitüsüne göndermişti. O dönemde Almanya'dan altın çıkarmak suçtu ve madalyaların üzerinde sahiplerinin adı yazıyordu.",
+    "Almanya Danimarka'yı işgal edince madalyalar tehlikeye girdi. Kimyager George de Hevesy çareyi kimyada buldu. Altın neredeyse hiçbir asitte çözünmez, fakat derişik nitrik asit ile hidroklorik asidin karışımı olan kral suyunda çözünür. Madalyaları bu karışımda çözdü ve çözeltiyi laboratuvar rafına bıraktı.",
+    "Rafta duran bu sıvı savaş boyunca kimsenin dikkatini çekmedi. Savaş bitince çözelti hâlâ yerindeydi. Hevesy altını çöktürerek geri kazandı. Nobel kurumu madalyaları yeniden döktü ve sahiplerine verdi.",
+    "Altın yok olmamıştı, yalnız iyon hâline geçmişti. Kimyasal tepkimede atomların korunduğunu bundan güzel anlatan öykü az bulunur."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Asitler, Bazlar ve Tuzlar"
+  },
+  {
+   "gun": "2027-01-21",
+   "tarih": "",
+   "kim": "Fosforun keşfi",
+   "vurucu": "Altın arıyordu, idrar kaynattı. Karanlıkta parlayan bir şey buldu.",
+   "soru": "Altın ararken idrar kaynatan simyacı ne buldu?",
+   "metin": [
+    "1669 dolaylarında Hamburglu simyacı Hennig Brand, metalleri altına çevireceğine inanılan filozof taşını arıyordu. Rengi sarı olduğu için idrarın içinde altın olabileceğini düşünenler vardı. Brand da idrarı kaynatıp koyulaştırdı, kalan maddeyi kap kıpkırmızı olana kadar ısıttı.",
+    "Kaptan parlayan dumanlar çıktı, damlayan sıvı havada alev aldı. Sıvıyı bir kaba topladı. Donan madde karanlıkta soluk yeşil bir ışık yayıyordu. Altın değildi ama daha önce kimsenin görmediği bir şeydi.",
+    "Maddeye Yunanca “ışık taşıyan” anlamında fosfor adı verildi. Brand yöntemini uzun süre gizledi, sonra 200 talere sattı. Yüz yıl sonra kemiklerde de fosfor bulunduğu anlaşıldı ve idrara gerek kalmadı.",
+    "Fosfor 5A grubunda bir ametaldir. DNA'mızda, kemiklerimizde, gübrelerde bulunur. Beyaz fosfor havada kendiliğinden tutuşabildiği için su altında saklanır."
+   ],
+   "yol": "animasyon/periyodik_ozellikler.html",
+   "yolAd": "Periyodik özellikler animasyonu"
+  },
+  {
+   "gun": "2027-01-28",
+   "tarih": "",
+   "kim": "Helyum",
+   "vurucu": "Bir element düşünün: Önce Güneş'te bulundu, Dünya'da ancak 27 yıl sonra.",
+   "soru": "Hangi element Dünya'dan önce Güneş'te bulundu?",
+   "metin": [
+    "18 Ağustos 1868'de Hindistan'da tam Güneş tutulması vardı. Fransız gök bilimci Jules Janssen, Güneş'in çevresinden gelen ışığı prizmayla ayırdı ve parlak sarı bir çizgi gördü. Bu çizgi Dünya'da bilinen hiçbir elemente uymuyordu.",
+    "Aynı yıl İngiliz gök bilimci Norman Lockyer bunun yeni bir element olduğunu öne sürdü. Güneş'in Yunanca adı helios'tan yola çıkarak elemente helyum dedi. Yani bir element, 150 milyon kilometre uzaktan, yalnız ışığından tanındı.",
+    "Dünya'da bulunması 27 yıl sürdü. William Ramsay 26 Mart 1895'te bir uranyum mineralini asitle işlerken çıkan gazda aynı sarı çizgiyi gördü.",
+    "Her elementin yaydığı ışık kendine özgüdür. Yıldızlarda hangi elementlerin bulunduğunu bugün de böyle anlıyoruz. Doğum günü balonlarını uçuran helyum bir soy gazdır, son katmanı dolu olduğu için tepkime verme eğilimi çok düşüktür."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Atom ve Periyodik Sistem"
+  },
+  {
+   "gun": "2027-02-04",
+   "tarih": "",
+   "kim": "El-Kindî",
+   "vurucu": "Biri 107 parfüm tarifi yazdı, şifre çözmenin yolunu buldu ve altın yapılamayacağını söyledi. Hepsi aynı kişiydi.",
+   "soru": "Bin yıldan uzun zaman önce 107 koku tarifini kim yazdı?",
+   "metin": [
+    "9. yüzyılda Bağdat'taki Beytülhikme'de, yani Bilgelik Evi'nde Yunanca bilim kitapları Arapçaya çevriliyordu. Bu çalışmaların başındaki isimlerden biri Kindî'ydi. Felsefeden müziğe, matematikten kimyaya kadar pek çok alanda yazdı.",
+    "Koku kimyası üzerine yazdığı kitapta 107 parfüm tarifi vardır. Çiçeklerden, reçinelerden ve yağlardan koku elde etmenin yollarını ölçüleriyle anlattı.",
+    "Döneminde birçok kişi değersiz metalleri altına çevirmenin peşindeydi. Kindî bunun mümkün olmadığını yazdı. Kendisinden sonra gelen Râzî bu görüşe karşı çıktı. İki büyük bilgin arasındaki bu tartışmada bugünkü kimya Kindî'yi haklı buluyor, çünkü kimyasal yollarla bir element başka bir elemente dönüşmez.",
+    "Bir başka ilki de şifre çözmekti. Bir metinde harflerin ne sıklıkla geçtiğini sayarak gizli yazıların çözülebileceğini gösterdi.",
+    "Bir dönem gözden düştü, kütüphanesine el kondu, sonra geri verildi."
+   ],
+   "yol": "#9",
+   "yolAd": "9. sınıf sayfası"
+  },
+  {
+   "gun": "2027-02-11",
+   "tarih": "",
+   "kim": "Alkali sözcüğü",
+   "vurucu": "Kimya dersinde farkında olmadan Arapça konuşuyorsunuz.",
+   "soru": "Kimyadaki “alkali” sözcüğü hangi dilden geliyor?",
+   "metin": [
+    "Kimya dersinde Arapça konuştuğumuzu biliyor muydunuz? “Alkali” sözcüğü Arapça el-kalî'den gelir ve yakılmış bitki külü demektir.",
+    "Deniz kıyısında ve tuzlu topraklarda yetişen bitkiler yakılır, külleri suya karıştırılırdı. Bu su ele kaygan gelir, yağı çıkarırdı. İçinde karbonatlar bulunan bazik bir çözeltiydi. Temizlikte, sabun ve cam yapımında yüzyıllar boyunca kullanıldı.",
+    "Davy 1807'de bu tür maddelerin bileşiklerinden sodyum ve potasyumu elde edince, bu metallere de alkali metaller dendi. Bugün periyodik tablonun 1A grubunda hidrojen dışındaki elementler bu adı taşır: lityum, sodyum, potasyum, rubidyum, sezyum ve fransiyum.",
+    "Sodyumun simgesi Na ve potasyumun simgesi K da eski adlarından gelir: natrium ve kalium. Kalium sözcüğünün kökü de aynıdır: el-kalî. Yani FaruKimya amblemindeki K harfinin öyküsü bir avuç bitki külüne kadar uzanıyor."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Asitler, Bazlar ve Tuzlar"
+  },
+  {
+   "gun": "2027-02-18",
+   "tarih": "",
+   "kim": "Sakarin",
+   "vurucu": "Ellerini iyi yıkamadı. Zehirlenebilirdi, zengin oldu.",
+   "soru": "Ellerini iyi yıkamayan kimyager neyi keşfetti?",
+   "metin": [
+    "1879'da Baltimore'da kimyager Constantin Fahlberg, Ira Remsen'in laboratuvarında kömür katranından elde edilen maddelerle çalışıyordu. Akşam olunca elinde şaşırtıcı bir tatlılık fark etti. Bu tat yemekten değil, o gün üzerinde çalıştığı maddeden geliyordu.",
+    "Maddeyi buldu ve ona sakarin adı verildi. Şekerden yaklaşık 500 kat tatlıydı. Birinci Dünya Savaşı'nda şeker bulmak zorlaşınca kullanımı yaygınlaştı.",
+    "Bir de kavga vardı. Fahlberg buluştan para kazandı, laboratuvarın sahibi Remsen ise hakkının yendiğini düşündü ve onu “alçak” diye andı.",
+    "ABD Başkanı Theodore Roosevelt sakarin kullanıyordu. Zararlı olduğu söylenince bunu söyleyenlere “aptal” demişti.",
+    "Bu öyküden çıkarılacak asıl ders ise başkadır: Fahlberg şanslıydı, elindeki madde zehirli olabilirdi. Laboratuvarda hiçbir maddenin tadına bakılmaz, yiyecek bulundurulmaz, çalışmadan sonra eller mutlaka yıkanır."
+   ],
+   "yol": "#9",
+   "yolAd": "9. sınıf sayfası"
+  },
+  {
+   "gun": "2027-02-25",
+   "tarih": "",
+   "kim": "Marie Curie'nin defterleri",
+   "vurucu": "Ölümünün üzerinden 90 yıldan fazla geçti. Defterlerine hâlâ çıplak elle dokunulamıyor.",
+   "soru": "Marie Curie'nin defterleri neden kurşun kaplı kutularda saklanıyor?",
+   "metin": [
+    "Marie Curie'nin 1890'lardan kalma defterlerini görmek isteyen araştırmacılar koruyucu giysi giymek zorunda. Çünkü defterler kurşun kaplı kutularda saklanıyor ve hâlâ ışın yayıyor. Yemek kitapları bile öyle.",
+    "Curie yıllarca radyumla çıplak elle çalıştı. O dönemde radyasyonun hücrelere zarar verdiği bilinmiyordu. Çalışırken defterlerine, giysilerine ve eşyalarına gözle görülmeyecek kadar az radyum bulaştı.",
+    "Radyum-226'nın yarı ömrü yaklaşık 1600 yıldır. Bu, 1600 yıl sonra radyumun yarısının, 3200 yıl sonra dörtte birinin kalacağı anlamına gelir. Defterler bin yıldan uzun süre daha radyoaktif kalacak.",
+    "Kurşun kutunun nedeni de kimyadır. Kurşunun atom numarası 82'dir ve çok yoğundur, ışınların büyük bölümünü durdurur. Röntgen çekilirken giyilen önlük de bu yüzden kurşunludur.",
+    "Curie 1934'te büyük olasılıkla radyasyon nedeniyle yakalandığı kan hastalığından öldü. Bilgisi bugün milyonlarca hastanın tedavisinde kullanılıyor."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Atom ve Periyodik Sistem"
+  },
+  {
+   "gun": "2027-03-04",
+   "tarih": "",
+   "kim": "William Perkin",
+   "vurucu": "18 yaşındaydı, deneyi başarısız oldu. Kabı temizlerken bir servet buldu.",
+   "soru": "Sıtma ilacı yapmak isteyen 18 yaşındaki öğrenci neden moda dünyasını değiştirdi?",
+   "metin": [
+    "1856 yılının bahar tatilinde, 18 yaşındaki William Perkin Londra'daki evlerinin üst katına küçük bir laboratuvar kurdu. Hocası ona zor bir görev vermişti: sıtma ilacı kinini yapay olarak üretmek.",
+    "Deney başarısız oldu. Elinde koyu renkli, kirli bir karışım kaldı. Kabı alkolle temizlerken alkolün mora döndüğünü gördü. Başkası olsa lavaboya dökerdi, Perkin ise merak etti. Mor maddenin kumaşı boyadığını anladı ve aynı yıl patent başvurusu yaptı.",
+    "O güne kadar mor boya çok pahalıydı. Babası parasını ortaya koydu, kardeşleri de ona katıldı ve bir fabrika kurdular. Kraliçe Victoria ile Fransa İmparatoriçesi Eugénie bu renge yakın giysiler giyince mor bir modaya dönüştü. Mizahçılar bu çılgınlığa “mor kızamık” adını taktı.",
+    "Movein, yapay boya sanayisini başlattı. Bir deneyin başarısız olması, o deneyden hiçbir şey öğrenilmeyeceği anlamına gelmez. Perkin'i farklı kılan şey, beklemediği sonucu atmaması ve incelemesiydi."
+   ],
+   "yol": "animasyon/cozunurluk.html",
+   "yolAd": "Çözünürlük animasyonu"
+  },
+  {
+   "gun": "2027-03-11",
+   "tarih": "",
+   "kim": "Alüminyum",
+   "vurucu": "Bir zamanlar imparatorun sofrasında altından değerliydi. Bugün çöpe atıyoruz.",
+   "soru": "Bugün içecek kutusu yaptığımız metal bir zamanlar neden altından pahalıydı?",
+   "metin": [
+    "1852'de alüminyumun onsu 34 dolar, altının onsu 19 dolardı. Fransa İmparatoru III. Napolyon'un, en değerli konuklarına alüminyum çatal bıçak verdiği, diğerlerinin altınla yetindiği anlatılır.",
+    "Oysa alüminyum nadir değildir, yer kabuğunda en çok bulunan metaldir. Sorun onu bileşiğinden ayırmaktı. Alüminyum oksijene çok sıkı bağlanır ve o dönemde bu bağı koparmanın ucuz bir yolu yoktu.",
+    "1886'da birbirinden habersiz iki genç, Amerikalı Charles Hall ve Fransız Paul Héroult aynı çözümü buldu: Alüminyum oksidi erimiş bir tuzda çözüp elektrik akımı geçirmek. Alüminyum iyonları katotta elektron alıp metale dönüştü. Fiyat birkaç yılda çok düştü, 1894'te yaklaşık yarım kilosu 50 sente satılıyordu.",
+    "Bugün içecek kutusundan uçağa kadar her yerde alüminyum var. Üretimi hâlâ çok elektrik ister. Geri dönüştürmek ise bu enerjinin küçük bir bölümüyle mümkündür. Kutuyu çöpe değil geri dönüşüme atmanın kimyasal nedeni budur."
+   ],
+   "yol": "animasyon/elektroliz.html",
+   "yolAd": "Elektroliz animasyonu"
+  },
+  {
+   "gun": "2027-03-18",
+   "tarih": "",
+   "kim": "Fritz Haber",
+   "vurucu": "Milyarlarca insanı doyuran yöntemi geliştiren kişi, ilk büyük zehirli gaz saldırısının da arkasındaydı.",
+   "soru": "Aynı kimyager hem milyarlarca insanı doyuran yöntemi hem de savaş gazını nasıl geliştirdi?",
+   "metin": [
+    "Havanın yaklaşık beşte dördü azottur, fakat bitkiler bu azotu doğrudan kullanamaz. Çünkü N₂ molekülünde iki atomu üçlü bağ bir arada tutar ve bu bağı koparmak çok zordur. Alman kimyager Fritz Haber, yüksek basınç ve katalizörle azotu hidrojenle birleştirdi: N₂ + 3H₂ ⇌ 2NH₃.",
+    "Bu amonyaktan yapılan gübreler bugün dünya nüfusunun yarıya yakınını besliyor. Haber'e 1918 Nobel Kimya Ödülü verildi.",
+    "Aynı bilim insanı Birinci Dünya Savaşı'nda klor gazının silah olarak kullanılmasını önerdi. 22 Nisan 1915'te Belçika'nın Ypres kenti yakınında yapılan ilk büyük saldırıda oradaydı. Ödülü bu yüzden çok tartışıldı.",
+    "Savaştan sonra Almanya'nın borçlarını ödemek için deniz suyundan altın elde etmeye çalıştı, altın miktarının çok az olduğunu görünce vazgeçti. Yahudi kökenli olan Haber, 1933'te Naziler iktidara gelince ülkesinden ayrılmak zorunda kaldı ve ertesi yıl Basel'de öldü.",
+    "Aynı bilgi hem ekmek hem silah olabilir. Seçimi yapan insandır."
+   ],
+   "yol": "animasyon/kimyasal_denge.html",
+   "yolAd": "Kimyasal denge animasyonu"
+  }
+ ]
 }
