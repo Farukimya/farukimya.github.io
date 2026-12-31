@@ -78,6 +78,21 @@ h2{font-size:17px;margin:22px 0 9px}
 .gs .gimg{display:block;width:100%;max-width:440px;height:auto;margin:6px auto 10px}.gs .gtab{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:4px 0 10px;background:#eef3f9;border:1px solid #c9d6e4;border-radius:8px;font-size:15.5px}.gs .gtab td{padding:5px 8px;white-space:nowrap}@media(max-width:480px){.gs .gtab{font-size:13.5px}.gs .gtab td{padding:4px 5px}}.gs .gtab td:first-child{font-weight:700;color:#134a5e}
 .gs .sk:has(.sg){grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.gs .sk .sg{flex-direction:column;align-items:flex-start;padding:6px 8px;background:#fff}.gs .sk .sg img{width:100%;height:auto}
 .gs .dn{font-size:13.5px;color:#56677d;margin-top:-4px}
+.gs>.gsb{cursor:pointer;width:100%;border:0;font:inherit;text-align:left}
+.gs .ok{flex:none;margin-left:6px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;transition:transform .2s}.gs .ok:before{content:'';width:10px;height:10px;border-right:3px solid #fff;border-bottom:3px solid #fff;transform:translateY(-3px) rotate(45deg)}
+.gs.acik .ok{transform:rotate(180deg)}.gs .gsb .dur{font-size:13px;font-weight:700;opacity:.95}
+.gs .gic{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}.gs.acik .gic{grid-template-rows:1fr}.gs .gic>div{overflow:hidden}
+.gs .kapat{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:10px;border:0;border-top:1px solid #e3ecf4;background:#f5f8fc;color:#0b6e78;font:inherit;font-weight:700;cursor:pointer}.gs .kapat:before{content:'';width:8px;height:8px;border-left:2.5px solid currentColor;border-top:2.5px solid currentColor;transform:translateY(2px) rotate(45deg)}
+.gs.dy .ok{margin-left:auto}.gs.dy>.gsb{background:linear-gradient(120deg,#7a3c0b,#b8611a)}.gs.dy .dl{padding:12px 12px 4px;background:#f3f6fa}.gs.dy .dl .hepsi{display:inline-block;margin:6px 4px 8px;color:#0b6e78;font-weight:700}
+.hafta{margin-top:18px;border-radius:12px;background:#fff;color:#14263d;box-shadow:0 6px 18px rgba(0,0,0,.28);overflow:hidden}
+.hafta>.hb{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:10px 14px;background:linear-gradient(120deg,#08243a,#16476b);color:#fff}.hafta>.hb b{font-size:19px}.hafta>.hb small{font-size:13.5px;opacity:.9}
+.hafta .hs{display:grid;grid-template-columns:repeat(3,1fr)}
+.hafta .hs>div{display:flex;flex-direction:column;gap:6px;padding:11px 14px 13px;border-top:4px solid var(--r)}.hafta .hs>div+div{border-left:1px solid #e3ecf4}
+.hafta .hs i{font-style:normal;font-weight:800;font-size:13px;color:var(--r)}.hafta .hs b{font-size:16px;line-height:1.3;flex:1}
+.hafta .hs nav{display:flex;flex-wrap:wrap;gap:6px}.hafta .hs nav a,.hafta .hs nav button{padding:6px 10px;border-radius:8px;border:0;font:inherit;font-size:13.5px;font-weight:700;text-decoration:none;cursor:pointer;background:var(--r);color:#fff}.hafta .hs nav a{background:#e9f0f7;color:#14263d}
+.hafta .tatil{color:#56677d;font-style:italic}
+@media(max-width:640px){.hafta .hs{grid-template-columns:1fr}.hafta .hs>div+div{border-left:0}}
+@media(prefers-reduced-motion:reduce){.gs .gic,.gs .ok{transition:none}}
 .gs details{border-top:1px solid #e3ecf4}.gs summary{padding:9px 15px;cursor:pointer;font-weight:700;color:#0b6e78}
 /* Bölüm sayfası */
 .gezin{position:sticky;top:0;z-index:3;background:var(--lac)}
@@ -400,10 +415,86 @@ function gununSorusu(){
   pay.addEventListener('click', () => { const url = 'https://farukimya.github.io/#gunun-sorusu', text = 'FaruKimya · Günün sorusu (' + tarihYaz(q.tarih) + ', ' + q.duzey + '): ' + q.konu;
     say('paylas/Günün sorusu'); if(navigator.share) navigator.share({title: 'FaruKimya · Günün sorusu', text, url}).catch(() => {}); else open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener'); });
   const g = soruGovdesi(q); g.append(el('div', 'alt', pay, el('small', null, 'Her gün yeni bir soru. Şıkkı işaretleyiniz, çözüm hemen açılır.')));
-  const kutu = el('section', 'gs', el('div', 'gsb', el('b', null, 'Günün Sorusu'), el('em', null, q.duzey), el('small', null, tarihYaz(q.tarih) + ' · ' + q.konu)), g);
+  // Kutu kapalı gelir; başlığa ya da oka dokununca soru aşağı doğru açılır, alttaki düğme yukarı kapatır.
+  const dur = el('span', 'dur'), bas = el('button', 'gsb', el('b', null, 'Günün Sorusu'), el('em', null, q.duzey), el('i', 'ok'), el('small', null, tarihYaz(q.tarih) + ' · ' + q.konu + ' · '), );
+  bas.type = 'button'; bas.querySelector('small').append(dur);
+  const yaz = () => { const c = localStorage.getItem('gs-' + q.tarih); dur.textContent = kutu.classList.contains('acik') ? 'Kapatmak için dokununuz' : c ? (c === q.cevap ? '✓ Doğru çözdünüz' : 'Çözdünüz, cevabı görünüz') : 'Soruyu açmak için dokununuz'; bas.setAttribute('aria-expanded', kutu.classList.contains('acik')); };
+  const kapat = el('button', 'kapat', 'Soruyu kapat'); kapat.type = 'button';
+  const ic = el('div', null, g); 
+  if(qs[1]) ic.append(el('details', null, el('summary', null, 'Dünkü soru (' + tarihYaz(qs[1].tarih) + ' · ' + qs[1].duzey + ')'), soruGovdesi(qs[1])));
+  ic.append(kapat);
+  const kutu = el('section', 'gs', bas, el('div', 'gic', ic));
   kutu.id = 'gunun-sorusu';
-  if(qs[1]){ const d = el('details', null, el('summary', null, 'Dünkü soru (' + tarihYaz(qs[1].tarih) + ' · ' + qs[1].duzey + ')'), soruGovdesi(qs[1])); kutu.append(d); }
+  const ac = (a, kaydir) => { kutu.classList.toggle('acik', a); ic.inert = !a; yaz(); if(a) say('gunun/ac'); if(kaydir) kutu.scrollIntoView({behavior: a ? 'smooth' : 'auto', block: 'start'}); };
+  bas.addEventListener('click', () => ac(!kutu.classList.contains('acik')));
+  kapat.addEventListener('click', () => ac(false, true));
+  g.addEventListener('click', e => { if(e.target.closest('.sk button')) setTimeout(yaz); });
+  ac(false); if(location.hash === '#gunun-sorusu') setTimeout(() => ac(true, true), 60);
   return kutu;
+}
+
+// Bu hafta derste: MEB 2026-2027 çalışma takvimine göre her sınıfın haftalık konusu. Pazartesi tarihi, 9, 10, 11 için [konu, arama sözcüğü].
+// Hafta sonu gelecek haftanın konusu gösterilir. Arama sözcüğü sitedeki dosyalarda aranır; eşleşen yoksa düğme çıkmaz.
+const T = 'Ara tatil', Y = 'Yarıyıl tatili', P = 'Okul temelli planlama', S = 'Sosyal etkinlik';
+const HAFTALAR = [
+ ['2026-09-14', ['Günlük hayatta kimya, kimyanın alt disiplinleri, kariyer', 'kimya bilimi'], ['Kimyasal değişimin göstergeleri', 'tepkime'], ['Tepkimelerde enerji değişimi', 'enerji']],
+ ['2026-09-21', ['Güvenli kullanım, güvenlik işaretleri, laboratuvar malzemeleri', 'laboratuvar'], ['Kimyasal tepkimelerin oluşumu', 'tepkime'], ['Enerji değişimi ve maddelerin enerji kaynağı olma potansiyeli', 'enerji']],
+ ['2026-09-28', ['Atom teorileri ve atomun yapısı', 'atom'], ['Kimyasal tepkime türleri', 'tepkime turleri'], ['Maddelerin enerji kaynağı olma potansiyeli', 'enerji kayna']],
+ ['2026-10-05', ['Atom teorileri ve atomun yapısı', 'atom'], ['Kimyasal tepkime türleri', 'tepkime turleri'], ['Bağ enerjileriyle tepkime entalpisi', 'bag enerji']],
+ ['2026-10-12', ['Atom orbitalleri', 'orbital'], ['Mol kavramı', 'mol'], ['Bağ enerjisi ve oluşum entalpisi', 'entalpi']],
+ ['2026-10-19', ['Atom orbitalleri', 'orbital'], ['Mol, kütle ve tanecik sayısı ilişkileri', 'mol'], ['Oluşum entalpileriyle tepkime entalpisi', 'olusum entalpi']],
+ ['2026-10-26', ['Atomlarda elektron dağılımı', 'elektron'], ['Mol, kütle ve tanecik sayısı ilişkileri', 'mol'], ['Tepkimelerin gerçekleşmesi için gerekli şartlar', 'gerceklesme']],
+ ['2026-11-02', ['Periyodik tabloda yer bulma, bazı gruplar', 'periyodik'], ['Tepkime denkleştirme', 'denklem'], ['Ortalama tepkime hızı', 'hiz']],
+ ['2026-11-09', ['Atomdan iyona', 'iyon olusum'], ['Stokiyometrik hesaplamalar', 'stokiyometri'], ['Ortalama hız ve hıza etki eden faktörler', 'hiz']],
+ ['2026-11-16', T, T, T],
+ ['2026-11-23', ['Periyodik özellikler', 'periyodik ozellik'], ['Stokiyometrik hesaplamalar', 'sinirlayici'], ['Hıza etki eden faktörler', 'hiza etki']],
+ ['2026-11-30', ['Periyodik özellikler', 'periyodik ozellik'], ['Gazların özellikleri ve kinetik moleküler teori', 'gaz'], ['Hıza etki eden faktörler ve hız denklemi', 'hiz']],
+ ['2026-12-07', ['Metalik bağ', 'metalik'], ['Gazların özellikleri ve kinetik moleküler teori', 'gaz'], ['Hız denklemi', 'hiz denklem']],
+ ['2026-12-14', ['İyonik bağ', 'iyonik'], ['Gaz yasaları', 'gaz yasa'], ['Tersinir tepkimelerin özellikleri', 'denge']],
+ ['2026-12-21', ['İyonik bağ', 'iyonik'], ['Gaz yasaları', 'gaz yasa'], ['Fiziksel ve kimyasal değişimlerde denge', 'denge']],
+ ['2026-12-28', ['Kovalent bağ', 'kovalent'], ['İdeal gaz yasası', 'gaz'], ['Denge ve denge sabiti ifadesinin yazılması', 'denge']],
+ ['2027-01-04', ['Kovalent bağ', 'kovalent'], ['Graham difüzyon ve efüzyon yasası', 'gaz'], ['Denge sabiti ve tepkime oranı', 'denge']],
+ ['2027-01-11', ['Lewis nokta yapısı', 'lewis'], ['Çözünme süreci', 'cozun'], ['Tepkime oranı ve dengeyi etkileyen faktörler', 'denge']],
+ ['2027-01-18', P, P, ['Dengeyi etkileyen faktörler', 'denge']],
+ ['2027-01-25', Y, Y, Y],
+ ['2027-02-01', Y, Y, Y],
+ ['2027-02-08', ['Molekül polarlığı ve apolarlığı', 'polar'], ['Maddelerin birbiri içindeki çözünebilirliği', 'cozun'], ['Dengeyi etkileyen faktörler', 'denge']],
+ ['2027-02-15', ['Bileşiklerin adlandırılması', 'adland'], ['Çözünme olayının sınıflandırılması', 'cozun'], ['Suyun otoiyonizasyonu', 'asit']],
+ ['2027-02-22', ['Moleküller arası etkileşimler', 'molekuller arasi'], ['Çözünme olayının sınıflandırılması', 'cozun'], ['Asit-baz teorileri, asitlerin ve bazların kuvveti', 'asit']],
+ ['2027-03-01', ['Moleküller arası etkileşimler', 'molekuller arasi'], ['Çözünürlük kavramı', 'cozunurluk'], ['Asitlerin ve bazların kuvveti', 'asit']],
+ ['2027-03-08', T, T, T],
+ ['2027-03-15', ['Katılar ve özellikleri', 'kati'], ['Çözünürlüğe etki eden faktörler', 'cozunurluk'], ['Asit-baz kuvveti ve pH hesaplamaları', 'ph']],
+ ['2027-03-22', ['Buhar basıncı', 'buhar'], ['Çözünürlüğe etki eden faktörler', 'cozunurluk'], ['pH hesaplamaları ve nötralleşme', 'asit']],
+ ['2027-03-29', ['Buhar basıncı', 'buhar'], ['Çözeltilerin sınıflandırılması', 'cozelti'], ['Nötralleşme tepkimeleri', 'notral']],
+ ['2027-04-05', ['Kaynama sıcaklığı', 'kaynama'], ['Çözeltilerin sınıflandırılması', 'cozelti'], ['Kuvvetli asit-kuvvetli baz titrasyonları', 'titrasyon']],
+ ['2027-04-12', ['Kaynama sıcaklığı', 'kaynama'], ['Derişim birimleri: molarite ve ppm', 'derisim'], ['Titrasyon, asidik ve bazik ürünlerin seçimi', 'titrasyon']],
+ ['2027-04-19', ['Viskozite', 'viskozite'], ['Derişim birimleri: molarite ve ppm', 'derisim'], ['Asidik ve bazik ürünler, molar çözünürlük ve Kçç', 'cozunurluk']],
+ ['2027-04-26', ['Adezyon ve kohezyon kuvvetleri', 'adezyon'], ['Koligatif özellikler', 'koligatif'], ['Molar çözünürlük, çözünürlüğe etki eden faktörler', 'cozunurluk']],
+ ['2027-05-03', ['Yüzey gerilimi', 'yuzey gerilim'], ['Koligatif özellikler', 'koligatif'], ['Çözünürlüğe etki eden faktörler', 'cozunurluk']],
+ ['2027-05-10', ['Yüzey gerilimi', 'yuzey gerilim'], ['Makro ve mikro ölçekli deneyler', ''], ['Yeşil hidrojen enerjisi', 'hidrojen']],
+ ['2027-05-17', ['Metal nanoparçacıklar', 'nano'], ['Makro ve mikro ölçekli deneyler', ''], ['Yeşil hidrojen enerjisi', 'hidrojen']],
+ ['2027-05-24', ['Yeşil kimyanın atık önleme ilkesi', 'yesil kimya'], ['Makro ve mikro ölçekli deneyler', ''], ['Nanoteknolojik ürünlerin fayda ve zararları', 'nano']],
+ ['2027-05-31', ['Metal, alaşım ve nanoparçacıkların çevresel etkileri', 'nano'], ['Atmosferdeki tepkimeler ve küresel sorunlar', ''], ['Nanoteknoloji, mikroplastik ve nanoplastikler', 'plastik']],
+ ['2027-06-07', ['Metal, alaşım ve nanoparçacıkların çevresel etkileri', 'nano'], ['Atmosferdeki tepkimeler ve küresel sorunlar', ''], ['Mikroplastik ve nanoplastikler', 'plastik']],
+ ['2027-06-14', P, P, P],
+ ['2027-06-21', S, S, S]];
+const dosyaAra = (m, s) => { const kelime = sade(m).split(/\s+/).filter(Boolean); return veri.dosyalar.filter(x => icinde(x, s) && kelime.every(w => sade([x.baslik, x.alt, x.tur, x.grup, x.anahtar || ''].join(' ')).includes(w))); };
+function buHafta(){
+  const g = new Date(bugunTR() + 'T12:00:00Z'), gun = g.getUTCDay(), son = gun === 0 || gun === 6, pzt = new Date(g); pzt.setUTCDate(g.getUTCDate() - ((gun + 6) % 7) + (son ? 7 : 0));
+  const p = pzt.toISOString().slice(0, 10), i = HAFTALAR.findIndex(h => h[0] === p); if(i < 0) return null;
+  const h = HAFTALAR[i], cuma = new Date(pzt); cuma.setUTCDate(pzt.getUTCDate() + 4);
+  const no = HAFTALAR.slice(0, i + 1).filter(x => Array.isArray(x[1]) || Array.isArray(x[3])).length;
+  const aralik = tarihYaz(p) + ' – ' + tarihYaz(cuma.toISOString().slice(0, 10));
+  const sutun = (s, x) => {
+    const d = el('div'); d.style.setProperty('--r', BOLUM[s].r);
+    if(!Array.isArray(x)) { d.append(el('i', null, s + '. sınıf'), el('b', 'tatil', x)); return d; }
+    const [konu, m] = x, ds = m ? dosyaAra(m, s) : [], n = el('nav');
+    if(ds.length){ const b = el('button', null, 'Konunun dosyaları (' + ds.length + ')'); b.type = 'button'; b.addEventListener('click', () => { say('hafta/' + s); $('sayfa').replaceChildren(el('h2', null, s + '. sınıf · ' + konu), liste(ds, true)); $('ev').classList.add('gizli'); $('sayfa').classList.remove('gizli'); const geri = el('a', 'hepsi', '← Ana sayfaya dön'); geri.href = '#'; geri.addEventListener('click', e => { e.preventDefault(); ciz(); scrollTo(0, 0); }); $('sayfa').append(geri); scrollTo(0, 0); }); n.append(b); }
+    const a = el('a', null, s + '. sınıf sayfası'); a.href = '#' + s; n.append(a);
+    d.append(el('i', null, s + '. sınıf'), el('b', null, konu), n); return d;
+  };
+  return el('section', 'hafta', el('div', 'hb', el('b', null, son ? 'Gelecek hafta derste' : 'Bu hafta derste'), el('small', null, (Array.isArray(h[1]) || Array.isArray(h[3]) ? no + '. hafta · ' : '') + aralik + ' · MEB çalışma takvimi')),
+    el('div', 'hs', sutun('9', h[1]), sutun('10', h[2]), sutun('11', h[3])));
 }
 
 // Nasıl kullanılır? Bölümün ilk iki ziyaretinde açık, sonra kapalı gelir.
@@ -430,9 +521,22 @@ function anaRehber(){
     satir('YKS', '<a href="#tyt">TYT</a> ve <a href="#ayt">AYT</a> kutularında ders anlatım modülleri ve denemeler, <a href="#cikmis">Çıkmış Sorular</a>da ÖSYM kitapçıkları vardır. Her gün <b>Günün Sorusu</b>nu çözünüz.'),
     satir('Öğretmenim', '<a href="#ogretmen">Öğretmen Köşesi</a> şifreyle açılır. Yazılı, BEP, proje ve konu testleri indirilir; ders notları sitede okunur.'),
     satir('İpucu', 'En üstteki <b>yükle</b> düğmesiyle site uygulama gibi açılır. Bütün dosyalar ücretsizdir, üyelik istenmez.'));
-  const d = el('details', 'rehber ana', el('summary', null, 'Site nasıl kullanılır?'), ol); d.open = n < 3;
+  const d = el('details', 'rehber ana', el('summary', null, 'Site nasıl kullanılır?'), ol); d.open = n < 1;
   d.addEventListener('toggle', () => { if(d.open) say('rehber/ana'); });
   return d;
+}
+
+// Duyurular: Günün Sorusu gibi kapalı gelir; oka dokununca en yakın üç duyuru aşağı doğru açılır.
+function duyuruKutusu(du, hepsi){
+  const b0 = bugun(), sirali = [...du.filter(x => x.tarih >= b0), ...du.filter(x => x.tarih < b0).reverse()], ilk = sirali[0];
+  const ozet = el('small', null, du.length + ' duyuru · ' + (ilk.tarih >= b0 ? 'Yaklaşan: ' : 'Son: ') + tarihYaz(ilk.tarih) + ' · ' + ilk.baslik);
+  const bas = el('button', 'gsb', el('b', null, 'Duyurular'), el('i', 'ok'), ozet); bas.type = 'button';
+  const kapat = el('button', 'kapat', 'Duyuruları kapat'); kapat.type = 'button';
+  const ic = el('div', null, el('div', 'dl', duyuruListesi(sirali.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])), kapat);
+  const kutu = el('section', 'gs dy', bas, el('div', 'gic', ic));
+  const ac = (a, kaydir) => { kutu.classList.toggle('acik', a); ic.inert = !a; bas.setAttribute('aria-expanded', a); if(a) say('duyuru/ac'); if(kaydir) kutu.scrollIntoView({block: 'start'}); };
+  bas.addEventListener('click', () => ac(!kutu.classList.contains('acik'))); kapat.addEventListener('click', () => ac(false, true)); ac(false);
+  return kutu;
 }
 
 function evCiz(){
@@ -441,15 +545,18 @@ function evCiz(){
   const du = duyurular(), hepsi = el('a', 'hepsi', 'Bütün duyurular (' + du.length + ')'); hepsi.href = '#duyuru';
   // Öğretmen olduğunu belirten ziyaretçide öğretmen satırı en üstte yer alır.
   const ogretmenler = el('div', 'genis2', sira('Öğretmenler', 'ogretmen', 'proje'), sira('İzleyiniz, deneyiniz', 'animasyon', 'video'));
+  // Sıra: önce bölüm kutuları (herkes hemen ulaşsın), sonra kapalı Günün Sorusu, haftanın konusu ve testler.
+  const ogr = rol() === 'ogretmen';
   $('ev').replaceChildren(
-    ...(rol() === 'ogretmen' ? [ogretmenler] : []),
-    anaRehber(),
-    gunluk ? gununSorusu() : Object.assign(el('div', 'gizli'), {id: 'gunun'}),
-    testKutusu(),
-    tanitimKutusu(),
+    ...(ogr ? [ogretmenler] : []),
     el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
-    ...(rol() === 'ogretmen' ? [] : [ogretmenler]),
-    ...(du.length ? [el('h2', null, 'Duyurular'), duyuruListesi(du.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])] : []),
+    gunluk ? gununSorusu() : Object.assign(el('div', 'gizli'), {id: 'gunun'}),
+    ...[buHafta()].filter(Boolean),
+    testKutusu(),
+    ...(ogr ? [] : [ogretmenler]),
+    tanitimKutusu(),
+    anaRehber(),
+    ...(du.length ? [duyuruKutusu(du, hepsi)] : []),
     el('h2', null, 'Son yüklenenler'), liste(son, true));
 }
 
@@ -579,7 +686,7 @@ function ciz(){
   $('uyari').textContent = goster ? du.metin : ''; $('uyari').classList.toggle('gizli', !goster);
 }
 window.addEventListener('hashchange', () => {
-  $('aranan').value = ''; ciz(); scrollTo(0, 0);
+  $('aranan').value = ''; ciz(); if(location.hash !== '#gunun-sorusu') scrollTo(0, 0);
   const k = bolumu();
   if(BOLUM[k]){ localStorage.setItem('sinif', k); }
 });
