@@ -418,7 +418,7 @@ function soruGovdesi(q, acik){
   const gor = yer => q.gorsel && q.gorsel.yer === yer ? Object.assign(el('img', 'gimg'), {src: q.gorsel.src, alt: q.gorsel.alt || '', loading: 'lazy'}) : null;
   const tab = q.tablo ? el('table', 'gtab', ...q.tablo.map(r => el('tr', null, ...r.map(c => el('td', null, c))))) : null;
   const g = el('div', 'gv', q.program ? el('p', 'pe', gsEtiket(q) + ' · ' + PROG_ACIK[q.program]) : null, ...[].concat(q.giris || []).map(t => el('p', null, t)), gor('giris'), tab, q.ara ? el('p', null, q.ara) : null, q.oncul ? el('ul', null, ...q.oncul.map(t => el('li', null, t))) : null, gor('oncul'), el('p', 'kk', q.kok), q.dipnot ? el('p', 'dn', q.dipnot) : null, sk, ac);
-  const onceki = localStorage.getItem('gs-' + q.tarih); if(onceki || acik) goster(onceki);
+  if(acik) goster();  // Önceki seçim gösterilmez: soru her açılışta sıfırdan çözülür.
   return g;
 }
 function gununSorusu(){
@@ -439,8 +439,8 @@ function gununSorusu(){
   const kutu = el('section', 'gs', bas, el('div', 'gic', ic));
   kutu.id = 'gunun-sorusu';
   let acik = -1;
-  const yaz = () => S.forEach((x, i) => { const c = localStorage.getItem('gs-' + x.q.tarih); x.d.textContent = acik === i ? 'Kapatmak için dokununuz' : c ? (c === x.q.cevap ? '✓ Doğru çözdünüz' : 'Çözdünüz, cevabı görünüz') : 'Açmak için dokununuz'; x.t.setAttribute('aria-expanded', acik === i); x.t.classList.toggle('sec', acik === i); });
-  const ac = (i, kaydir) => { acik = i; kutu.classList.toggle('acik', i >= 0); P.forEach((p, j) => p.classList.toggle('gizli', j !== i)); ic.inert = i < 0; yaz(); if(i >= 0) say(i ? 'gunun/dun-ac' : 'gunun/ac'); if(kaydir) kutu.scrollIntoView({behavior: i >= 0 ? 'smooth' : 'auto', block: 'start'}); };
+  const yaz = () => S.forEach((x, i) => { const c = localStorage.getItem('gs-' + x.q.tarih); x.d.textContent = acik === i ? 'Kapatmak için dokununuz' : c ? (c === x.q.cevap ? '✓ Doğru çözdünüz' : 'Tekrar deneyebilirsiniz') : 'Açmak için dokununuz'; x.t.setAttribute('aria-expanded', acik === i); x.t.classList.toggle('sec', acik === i); });
+  const ac = (i, kaydir) => { if(i >= 0){ const yeni = i ? soruGovdesi(qs[1]) : soruGovdesi(q); if(!i) yeni.append(P[0].querySelector('.alt')); yeni.addEventListener('click', e => { if(e.target.closest('.sk button')) setTimeout(yaz); }); P[i].replaceWith(yeni); P[i] = yeni; } acik = i; kutu.classList.toggle('acik', i >= 0); P.forEach((p, j) => p.classList.toggle('gizli', j !== i)); ic.inert = i < 0; yaz(); if(i >= 0) say(i ? 'gunun/dun-ac' : 'gunun/ac'); if(kaydir) kutu.scrollIntoView({behavior: i >= 0 ? 'smooth' : 'auto', block: 'start'}); };
   S.forEach((x, i) => x.t.addEventListener('click', () => ac(acik === i ? -1 : i)));
   kapat.addEventListener('click', () => ac(-1, true));
   P.forEach(p => p.addEventListener('click', e => { if(e.target.closest('.sk button')) setTimeout(yaz); }));
