@@ -773,7 +773,7 @@ document.addEventListener('click', e => {
 // Rol sorusu yalnız ana sayfada görünür.
 const rolGoster = () => $('rol').classList.toggle('gizli', rol() !== 'secmedi' || !!BOLUM[bolumu()]);
 if(SAYAC){
-  $('sayimNotu').textContent = ' Çerez kullanılmadan yalnız toplam giriş ve indirme sayısı tutulur.';
+  $('sayimNotu').textContent = ' Çerez kullanılmadan yalnız toplam giriş, indirme ve farklı cihaz sayısı tutulur.';
   window.addEventListener('hashchange', sayfaSay); sayfaSay(); say('giris/' + rol());
   if(rol() === 'secmedi'){
     Object.entries(ROLLER).forEach(([k, ad]) => {
@@ -875,5 +875,6 @@ if(BILDIRIM_APP_ID && 'Notification' in window && 'PushManager' in window && 'se
   if(acikMi()) servisiYukle().catch(() => {}); // abonelik kaydı güncel kalsın
 }
 </script>
+<script src="cihaz.js" defer></script>
 </body>
 </html>

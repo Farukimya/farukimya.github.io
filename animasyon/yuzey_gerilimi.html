@@ -16,5 +16,6 @@
 if(!(globalThis.crypto&&crypto.subtle))throw 0;const h=await crypto.subtle.digest('SHA-256',e.encode(v.t+m.querySelector('img').getAttribute('src')+m.querySelector('span').textContent)),k=await crypto.subtle.importKey('raw',h,'AES-GCM',false,['decrypt']);
 const d=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b(v.i)},k,b(v.d))));await m.querySelector('img').decode();const c=document.createElement('style');c.textContent=d.c;document.head.append(c);i.innerHTML=d.h;const s=document.createElement('script');s.textContent=d.j;document.body.append(s)}
 catch{i.textContent='Animasyon açılamadı. Lütfen farukimya.github.io adresinden açınız.'}})();</script>
+<script src="../cihaz.js" defer></script>
 </body>
 </html>
