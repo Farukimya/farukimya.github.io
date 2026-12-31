@@ -1,0 +1,5 @@
+FaruKimya (Faruk Akbulut) özgün içerik parmak izi kaydı
+Her satır: tarih · eser sahibindeki dosya listesinin SHA-256 kök parmak izi · dosya sayısı.
+Liste ve dosyalar yayımlanmaz; bu satırın commit tarihi, listedeki her dosyanın o tarihte eser sahibinde bulunduğunu gösterir.
+
+2026-12-31 e468cf772a3e5569d8ac52ba3bc20276e8f5d4b07cb05af965b80e6f671f00e0 4604 dosya

@@ -1,0 +1,8 @@
+# FaruKimya · farukimya.github.io
+# Bu sitedeki sorular, ders notları, modüller, animasyonlar ve görseller Faruk Akbulut'un (FaruKimya) özgün eseridir.
+# Yapay zekâ modeli eğitimi, veri seti oluşturma, toplu indirme ve içeriği başka bir yapay zekâya
+# yükleyip benzerini ürettirme amacıyla kullanılması izin verilmez (5846 sayılı FSEK).
+# AI training, dataset creation, scraping and reuse for generating derivative content are NOT permitted.
+User-Agent: *
+Disallow: /
+Disallow: *
