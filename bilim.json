@@ -1,0 +1,409 @@
+{
+ "tarih": [
+  {
+   "gun": "2026-12-28",
+   "tarih": "28 Aralık 1895",
+   "kim": "Wilhelm Röntgen",
+   "vurucu": "Karanlık bir odada, üstü kapalı bir tüp ve kendiliğinden parlayan bir ekran. Tıbbı değiştiren keşif böyle başladı.",
+   "soru": "X ışınlarının adındaki X nereden geliyor?",
+   "metin": [
+    "Kasım 1895'te Alman fizikçi Röntgen, karanlık laboratuvarında üzeri kapalı bir tüpten elektrik akımı geçiriyordu. Birden birkaç adım ötedeki tezgâhta zayıf bir ışıltı gördü. Bir kibrit yaktı: Parlayan, bir sonraki deneyde kullanacağı ekrandı.",
+    "Tüpün üzeri kapalı olduğuna göre ekrana ulaşan şey bilinen ışık olamazdı. Röntgen altı hafta boyunca bu ışınları inceledi. Eşinin elinin görüntüsünü aldığında kemikler ve yüzük açıkça seçiliyordu. Eşinin bu görüntü karşısında “Ölümümü gördüm!” dediği anlatılır. Röntgen çalışmasını 28 Aralık 1895'te yayımladı ve ne olduğunu bilmediği ışınlara, matematikteki bilinmeyen gibi X adını verdi.",
+    "Buluşunun patentini almadı, herkesin yararlanmasını istedi. 1901'de verilen ilk Nobel Fizik Ödülü'nün sahibi oldu ama topluluk önünde konuşmaktan çekindiği için ödül konuşmasını yapmadı.",
+    "Kimyada nerede karşımıza çıkıyor? X ışınları atomun yapısını anlamamızı sağladı. Moseley elementlerin atom numaralarını bu ışınlarla buldu, bugün kristallerdeki atomların yerleri de X ışınlarıyla belirleniyor."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Atom ve Periyodik Sistem"
+  },
+  {
+   "gun": "2027-01-04",
+   "tarih": "9 Ocak 1816",
+   "kim": "Humphry Davy",
+   "vurucu": "Madencilere ışık gerekiyordu ama ışık ateş, ateş de patlama demekti. Çözüm bir parça tel kafesti.",
+   "soru": "Maden lambasının alevi, çevresindeki yanıcı gazı neden tutuşturmadı?",
+   "metin": [
+    "1800'lerin başında kömür madenleri mum ve açık alevli lambalarla aydınlatılıyordu. Kömürün arasından sızan metan gazı havaya karışınca tek bir alev bütün galeriyi patlatabiliyordu. Madencilerin ışığa ihtiyacı vardı, ışık ise ateş demekti.",
+    "İngiliz kimyager Humphry Davy, patlamanın çok dar borulardan geçemediğini fark etti. Bunun üzerine lambanın alevini ince bir tel kafesle çevreledi. Gaz kafesten içeri girip alevi besliyor, fakat metal tel ısıyı hızla dağıttığı için alev dışarı çıkamıyordu. Lamba madende ilk kez 9 Ocak 1816'da Hebburn kömür ocağında denendi.",
+    "Hikâyenin bir de düşündürücü yanı var. 1835'te kurulan bir komisyon, lambaya güvenilerek tehlikeli olduğu için kapatılan ocakların yeniden açıldığını ve kazaların arttığını saptadı. Bir güvenlik aracı, dikkatin yerini tutmaz.",
+    "Kimyada nerede karşımıza çıkıyor? Bir tepkimenin başlaması için taneciklerin yeterli enerjiye sahip olması gerekir. Tel kafes ısıyı dağıtınca dışarıdaki gaz bu enerjiye ulaşamaz."
+   ],
+   "yol": "animasyon/tepkime_hizi.html",
+   "yolAd": "Tepkime hızı animasyonu"
+  },
+  {
+   "gun": "2027-01-11",
+   "tarih": "11 Ocak 1922",
+   "kim": "İnsülinin ilk kullanımı",
+   "vurucu": "14 yaşındaki Leonard ölümle karşı karşıyaydı. İlk iğne onu kurtarmadı, ikincisi kurtardı.",
+   "soru": "Aynı ilaç ilk denemede alerji yaptı, 12 gün sonra işe yaradı. Arada ne değişti?",
+   "metin": [
+    "1920'lerin başına kadar şeker hastalığına yakalanan çocuklar için bilinen etkili bir ilaç yoktu. Kanadalı hekim Frederick Banting, pankreasla ilgili bir yazı okuduktan sonra aklına gelen fikri Toronto Üniversitesinde denemek istedi. Kendisine yardımcı olarak genç öğrenci Charles Best verildi.",
+    "11 Ocak 1922'de hazırladıkları özüt, 14 yaşındaki Leonard Thompson'a verildi. Özüt çok kirliydi ve çocukta ağır bir alerji ortaya çıktı, tedavi durduruldu. Biyokimyacı James Collip 12 gün boyunca özütü saflaştırmaya çalıştı. 23 Ocak'ta verilen ikinci doz işe yaradı, belirgin bir yan etki de görülmedi.",
+    "İlaçta etkili olan madde iki denemede de aynıydı. Aradaki fark saflıktı.",
+    "1923'te Nobel Ödülü Banting ile Macleod'a verildi. Banting payının yarısını Best'e, Macleod da payının yarısını Collip'e verdi.",
+    "Kimyada nerede karşımıza çıkıyor? Bir karışımdaki maddeleri ayırmak için çoğu zaman çözünürlük farkından yararlanılır. İlaç üretiminin en önemli aşamalarından biri saflaştırmadır."
+   ],
+   "yol": "animasyon/cozunurluk.html",
+   "yolAd": "Çözünürlük animasyonu"
+  },
+  {
+   "gun": "2027-01-18",
+   "tarih": "20 Ocak 1775",
+   "kim": "André-Marie Ampère",
+   "vurucu": "Babası idam edildiğinde 18 yaşındaydı. Bugün adını her şarj aletinin üzerinde okuyorsunuz.",
+   "soru": "Elektrolizde akımı iki katına çıkarırsak aynı sürede toplanan metalin kütlesi nasıl değişir?",
+   "metin": [
+    "20 Ocak 1775'te Lyon'da doğan Ampère, okul yerine babasının zengin kitaplığında yetişti. Fransız Devrimi sırasında babası idam edildi, Ampère 18 yaşındaydı. Yıllar sonra adı, her gün kullandığımız bir birime verilecekti.",
+    "1820'de Danimarkalı Ørsted, elektrik akımının pusula iğnesini saptırdığını gösterdi. Ampère bu haberi duyar duymaz çalışmaya başladı ve elektrikle manyetizma arasındaki ilişkiyi matematikle açıkladı. Bugün akım şiddetinin birimi amperdir ve adı Eyfel Kulesi'nde yazılı 72 isim arasındadır.",
+    "Sorunun cevabı da onun birimiyle bulunur. Akımı iki katına çıkarırsak aynı sürede devreden geçen elektrik yükü iki katına çıkar. Katotta daha çok metal iyonu elektron alır ve toplanan metalin kütlesi iki katı olur.",
+    "Kimyada nerede karşımıza çıkıyor? Elektrolizde, metal kaplamada ve pillerde. Bir telefon şarj aletinin üzerinde yazan “2 A” ifadesi de Ampère'in adıdır."
+   ],
+   "yol": "animasyon/elektroliz.html",
+   "yolAd": "Elektroliz animasyonu"
+  },
+  {
+   "gun": "2027-01-25",
+   "tarih": "25 Ocak 1627",
+   "kim": "Robert Boyle · 400. doğum yılı",
+   "vurucu": "400 yıl önce doğdu. Yasası hâlâ şırınganızda, balonunuzda, ciğerinizde çalışıyor.",
+   "soru": "Denizin dibinden yükselen hava kabarcığı neden büyür?",
+   "metin": [
+    "Robert Boyle 25 Ocak 1627'de İrlanda'da, soylu bir ailenin on dördüncü çocuğu olarak doğdu. 400 yıl önce doğan bu merakı bitmeyen adam, havanın bir yay gibi davrandığını düşünüyordu: Bastırınca sıkışıyor, bırakınca genişliyordu.",
+    "Boyle, yardımcısı Robert Hooke ile birlikte 1659'da gelişmiş bir hava pompası yaptı ve havanın özelliklerini deneylerle inceledi. Vardığı sonuç bugün onun adıyla anılıyor: Sıcaklık ve gaz miktarı değişmezse basınç ile hacmin çarpımı sabit kalır.",
+    "Denizdeki kabarcık da bu yasaya uyar. Yüzeye yaklaştıkça üzerindeki su azalır, basınç düşer ve kabarcık büyür.",
+    "Boyle 1661'de yayımladığı Kuşkucu Kimyager adlı kitabında maddenin yalnız birkaç temel ögeden oluştuğu görüşünü eleştirdi, karışım ile bileşiği birbirinden ayırdı. Ayrıca gelecekte yapılmasını istediği 24 buluşluk bir liste hazırlamıştı. Batmayan gemi de bu listedeydi.",
+    "Kimyada nerede karşımıza çıkıyor? Şırıngada, dalgıcın akciğerinde ve gaz problemlerinde."
+   ],
+   "yol": "animasyon/gaz_yasalari.html",
+   "yolAd": "Gaz yasaları animasyonu"
+  },
+  {
+   "gun": "2027-02-01",
+   "tarih": "6 Şubat 1804",
+   "kim": "Joseph Priestley",
+   "vurucu": "Oksijeni elde etti ama ne bulduğunu anlayamadı. Düşünceleri yüzünden evini yaktılar.",
+   "soru": "Sönmek üzere olan mumu yeniden parlatan gaz hangisidir?",
+   "metin": [
+    "İngiliz din adamı Joseph Priestley boş zamanlarında gazlarla uğraşıyordu. 1767'de suya karbondioksit karıştırarak sodayı bulmuştu. 1774'te ise büyük bir mercekle Güneş ışığını kırmızı bir tozun üzerine odakladı ve çıkan gazı topladı.",
+    "Kırmızı toz cıva oksitti. Isınınca cıvaya ve renksiz bir gaza ayrışmıştı. Bu gazda yanma çok daha canlıydı, kapalı kaptaki fareler de sıradan havaya göre daha uzun süre yaşıyordu. Priestley oksijeni elde etmişti fakat ne bulduğunu tam olarak anlayamadı. Eski yanma kuramına bağlı kaldı, gaza “oksijen” adını Lavoisier verdi.",
+    "Siyasi görüşleri yüzünden hayatı da zorlaştı. 1791'de öfkeli bir kalabalık evini yaktı. Amerika'ya göç etti ve 6 Şubat 1804'te orada öldü.",
+    "Kimyada nerede karşımıza çıkıyor? Cıva oksidin ısıtılması ayrışma tepkimesidir: 2HgO → 2Hg + O₂. Priestley'nin öyküsü, gözlemin tek başına yetmediğini, doğru açıklamanın da gerektiğini gösterir."
+   ],
+   "yol": "coz.html#10-tepkime-turleri",
+   "yolAd": "Kimyasal tepkime türleri testi"
+  },
+  {
+   "gun": "2027-02-08",
+   "tarih": "8 Şubat 1834",
+   "kim": "Dmitri Mendeleyev",
+   "vurucu": "Henüz kimsenin görmediği elementlerin özelliklerini yazdı. İnanmayanlar oldu, elementler bulununca sustular.",
+   "soru": "Henüz keşfedilmemiş bir elementin özellikleri önceden yazılabilir mi?",
+   "metin": [
+    "8 Şubat 1834'te Sibirya'da doğan Mendeleyev'in annesi, oğlunu üniversitede okutabilmek için onu 1849'da Moskova'ya götürdü. Moskova Üniversitesi kabul etmeyince yola devam ettiler, Mendeleyev Petersburg'da okuyabildi.",
+    "Yıllar sonra elementleri sıralarken alışılmadık bir şey yaptı. Benzer özellikteki elementler alt alta gelsin diye bazı yerleri boş bıraktı. “Burada henüz bulunmamış bir element var.” diyordu. Üstelik bu elementlerin kütlesini, yoğunluğunu ve bileşiklerini de yazdı.",
+    "Kimileri bu tahminleri ciddiye almadı. 1875'te galyum bulundu, ardından skandiyum ve germanyum geldi. Özellikleri tahminlere çok yakındı. Tablo yalnız bilineni sıralamıyor, bilinmeyeni de haber veriyordu.",
+    "Mendeleyev 1906'da Nobel Ödülü'nü bir oy farkla kaçırdı. Yine de 101 numaralı element onun adını taşıyor: mendelevyum (Md).",
+    "Kimyada nerede karşımıza çıkıyor? Aynı gruptaki elementlerin benzer özellik göstermesinde. Bir elementin yerini biliyorsak nasıl davranacağını da tahmin edebiliriz."
+   ],
+   "yol": "animasyon/periyodik_ozellikler.html",
+   "yolAd": "Periyodik özellikler animasyonu"
+  },
+  {
+   "gun": "2027-02-15",
+   "tarih": "8. yüzyıl",
+   "kim": "Câbir bin Hayyân",
+   "vurucu": "Adı bin iki yüz yıldır anılıyor. Sırrı altın değil, denemeden inanmamaktı.",
+   "soru": "Deniz suyundan içme suyu nasıl elde edilir?",
+   "metin": [
+    "Câbir bin Hayyân'ın hangi gün doğduğunu bilmiyoruz. Bildiğimiz, 8. yüzyılda yaşadığı ve kimyanın öncülerinden sayıldığıdır. Onu ayıran özelliği, okuduğuna değil denediğine güvenmesiydi.",
+    "Eserlerinde, yalnız deneyip gözlediği şeylerin özelliklerini yazdığını söyler. Maddelerin yapısını ölçü ve oranla açıklamaya çalışması, kimyada miktarın önemini erkenden sezdiğini gösterir. Bu düşüncesine mîzan, yani denge adını verdi.",
+    "Adına yazılmış yüzlerce eser vardır. Tarihçiler bunların bir bölümünün sonraki öğrencilerine ait olabileceğini söyler, Fuat Sezgin ise eserlerin o döneme ait olduğunu savunur. Bilim tarihinde de her iddia kanıt ister.",
+    "Ona atfedilen eserlerde damıtma da anlatılır. Deniz suyu kaynatılınca su buharlaşır, tuz kapta kalır. Buhar soğutulunca yeniden suya dönüşür. İçme suyu böyle elde edilir.",
+    "Kimyada nerede karşımıza çıkıyor? Damıtma ve kristallendirme bugün de karışımları ayırmak için kullandığımız yöntemlerdir."
+   ],
+   "yol": "#9",
+   "yolAd": "9. sınıf sayfası"
+  },
+  {
+   "gun": "2027-02-22",
+   "tarih": "28 Şubat 1901",
+   "kim": "Linus Pauling",
+   "vurucu": "Liseden diplomasız ayrıldı. İki Nobel'i kimseyle paylaşmadan alan tek insan oldu.",
+   "soru": "İki atom arasındaki bağ elektronlarını hangi atom daha çok çeker?",
+   "metin": [
+    "28 Şubat 1901'de doğan Pauling'in kimya merakı bir arkadaşının deney setiyle başladı. Lisede eksik kalan iki tarih dersini aynı anda almasına izin verilmeyince okuldan diplomasız ayrıldı. Okulu ona fahri diplomasını 45 yıl sonra verdi.",
+    "Pauling, atomların birbirine nasıl bağlandığını anlamak istiyordu. 1932'de elementlerin bağ elektronlarını çekme gücünü sayılarla gösteren elektronegatiflik ölçeğini yayımladı. Bağ elektronlarını elektronegatifliği büyük olan atom daha çok çeker. Ölçeğin zirvesinde flor vardır.",
+    "Kimyasal Bağın Doğası adlı kitabı uzun yıllar bu konunun başvuru kitabı oldu. 1954'te Nobel Kimya Ödülü'nü aldı. 1958'de nükleer denemelerin durdurulması için 11 021 bilim insanının imzasını topladı ve 1962 Nobel Barış Ödülü de ona verildi. İki Nobel Ödülü'nü de kimseyle paylaşmadan alan tek kişidir.",
+    "Kimyada nerede karşımıza çıkıyor? Bir bağın polar olup olmadığına karar verirken elektronegatiflik farkından yararlanırız."
+   ],
+   "yol": "animasyon/bag_turleri.html",
+   "yolAd": "Bağ türleri animasyonu"
+  },
+  {
+   "gun": "2027-03-01",
+   "tarih": "6 Mart 1869",
+   "kim": "Periyodik tablonun sunuluşu",
+   "vurucu": "Altmıştan fazla element vardı, düzen yoktu. Bir kimyager boşluk bırakarak düzeni buldu.",
+   "soru": "Periyodik tablo ilk kez hangi özelliğe göre sıralandı?",
+   "metin": [
+    "1860'larda kimyacılar altmıştan fazla element tanıyordu fakat ortada bir düzen yoktu. Her element ayrı bir bilgi, ayrı bir ezberdi. 6 Mart 1869'da Rus Kimya Derneğinde okunan bir çalışma bu dağınıklığı bitirdi.",
+    "Çalışma Mendeleyev'e aitti. Elementleri atom kütlelerine göre sıraladığında benzer özelliklerin belirli aralıklarla tekrar ettiğini görmüştü. “Periyodik” sözcüğü de bu düzenli tekrarı anlatır. Mendeleyev'in, tabloyu rüyasında gördüğünü söylediği anlatılır, fakat bu rüyanın arkasında yıllar süren çalışma vardı.",
+    "Kütleye göre sıralama birkaç yerde sorun çıkarıyordu. Bazı elementler benzemedikleri grupta kalıyordu. Çözümü 1913'te Henry Moseley buldu: Doğru sıralama atom numarasına, yani proton sayısına göre yapılmalıydı.",
+    "Kimyada nerede karşımıza çıkıyor? Bugünkü tabloda soldan sağa atom numarası birer birer artar. Atom yarıçapı ve iyonlaşma enerjisi gibi özellikler de bu düzene göre değişir."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Atom ve Periyodik Sistem"
+  },
+  {
+   "gun": "2027-03-08",
+   "tarih": "8 Mart Dünya Kadınlar Günü",
+   "kim": "Marie Curie",
+   "vurucu": "Üniversite onu kadın olduğu için almadı. Nobel'i iki ayrı bilim dalında kazandı.",
+   "soru": "İki farklı bilim dalında Nobel Ödülü alan ilk insan kimdir?",
+   "metin": [
+    "Varşova'da doğan Marie, kadın olduğu için üniversiteye alınmadı. Kadınları da kabul eden ve gizlice ders veren Uçan Üniversite'ye gitti, sonra Paris'e geçti. Çalıştığı yer ise yağmuru bile geçiren eski bir barakaydı.",
+    "Eşi Pierre ile birlikte tonlarca uranyum cevherini işledi. 1898'de iki yeni elementi duyurdular: polonyum ve radyum. Bir ton cevherden elde edilen radyum bileşiği, gramın yalnız onda biri kadardı. Radyoaktivite sözcüğünü de bilime Curie'ler kazandırdı.",
+    "1903'te fizik, 1911'de kimya alanında Nobel Ödülü alarak iki farklı bilim dalında ödül kazanan ilk insan oldu. Birinci Dünya Savaşı'nda gezici röntgen araçları kurdu. Bu araçlarla yaklaşık bir milyon yaralının muayene edildiği tahmin ediliyor.",
+    "Radyasyonun zararı o yıllarda bilinmiyordu. 1934'te büyük olasılıkla bu yüzden yakalandığı kan hastalığından öldü.",
+    "Kimyada nerede karşımıza çıkıyor? Polonyumun adı Polonya'dan gelir. 96 numaralı element küriyum ise Curie'lerin adını taşır."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Atom ve Periyodik Sistem"
+  },
+  {
+   "gun": "2027-03-15",
+   "tarih": "20 Mart 1800",
+   "kim": "Alessandro Volta",
+   "vurucu": "İlk pilin öyküsü, ölü bir kurbağanın kasılan bacağıyla başlar.",
+   "soru": "İki farklı metal ve tuzlu suyla ıslatılmış bir bezle elektrik üretilebilir mi?",
+   "metin": [
+    "Her şey bir kurbağa bacağıyla başladı. İtalyan hekim Galvani, iki farklı metalle dokunduğu ölü kurbağa bacağının kasıldığını görmüş ve elektriğin hayvandan geldiğini düşünmüştü. Arkadaşı Volta aynı fikirde değildi.",
+    "Volta'ya göre bacak yalnız akımı iletiyordu, asıl kaynak iki farklı metaldi. Bunu göstermek için kurbağayı aradan çıkardı ve yerine tuzlu suyla ıslatılmış kâğıt yerleştirdi. Sonra çinko ve bakır diskleri üst üste dizdi, aralarına tuzlu suyla ıslatılmış bez koydu. Akım yine oluştu. İlk pili 20 Mart 1800 tarihli mektubuyla duyurdu.",
+    "Pilini Paris'te Napolyon'un önünde de çalıştırdı, 1810'da ona kont unvanı verildi. Gerilim birimi volt da adını Volta'dan alır.",
+    "Bu pil sayesinde birkaç yıl içinde elektroliz deneyleri yapıldı ve yeni elementler bulundu.",
+    "Kimyada nerede karşımıza çıkıyor? Pillerde elektronlar, elektron vermeye daha yatkın olan metalden diğerine akar. Çinko-bakır pilinde çinko elektron verir, bakır iyonları elektron alır."
+   ],
+   "yol": "animasyon/cinko_bakir_pili.html",
+   "yolAd": "Çinko-bakır pili animasyonu"
+  },
+  {
+   "gun": "2027-03-22",
+   "tarih": "22 Mart Dünya Su Günü",
+   "kim": "Henry Cavendish",
+   "vurucu": "İnsanlarla konuşmamak için not yazardı. Ama iki bin yıllık bir yanlışı o düzeltti.",
+   "soru": "Hidrojen gazı yanınca hangi madde oluşur?",
+   "metin": [
+    "İki bin yıl boyunca suyun bir element olduğuna inanıldı. Bu inancı sarsan kişi, konuşmaktan hiç hoşlanmayan bir İngiliz'di. Henry Cavendish öyle çekingendi ki evindeki kadın çalışanlara isteklerini notla iletirdi.",
+    "1766'da asitle metalin tepkimesinden çıkan hafif gazı ayrıntılı olarak inceledi ve ona “yanıcı hava” dedi. Bu gaz hidrojendi. 1784'te yayımladığı deneylerde hidrojen yanınca su oluştuğunu gösterdi. Demek ki su, daha basit maddelerden oluşan bir bileşikti.",
+    "Cavendish havayı incelerken tepkime vermeyen küçücük bir gaz kabarcığının kaldığını da not etti. Bu kabarcığın argon olduğu ancak yüz yıl kadar sonra anlaşıldı.",
+    "Pek çok buluşunu yayımlamadı, sonradan notlarında ortaya çıktı.",
+    "Kimyada nerede karşımıza çıkıyor? 2H₂ + O₂ → 2H₂O. Hidrojen ile oksijen her zaman aynı oranda birleşir. Biri fazlaysa artar, diğeri tepkimeyi sınırlar."
+   ],
+   "yol": "animasyon/sinirlayici_bilesen.html",
+   "yolAd": "Sınırlayıcı bileşen animasyonu"
+  },
+  {
+   "gun": "2027-03-29",
+   "tarih": "Mart 1811",
+   "kim": "Robert Bunsen",
+   "vurucu": "Patlamada bir gözünü kaybetti. Yine de kimsenin görmediği iki elementi buldu.",
+   "soru": "Yeni bir element, alevin yaydığı ışıktan bulunabilir mi?",
+   "metin": [
+    "Okul laboratuvarındaki Bunsen beki adını ondan alır. Fakat Alman kimyager Robert Bunsen'in hayatı pek de sakin geçmedi. Gençliğinde arsenik bileşikleriyle çalışırken bir patlamada sağ gözünü kaybetti, zehirlenmeden de zor kurtuldu.",
+    "1855'te teknisyen Peter Desaga ile birlikte neredeyse renksiz ve çok sıcak yanan bir bek geliştirdi. Alevin kendi rengi olmayınca, ısıtılan maddenin verdiği renk açıkça görülüyordu. Bunsen ve fizikçi Kirchhoff bu ışığı prizmadan geçirdi. Her elementin kendine özgü çizgileri vardı, tıpkı bir parmak izi gibi.",
+    "Bilinmeyen çizgiler ise yeni element demekti. Bu yolla 1860'ta sezyumu, 1861'de rubidyumu buldular.",
+    "Bunsen, ilke olarak hiçbir buluşunun patentini almadı. Doğum günü kayıtlarda 30 Mart 1811 yazar, kendisi ise ileri yaşlarında 31 Mart'ta kutlardı.",
+    "Kimyada nerede karşımıza çıkıyor? Alev deneyinde sodyumun sarı, bakırın yeşil renk vermesinin nedeni, elektronların enerji düzeyleri arasında geçiş yapmasıdır."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Atom ve Periyodik Sistem"
+  },
+  {
+   "gun": "2027-04-05",
+   "tarih": "6 Nisan 1938",
+   "kim": "Teflonun keşfi",
+   "vurucu": "Tüp doluydu ama içinden hiçbir şey çıkmıyordu. Testereyi aldılar.",
+   "soru": "Tüpte gaz olması gerekiyor ama vana açılınca hiçbir şey çıkmıyor. Gaz nereye gitti?",
+   "metin": [
+    "6 Nisan 1938 sabahı Amerikalı kimyager Roy Plunkett ve yardımcısı Jack Rebok, buzdolapları için yeni bir soğutucu gaz üretmeye çalışıyordu. Gaz tüpünün vanasını açtılar, hiçbir şey çıkmadı. Oysa tüpün ağırlığı boş olmadığını gösteriyordu.",
+    "Tüpü atmak yerine kestiler. İçi beyaz, mum gibi kaygan bir katıyla kaplıydı. Küçük gaz molekülleri (C₂F₄) tüpün içinde birbirine bağlanmış, uzun zincirler oluşturmuştu. Yeni madde neredeyse hiçbir kimyasalla tepkime vermiyor, hiçbir şeye yapışmıyordu.",
+    "Malzeme önce İkinci Dünya Savaşı'nda, aşındırıcı uranyum gazını taşıyan boruların vana ve contalarında kullanıldı. Teflon markası 1945'te tescillendi. Mutfağa girişi ise bir Fransız ailesi sayesinde oldu: Marc Grégoire bu maddeyi olta takımında kullanıyordu, eşi Colette tavalarında denemesini istedi.",
+    "Kimyada nerede karşımıza çıkıyor? Küçük moleküllerin (monomer) birleşip büyük moleküller (polimer) oluşturmasına polimerleşme denir. Plastik poşet de aynı yolla üretilir."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Kimya Her Yerde"
+  },
+  {
+   "gun": "2027-04-12",
+   "tarih": "865 - 925",
+   "kim": "Ebû Bekir er-Râzî",
+   "vurucu": "Simyacılar sır saklarken o tarif yazdı. Laboratuvar kitabının atası bin yıl önce böyle doğdu.",
+   "soru": "Yüzlerce maddeyi tanımaya nereden başlarsınız?",
+   "metin": [
+    "Bugünkü Tahran yakınlarındaki Rey şehrinde doğan Râzî hem hekim hem kimyacıydı. Bağdat ve Rey'de hastane yönetti. Çiçek ile kızamığın iki ayrı hastalık olduğunu açıkça anlatan ilk hekimlerdendi.",
+    "Kimyada da aynı yolu izledi: önce gözle, sonra ayır. O dönemde madde bilgisi çoğunlukla sembollerle ve gizli bir dille yazılıyordu. Râzî ise Sırlar Kitabı'nda (Kitâbü'l-Esrâr) maddeleri özelliklerine göre gruplandırdı, mineralleri de altı sınıfa ayırdı. Kullandığı imbikleri, potaları, şişeleri ve yaptığı işlemleri tek tek anlattı. Başka biri kitabı okuyup aynı deneyi yapabilirdi.",
+    "Hastane kurulacak yeri seçmek için şehrin farklı yerlerine et astırdığı, etin en geç bozulduğu yeri seçtiği anlatılır. Bu öykünün doğruluğu kesin değildir, ancak onun denemeye verdiği önemi güzel anlatır.",
+    "Ömrünün son yıllarında görme yetisini kaybetti.",
+    "Kimyada nerede karşımıza çıkıyor? Maddeleri element, bileşik, karışım ya da asit, baz, tuz diye gruplandırırken biz de sınıflandırma yaparız."
+   ],
+   "yol": "#9",
+   "yolAd": "9. sınıf sayfası"
+  },
+  {
+   "gun": "2027-04-19",
+   "tarih": "19 Nisan 1912",
+   "kim": "Glenn Seaborg",
+   "vurucu": "Mektubunuzu yalnız element adlarıyla adresleseniz ona ulaşırdı.",
+   "soru": "Bir bilim insanının adı, kendisi hayattayken bir elemente verilebilir mi?",
+   "metin": [
+    "Bir elemente bilim insanının adı verilecekse bu genellikle ölümünden sonra yapılır. 19 Nisan 1912'de doğan Amerikalı kimyager Glenn Seaborg bu konuda bir ilki yaşadı.",
+    "Seaborg, aralarında plütonyum, amerikyum ve küriyumun da bulunduğu on elementin keşfinde yer aldı. Bu elementlerin çoğu doğada hazır bulunmaz, laboratuvarda çekirdek tepkimeleriyle elde edilir. 106 numaralı elemente seaborgiyum (Sg) adı verildiğinde kendisi hayattaydı.",
+    "Bir dergi, Seaborg'a yalnız element adları yazılarak mektup gönderilebileceğini şöyle anlatmıştı: seaborgiyum, lavrensiyum, berkelyum, kaliforniyum, amerikyum. Yani adı, çalıştığı laboratuvar, şehri, eyaleti ve ülkesi.",
+    "Tablonun görünümünü de değiştirdi. Aktinitlerin, lantanitlerin altında ayrı bir sıra olması gerektiğini o önerdi.",
+    "Kimyada nerede karşımıza çıkıyor? Periyodik tablonun altındaki iki ayrı satır lantanitler ve aktinitlerdir. Bunlar f bloğu elementleridir."
+   ],
+   "yol": "animasyon/periyodik_ozellikler.html",
+   "yolAd": "Periyodik özellikler animasyonu"
+  },
+  {
+   "gun": "2027-04-26",
+   "tarih": "30 Nisan 1897",
+   "kim": "J. J. Thomson",
+   "vurucu": "Atom için “bölünemez” deniyordu. Thomson, içinden bin kat daha hafif bir parçacık çıkardı.",
+   "soru": "Atomdan daha küçük bir parçacığın varlığı nasıl anlaşıldı?",
+   "metin": [
+    "19. yüzyılın sonunda atom, maddenin bölünemeyen en küçük parçası kabul ediliyordu. Havası boşaltılmış tüplerde görülen gizemli katot ışınları ise bir bilmeceydi. Bunlar ışık mıydı, yoksa tanecik mi?",
+    "İngiliz fizikçi Thomson ışınları elektrik ve manyetik alandan geçirdi. Işınlar pozitif levhaya doğru saptı. Demek ki negatif yüklü taneciklerden oluşuyorlardı. Sapma miktarından yaptığı hesap daha da şaşırtıcıydı: Bu tanecikler hidrojen atomundan bin kattan fazla hafifti. Üstelik hangi metali kullanırsa kullansın aynı tanecikler çıkıyordu.",
+    "Sonucu 30 Nisan 1897'de duyurdu ve onlara “korpüskül” dedi. Biz bugün elektron diyoruz. Atom artık bölünemez değildi.",
+    "Thomson'ın yedi öğrencisi Nobel Ödülü aldı. Oğlu George da 1937'de aynı ödülü paylaştı.",
+    "Kimyada nerede karşımıza çıkıyor? Thomson'ın modelinde elektronlar, pozitif yüklü bir küre içinde üzümlü kekteki üzümler gibi dağılmıştır. Öğrencisi Rutherford, pozitif yükün çekirdekte toplandığını göstererek bu modeli değiştirdi."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT modülleri: Atom ve Periyodik Sistem"
+  },
+  {
+   "gun": "2027-05-03",
+   "tarih": "8 Mayıs 1794",
+   "kim": "Antoine Lavoisier",
+   "vurucu": "Herkes küle bakıyordu, o teraziye baktı. Kimyayı bir terazi değiştirdi.",
+   "soru": "Kâğıt yanınca geriye çok az kül kalır. Kütle kayboldu mu?",
+   "metin": [
+    "Bir kâğıdı yaktığımızda geriye hafif bir kül kalır. Yüzyıllar boyunca insanlar yanan maddenin bir kısmının yok olduğunu düşündü. Fransız kimyager Lavoisier ise işe terazisiyle başladı.",
+    "Tepkimeleri kapalı cam kaplarda gerçekleştirdi, önceki ve sonraki kütleyi dikkatle ölçtü. Hiçbir şey dışarı çıkamayınca toplam kütle değişmiyordu. Kâğıdın kaybolduğunu sandığımız kısmı, karbondioksit ve su buharı olarak havaya karışmıştı. Bunu 1789'da yayımladığı ders kitabında açıkça yazdı.",
+    "Eşi Marie-Anne laboratuvarda onunla çalıştı, İngilizce makaleleri çevirdi ve deney araçlarının çizimlerini yaptı. Bugün o deneyleri ayrıntısıyla bilmemizde onun büyük payı vardır.",
+    "Lavoisier, Fransız Devrimi sırasında 8 Mayıs 1794'te idam edildi.",
+    "Kimyada nerede karşımıza çıkıyor? Kimyasal tepkimelerde atomların türü ve sayısı değişmez. Denklem denkleştirirken yaptığımız iş, aslında Lavoisier'nin terazisini kâğıt üzerinde dengelemektir."
+   ],
+   "yol": "#10",
+   "yolAd": "10. sınıf sayfası"
+  },
+  {
+   "gun": "2027-05-10",
+   "tarih": "12 Mayıs 1910",
+   "kim": "Dorothy Hodgkin",
+   "vurucu": "Elleri ağrıyordu, molekülleri göremiyordu. Bir molekülün peşinden 35 yıl gitti.",
+   "soru": "Gözle görülemeyen bir molekülün şekli nasıl bulunur?",
+   "metin": [
+    "Bir molekül, en güçlü ışık mikroskobuyla bile görülemeyecek kadar küçüktür. 12 Mayıs 1910'da doğan İngiliz kimyager Dorothy Hodgkin ise kristallere daha on yaşındayken hayran olmuştu ve moleküllerin içini görmenin bir yolunu arıyordu.",
+    "Yöntemi, bir kristale X ışını göndermekti. Işınlar atomlara çarpınca belirli yönlere dağılıyor ve film üzerinde noktalardan oluşan bir desen bırakıyordu. Hodgkin bu desenden atomların yerini hesapladı. Penisilinin ve B12 vitamininin yapısını böyle buldu, 1964'te Nobel Kimya Ödülü'nü aldı.",
+    "24 yaşında romatizmal eklem hastalığına yakalandı, elleri ağrıyor ve şişiyordu. Yine de vazgeçmedi. 1934'te başladığı insülin çalışmasını 35 yıl sonra, 1969'da tamamladı.",
+    "Kimyada nerede karşımıza çıkıyor? Bir maddenin özelliğini yalnız formülü değil, atomların uzaydaki dizilişi de belirler. Suyun polar, karbondioksidin apolar olması molekül şekliyle ilgilidir."
+   ],
+   "yol": "animasyon/molekul_sekli.html",
+   "yolAd": "Molekül şekli animasyonu"
+  },
+  {
+   "gun": "2027-05-17",
+   "tarih": "20 Mayıs 1875",
+   "kim": "Metre Sözleşmesi",
+   "vurucu": "Dünyanın kilogramı bir kasada saklanıyordu. Bir gün değiştiği fark edildi.",
+   "soru": "1 kilogram dünyanın her yerinde neden aynıdır?",
+   "metin": [
+    "Bir zamanlar her ülkenin, hatta her şehrin kendi ölçüsü vardı. Bir kimyacının yazdığı miktarı başka ülkedeki meslektaşı doğru anlayamıyordu. 20 Mayıs 1875'te 17 ülke bu karışıklığa son vermek için Paris'te bir araya geldi. İmzalayanlar arasında Osmanlı Devleti de vardı.",
+    "Kilogram önce 1 litre suyun kütlesi olarak tanımlanmıştı. 1889'dan sonra platin ve iridyumdan yapılmış küçük bir silindir ölçü kabul edildi, dünyadaki bütün teraziler ona göre ayarlandı.",
+    "Zamanla bir sorun ortaya çıktı. Silindirin kütlesi ile kopyalarının kütlesi arasında yaklaşık 50 mikrogram fark oluşmuştu. Dünyanın kilogramı değişiyor olabilir miydi? 2019'da kilogram bir cisme göre değil, doğanın değişmeyen bir sabitine, Planck sabitine göre yeniden tanımlandı.",
+    "Kimyada nerede karşımıza çıkıyor? Mol de 2019'da yeniden tanımlandı: 1 mol, 6,02214076 × 10²³ tanecik içerir. Ortak birimler sayesinde bir deney dünyanın her yerinde tekrarlanabilir."
+   ],
+   "yol": "#10",
+   "yolAd": "10. sınıf sayfası"
+  },
+  {
+   "gun": "2027-05-24",
+   "tarih": "29 Mayıs 1829",
+   "kim": "Humphry Davy",
+   "vurucu": "Her yerde vardı ama kimse görmemişti. Sodyumu ortaya çıkaran şey yeni icat edilen pildi.",
+   "soru": "Sodyum bu kadar yaygınken neden doğada metal hâlinde bulunmaz?",
+   "metin": [
+    "Sofra tuzunda, deniz suyunda, kayalarda sodyum vardır. Buna karşın 1807'ye kadar kimse sodyum metalini görmemişti. Çünkü sodyum elektronunu kolayca verir ve doğada yalnız bileşikleri hâlinde bulunur.",
+    "Kimyagerler sodyumu bileşiğinden ısıtarak ayıramıyordu. Davy, Volta'nın yeni pilini kullanmayı düşündü. 1807'de erimiş potasyum hidroksitten elektrik akımı geçirip potasyumu, ardından erimiş sodyum hidroksitten sodyumu elde etti. İki metal de suyla şiddetli tepkime veriyordu.",
+    "Davy aynı zamanda çok sevilen bir konuşmacıydı, halka açık derslerine büyük kalabalıklar gelirdi. 1799'da diazot monoksidi (N₂O) kendi üzerinde denemiş, güldürdüğünü görünce ona “güldürücü gaz” demiş ve ameliyatlarda ağrıyı azaltabileceğini yazmıştı. 1812'de bir patlamada yaralandı, sonrasında yanına genç Michael Faraday'ı aldı. 29 Mayıs 1829'da öldü.",
+    "Kimyada nerede karşımıza çıkıyor? Sodyum bugün de elektrolizle üretilir. Günümüzde erimiş sodyum klorür kullanılır: katotta sodyum, anotta klor gazı oluşur."
+   ],
+   "yol": "animasyon/elektroliz.html",
+   "yolAd": "Elektroliz animasyonu"
+  },
+  {
+   "gun": "2027-05-31",
+   "tarih": "4 Haziran 1783",
+   "kim": "Montgolfier kardeşler",
+   "vurucu": "İlk hava yolcuları bir koyun, bir ördek ve bir horozdu.",
+   "soru": "Sıcak hava balonu neden yükselir?",
+   "metin": [
+    "Fransa'da kâğıt fabrikası olan bir ailenin iki oğlu, Joseph ve Étienne, ateşin üzerindeki dumanın yükselişini merak ediyordu. Joseph dumanın içinde özel bir gaz olduğunu düşünüyordu. Yanılıyordu ama balon yine de uçtu.",
+    "4 Haziran 1783'te Annonay'da halkın önünde yaklaşık 790 metreküplük bir balonu havalandırdılar. Balon 10 dakikada 2 kilometre yol aldı. 19 Eylül'de Versailles'da bu kez yolcular vardı: bir koyun, bir ördek ve bir horoz. İnsanların serbest uçuşu 21 Kasım 1783'te gerçekleşti.",
+    "Yükselmenin nedeni özel bir gaz değil, sıcak havaydı. Hava ısınınca genleşir, bir kısmı balonun açık ağzından dışarı çıkar. Aynı hacimde daha az hava kalır ve balonun içindeki yoğunluk azalır. Dışarıdaki soğuk hava daha yoğun olduğu için balonu yukarı iter.",
+    "Kimyada nerede karşımıza çıkıyor? Sabit basınçta gazın hacmi mutlak sıcaklıkla doğru orantılıdır. Bu ilişkiyi Charles yasası olarak öğreniyoruz."
+   ],
+   "yol": "animasyon/gaz_yasalari.html",
+   "yolAd": "Gaz yasaları animasyonu"
+  },
+  {
+   "gun": "2027-06-07",
+   "tarih": "13 Haziran 1831",
+   "kim": "James Clerk Maxwell",
+   "vurucu": "Okulda ona “Şaşkın” dediler. Einstein onun omuzlarında durduğunu söyledi.",
+   "soru": "Aynı kaptaki gaz moleküllerinin hepsi aynı hızla mı hareket eder?",
+   "metin": [
+    "13 Haziran 1831'de Edinburgh'da doğan Maxwell, üç yaşındayken hareket eden, parlayan, ses çıkaran her şey için aynı soruyu sorardı: “Bu nasıl çalışıyor?” Okulda arkadaşları ona “Şaşkın” diye lakap taktı. İlk bilimsel makalesini 14 yaşında yazdı.",
+    "Maxwell bir kaptaki gaz moleküllerini düşündü. Sayıları o kadar çoktur ki tek tek izlenemezler. O da istatistikten yararlandı ve moleküllerin hepsinin aynı hızda olmadığını, kimisinin yavaş, kimisinin çok hızlı hareket ettiğini, hızların belirli bir eğriye göre dağıldığını gösterdi.",
+    "Satürn'ün halkalarının katı bir disk değil, çok sayıda küçük parçacık olduğunu da hesapladı. Uzay araçları bunu 1980'lerde doğruladı. 1861'de kalıcı ilk renkli fotoğrafı tanıttı. Einstein, Maxwell'in omuzlarında durduğunu söylemiştir.",
+    "Kimyada nerede karşımıza çıkıyor? Sıcaklık artınca eğri sağa kayar, aktifleşme enerjisini aşan molekül sayısı artar. Bu nedenle tepkimeler hızlanır."
+   ],
+   "yol": "animasyon/tepkime_hizi.html",
+   "yolAd": "Tepkime hızı animasyonu"
+  },
+  {
+   "gun": "2027-06-14",
+   "tarih": "YKS haftası",
+   "kim": "Aziz Sancar",
+   "vurucu": "Savur'da hekimlik yaptı, Nobel'i kazandı, madalyasını Anıtkabir'e verdi.",
+   "soru": "Güneş ışığının zarar verdiği DNA onarılabilir mi?",
+   "metin": [
+    "Mardin'in Savur ilçesinde, okuma imkânı bulamamış bir anne babanın sekiz çocuğundan yedincisi olarak doğdu. Ailesi çocuklarının okumasına çok önem veriyordu. Aziz Sancar 1969'da İstanbul Üniversitesi Tıp Fakültesini bitirdi ve bir buçuk yıl kadar Savur'da hekimlik yaptı.",
+    "Sonra bilim için yola çıktı. Merak ettiği konu şuydu: Güneş'in morötesi ışınları her gün DNA'mıza zarar veriyor, buna rağmen hücrelerimiz nasıl yaşıyor? Çünkü hücrede onarım yapan enzimler vardır. Sancar, bu enzimlerin hasarlı parçayı nasıl bulup kestiğini ve yerine yenisinin nasıl yerleştirildiğini açıkladı.",
+    "2015'te Nobel Kimya Ödülü'nü Tomas Lindahl ve Paul Modrich ile paylaştı. Ertesi yıl madalyasını ve belgesini Anıtkabir'e armağan etti.",
+    "Küçük bir ilçeden Nobel'e giden yol uzun ve emek dolu bir yoldur. YKS'ye giren bütün öğrencilere başarılar dileriz.",
+    "Kimyada nerede karşımıza çıkıyor? DNA zincirlerini bir arada tutan etkileşim, 9. sınıfta öğrendiğimiz hidrojen bağıdır."
+   ],
+   "yol": "#tyt",
+   "yolAd": "TYT sayfası"
+  },
+  {
+   "gun": "2027-06-21",
+   "tarih": "Haziran 1037",
+   "kim": "İbn Sînâ",
+   "vurucu": "Herkes altın yapmanın peşindeyken o, bin yıl önce “Olmaz.” dedi.",
+   "soru": "Bakır, kimyasal yolla altına dönüştürülebilir mi?",
+   "metin": [
+    "Orta Çağ'da simyacıların en büyük hayali, bakır ya da kurşun gibi metalleri altına çevirmekti. 980 dolaylarında Buhara yakınlarında doğan İbn Sînâ bu hayale açıkça karşı çıktı.",
+    "On yaşında Kur'an'ı ezberlemiş, 17 yaşında hükümdarın hekimleri arasına girmişti. Yüzlerce eser yazdı. Tıp Kanunu (el-Kânûn fi't-Tıb) Avrupa üniversitelerinde 1650'ye kadar okutuldu.",
+    "İbn Sînâ'ya göre simyacılar bir metalin rengini değiştirip onu altına benzetebilirdi, fakat metalin kendisini değiştiremezdi. Bugün bunun nedenini biliyoruz: Bir elementi o element yapan proton sayısıdır. Kimyasal tepkimede yalnız elektronlar ve bağlar değişir, çekirdek aynı kalır.",
+    "İbn Sînâ Haziran 1037'de Hemedan'da öldü.",
+    "Kimyada nerede karşımıza çıkıyor? Kimyasal tepkimede atom türü korunur. Bir elementin başka bir elemente dönüşmesi için çekirdek tepkimesi gerekir."
+   ],
+   "yol": "#9",
+   "yolAd": "9. sınıf sayfası"
+  }
+ ],
+ "biliyor": []
+}

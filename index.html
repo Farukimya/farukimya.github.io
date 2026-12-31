@@ -91,7 +91,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .gs .gic{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}.gs.acik .gic{grid-template-rows:1fr}.gs .gic>div{overflow:hidden}
 .gs .kapat{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:10px;border:0;border-top:1px solid #e3ecf4;background:#f5f8fc;color:#0b6e78;font:inherit;font-weight:700;cursor:pointer}.gs .kapat:before{content:'';width:8px;height:8px;border-left:2.5px solid currentColor;border-top:2.5px solid currentColor;transform:translateY(2px) rotate(45deg)}
 .gs.dy .ok{margin-left:auto}.gs.dy>.gsb{background:linear-gradient(120deg,#7a3c0b,#b8611a)}.gs.dy .dl{padding:12px 12px 4px;background:#f3f6fa}.gs.dy .dl .hepsi{display:inline-block;margin:6px 4px 8px;color:#0b6e78;font-weight:700}
-.gs.kos>.gsb{background:linear-gradient(120deg,#43256f,#7a4bb5)}.gs.kos>.gsb.iki{align-items:stretch}.gs.kos .gst b{line-height:1.2}.gs.kos .gst .dur{margin-top:auto}@media(max-width:480px){.gs.kos>.gsb.iki{gap:6px;padding:8px}.gs.kos .gst b{font-size:14.5px}.gs.kos .gst small{font-size:12px;-webkit-line-clamp:3}}.gs.kos .dn2{font-size:14px;color:#56677d}.gs.kos .ac{border-color:#7a4bb5;background:#f4effb}.gs.kos .ac a{font-weight:700;font-style:normal;color:#5b3494}.gs.kos .alt button{background:#5b3494}
+.gs.kos>.gsb{background:linear-gradient(120deg,#43256f,#7a4bb5)}.gs.kos>.gsb.iki{align-items:stretch}.gs.kos .gst b{line-height:1.2}.gs.kos .gst small{flex:none}.gs.kos .gt2{margin-top:auto}@media(max-width:480px){.gs.kos>.gsb.iki{gap:6px;padding:8px}.gs.kos .gst b{font-size:14.5px}.gs.kos .gst small{font-size:12px;-webkit-line-clamp:3}}.gs .vur{font-size:19px;line-height:1.4;font-weight:800;color:#43256f;margin:2px 0 8px!important}.gs .gt2{font-size:11.5px;opacity:.85}.gs.kos .ac p+p{margin-top:9px}.gs.kos .ac{border-color:#7a4bb5;background:#f4effb}.gs.kos .ac a{font-weight:700;font-style:normal;color:#5b3494}.gs.kos .alt button{background:#5b3494}
 .hafta{margin-top:18px;border-radius:12px;background:#fff;color:#14263d;box-shadow:0 6px 18px rgba(0,0,0,.28);overflow:hidden}
 .hafta>.hb{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:10px 14px;background:linear-gradient(120deg,#08243a,#16476b);color:#fff}.hafta>.hb b{font-size:19px}.hafta>.hb small{font-size:13.5px;opacity:.9}
 .hafta .hs{display:grid;grid-template-columns:repeat(3,1fr)}
@@ -586,65 +586,27 @@ function anaRehber(){
   return d;
 }
 
-// Bilim tarihinde bu hafta (Ömer 31.12): pazartesi değişir, kapalı gelir. Önce merak sorusu, dokununca açıklama ve ilgili sayfa.
-// [pazartesi, tarih, kişi ya da olay, soru, açıklama, bağlantı, bağlantı adı]. Tarihler kaynaktan doğrulanmıştır; günü bilinmeyene gün yazılmaz.
-const BILIM_TARIHI = [
-  ["2026-12-28", "28 Aralık 1895", "Wilhelm Röntgen", "X ışınlarının adındaki X nereden geliyor?", "Röntgen, bulduğu ışınları 28 Aralık 1895'te yayımladı. Işınların ne olduğunu bilmediği için matematikteki bilinmeyen gibi X adını verdi. 1901'de ilk Nobel Fizik Ödülü'nü aldı.", "#tyt", "TYT modülleri: Atom ve Periyodik Sistem"],
-  ["2027-01-04", "9 Ocak 1816", "Humphry Davy", "Maden lambasının alevi, çevresindeki yanıcı gazı neden tutuşturmadı?", "Davy, alevin çevresini ince bir tel kafesle sardı. Metal tel ısıyı hızla dağıttığı için alev kafesin dışına geçemedi. Lamba, madende ilk kez 9 Ocak 1816'da denendi.", "animasyon/tepkime_hizi.html", "Tepkime hızı animasyonu"],
-  ["2027-01-11", "11 Ocak 1922", "İnsülinin ilk kullanımı", "Aynı ilaç ilk denemede alerji yaptı, 12 gün sonra işe yaradı. Arada ne değişti?", "İnsülin ilk kez 11 Ocak 1922'de 14 yaşındaki Leonard Thompson'a verildi. İlk karışım saf değildi ve alerjiye yol açtı. James Collip karışımı saflaştırdı, 23 Ocak'taki ikinci deneme başarılı oldu.", "animasyon/cozunurluk.html", "Çözünürlük animasyonu"],
-  ["2027-01-18", "20 Ocak 1775", "André-Marie Ampère", "Elektrolizde akımı iki katına çıkarırsak aynı sürede toplanan metalin kütlesi nasıl değişir?", "Akım şiddetinin birimi olan amper, adını 20 Ocak 1775'te doğan Ampère'den alır. Akım iki katına çıkarsa aynı sürede devreden geçen yük de iki katına çıkar, toplanan metalin kütlesi iki katı olur.", "animasyon/elektroliz.html", "Elektroliz animasyonu"],
-  ["2027-01-25", "25 Ocak 1627", "Robert Boyle · 400. doğum yılı", "Denizin dibinden yükselen hava kabarcığı neden büyür?", "Yüzeye yaklaştıkça kabarcığın üzerindeki basınç azalır, hacmi artar. Boyle bu ilişkiyi 1662'de yayımladı: Sabit sıcaklıkta belirli miktardaki gazın basıncı ile hacminin çarpımı değişmez.", "animasyon/gaz_yasalari.html", "Gaz yasaları animasyonu"],
-  ["2027-02-01", "6 Şubat 1804", "Joseph Priestley", "Sönmek üzere olan mumu yeniden parlatan gaz hangisidir?", "Priestley 1774'te cıva oksidi büyüteçle ısıttı ve oksijen gazı elde etti. Mumun bu gazda daha parlak yandığını gözledi. 6 Şubat 1804'te hayatını kaybetti.", "coz.html#10-tepkime-turleri", "Kimyasal tepkime türleri testi"],
-  ["2027-02-08", "8 Şubat 1834", "Dmitri Mendeleyev", "Henüz keşfedilmemiş bir elementin özellikleri önceden yazılabilir mi?", "8 Şubat 1834'te doğan Mendeleyev, tablosunda boş yerler bıraktı ve bu elementlerin özelliklerini tahmin etti. Galyum, skandiyum ve germanyum sonradan keşfedildi, özellikleri tahminlere çok yakın çıktı.", "animasyon/periyodik_ozellikler.html", "Periyodik özellikler animasyonu"],
-  ["2027-02-15", "8. yüzyıl", "Câbir bin Hayyân", "Deniz suyundan içme suyu nasıl elde edilir?", "Câbir bin Hayyân'ın doğum günü bilinmiyor, 8. yüzyılda yaşadı ve kimyada deneye büyük önem verdi. Ona atfedilen eserlerde damıtma ve kristallendirme anlatılır. Damıtmada su buharlaşır, tuz kapta kalır, buhar soğutulunca yeniden suya dönüşür.", "#9", "9. sınıf sayfası"],
-  ["2027-02-22", "28 Şubat 1901", "Linus Pauling", "İki atom arasındaki bağ elektronlarını hangi atom daha çok çeker?", "28 Şubat 1901'de doğan Pauling, 1932'de elektronegatiflik ölçeğini hazırladı. Bağ elektronlarını, elektronegatifliği büyük olan atom daha çok çeker. Ölçekte en yüksek değer florundur.", "animasyon/bag_turleri.html", "Bağ türleri animasyonu"],
-  ["2027-03-01", "6 Mart 1869", "Periyodik tablonun sunuluşu", "Periyodik tablo ilk kez hangi özelliğe göre sıralandı?", "Mendeleyev'in tablosu 6 Mart 1869'da Rus Kimya Derneğine sunuldu. Elementler atom kütlelerine göre sıralanmıştı. Bugünkü tabloda sıralama atom numarasına göredir.", "#tyt", "TYT modülleri: Atom ve Periyodik Sistem"],
-  ["2027-03-08", "8 Mart Dünya Kadınlar Günü", "Marie Curie", "İki farklı bilim dalında Nobel Ödülü alan ilk insan kimdir?", "Marie Curie 1903'te fizik, 1911'de kimya alanında Nobel Ödülü aldı. 1898'de polonyum ve radyum elementlerinin keşfini duyurdu, radyoaktivite sözcüğünü bilime kazandırdı.", "#tyt", "TYT modülleri: Atom ve Periyodik Sistem"],
-  ["2027-03-15", "20 Mart 1800", "Alessandro Volta", "İki farklı metal ve tuzlu suyla ıslatılmış bir bezle elektrik üretilebilir mi?", "Volta çinko ve bakır diskleri, aralarına tuzlu suyla ıslatılmış bez yerleştirerek üst üste dizdi. Pilini 20 Mart 1800 tarihli mektubuyla duyurdu. Voltun adı da ondan gelir.", "animasyon/cinko_bakir_pili.html", "Çinko-bakır pili animasyonu"],
-  ["2027-03-22", "22 Mart Dünya Su Günü", "Henry Cavendish", "Hidrojen gazı yanınca hangi madde oluşur?", "Su oluşur. Cavendish 1766'da hidrojeni ayrı bir gaz olarak tanımladı, 1784'te yayımladığı deneylerde hidrojen yanınca su oluştuğunu gösterdi. Böylece suyun bir element olmadığı anlaşıldı.", "animasyon/sinirlayici_bilesen.html", "Sınırlayıcı bileşen animasyonu"],
-  ["2027-03-29", "Mart 1811", "Robert Bunsen", "Yeni bir element, alevin yaydığı ışıktan bulunabilir mi?", "Mart 1811'in son günlerinde doğan Bunsen, Kirchhoff ile birlikte alevde ısıtılan maddelerin yaydığı ışığı inceledi. Her elementin kendine özgü çizgileri vardı. Bu yolla 1860'ta sezyumu, 1861'de rubidyumu keşfettiler.", "#tyt", "TYT modülleri: Atom ve Periyodik Sistem"],
-  ["2027-04-05", "6 Nisan 1938", "Teflonun keşfi", "Tüpte gaz olması gerekiyor ama vana açılınca hiçbir şey çıkmıyor. Gaz nereye gitti?", "Roy Plunkett ve yardımcısı 6 Nisan 1938'de tüpü kesip içinde beyaz, kaygan bir katı buldu. Küçük gaz molekülleri birbirine bağlanmış, polimer oluşturmuştu. Bugün bu maddeyi teflon adıyla tanıyoruz.", "#tyt", "TYT modülleri: Kimya Her Yerde"],
-  ["2027-04-12", "865 - 925", "Ebû Bekir er-Râzî", "Yüzlerce maddeyi tanımaya nereden başlarsınız?", "Râzî, doğadaki maddeleri özelliklerine göre gruplara ayırdı. Kitabü'l-Esrâr adlı eserinde laboratuvar araçlarını ve işlemlerini tek tek anlattı. Sınıflandırma bugün de kimyanın temel yöntemlerindendir.", "#9", "9. sınıf sayfası"],
-  ["2027-04-19", "19 Nisan 1912", "Glenn Seaborg", "Bir bilim insanının adı, kendisi hayattayken bir elemente verilebilir mi?", "19 Nisan 1912'de doğan Seaborg'un adı 106 numaralı elemente verildi: seaborgiyum (Sg). Seaborg o sırada hayattaydı. Aktinitlerin periyodik tabloda lantanitlerin altında ayrı bir sıraya yazılmasını da o önerdi.", "animasyon/periyodik_ozellikler.html", "Periyodik özellikler animasyonu"],
-  ["2027-04-26", "30 Nisan 1897", "J. J. Thomson", "Atomdan daha küçük bir parçacığın varlığı nasıl anlaşıldı?", "Thomson, katot ışınlarının elektrik ve manyetik alanda saptığını gözledi. Farklı metallerle denediğinde de aynı parçacıkları buldu. 30 Nisan 1897'de duyurduğu bu parçacığa bugün elektron diyoruz.", "#tyt", "TYT modülleri: Atom ve Periyodik Sistem"],
-  ["2027-05-03", "8 Mayıs 1794", "Antoine Lavoisier", "Kâğıt yanınca geriye çok az kül kalır. Kütle kayboldu mu?", "Kaybolmadı, oluşan gazlar havaya karıştı. Lavoisier tepkimeleri kapalı kapta gerçekleştirdi ve toplam kütlenin değişmediğini gösterdi. Bunu 1789'da kitabında yazdı, 8 Mayıs 1794'te idam edildi.", "#10", "10. sınıf sayfası"],
-  ["2027-05-10", "12 Mayıs 1910", "Dorothy Hodgkin", "Gözle görülemeyen bir molekülün şekli nasıl bulunur?", "12 Mayıs 1910'da doğan Hodgkin, kristallere X ışını gönderdi ve ışınların dağılışından atomların yerini hesapladı. Penisilin ve B12 vitamininin yapısını bu yolla buldu, 1964'te Nobel Kimya Ödülü'nü aldı.", "animasyon/molekul_sekli.html", "Molekül şekli animasyonu"],
-  ["2027-05-17", "20 Mayıs 1875", "Metre Sözleşmesi", "1 kilogram dünyanın her yerinde neden aynıdır?", "20 Mayıs 1875'te Paris'te 17 ülke ortak ölçü birimlerinde anlaştı. İmzalayan ülkelerden biri de Osmanlı Devleti'ydi. Ölçümlerin karşılaştırılabilmesi, deneylerin her ülkede tekrar edilebilmesini sağlar.", "#10", "10. sınıf sayfası"],
-  ["2027-05-24", "29 Mayıs 1829", "Humphry Davy", "Sodyum bu kadar yaygınken neden doğada metal hâlinde bulunmaz?", "Sodyum çok aktiftir, doğada yalnız bileşiklerinde bulunur. Davy 1807'de erimiş sodyum hidroksitten elektrik akımı geçirerek sodyum metalini elde etti. 29 Mayıs 1829'da hayatını kaybetti.", "animasyon/elektroliz.html", "Elektroliz animasyonu"],
-  ["2027-05-31", "4 Haziran 1783", "Montgolfier kardeşler", "Sıcak hava balonu neden yükselir?", "Balondaki hava ısınınca genleşir ve bir kısmı dışarı çıkar. Balonun içindeki havanın yoğunluğu, dışarıdaki havanın yoğunluğundan küçük olur. Kardeşler balonlarını halka ilk kez 4 Haziran 1783'te gösterdi.", "animasyon/gaz_yasalari.html", "Gaz yasaları animasyonu"],
-  ["2027-06-07", "13 Haziran 1831", "James Clerk Maxwell", "Aynı kaptaki gaz moleküllerinin hepsi aynı hızla mı hareket eder?", "Hayır. 13 Haziran 1831'de doğan Maxwell, moleküllerin hızlarının farklı olduğunu ve hızların nasıl dağıldığını hesapladı. Sıcaklık artınca tepkimelerin neden hızlandığını bu dağılımla açıklıyoruz.", "animasyon/tepkime_hizi.html", "Tepkime hızı animasyonu"],
-  ["2027-06-14", "YKS haftası", "Aziz Sancar", "Güneş ışığının zarar verdiği DNA onarılabilir mi?", "Hücreler hasarlı DNA'yı onarabilir. Mardin'in Savur ilçesinde doğan Aziz Sancar bu onarımın nasıl gerçekleştiğini açıkladı ve 2015'te Nobel Kimya Ödülü'nü paylaştı. YKS'ye giren bütün öğrencilere başarılar dileriz.", "#tyt", "TYT sayfası"],
-  ["2027-06-21", "Haziran 1037", "İbn Sînâ", "Bakır, kimyasal yolla altına dönüştürülebilir mi?", "Dönüştürülemez. İbn Sînâ, simyacıların bu iddiasına bin yıl önce karşı çıktı. Kimyasal tepkimede atomların türü değişmez, yalnız aralarındaki bağlar değişir. İbn Sînâ Haziran 1037'de hayatını kaybetti.", "#9", "9. sınıf sayfası"],
-];
-// Biliyor muydunuz? (Ömer 31.12): kısa, belgeli bilim hikâyeleri; perşembe değişir. Aynı alanlar. Yalnız Ömer'in onayladığı metin yazılır; boşsa sekme çıkmaz.
-const BILIYOR = [
-];
-// Haftanın kaydı: ilk = haftanın başladığı gün (1 pazartesi, 4 perşembe)
-function haftaninki(liste, ilk){
-  const g = new Date(bugunTR() + 'T12:00:00Z'); g.setUTCDate(g.getUTCDate() - (g.getUTCDay() - ilk + 7) % 7);
-  return liste.find(x => x[0] === g.toISOString().slice(0, 10));
+// Ana sayfa köşeleri (Ömer 31.12), üç sabit sekme: Duyurular | Bilim tarihinde bu hafta (pazartesi) | Bunları biliyor muydunuz? (perşembe).
+// Metinler bilim.json'da: gun = yayına giriş günü, vurucu = görünen kısa giriş, metin = "Devamını oku" ile açılan paragraflar. Yalnız onaylı metin yazılır.
+let BILIM = {tarih: [], biliyor: []};
+fetch('bilim.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { BILIM = j; const k = $('koseler'); if(k) k.replaceWith(koseler()); }).catch(() => {});
+// Günü gelmiş en son kayıt; liste biterse son kayıt kalır.
+const guncelKayit = liste => { const b = bugunTR(); return liste.filter(x => x.gun <= b).sort((x, y) => y.gun.localeCompare(x.gun))[0]; };
+function hikaye(h, ad){
+  const a = el('a', null, h.yolAd + ' ›'); a.href = h.yol; a.addEventListener('click', () => say(ad + '/git/' + h.gun));
+  const tam = el('div', 'ac gizli', ...h.metin.map(t => { const s = 'Kimyada nerede karşımıza çıkıyor?'; return t.startsWith(s) ? el('p', null, el('b', null, s), t.slice(s.length)) : el('p', null, t); }), el('p', 'ip', a)), dugme = el('button', null, 'Devamını oku'); dugme.type = 'button';
+  const alt = el('div', 'alt', dugme); dugme.addEventListener('click', () => { tam.classList.remove('gizli'); alt.classList.add('gizli'); say(ad + '/oku/' + h.gun); });
+  return el('div', 'gv', el('p', 'pe', (h.tarih ? h.tarih + ' · ' : '') + h.kim), el('p', 'vur', h.vurucu), el('p', 'kk', h.soru), alt, tam);
 }
-function merakGovdesi(h, ad){
-  const [, , , soru, cevap, yol, yolAd] = h;
-  const a = el('a', null, yolAd + ' ›'); a.href = yol; a.addEventListener('click', () => say(ad + '/git/' + h[0]));
-  const ac = el('div', 'ac gizli', el('p', null, cevap), el('p', 'ip', a)), goster = el('button', null, 'Açıklamayı göster'); goster.type = 'button';
-  const alt = el('div', 'alt', goster); goster.addEventListener('click', () => { ac.classList.remove('gizli'); alt.classList.add('gizli'); say(ad + '/cevap/' + h[0]); });
-  return el('div', 'gv', el('p', 'pe', h[1] + ' · ' + h[2]), el('p', 'kk', soru), el('p', 'dn2', 'Önce tahmin ediniz, sonra açıklamayı okuyunuz.'), alt, ac);
-}
-// Yan yana üç sekme: Biliyor muydunuz? (perşembe), Bilim tarihinde (pazartesi), Duyurular. Hepsi kapalı gelir, dokunulan altta açılır.
-function koseler(du, hepsi){
-  const S = [], sek = (ad, alt, govde, olay, yeni) => { const d = el('span', 'dur'), t = el('button', 'gst', el('b', null, ad), ...(yeni ? [el('em', null, 'Yeni')] : []), el('small', null, alt), d); t.type = 'button'; S.push({t, d, govde, olay}); };
-  const m = haftaninki(BILIYOR, 4), b = haftaninki(BILIM_TARIHI, 1);
-  if(m) sek('Biliyor muydunuz?', m[2], merakGovdesi(m, 'biliyor'), 'biliyor/ac');
-  if(b) sek('Bilim tarihinde bu hafta', b[2], merakGovdesi(b, 'bilim-tarihi'), 'bilim-tarihi/ac');
-  if(du.length){
-    const b0 = bugun(), sirali = [...du.filter(x => x.tarih >= b0), ...du.filter(x => x.tarih < b0).reverse()], ilk = sirali[0];
-    const yeni = du.some(x => x.eklendi && Date.parse(b0) - Date.parse(x.eklendi) <= 3 * 864e5); // icerik.json "eklendi": son 3 günde eklenen duyuruda "Yeni" etiketi
-    sek('Duyurular', (ilk.tarih >= b0 ? 'Yaklaşan: ' : 'Son: ') + tarihYaz(ilk.tarih) + ' · ' + ilk.baslik, el('div', 'dl', duyuruListesi(sirali.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])), 'duyuru/ac', yeni);
-  }
-  if(!S.length) return null;
+function koseler(){
+  const du = duyurular(), S = [], sek = (ad, alt, tarih, govde, olay) => { const d = el('span', 'dur'), t = el('button', 'gst', el('b', null, ad), el('small', null, alt), ...(tarih ? [el('span', 'gt2', 'Güncelleme: ' + tarihYaz(tarih))] : []), d); t.type = 'button'; S.push({t, d, govde, olay}); };
+  const hazir = () => el('div', 'gv', el('p', null, 'Hazırlanıyor, ilk hikâye yakında.'));
+  const b0 = bugun(), sirali = [...du.filter(x => x.tarih >= b0), ...du.filter(x => x.tarih < b0).reverse()], ilk = sirali[0];
+  const hepsi = el('a', 'hepsi', 'Bütün duyurular (' + du.length + ')'); hepsi.href = '#duyuru';
+  sek('Duyurular', ilk ? (ilk.tarih >= b0 ? 'Yaklaşan: ' : 'Son: ') + tarihYaz(ilk.tarih) + ' · ' + ilk.baslik : 'Yeni duyuru yok', veri.duyuruGuncelleme, ilk ? el('div', 'dl', duyuruListesi(sirali.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])) : el('div', 'gv', el('p', null, 'Şu anda yeni duyuru yok.')), 'duyuru/ac');
+  [['Bilim tarihinde bu hafta', BILIM.tarih, 'bilim-tarihi'], ['Bunları biliyor muydunuz?', BILIM.biliyor, 'biliyor']].forEach(([ad, liste, olay]) => { const h = guncelKayit(liste); sek(ad, h ? h.kim : 'Yakında', h && h.gun, h ? hikaye(h, olay) : hazir(), olay + '/ac'); });
   const kapat = el('button', 'kapat', 'Kapat'); kapat.type = 'button';
-  const ic = el('div', null, ...S.map(x => x.govde), kapat), kutu = el('section', 'gs dy kos', el('div', 'gsb iki', ...S.map(x => x.t)), el('div', 'gic', ic));
+  const ic = el('div', null, ...S.map(x => x.govde), kapat), kutu = el('section', 'gs dy kos', el('div', 'gsb iki', ...S.map(x => x.t)), el('div', 'gic', ic)); kutu.id = 'koseler';
   let acik = -1;
   const ac = (i, kaydir) => { acik = i; kutu.classList.toggle('acik', i >= 0); ic.inert = i < 0; S.forEach((x, j) => { x.govde.classList.toggle('gizli', j !== i); x.d.textContent = j === i ? 'Kapatınız' : 'Açınız'; x.t.setAttribute('aria-expanded', j === i); x.t.classList.toggle('sec', j === i); }); if(i >= 0) say(S[i].olay); if(kaydir) kutu.scrollIntoView({block: 'start'}); };
   S.forEach((x, i) => x.t.addEventListener('click', () => ac(acik === i ? -1 : i))); kapat.addEventListener('click', () => ac(-1, true)); ac(-1);
@@ -654,7 +616,6 @@ function koseler(du, hepsi){
 function evCiz(){
   // Son yüklenenler: tarihe göre, aynı bölümden bir dosya
   const gorulen = new Set(), son = [...veri.dosyalar].sort((a, b) => b.tarih.localeCompare(a.tarih)).filter(x => { const g = x.grup.split(' · ')[0]; return !gorulen.has(g) && gorulen.add(g); }).slice(0, 6);
-  const du = duyurular(), hepsi = el('a', 'hepsi', 'Bütün duyurular (' + du.length + ')'); hepsi.href = '#duyuru';
   // Öğretmen olduğunu belirten ziyaretçide öğretmen satırı en üstte yer alır.
   const ogretmenler = el('div', 'genis2', sira('Öğretmenler', 'ogretmen', 'proje'), sira('İzleyiniz, deneyiniz', 'animasyon', 'video'));
   // Sıra: önce bölüm kutuları (herkes hemen ulaşsın), sonra kapalı Günün Sorusu, haftanın konusu ve testler.
@@ -663,7 +624,7 @@ function evCiz(){
     ...(ogr ? [ogretmenler] : []),
     el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
     gunluk ? gununSorusu() : Object.assign(el('div', 'gizli'), {id: 'gunun'}),
-    ...[buHafta(), koseler(du, hepsi)].filter(Boolean),
+    ...[buHafta(), koseler()].filter(Boolean),
     testKutusu(),
     ...(ogr ? [] : [ogretmenler]),
     tanitimKutusu(),
