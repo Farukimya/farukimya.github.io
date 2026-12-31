@@ -319,7 +319,7 @@ function kart(x, yerli){
   else if(coz){ a.href = x.yol; a.dataset.say = x.yol.replace('coz.html#', 'coz/'); }
   else { a.href = x.yol; a.dataset.say = 'indir/' + dosya; a.target = '_blank'; a.rel = 'noopener'; }
   // Bölüm sayfasında modülün müfredatı başlıkta yazdığı için kartta yalnız konu adı kalır.
-  const b = el('b', null, yerli ? x.baslik : x.baslik.replace(/^Eski müfredat (TYT|AYT) · (?!\d)/, '')); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
+  const b = el('b', null, yerli ? x.baslik : x.baslik.replace(/^Klasik (TYT|AYT) · (?!\d)/, '')); if(yeniMi(x.tarih)) b.append(el('em', null, 'Yeni'));
   a.append(el('i', null, /^https?:/.test(x.yol) && uz !== 'pdf' ? '↗' : coz ? 'Çöz' : uz === 'html' ? '▶' : og && x.oku ? 'Oku' : icUz === 'docx' ? 'Word' : uz === 'fk' ? 'Oku' : 'PDF'), el('div', null, b, el('span', null, on + x.tur + ' · ' + x.alt), x.ozgun && !yerli && !x.grup.startsWith('AYT') ? rozet(): null));
   return a;
 }
@@ -501,7 +501,7 @@ function buHafta(){
 const REHBER = {
   sinif: ['<b>Ders anlatımı</b> bölümünden konuyu sitede okuyunuz.', '<b>Konu tarama testi</b>ni telefonda çözünüz. Yanlış şıkkın nedeni hemen açıklanır, test sonunda çalışmanız gereken konu gösterilir.', 'Yazılıdan önce <b>Yazılıya hazırlık</b> dosyalarıyla tekrar ediniz. Sınav ve çözüm dosyaları indirilebilir.'],
   coz: ['Sınıfınızı ya da TYT/AYT düğmesini seçiniz.', 'Her soruda şıkkı işaretleyip <b>Cevabı kontrol et</b> düğmesine dokununuz. Yanlışsa nedenini okuyunuz.', 'Test sonunda gösterilen konuya ders anlatımından dönünüz.'],
-  tyt: ['<b>Ders anlatım modülleri</b> konu sırasıyla verilmiştir. Konuyu okuyup sonundaki soruları çözünüz.', '<b>Denemeler</b>le kendinizi ölçünüz; cevap anahtarı ayrı dosyadadır.', 'Eski müfredat dosyaları 2027 YKS, Maarif dosyaları 2028 YKS ve sonrası içindir.'],
+  tyt: ['<b>Ders anlatım modülleri</b> konu sırasıyla verilmiştir. Konuyu okuyup sonundaki soruları çözünüz.', '<b>Denemeler</b>le kendinizi ölçünüz; cevap anahtarı ayrı dosyadadır.', 'Klasik dosyalar 2027 YKS, Maarif Modeli dosyaları 2028 YKS ve sonrası içindir.'],
   ayt: ['<b>Ders anlatım modülleri</b> ünite sırasıyla verilmiştir. Konuyu okuyup sonundaki soruları çözünüz.', 'Animasyonlarla konuyu ekranda gözleyiniz.', 'Her gün ana sayfadaki <b>Günün Sorusu</b>nu çözünüz.'],
   ogretmen: ['Köşe, öğretmenlere verilen şifreyle açılır. Şifre bu cihazda saklanır, bir kez girmeniz yeterlidir.', 'Yazılı, BEP, proje, deneme ve konu testleri <b>indirilir</b>; sınıfta çoğaltılıp dağıtılabilir.', 'Ders notları ve <b>Mesleki gelişim</b> yazıları sitede okunur. Sayfa sonundaki kutudan yeni dosya isteyebilirsiniz.', '<b>Animasyonları</b> internet varken bir kez açtıktan sonra aynı cihazda, aynı tarayıcıyla internetsiz de deneyimleyebilirsiniz.']
 };
