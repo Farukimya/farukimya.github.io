@@ -31,7 +31,8 @@
     "C": "I. çiftte Ni küresel simetrik değildir (3d⁸). Yalnız elektron sayısına bakmak yetmez.",
     "D": "Cr atomu 4s¹ 3d⁵ ile küresel simetriktir ama Cr³⁺ iyonu 3d³ olur. Atomun simetrisi iyona taşınmaz.",
     "E": "I. çiftte Ni (3d⁸), III. çiftte iki iyon da (3d³) küresel simetrik değildir."
-   }
+   },
+   "program": "Klasik"
   },
   {
    "tarih": "2026-12-28",
@@ -85,7 +86,9 @@
     "B": "II de doğrudur: Y'nin üssü 2 olduğundan hız 3. derecedir, hacim yarıya inince 8 katına çıkar.",
     "C": "M hızlı adımda yer alır, hızı etkilemez; III yanlıştır.",
     "E": "M hızlı adımda yer alır, hızı etkilemez; III yanlıştır. II ise doğrudur."
-   }
+   },
+   "program": "Ortak",
+   "sinif": "11"
   },
   {
    "tarih": "2026-12-29",
@@ -127,7 +130,9 @@
     "D": "II yanlıştır: ısıtınca çözünürlük artar ama çözünen X miktarı değişmez, derişim %20 kalır.",
     "E": "IV yanlıştır: doygun çözeltiye eklenen X çözünmez, çözeltinin kütlesi 500 g kalır."
    },
-   "dipnot": "(Suyun buharlaşması ihmal edilecektir.)"
+   "dipnot": "(Suyun buharlaşması ihmal edilecektir.)",
+   "program": "Ortak",
+   "sinif": "10"
   },
   {
    "tarih": "2026-12-30",
@@ -177,7 +182,9 @@
     "C": "Çukurdaki tür B olarak gösterilmiş; B katalizördür, ara ürün C'dir.",
     "D": "Hem 2 ile çarpma unutulmuş hem de katalizör B ara ürün sanılmış."
    },
-   "onay": true
+   "onay": true,
+   "program": "Ortak",
+   "sinif": "11"
   },
   {
    "tarih": "2026-12-31",
@@ -233,7 +240,9 @@
     "E": "Erimenin 2. dakikadan önce başlamadığını gösteren bir ölçüm yoktur."
    },
    "onay": true,
-   "kaynak": "Claude (tyt_aday)"
+   "kaynak": "Claude (tyt_aday)",
+   "program": "Ortak",
+   "sinif": "9"
   }
  ]
 }

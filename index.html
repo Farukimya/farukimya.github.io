@@ -77,6 +77,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .gs .alt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}.gs .alt button{padding:7px 12px;border-radius:8px;border:0;background:#0b6e78;color:#fff;font-weight:700;cursor:pointer}.gs .alt button.ik{background:#e3ecf4;color:#14263d}
 .gs .gimg{display:block;width:100%;max-width:440px;height:auto;margin:6px auto 10px}.gs .gtab{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:4px 0 10px;background:#eef3f9;border:1px solid #c9d6e4;border-radius:8px;font-size:15.5px}.gs .gtab td{padding:5px 8px;white-space:nowrap}@media(max-width:480px){.gs .gtab{font-size:13.5px}.gs .gtab td{padding:4px 5px}}.gs .gtab td:first-child{font-weight:700;color:#134a5e}
 .gs .sk:has(.sg){grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.gs .sk .sg{flex-direction:column;align-items:flex-start;padding:6px 8px;background:#fff}.gs .sk .sg img{width:100%;height:auto}
+.gs .pe{font-size:13px;color:#0b5560;font-weight:700;margin:0 0 8px!important}@media(max-width:480px){.gs>.gsb em{font-size:11.5px;padding:3px 7px}}
 .gs .dn{font-size:13.5px;color:#56677d;margin-top:-4px}
 .gs>.gsb{cursor:pointer;width:100%;border:0;font:inherit;text-align:left}
 .gs .ok{flex:none;margin-left:6px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;transition:transform .2s}.gs .ok:before{content:'';width:10px;height:10px;border-right:3px solid #fff;border-bottom:3px solid #fff;transform:translateY(-3px) rotate(45deg)}
@@ -390,6 +391,8 @@ let gunluk = null;
 fetch('gunluk.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { gunluk = j; const k = $('gunun'); if(k) k.replaceWith(gununSorusu()); }).catch(() => {});
 const bugunTR = () => new Date().toLocaleDateString('sv-SE', {timeZone: 'Europe/Istanbul'});
 const tarihYaz = t => { const [, a, g] = t.split('-'); return +g + ' ' + ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'][a - 1]; };
+const gsEtiket = q => [q.duzey, q.sinif ? q.sinif + '. sınıf' : null, q.program].filter(Boolean).join(' · ');
+const PROG_ACIK = {Ortak: 'Hem Klasik hem Maarif öğrencisine uygun', Klasik: 'Klasik programdaki öğrenciye uygun', Maarif: 'Maarif Modeli öğrencisine uygun'};
 function soruGovdesi(q, acik){
   const ac = el('div', 'ac gizli'), sk = el('div', 'sk');
   const goster = sec => {
@@ -403,7 +406,7 @@ function soruGovdesi(q, acik){
     b.addEventListener('click', () => { localStorage.setItem('gs-' + q.tarih, h); say('gunun/' + q.tarih + '/' + (h === q.cevap ? 'dogru' : 'yanlis'), 'Günün sorusu ' + q.tarih); goster(h); }); sk.append(b); });
   const gor = yer => q.gorsel && q.gorsel.yer === yer ? Object.assign(el('img', 'gimg'), {src: q.gorsel.src, alt: q.gorsel.alt || '', loading: 'lazy'}) : null;
   const tab = q.tablo ? el('table', 'gtab', ...q.tablo.map(r => el('tr', null, ...r.map(c => el('td', null, c))))) : null;
-  const g = el('div', 'gv', ...[].concat(q.giris || []).map(t => el('p', null, t)), gor('giris'), tab, q.ara ? el('p', null, q.ara) : null, q.oncul ? el('ul', null, ...q.oncul.map(t => el('li', null, t))) : null, gor('oncul'), el('p', 'kk', q.kok), q.dipnot ? el('p', 'dn', q.dipnot) : null, sk, ac);
+  const g = el('div', 'gv', q.program ? el('p', 'pe', gsEtiket(q) + ' · ' + PROG_ACIK[q.program]) : null, ...[].concat(q.giris || []).map(t => el('p', null, t)), gor('giris'), tab, q.ara ? el('p', null, q.ara) : null, q.oncul ? el('ul', null, ...q.oncul.map(t => el('li', null, t))) : null, gor('oncul'), el('p', 'kk', q.kok), q.dipnot ? el('p', 'dn', q.dipnot) : null, sk, ac);
   const onceki = localStorage.getItem('gs-' + q.tarih); if(onceki || acik) goster(onceki);
   return g;
 }
@@ -412,16 +415,16 @@ function gununSorusu(){
   const b = bugunTR(), qs = gunluk.sorular.filter(q => q.tarih <= b).sort((x, y) => y.tarih.localeCompare(x.tarih));
   if(!qs.length) return el('div', 'gizli');
   const q = qs[0], pay = el('button', 'ik', 'Paylaş'); pay.type = 'button';
-  pay.addEventListener('click', () => { const url = 'https://farukimya.github.io/#gunun-sorusu', text = 'FaruKimya · Günün sorusu (' + tarihYaz(q.tarih) + ', ' + q.duzey + '): ' + q.konu;
+  pay.addEventListener('click', () => { const url = 'https://farukimya.github.io/#gunun-sorusu', text = 'FaruKimya · Günün sorusu (' + tarihYaz(q.tarih) + ', ' + gsEtiket(q) + '): ' + q.konu;
     say('paylas/Günün sorusu'); if(navigator.share) navigator.share({title: 'FaruKimya · Günün sorusu', text, url}).catch(() => {}); else open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener'); });
   const g = soruGovdesi(q); g.append(el('div', 'alt', pay, el('small', null, 'Her gün yeni bir soru. Şıkkı işaretleyiniz, çözüm hemen açılır.')));
   // Kutu kapalı gelir; başlığa ya da oka dokununca soru aşağı doğru açılır, alttaki düğme yukarı kapatır.
-  const dur = el('span', 'dur'), bas = el('button', 'gsb', el('b', null, 'Günün Sorusu'), el('em', null, q.duzey), el('i', 'ok'), el('small', null, tarihYaz(q.tarih) + ' · ' + q.konu + ' · '), );
+  const dur = el('span', 'dur'), bas = el('button', 'gsb', el('b', null, 'Günün Sorusu'), el('em', null, gsEtiket(q)), el('i', 'ok'), el('small', null, tarihYaz(q.tarih) + ' · ' + q.konu + ' · '), );
   bas.type = 'button'; bas.querySelector('small').append(dur);
   const yaz = () => { const c = localStorage.getItem('gs-' + q.tarih); dur.textContent = kutu.classList.contains('acik') ? 'Kapatmak için dokununuz' : c ? (c === q.cevap ? '✓ Doğru çözdünüz' : 'Çözdünüz, cevabı görünüz') : 'Soruyu açmak için dokununuz'; bas.setAttribute('aria-expanded', kutu.classList.contains('acik')); };
   const kapat = el('button', 'kapat', 'Soruyu kapat'); kapat.type = 'button';
   const ic = el('div', null, g); 
-  if(qs[1]) ic.append(el('details', null, el('summary', null, 'Dünkü soru (' + tarihYaz(qs[1].tarih) + ' · ' + qs[1].duzey + ')'), soruGovdesi(qs[1])));
+  if(qs[1]) ic.append(el('details', null, el('summary', null, 'Dünkü soru (' + tarihYaz(qs[1].tarih) + ' · ' + gsEtiket(qs[1]) + ')'), soruGovdesi(qs[1])));
   ic.append(kapat);
   const kutu = el('section', 'gs', bas, el('div', 'gic', ic));
   kutu.id = 'gunun-sorusu';
