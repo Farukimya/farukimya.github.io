@@ -77,6 +77,11 @@ h2{font-size:17px;margin:22px 0 9px}
 .gs .alt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}.gs .alt button{padding:7px 12px;border-radius:8px;border:0;background:#0b6e78;color:#fff;font-weight:700;cursor:pointer}.gs .alt button.ik{background:#e3ecf4;color:#14263d}
 .gs .gimg{display:block;width:100%;max-width:440px;height:auto;margin:6px auto 10px}.gs .gtab{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:4px 0 10px;background:#eef3f9;border:1px solid #c9d6e4;border-radius:8px;font-size:15.5px}.gs .gtab td{padding:5px 8px;white-space:nowrap}@media(max-width:480px){.gs .gtab{font-size:13.5px}.gs .gtab td{padding:4px 5px}}.gs .gtab td:first-child{font-weight:700;color:#134a5e}
 .gs .sk:has(.sg){grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.gs .sk .sg{flex-direction:column;align-items:flex-start;padding:6px 8px;background:#fff}.gs .sk .sg img{width:100%;height:auto}
+.gs>.gsb.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;padding:10px;cursor:default}
+.gs .gst{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;padding:9px 10px;border-radius:10px;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font:inherit;text-align:left;cursor:pointer}
+.gs .gst.sec{background:rgba(255,255,255,.24);border-color:var(--sari)}.gs .gst b{font-size:18px}.gs .gst em{margin-left:0;font-style:normal;font-weight:800;font-size:11.5px;padding:2px 8px;border-radius:20px;background:var(--sari);color:#08243a}
+.gs .gst small{font-size:12.5px;opacity:.92;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.gs .gst .dur{font-size:12px;font-weight:700}
+@media(max-width:480px){.gs .gst{padding:8px}.gs .gst b{font-size:16px}.gs .gst em{font-size:10.5px;padding:2px 6px}}
 .gs .pe{font-size:13px;color:#0b5560;font-weight:700;margin:0 0 8px!important}@media(max-width:480px){.gs>.gsb em{font-size:11.5px;padding:3px 7px}}
 .gs .dn{font-size:13.5px;color:#56677d;margin-top:-4px}
 .gs>.gsb{cursor:pointer;width:100%;border:0;font:inherit;text-align:left}
@@ -422,21 +427,22 @@ function gununSorusu(){
   pay.addEventListener('click', () => { const url = 'https://farukimya.github.io/#gunun-sorusu', text = 'FaruKimya · Günün sorusu (' + tarihYaz(q.tarih) + ', ' + gsEtiket(q) + '): ' + q.konu;
     say('paylas/Günün sorusu'); if(navigator.share) navigator.share({title: 'FaruKimya · Günün sorusu', text, url}).catch(() => {}); else open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener'); });
   const g = soruGovdesi(q); g.append(el('div', 'alt', pay, el('small', null, 'Her gün yeni bir soru. Şıkkı işaretleyiniz, çözüm hemen açılır.')));
-  // Kutu kapalı gelir; başlığa ya da oka dokununca soru aşağı doğru açılır, alttaki düğme yukarı kapatır.
-  const dur = el('span', 'dur'), bas = el('button', 'gsb', el('b', null, 'Günün Sorusu'), el('em', null, gsEtiket(q)), el('i', 'ok'), el('small', null, tarihYaz(q.tarih) + ' · ' + q.konu + ' · '), );
-  bas.type = 'button'; bas.querySelector('small').append(dur);
-  const yaz = () => { const c = localStorage.getItem('gs-' + q.tarih); dur.textContent = kutu.classList.contains('acik') ? 'Kapatmak için dokununuz' : c ? (c === q.cevap ? '✓ Doğru çözdünüz' : 'Çözdünüz, cevabı görünüz') : 'Soruyu açmak için dokununuz'; bas.setAttribute('aria-expanded', kutu.classList.contains('acik')); };
+  // Günün Sorusu ve Dünün Sorusu yan yana iki sekme; ikisi de kapalı gelir, dokunulan soru altta açılır.
+  const sek = (q, ad) => { const d = el('span', 'dur'), t = el('button', 'gst', el('b', null, ad), el('em', null, gsEtiket(q)), el('small', null, tarihYaz(q.tarih) + ' · ' + q.konu), d); t.type = 'button'; return {t, d, q}; };
+  const S = [sek(q, 'Günün Sorusu')]; const P = [g];
+  if(qs[1]){ S.push(sek(qs[1], 'Dünün Sorusu')); P.push(soruGovdesi(qs[1])); }
+  const bas = el('div', 'gsb iki', ...S.map(x => x.t));
   const kapat = el('button', 'kapat', 'Soruyu kapat'); kapat.type = 'button';
-  const ic = el('div', null, g); 
-  if(qs[1]) ic.append(el('details', null, el('summary', null, 'Dünkü soru (' + tarihYaz(qs[1].tarih) + ' · ' + gsEtiket(qs[1]) + ')'), soruGovdesi(qs[1])));
-  ic.append(kapat);
+  const ic = el('div', null, ...P, kapat);
   const kutu = el('section', 'gs', bas, el('div', 'gic', ic));
   kutu.id = 'gunun-sorusu';
-  const ac = (a, kaydir) => { kutu.classList.toggle('acik', a); ic.inert = !a; yaz(); if(a) say('gunun/ac'); if(kaydir) kutu.scrollIntoView({behavior: a ? 'smooth' : 'auto', block: 'start'}); };
-  bas.addEventListener('click', () => ac(!kutu.classList.contains('acik')));
-  kapat.addEventListener('click', () => ac(false, true));
-  g.addEventListener('click', e => { if(e.target.closest('.sk button')) setTimeout(yaz); });
-  ac(false); if(location.hash === '#gunun-sorusu') setTimeout(() => ac(true, true), 60);
+  let acik = -1;
+  const yaz = () => S.forEach((x, i) => { const c = localStorage.getItem('gs-' + x.q.tarih); x.d.textContent = acik === i ? 'Kapatmak için dokununuz' : c ? (c === x.q.cevap ? '✓ Doğru çözdünüz' : 'Çözdünüz, cevabı görünüz') : 'Açmak için dokununuz'; x.t.setAttribute('aria-expanded', acik === i); x.t.classList.toggle('sec', acik === i); });
+  const ac = (i, kaydir) => { acik = i; kutu.classList.toggle('acik', i >= 0); P.forEach((p, j) => p.classList.toggle('gizli', j !== i)); ic.inert = i < 0; yaz(); if(i >= 0) say(i ? 'gunun/dun-ac' : 'gunun/ac'); if(kaydir) kutu.scrollIntoView({behavior: i >= 0 ? 'smooth' : 'auto', block: 'start'}); };
+  S.forEach((x, i) => x.t.addEventListener('click', () => ac(acik === i ? -1 : i)));
+  kapat.addEventListener('click', () => ac(-1, true));
+  P.forEach(p => p.addEventListener('click', e => { if(e.target.closest('.sk button')) setTimeout(yaz); }));
+  ac(-1); if(location.hash === '#gunun-sorusu') setTimeout(() => ac(0, true), 60);
   return kutu;
 }
 
