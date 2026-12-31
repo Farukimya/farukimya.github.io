@@ -328,6 +328,21 @@
     "ayt"
    ],
    "tur": "Animasyon",
+   "baslik": "Dengeye Ulaşma ve Tepkime Oranı",
+   "alt": "Başlangıç miktarını seçme, Qc ile Kc karşılaştırması, hız ve derişim grafikleri",
+   "yol": "animasyon/dengeye_ulasma.html",
+   "tarih": "2026-12-31",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı ve kimyasal denge",
+   "sira": 2.215,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    11,
+    "ayt"
+   ],
+   "tur": "Animasyon",
    "baslik": "Kimyasal Denge",
    "alt": "NO₂ - N₂O₄ dengesinde hacim ve sıcaklık değişimi",
    "yol": "animasyon/kimyasal_denge.html",
@@ -872,6 +887,62 @@
    "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 6 soru",
    "yol": "dosya/FaruKimya_11_Hiz4_Cok_Basamakli_Tepkimeler.fk",
    "tarih": "2026-12-29",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Denge 1 · Tersinir Tepkimeler ve Kimyasal Denge",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 7 soru",
+   "yol": "dosya/FaruKimya_11_Denge1_Tersinir_Tepkimeler_ve_Denge.fk",
+   "tarih": "2026-12-31",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Denge 2 · Denge Sabiti",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 9 soru",
+   "yol": "dosya/FaruKimya_11_Denge2_Denge_Sabiti.fk",
+   "tarih": "2026-12-31",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Denge 3 · Tepkime Oranı",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 6 soru",
+   "yol": "dosya/FaruKimya_11_Denge3_Tepkime_Orani.fk",
+   "tarih": "2026-12-31",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Denge 4 · Dengeyi Etkileyen Faktörler",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 17 soru",
+   "yol": "dosya/FaruKimya_11_Denge4_Dengeyi_Etkileyen_Faktorler.fk",
+   "tarih": "2026-12-31",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5
@@ -1670,6 +1741,62 @@
   },
   {
    "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Denge 1 · Tersinir Tepkimeler ve Kimyasal Denge",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_Denge1_Tersinir_Tepkimeler_ve_Denge_Ozet_ve_Test.pdf",
+   "tarih": "2026-12-31",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1902,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Denge 2 · Denge Sabiti",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_Denge2_Denge_Sabiti_Ozet_ve_Test.pdf",
+   "tarih": "2026-12-31",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1904,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Denge 3 · Tepkime Oranı",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_Denge3_Tepkime_Orani_Ozet_ve_Test.pdf",
+   "tarih": "2026-12-31",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1906,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Denge 4 · Dengeyi Etkileyen Faktörler",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_Denge4_Dengeyi_Etkileyen_Faktorler_Ozet_ve_Test.pdf",
+   "tarih": "2026-12-31",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1908,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
     "ogretmen"
    ],
    "tur": "Çalışma kâğıdı",
@@ -1679,6 +1806,58 @@
    "tarih": "2026-12-26",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1909999999999998,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Denge 1 · Tersinir Tepkimeler ve Kimyasal Denge",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_Denge1_Tersinir_Tepkimeler_ve_Denge_Calisma_Kagidi.pdf.og",
+   "tarih": "2026-12-31",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1912,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Denge 2 · Denge Sabiti",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_Denge2_Denge_Sabiti_Calisma_Kagidi.pdf.og",
+   "tarih": "2026-12-31",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1914,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Denge 3 · Tepkime Oranı",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_Denge3_Tepkime_Orani_Calisma_Kagidi.pdf.og",
+   "tarih": "2026-12-31",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1916,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Denge 4 · Dengeyi Etkileyen Faktörler",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_Denge4_Dengeyi_Etkileyen_Faktorler_Calisma_Kagidi.pdf.og",
+   "tarih": "2026-12-31",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1918,
    "bolum": "Maarif etkinlik kâğıtları"
   },
   {
@@ -1959,6 +2138,62 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1909999999999998,
+   "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Denge 1 · Tersinir Tepkimeler ve Kimyasal Denge",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Denge1_Tersinir_Tepkimeler_ve_Denge_Cevap_Kagidi.pdf.og",
+   "tarih": "2026-12-31",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1912,
+   "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Denge 2 · Denge Sabiti",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Denge2_Denge_Sabiti_Cevap_Kagidi.pdf.og",
+   "tarih": "2026-12-31",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1914,
+   "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Denge 3 · Tepkime Oranı",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Denge3_Tepkime_Orani_Cevap_Kagidi.pdf.og",
+   "tarih": "2026-12-31",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1916,
+   "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Denge 4 · Dengeyi Etkileyen Faktörler",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Denge4_Dengeyi_Etkileyen_Faktorler_Cevap_Kagidi.pdf.og",
+   "tarih": "2026-12-31",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1918,
    "oku": true
   },
   {
@@ -3467,6 +3702,6 @@
   "tuz": "PRc0PMHOlmW8swE6SlYZNg==",
   "tur": 600000,
   "kontrol": "ZeZ+0Lk+6WzOMI6ku178T8QbrDkjg2vgFJLMcdSDkfBBLOuEnw==",
-  "yazililar": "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"
+  "yazililar": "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"
  }
 }
