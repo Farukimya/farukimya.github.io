@@ -1,0 +1,525 @@
+{
+ "ad": "11-ortalama-hiz",
+ "baslik": "Ortalama Hız ve Hız Denklemi",
+ "sinif": "11. Sınıf",
+ "tur": "Konu Tarama Testi",
+ "kod": "KİM.11.1.6 · 11.1.8",
+ "sure": 18,
+ "pdf": "dosya/FaruKimya_11_Konu_Tarama_Ortalama_Hiz_ve_Hiz_Denklemi.pdf",
+ "merak": "Karbonat, sirkeye eklendiğinde ilk anda çok sayıda kabarcık oluşur. Bir süre sonra kabarcık oluşumu yavaşlar ve sona erer. Aynı kapta gerçekleşen bu tepkimenin zamanla yavaşlamasının nedeni nedir?",
+ "konular": {
+  "hiz": {
+   "ad": "Ortalama tepkime hızı",
+   "not": "oku.html#FaruKimya_11_Hiz1_Tepkime_Hizi"
+  },
+  "denklem": {
+   "ad": "Hız denklemi ve hız sabiti",
+   "not": "oku.html#FaruKimya_11_Hiz3_Hiz_Denklemi"
+  }
+ },
+ "sorular": [
+  {
+   "konu": "hiz",
+   "cevap": "E",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Sabit sıcaklıkta kapalı bir kapta X(g) + Y(g) → Z(g) tepkimesi tek yönlü olarak gerçekleşmektedir. Bu tepkimeyle ilgili,"
+    },
+    {
+     "l": [
+      "I. Tepkime hızı başlangıçta en büyüktür.",
+      "II. X'in harcanma hızı her an Z'nin oluşum hızına eşittir.",
+      "III. Birim zamandaki etkin çarpışma sayısı zamanla azalır."
+     ]
+    },
+    {
+     "p": "yargılarından hangileri doğrudur?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III",
+    "I, II ve III"
+   ],
+   "neden": "Tepkenlerin derişimi başlangıçta en büyüktür. Derişim azaldıkça birim zamandaki etkin çarpışma sayısı da azalır ve tepkime yavaşlar. X ve Z'nin katsayıları eşit olduğundan X'in harcanma hızı Z'nin oluşum hızına eşittir.",
+   "yanilgi": {
+    "A": "II ve III. yargılar da doğrudur. Harcanma ve oluşum hızlarını denklemdeki katsayılar belirler.",
+    "B": "III. yargı da doğrudur. Tepkenler azaldıkça birim zamandaki etkin çarpışma sayısı da azalır.",
+    "C": "II. yargı da doğrudur. X ve Z'nin katsayıları eşit olduğundan 1 mol X harcanırken 1 mol Z oluşur.",
+    "D": "I. yargı da doğrudur. Tepkenlerin derişimi başlangıçta en büyük olduğu için tepkime ilk anda en hızlıdır."
+   }
+  },
+  {
+   "konu": "hiz",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "Aşağıdaki tepkimeler sabit sıcaklıkta gerçekleşmektedir."
+    },
+    {
+     "p": "Temas yüzeyi değişmediği sürece bu tepkimelerden hangisinin hızı zamanla azalmaz?"
+    }
+   ],
+   "sik": [
+    "H₂(g) + I₂(g) → 2HI(g)",
+    "2NO₂(g) → 2NO(g) + O₂(g)",
+    "Ag⁺(suda) + Cl⁻(suda) → AgCl(k)",
+    "NH₄Cl(k) → NH₃(g) + HCl(g)",
+    "2SO₂(g) + O₂(g) → 2SO₃(g)"
+   ],
+   "neden": "Gaz ve çözelti hâlindeki tepkenlerin derişimi zamanla azaldığı için tepkime yavaşlar. NH₄Cl katı olduğundan derişimi değişmez. Sıcaklık ve temas yüzeyi sabit kaldığı sürece bu tepkimenin hızı da sabit kalır.",
+   "yanilgi": {
+    "A": "H₂ ve I₂ gaz hâlindedir. Tepkime ilerledikçe derişimleri azaldığı için hız azalır.",
+    "B": "NO₂ gaz hâlindedir ve derişimi zamanla azalır. Ürünlerin gaz olması hızın sabit kalmasını sağlamaz.",
+    "C": "Tepkenler suda çözünmüş iyonlardır ve derişimleri zamanla azalır. Ürünün katı olması bu durumu değiştirmez.",
+    "E": "SO₂ ve O₂ gazlarının derişimi zamanla azaldığından tepkime yavaşlar."
+   }
+  },
+  {
+   "konu": "hiz",
+   "cevap": "C",
+   "govde": [
+    {
+     "p": "Nitrik asit üretiminin ilk basamağı aşağıda verilmiştir."
+    },
+    {
+     "l": [
+      "4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)"
+     ]
+    },
+    {
+     "p": "Belirli bir zaman aralığında NO'nun ortalama oluşum hızı 0,08 M/s'dir. Aynı aralıkta NH₃ ve O₂'nin ortalama harcanma hızları ile H₂O'nun ortalama oluşum hızı (M/s) aşağıdakilerden hangisinde doğru verilmiştir?"
+    }
+   ],
+   "sikBaslik": [
+    "NH₃",
+    "O₂",
+    "H₂O"
+   ],
+   "sik": [
+    [
+     "0,08",
+     "0,08",
+     "0,08"
+    ],
+    [
+     "0,08",
+     "0,064",
+     "0,053"
+    ],
+    [
+     "0,08",
+     "0,10",
+     "0,12"
+    ],
+    [
+     "0,32",
+     "0,40",
+     "0,48"
+    ],
+    [
+     "0,02",
+     "0,10",
+     "0,12"
+    ]
+   ],
+   "neden": "Harcanma ve oluşum hızları katsayılarla doğru orantılıdır. NO'nun katsayısı 4 ve hızı 0,08 M/s olduğundan katsayısı 1 olan bir maddenin hızı 0,02 M/s olur. Buna göre NH₃ için 0,08, O₂ için 0,10, H₂O için 0,12 M/s bulunur.",
+   "yanilgi": {
+    "A": "Bütün hızlar eşit kabul edilmiştir. Hızlar ancak katsayılar eşitse birbirine eşit olur.",
+    "B": "Katsayılarla ters orantı kurulmuştur. Katsayısı büyük olan madde aynı sürede daha çok harcanır veya oluşur.",
+    "D": "Verilen hız doğrudan katsayılarla çarpılmıştır. Önce 0,08 değeri NO'nun katsayısına bölünmelidir.",
+    "E": "NH₃ için tepkime hızı yazılmıştır. NH₃'ün harcanma hızı 4 · 0,02 = 0,08 M/s'dir."
+   }
+  },
+  {
+   "konu": "hiz",
+   "cevap": "D",
+   "govde": [
+    {
+     "p": "Sabit sıcaklıkta kapalı bir kapta 2HI(g) → H₂(g) + I₂(g) tepkimesi gerçekleşirken HI derişiminin zamanla değişimi tabloda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "Zaman (s)",
+       "0",
+       "100",
+       "200",
+       "300",
+       "400"
+      ],
+      [
+       "[HI] (M)",
+       "1,00",
+       "0,70",
+       "0,52",
+       "0,40",
+       "0,32"
+      ]
+     ]
+    },
+    {
+     "p": "Başlangıçta kapta yalnız HI bulunduğuna göre aşağıdaki yargılardan hangisine **ulaşılamaz**?"
+    }
+   ],
+   "sik": [
+    "400. saniyede I₂ derişimi 0,34 M'dir.",
+    "0-100 s aralığında HI'nın ortalama harcanma hızı 3,0·10⁻³ M/s'dir.",
+    "100-200 s aralığında H₂'nin ortalama oluşum hızı 9,0·10⁻⁴ M/s'dir.",
+    "200. saniyedeki tepkime hızı 1,8·10⁻³ M/s'dir.",
+    "Ortalama tepkime hızı zamanla azalmıştır."
+   ],
+   "neden": "1,8·10⁻³ M/s, HI'nın 100-200 s aralığındaki ortalama harcanma hızıdır. Tablodaki değerlerle bir aralığın ortalama hızı bulunur, 200. saniyedeki anlık hız ise bulunamaz.",
+   "yanilgi": {
+    "A": "Bu yargıya ulaşılabilir. HI derişimi 0,68 M azalmıştır. Katsayılara göre bunun yarısı kadar, 0,34 M I₂ oluşur.",
+    "B": "Bu yargıya ulaşılabilir. HI derişimi 100 saniyede 0,30 M azalmıştır.",
+    "C": "Bu yargıya ulaşılabilir. HI'nın harcanma hızı 1,8·10⁻³ M/s, H₂'nin oluşum hızı ise bunun yarısıdır.",
+    "E": "Bu yargıya ulaşılabilir. HI derişimindeki azalma eşit zaman aralıklarında 0,30, 0,18, 0,12 ve 0,08 M'dir."
+   }
+  },
+  {
+   "konu": "hiz",
+   "cevap": "B",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "2,4 gram Mg metalinin yeterli miktarda HCl çözeltisiyle tepkimesi 40 saniyede tamamlanmaktadır."
+    },
+    {
+     "l": [
+      "Mg(k) + 2HCl(suda) → MgCl₂(suda) + H₂(g)"
+     ]
+    },
+    {
+     "p": "Buna göre H₂ gazının ortalama oluşum hızı kaç mol/s'dir? (Mg: 24 g/mol)"
+    }
+   ],
+   "sik": [
+    "1,25·10⁻³",
+    "2,5·10⁻³",
+    "5,0·10⁻³",
+    "6,0·10⁻²",
+    "1,0·10⁻¹"
+   ],
+   "neden": "2,4 g Mg 0,1 mol'dür. Denkleme göre 0,1 mol Mg harcandığında 0,1 mol H₂ oluşur. Ortalama oluşum hızı 0,1 / 40 = 2,5·10⁻³ mol/s'dir.",
+   "yanilgi": {
+    "A": "Mg ile H₂ arasında 2'ye 1 oranı kurulmuştur. Denklemde Mg ve H₂'nin katsayıları eşittir.",
+    "C": "HCl'nin katsayısı kullanılmıştır. Bu değer HCl'nin ortalama harcanma hızıdır.",
+    "D": "Mg'nin kütlesi mole çevrilmeden süreye bölünmüştür. Bu değer, g/s birimiyle Mg'nin harcanma hızıdır.",
+    "E": "Yalnız oluşan H₂ miktarı bulunmuştur. Hız için bu miktar süreye bölünmelidir."
+   }
+  },
+  {
+   "konu": "hiz",
+   "cevap": "C",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "2 litrelik kapalı bir kapta sabit sıcaklıkta aşağıdaki tepkime gerçekleşmektedir."
+    },
+    {
+     "l": [
+      "2SO₂(g) + O₂(g) → 2SO₃(g)"
+     ]
+    },
+    {
+     "p": "20 saniyede O₂ miktarı 0,8 molden 0,4 mole azaldığına göre SO₃ gazının ortalama oluşum hızı kaç M/s'dir?"
+    }
+   ],
+   "sik": [
+    "0,005",
+    "0,01",
+    "0,02",
+    "0,04",
+    "0,4"
+   ],
+   "neden": "O₂ derişimi 0,4 mol / 2 L = 0,2 M azalmıştır. Katsayılara göre 0,4 M SO₃ oluşur. Ortalama oluşum hızı 0,4 / 20 = 0,02 M/s'dir.",
+   "yanilgi": {
+    "A": "Katsayı oranı ters kurulmuştur. 1 mol O₂ harcandığında 2 mol SO₃ oluşur.",
+    "B": "O₂'nin harcanma hızı bulunmuştur. SO₃'ün oluşum hızı bunun iki katıdır.",
+    "D": "Mol sayısı kabın hacmine bölünmemiştir. Derişim değişimi için 2 litreye bölünmelidir.",
+    "E": "SO₃'ün derişimindeki artış bulunmuştur. Hız için bu değer 20 saniyeye bölünmelidir."
+   }
+  },
+  {
+   "konu": "denklem",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "Aşağıda tek basamakta gerçekleşen bazı tepkimeler ve hız denklemleri verilmiştir."
+    },
+    {
+     "p": "Buna göre hangi tepkimenin hız denklemi **yanlış** yazılmıştır?"
+    }
+   ],
+   "sikBaslik": [
+    "Tepkime",
+    "Hız denklemi"
+   ],
+   "sik": [
+    [
+     "CaO(k) + CO₂(g) → CaCO₃(k)",
+     "r = k[CaO][CO₂]"
+    ],
+    [
+     "Fe(k) + 2H⁺(suda) → Fe²⁺(suda) + H₂(g)",
+     "r = k[H⁺]²"
+    ],
+    [
+     "S(k) + O₂(g) → SO₂(g)",
+     "r = k[O₂]"
+    ],
+    [
+     "2NO(g) + O₂(g) → 2NO₂(g)",
+     "r = k[NO]²[O₂]"
+    ],
+    [
+     "2NO₂(g) → 2NO(g) + O₂(g)",
+     "r = k[NO₂]²"
+    ]
+   ],
+   "neden": "Katıların ve saf sıvıların derişimi tepkime süresince değişmediğinden hız denkleminde gösterilmez. CaO katı olduğu için hız denklemi r = k[CO₂] şeklinde yazılmalıdır.",
+   "yanilgi": {
+    "B": "Bu hız denklemi doğrudur. Fe katı olduğundan yazılmamış, H⁺ iyonunun katsayısı üs olarak alınmıştır.",
+    "C": "Bu hız denklemi doğrudur. S katı olduğundan hız denkleminde yalnız O₂ yer alır.",
+    "D": "Bu hız denklemi doğrudur. Tek basamaklı tepkimelerde gaz hâlindeki tepkenlerin katsayıları üs olarak yazılır.",
+    "E": "Bu hız denklemi doğrudur. Tepken yalnız NO₂'dir ve katsayısı 2'dir."
+   }
+  },
+  {
+   "konu": "denklem",
+   "cevap": "A",
+   "govde": [
+    {
+     "p": "Bir tepkimenin hız denklemi r = k[X]²[Y] şeklindedir."
+    },
+    {
+     "p": "Buna göre aşağıdaki ifadelerden hangisi **yanlıştır**?"
+    }
+   ],
+   "sik": [
+    "Yalnız [X] yarıya indirilirse hız da yarıya iner.",
+    "Toplam tepkime derecesi 3'tür.",
+    "Yalnız [Y] iki katına çıkarılırsa hız iki katına çıkar.",
+    "Sıcaklık artırıldığında k değeri büyür.",
+    "Tepkime X'e göre ikinci derecedendir."
+   ],
+   "neden": "Hız, X derişiminin karesiyle doğru orantılıdır. [X] yarıya indirildiğinde hız (1/2)² = 1/4 katına iner.",
+   "yanilgi": {
+    "B": "Bu ifade doğrudur. Toplam derece, üslerin toplamı olan 2 + 1 = 3'tür.",
+    "C": "Bu ifade doğrudur. Y'nin üssü 1 olduğundan hız, Y derişimiyle doğru orantılıdır.",
+    "D": "Bu ifade doğrudur. Hız sabiti sıcaklığa bağlıdır ve sıcaklık arttığında büyür.",
+    "E": "Bu ifade doğrudur. X derişiminin üssü 2'dir."
+   }
+  },
+  {
+   "konu": "denklem",
+   "cevap": "E",
+   "kol": 5,
+   "govde": [
+    {
+     "p": "Tek basamakta gerçekleşen 2X(g) + Y(g) → X₂Y(g) tepkimesinin sabit sıcaklıktaki başlangıç hızı r'dir."
+    },
+    {
+     "p": "Aynı miktarda X ve Y gazları, hacmi yarıya indirilmiş kaba konulursa başlangıç hızı kaç r olur?"
+    }
+   ],
+   "sik": [
+    "2",
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "neden": "Tepkime tek basamaklı olduğundan hız denklemi r = k[X]²[Y] şeklindedir. Hacim yarıya indirildiğinde iki gazın derişimi de iki katına çıkar. Yeni hız 2² · 2 = 8r olur.",
+   "yanilgi": {
+    "A": "Hacimdeki değişim hıza doğrudan aktarılmıştır. Hızı, derişimlerin üsleri belirler.",
+    "B": "Katsayılar toplanmıştır. Derişimlerdeki değişim üs olarak hesaba katılmalı ve sonuçlar çarpılmalıdır.",
+    "C": "Yalnız X derişimindeki değişim dikkate alınmıştır. Y'nin derişimi de iki katına çıkar.",
+    "D": "Üslerin toplamı 2 ile çarpılmıştır. Hız, 2'nin üçüncü kuvveti kadar artar."
+   }
+  },
+  {
+   "konu": "denklem",
+   "cevap": "B",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "X(g) + 2Y(g) → XY₂(g) tepkimesi için sabit sıcaklıkta elde edilen veriler tabloda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "Deney",
+       "[X] (M)",
+       "[Y] (M)",
+       "Başlangıç hızı (M/s)"
+      ],
+      [
+       "1",
+       "0,10",
+       "0,20",
+       "2,0·10⁻⁴"
+      ],
+      [
+       "2",
+       "0,30",
+       "0,20",
+       "1,8·10⁻³"
+      ],
+      [
+       "3",
+       "0,30",
+       "0,40",
+       "3,6·10⁻³"
+      ]
+     ]
+    },
+    {
+     "p": "Aynı sıcaklıkta [X] = 0,20 M ve [Y] = 0,50 M alınırsa başlangıç hızı kaç M/s olur?"
+    }
+   ],
+   "sik": [
+    "1,0·10⁻³",
+    "2,0·10⁻³",
+    "2,5·10⁻³",
+    "4,0·10⁻³",
+    "1,0·10⁻²"
+   ],
+   "neden": "1 ve 2. deneylerde [X] üç katına çıkınca hız dokuz katına çıkmıştır. 2 ve 3. deneylerde [Y] iki katına çıkınca hız iki katına çıkmıştır. Hız denklemi r = k[X]²[Y], hız sabiti 0,1'dir. Yeni hız 0,1 · (0,20)² · 0,50 = 2,0·10⁻³ M/s olur.",
+   "yanilgi": {
+    "A": "X'in derecesi 1 kabul edilmiştir. 1 ve 2. deneylerde [X] üç katına çıkınca hız dokuz katına çıkmıştır.",
+    "C": "Hız denklemi denklemdeki katsayılardan yazılmıştır. Üsler deney verilerinden bulunmalıdır.",
+    "D": "Y derişimi hesaba katılırken hata yapılmıştır. 0,1 · 0,04 değerinin 0,50 ile de çarpılması gerekir.",
+    "E": "X derişiminin karesi alınmamıştır. X'in üssü 2'dir."
+   }
+  },
+  {
+   "konu": "denklem",
+   "cevap": "D",
+   "kol": 3,
+   "govde": [
+    {
+     "p": "Gaz fazında gerçekleşen üç tepkimenin deneyle bulunan hız denklemleri tabloda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "",
+       "Tepkime",
+       "Hız denklemi"
+      ],
+      [
+       "I",
+       "2X(g) + Y(g) → X₂Y(g)",
+       "r = k[X][Y]"
+      ],
+      [
+       "II",
+       "X(g) + 2Z(g) → XZ₂(g)",
+       "r = k[X][Z]²"
+      ],
+      [
+       "III",
+       "2Y(g) → Y₂(g)",
+       "r = k[Y]"
+      ]
+     ]
+    },
+    {
+     "p": "Buna göre hangi tepkimelerin çok basamaklı olduğu kesin olarak söylenebilir?"
+    }
+   ],
+   "sik": [
+    "Yalnız I",
+    "Yalnız III",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "neden": "Tek basamaklı tepkimelerde derişimlerin üsleri denklemdeki katsayılara eşittir. I ve III. tepkimelerde üsler katsayılardan farklı olduğu için bu tepkimeler çok basamaklıdır. II. tepkimede üsler katsayılara eşittir fakat bu durum tepkimenin kaç basamaklı olduğunu kesin olarak göstermez.",
+   "yanilgi": {
+    "A": "III. tepkime de çok basamaklıdır. Y'nin katsayısı 2, hız denklemindeki üssü ise 1'dir.",
+    "B": "I. tepkime de çok basamaklıdır. X'in katsayısı 2, hız denklemindeki üssü ise 1'dir.",
+    "C": "II. tepkimede üsler katsayılara eşittir. Bu nedenle çok basamaklı olduğu kesin olarak söylenemez.",
+    "E": "II. tepkime için kesin bir sonuca varılamaz. I. tepkimede ise X'in üssü katsayısından farklıdır."
+   }
+  },
+  {
+   "konu": "denklem",
+   "cevap": "E",
+   "govde": [
+    {
+     "p": "Mor renkli kristal viyole (CV⁺) iyonu, OH⁻ iyonuyla tepkime vererek renksiz bir ürüne dönüşür. Rengin solma hızından yararlanılarak belirlenen başlangıç hızları tabloda verilmiştir."
+    },
+    {
+     "tablo": [
+      [
+       "Deney",
+       "[CV⁺] (M)",
+       "[OH⁻] (M)",
+       "Başlangıç hızı (M/s)"
+      ],
+      [
+       "1",
+       "1,0·10⁻⁵",
+       "0,10",
+       "2,0·10⁻⁷"
+      ],
+      [
+       "2",
+       "2,0·10⁻⁵",
+       "0,10",
+       "4,0·10⁻⁷"
+      ],
+      [
+       "3",
+       "2,0·10⁻⁵",
+       "0,20",
+       "8,0·10⁻⁷"
+      ]
+     ]
+    },
+    {
+     "p": "Sıcaklık sabit olduğuna göre hız sabitinin değeri ve birimi aşağıdakilerden hangisinde doğru verilmiştir?"
+    }
+   ],
+   "sikBaslik": [
+    "k",
+    "Birim"
+   ],
+   "sik": [
+    [
+     "0,2",
+     "M/s"
+    ],
+    [
+     "2,0",
+     "1/(M·s)"
+    ],
+    [
+     "0,02",
+     "1/(M²·s)"
+    ],
+    [
+     "2,0·10⁻⁷",
+     "1/s"
+    ],
+    [
+     "0,2",
+     "1/(M·s)"
+    ]
+   ],
+   "neden": "Her iki iyonun derişimi iki katına çıktığında hız da iki katına çıkmıştır. Hız denklemi r = k[CV⁺][OH⁻] şeklindedir. k = 2,0·10⁻⁷ / (1,0·10⁻⁵ · 0,10) = 0,2'dir. İkinci dereceden tepkimelerde hız sabitinin birimi 1/(M·s)'dir.",
+   "yanilgi": {
+    "A": "Sayısal değer doğrudur fakat M/s tepkime hızının birimidir. Hız sabitinin birimi tepkime derecesine göre değişir.",
+    "B": "Birim doğrudur fakat bölme işleminde ondalık hatası yapılmıştır. 1,0·10⁻⁵ · 0,10 = 1,0·10⁻⁶'dır.",
+    "C": "Bu birim üçüncü dereceden tepkimelere aittir. Bu tepkimede üslerin toplamı 2'dir.",
+    "D": "1. deneydeki başlangıç hızı hız sabiti olarak alınmıştır. Hız sabiti için hız, derişimlerin çarpımına bölünmelidir."
+   }
+  }
+ ]
+}
