@@ -107,6 +107,10 @@ h2{font-size:17px;margin:22px 0 9px}
 .rehber ol{margin:0;padding:0 14px 12px 14px;list-style:none;counter-reset:a;display:grid;gap:8px}
 .rehber li{counter-increment:a;display:flex;gap:10px;font-size:14.5px;line-height:1.4;color:#14303f}.rehber li:before{content:counter(a);flex:none;width:22px;height:22px;border-radius:50%;background:color-mix(in srgb,var(--r) 14%,#fff);color:var(--r);font-weight:800;display:grid;place-items:center;font-size:13px}
 .rehber li a{color:var(--r);font-weight:700}.rehber li b{color:#08243a}
+.rv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:7px;padding:0 12px}
+.rv>*{display:block;text-align:left;font:inherit;font-size:14.5px;line-height:1.35;color:#14303f;background:color-mix(in srgb,var(--r) 8%,#fff);border:0;border-left:4px solid var(--r);border-radius:8px;padding:8px 11px}
+.rv>button{cursor:pointer}.rv>button:hover{background:color-mix(in srgb,var(--r) 16%,#fff)}.rv b{display:block;color:var(--r)}.rv>button b:after{content:" ›"}
+.rehber>p{margin:12px 14px 8px;font-size:14.5px;line-height:1.4;color:#14303f}
 .rehber.ana{--r:#0c5b6b;margin-top:14px}.rehber.ana li:before{display:none}.rehber.ana li{display:block!important}.rehber.ana li span{display:inline!important;margin:0!important}.rehber.ana li span.rol{display:inline-block!important;margin-right:6px!important}.rehber.ana ol{gap:10px}
 .rehber.ana .rol{display:inline-block;min-width:0;font-weight:800;color:#fff;background:var(--r);border-radius:6px;padding:1px 7px;margin-right:6px;font-size:13px}
 .bolum{display:flex;gap:14px;align-items:center;margin:18px 0 4px}
@@ -500,19 +504,64 @@ function buHafta(){
     el('div', 'hs', sutun('9', h[1]), sutun('10', h[2]), sutun('11', h[3])));
 }
 
-// Nasıl kullanılır? Bölümün ilk iki ziyaretinde açık, sonra kapalı gelir.
+// Bu sayfada neler var? Her bölümün başında kısa tanıtım: ilk iki ziyarette açık, sonra kapalı gelir.
+// var: [süzgeç düğmesinin adı, görünen ad, açıklama]. Satıra dokununca yalnız o dosyalar gösterilir; bölümde o dosya yoksa satır yazılmaz.
 const REHBER = {
-  sinif: ['<b>Ders anlatımı</b> bölümünden konuyu sitede okuyunuz.', '<b>Konu tarama testi</b>ni telefonda çözünüz. Yanlış şıkkın nedeni hemen açıklanır, test sonunda çalışmanız gereken konu gösterilir.', 'Yazılıdan önce <b>Yazılıya hazırlık</b> dosyalarıyla tekrar ediniz. Sınav ve çözüm dosyaları indirilebilir.'],
-  coz: ['Sınıfınızı ya da TYT/AYT düğmesini seçiniz.', 'Her soruda şıkkı işaretleyip <b>Cevabı kontrol et</b> düğmesine dokununuz. Yanlışsa nedenini okuyunuz.', 'Test sonunda gösterilen konuya ders anlatımından dönünüz.'],
-  tyt: ['<b>Ders anlatım modülleri</b> konu sırasıyla verilmiştir. Konuyu okuyup sonundaki soruları çözünüz.', '<b>Denemeler</b>le kendinizi ölçünüz; cevap anahtarı ayrı dosyadadır.', 'Klasik dosyalar 2027 YKS, Maarif Modeli dosyaları 2028 YKS ve sonrası içindir.'],
-  ayt: ['<b>Ders anlatım modülleri</b> ünite sırasıyla verilmiştir. Konuyu okuyup sonundaki soruları çözünüz.', 'Animasyonlarla konuyu ekranda gözleyiniz.', 'Her gün ana sayfadaki <b>Günün Sorusu</b>nu çözünüz.'],
-  ogretmen: ['Köşe, öğretmenlere verilen şifreyle açılır. Şifre bu cihazda saklanır, bir kez girmeniz yeterlidir.', 'Yazılı, BEP, proje, deneme ve konu testleri <b>indirilir</b>; sınıfta çoğaltılıp dağıtılabilir.', 'Ders notları ve <b>Mesleki gelişim</b> yazıları sitede okunur. Sayfa sonundaki kutudan yeni dosya isteyebilirsiniz.', '<b>Animasyonları</b> internet varken bir kez açtıktan sonra aynı cihazda, aynı tarayıcıyla internetsiz de deneyimleyebilirsiniz.']
+  sinif: {var: [
+    [/^Ders anlatımı/, 'Ders anlatımı', 'Konuyu buradan okuyunuz.'],
+    [/^Konu tarama/, 'Konu tarama testi', 'Telefonda çözünüz, yanlış şıkkın nedeni hemen açıklanır.'],
+    [/^Yazılıya/, 'Yazılıya hazırlık', 'Yazılıdan önce özet ve çözümlü sorularla tekrar ediniz.'],
+    [/^Animasyon/, 'Animasyon', 'Önce tahmin ediniz, sonra deneyi ekranda gözleyiniz.'],
+    [/^Klasik özet/, 'Klasik özet ve testler', 'Kısa özet okuyup test çözünüz.'],
+    [/^Videolar/, 'Videolar', 'Konuyu ve soru çözümlerini izleyiniz.']],
+    basla: ['<b>Ders anlatımı</b>ndan konuyu okuyunuz. İsterseniz aynı konunun videosunu izleyiniz.', '<b>Animasyon</b>da deneyi ekranda yapınız, tahmininizle sonucu karşılaştırınız.', '<b>Konu tarama testi</b>ni çözünüz. Test sonunda hangi konuya çalışmanız gerektiği gösterilir; o konunun ders anlatımına dönünüz.', 'Yazılıdan birkaç gün önce <b>Yazılıya hazırlık</b> dosyasındaki soruları önce kendiniz çözünüz, sonra çözümle karşılaştırınız.']},
+  coz: {var: [[/^9/, '9, 10 ve 11. sınıf', 'Okulda işlenen konuların testleri.'], [/^TYT/, 'TYT', 'Üniversite sınavının ilk oturumu için testler.'], [/^AYT/, 'AYT ve 12. sınıf', 'Alan sınavı ve 12. sınıf konuları için testler.']],
+    basla: ['Aşağıdaki düğmelerden sınıfınızı ya da sınavınızı seçiniz, testi açınız.', 'Şıkkı işaretleyip <b>Cevabı kontrol et</b> düğmesine dokununuz.', 'Yanlış yaptıysanız açıklamayı okuyunuz; şıkkın hangi yanılgıdan kaynaklandığı yazar.', 'Test sonunda gösterilen konuya ders anlatımından dönünüz, birkaç gün sonra testi yeniden çözünüz.'], hepsi: true},
+  tyt: {var: [
+    [/^Ders anlatım/, 'Ders anlatım modülleri', 'Konu anlatımı ve sorular, konu sırasıyla. 2027 YKS içindir.'],
+    [/^Denemeler, Klasik/, 'Klasik denemeler', '2027 YKS\'ye girecekler içindir, cevap anahtarı ayrı dosyadadır.'],
+    [/^Denemeler, Maarif/, 'Maarif Modeli denemeleri', '2028 YKS ve sonrası içindir.'],
+    [/^Konu tarama/, 'Konu tarama testleri', 'Telefonda çözülür.'],
+    [/^MEB/, 'MEB kaynakları', 'MEB\'in resmî sayfasında açılır.']],
+    basla: ['Hangi yılda sınava gireceğinizi belirleyiniz: 2027 için <b>Klasik</b>, 2028 ve sonrası için <b>Maarif Modeli</b> dosyalarını kullanınız.', '<b>Ders anlatım modülleri</b>nden konuyu okuyunuz, örnekleri ve soruları kendiniz çözünüz.', 'Bir <b>deneme</b> çözünüz, cevaplarınızı anahtarla karşılaştırınız.', 'Yanlış yaptığınız sorunun konusuna modülden dönünüz.']},
+  ayt: {var: [
+    [/^Ders anlatım/, 'Ders anlatım modülleri', 'Konu anlatımı ve sorular, ünite sırasıyla. 2027 YKS içindir.'],
+    [/^Konu tarama/, 'Konu tarama testleri', 'Telefonda çözülür.'],
+    [/^1\d\. sınıf/, 'Animasyonlar', 'Pil, elektroliz, denge gibi konuları ekranda gözleyiniz.'],
+    [/^MEB/, 'MEB kaynakları', 'MEB\'in resmî sayfasında açılır.']],
+    basla: ['<b>Ders anlatım modülleri</b>ni sırayla okuyunuz; örnekleri ve soruları kendiniz çözünüz.', 'Zorlandığınız konunun <b>animasyonunu</b> açınız, değişkenleri değiştirip sonucu gözleyiniz.', '<b>Konu tarama testi</b>yle kendinizi sınayınız. Yanlış şıkkın nedeni hemen açıklanır.', '<a href="#cikmis">Çıkmış Sorular</a> bölümünden önceki yılların AYT kitapçıklarını çözünüz.']},
+  cikmis: {var: [[/^TYT/, 'TYT', 'Kimya soruları: Fen Bilimleri Testi 8-14.'], [/^AYT/, 'AYT', 'Kimya soruları: Fen Bilimleri Testi 15-27.'], [/^MSÜ/, 'MSÜ', 'ÖSYM\'nin duyuru sayfası açılır.']],
+    basla: ['Sınavınızı ve yılı seçiniz. Kitapçık ÖSYM\'nin kendi sitesinde açılır.', 'Kitapçıkta <b>Fen Bilimleri Testi</b>ne geçiniz ve kimya sorularını süre tutarak çözünüz.', 'Yanlış yaptığınız sorunun konusunu <a href="#tyt">TYT</a> ya da <a href="#ayt">AYT</a> bölümündeki modülden tekrar ediniz.']},
+  ogretmen: {var: [
+    [/^Yazılı örnekleri/, 'Yazılı ve BEP', 'Yazılı örnekleri, cevap anahtarları ve BEP yazılıları.'],
+    [/^Klasik özet/, 'Özet, test ve etkinlik kâğıtları', 'Klasik ve Maarif Modeli\'ne uygun, sınıfta çoğaltılıp dağıtılabilir.'],
+    [/^AYT konu testleri/, 'Konu testleri ve denemeler', 'TYT ve AYT için testler ve denemeler.'],
+    [/^Proje/, 'Proje ve performans', 'Konu listesi, görevler, puanlama anahtarı ve öğrenci formu.'],
+    [/^Animasyon/, 'Animasyonlar', 'Akıllı tahtada kullanılır, bir kez açıldıktan sonra aynı cihazda, aynı tarayıcıyla internetsiz de çalışır.'],
+    [/^Mesleki/, 'Mesleki gelişim', 'Konuyu derinleştiren notlar, sitede okunur.']],
+    basla: ['Öğretmenlere verilen <b>şifreyi</b> giriniz. Şifre bu cihazda saklanır, bir kez girmeniz yeterlidir. Ortak kullanılan tahtada işiniz bitince sayfa sonundaki <b>Bu cihazda köşeyi kilitle</b> düğmesine dokununuz.', '<b>Dersten önce:</b> Özet, test ve etkinlik kâğıtlarını indirip çoğaltınız. Etkinliklerin cevap kâğıtları ayrı verilmiştir.', '<b>Derste:</b> Animasyonu akıllı tahtada açınız. Öğrenciler önce tahmin etsin, sonra gözlesin ve açıklasın.', '<b>Ders sonunda:</b> Öğrencilerinize sınıf sayfasının bağlantısını gönderiniz; konu tarama testini telefonda çözebilirler.', 'Yazılı, BEP, proje ve denemeler <b>indirilir</b>; ders notları ve modüller <b>sitede okunur</b>. Aradığınız dosya yoksa sayfanın sonundaki kutudan isteyebilirsiniz.']},
+  proje: {var: [[/./, 'Proje ve performans dosyaları', 'Konu listesi, görevler, puanlama anahtarı ve öğrenci formu.']], basla: ['Listeden bir konu seçiniz, konunun görevlerini okuyunuz.', 'Çalışmaya başlamadan önce <b>puanlama anahtarı</b>nı inceleyiniz; neyin değerlendirileceğini baştan bilirsiniz.', 'Öğrenci formunu doldurunuz ve öğretmeninize teslim ediniz.', 'Öğretmenler Word dosyasını kendi sınıflarına göre düzenleyebilir.']},
+  animasyon: {var: [
+    [/^9/, '9. sınıf', 'Kimyasal bağlar, periyodik özellikler, sıvılar.'], [/^10/, '10. sınıf', 'Sınırlayıcı bileşen, gazlar, çözünürlük, titrasyon.'],
+    [/^11/, '11. sınıf', 'Tepkime enerjisi, tepkime hızı, kimyasal denge.'], [/^12/, '12. sınıf', 'Molekül geometrisi, pil, elektroliz.']],
+    basla: ['<b>Tahmin:</b> Sorulan durumu tartışınız, tahmininizi seçiniz.', '<b>Gözlem:</b> Sıcaklık, derişim, miktar gibi değişkenleri değiştirip sonucu ekranda gözleyiniz.', '<b>Açıklama:</b> Gözleminizi tahmininizle karşılaştırınız, açıklamayı okuyunuz.', 'Öğretmenler animasyonu derse başlarken akıllı tahtada kullanabilir. Bir kez açıldıktan sonra aynı cihazda, aynı tarayıcıyla internetsiz de çalışır.']},
+  duyuru: {var: [[/^Sınavlar/, 'Sınavlar', 'YKS ve diğer sınavların başvuru ve sınav tarihleri.'], [/^Okul/, 'Okul takvimi', 'Tatiller ve okulla ilgili tarihler.'], [/^Yarışmalar/, 'Yarışmalar', 'Öğrencilerin katılabileceği yarışmalar.']],
+    basla: ['Duyuruya dokununuz; MEB, ÖSYM ya da TÜBİTAK\'ın resmî sayfası açılır.', 'Başvuru ve sınav tarihlerini resmî sayfadan doğrulayınız. Süresi dolan duyurular listeden kalkar.']},
+  video: {var: [[/^9/, '9. sınıf', 'Ders ve soru çözümü videoları.'], [/^10/, '10. sınıf', 'Ders ve soru çözümü videoları.'], [/^11/, '11. sınıf', 'Ders ve soru çözümü videoları.']], basla: ['Sınıfınızı seçiniz, videoya dokununuz.', 'Soru çözümlerinde soruyu önce kendiniz çözünüz, sonra çözümü izleyiniz.', 'İzledikten sonra aynı sınıfın sayfasındaki konu tarama testini çözünüz.']}
 };
-function rehber(k){
-  const m = /^\d+$/.test(k) ? REHBER.sinif : REHBER[k]; if(!m) return null;
-  const ad = 'rehber-' + (/^\d+$/.test(k) ? 'sinif' : k), n = +(localStorage.getItem(ad) || 0); localStorage.setItem(ad, n + 1);
-  const ol = el('ol'); m.forEach(t => { const m1 = el('span'); m1.innerHTML = t; ol.append(el('li', null, m1)); });
-  const d = el('details', 'rehber', el('summary', null, 'Bu bölüm nasıl kullanılır?'), ol); d.open = n < 2; d.style.setProperty('--r', BOLUM[k].r);
+function rehber(k, adlar, suz){
+  const sinif = /^\d+$/.test(k), m = sinif ? REHBER.sinif : REHBER[k]; if(!m) return null;
+  const ad = 'rehber2-' + k, n = +(localStorage.getItem(ad) || 0); localStorage.setItem(ad, n + 1);
+  const l = el('div', 'rv');
+  m.var.forEach(([desen, baslik, aciklama]) => {
+    const hedef = adlar.find(x => desen.test(x)); if(adlar.length && !hedef) return;
+    const dugme = !m.hepsi && [...suz.querySelectorAll('button')].find(x => x.textContent === hedef);
+    const s = el(dugme ? 'button' : 'div', null, el('b', null, baslik), el('span', null, aciklama));
+    if(dugme){ s.type = 'button'; s.addEventListener('click', () => { say('rehber/' + k + '/' + baslik); dugme.click(); suz.scrollIntoView({behavior: 'smooth', block: 'start'}); }); }
+    l.append(s);
+  });
+  const basla = el('ol'); m.basla.forEach(t => { const m1 = el('span'); m1.innerHTML = t; basla.append(el('li', null, m1)); });
+  const d = el('details', 'rehber', el('summary', null, 'Bu sayfada neler var?'), l, el('p', null, el('b', null, 'Nasıl kullanılır?')), basla); d.open = n < 2; d.style.setProperty('--r', BOLUM[k].r);
   d.addEventListener('toggle', () => { if(d.open) say('rehber/' + k); });
   return d;
 }
@@ -564,7 +613,7 @@ function evCiz(){
 }
 
 // Öğretmen Köşesi'nde grupların sırası: önce indirilip hemen kullanılanlar.
-const OGRETMEN_SIRASI = ['Klasik özet ve test', 'Maarif etkinlik', 'Maarif cevap', 'Proje ve performans', 'Mesleki gelişim', 'Konu tarama testleri', 'TYT · Konu tarama', 'AYT · Konu tarama', 'Konu testleri · AYT', 'BEP yazılıları', 'TYT · Denemeler, eski', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
+const OGRETMEN_SIRASI = ['Klasik özet ve test', 'Maarif etkinlik', 'Maarif cevap', 'Proje ve performans', 'Mesleki gelişim', 'Konu tarama testleri', 'TYT · Konu tarama', 'AYT · Konu tarama', 'Konu testleri · AYT', 'BEP yazılıları', 'TYT · Denemeler, Klasik', 'TYT · Denemeler, Maarif', 'Akıllı tahta', '9. sınıf', '10. sınıf', '11. sınıf', 'TYT · Ders', 'AYT · Ders'];
 function gruplar(k){
   if(k === 'cikmis') return cikmisGruplari();
   if(k === 'coz') return TEST_SIRASI.map(s => TEST_SINIFI[s]).map(ad => { const d = veri.dosyalar.filter(x => BOLUM.coz.sec(x) && testSinifi(x) === ad).map(x => ({...x, baslik: x.baslik.replace(' · Telefonda çöz', '')})); return {baslik: ad, kisa: ad, govde: d.length ? liste(d) : el('p', 'bos', 'Bu bölümün testleri hazırlanıyor.'), ozgun: d.length && d.every(x => x.ozgun)}; });
@@ -622,7 +671,7 @@ function sayfaCiz(k){
   const secili = k === 'coz' ? TEST_SINIFI[altBolumu()] : null;
   if(secili) suz.querySelectorAll('button').forEach(x => x.classList.toggle('on', x.textContent === secili));
   goster(secili);
-  $('sayfa').replaceChildren(bas, ...(k === 'ogretmen' ? [el('p', 'ithaf', 'Bu köşe, değerli hocam Y. Altun’a ithaf edilmiştir.')] : []), ...[rehber(k)].filter(Boolean), suz, kapali ? sifreKutusu() : yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
+  $('sayfa').replaceChildren(bas, ...(k === 'ogretmen' ? [el('p', 'ithaf', 'Bu köşe, değerli hocam Y. Altun’a ithaf edilmiştir.')] : []), ...[rehber(k, adlar, suz)].filter(Boolean), suz, kapali ? sifreKutusu() : yer.children.length ? yer : el('p', 'bos', 'Dosyalar yakında.'));
   if(k === 'ogretmen' && !kapali){
     const d = el('button', 'dahasi', 'Bu cihazda köşeyi kilitle'); d.type = 'button'; d.addEventListener('click', () => { Ogretmen.kilitle(); yazililar = null; ciz(); scrollTo(0, 0); });
     $('sayfa').append(d, istekKutusu());
