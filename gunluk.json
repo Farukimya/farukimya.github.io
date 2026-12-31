@@ -243,6 +243,38 @@
    "kaynak": "Claude (tyt_aday)",
    "program": "Ortak",
    "sinif": "9"
+  },
+  {
+   "tarih": "2027-01-01",
+   "duzey": "AYT",
+   "konu": "Hidrokarbonlar",
+   "giris": [],
+   "kok": "Tepkime ile ilgili yargılardan hangileri doğrudur?",
+   "siklar": {
+    "A": "Yalnız I",
+    "B": "Yalnız III",
+    "C": "I ve II",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "cevap": "B",
+   "aciklama": [
+    "Mn +7'den +4'e iner (3 azalır); elektron alan KMnO₄ yükseltgendir. Karbon atomlarının yükseltgenme basamağı artar, etilen yükseltgenir."
+   ],
+   "onay": true,
+   "kaynak": "Ömer defter H31",
+   "oncul": [
+    "I. KMnO₄ indirgendir.",
+    "II. Mn atomunun yükseltgenme basamağı 5 azalmıştır.",
+    "III. Etilen yükseltgenmiştir."
+   ],
+   "ipucu": "Sık yapılan hata: Yükseltgen ile indirgeni karıştırmak; yükseltgenme basamağı değişimini yanlış hesaplamak.",
+   "gorsel": {
+    "src": "gunluk/2027-01-01.png",
+    "yer": "giris",
+    "alt": "3CH₂=CH₂ + 2KMnO₄ + 4H₂O → 3 glikol (iki karbonun altında birer OH) + 2MnO₂ + 2KOH"
+   },
+   "program": "Klasik"
   }
  ]
 }
