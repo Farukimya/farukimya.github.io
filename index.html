@@ -91,7 +91,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .gs .gic{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}.gs.acik .gic{grid-template-rows:1fr}.gs .gic>div{overflow:hidden}
 .gs .kapat{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:10px;border:0;border-top:1px solid #e3ecf4;background:#f5f8fc;color:#0b6e78;font:inherit;font-weight:700;cursor:pointer}.gs .kapat:before{content:'';width:8px;height:8px;border-left:2.5px solid currentColor;border-top:2.5px solid currentColor;transform:translateY(2px) rotate(45deg)}
 .gs.dy .ok{margin-left:auto}.gs.dy>.gsb{background:linear-gradient(120deg,#7a3c0b,#b8611a)}.gs.dy .dl{padding:12px 12px 4px;background:#f3f6fa}.gs.dy .dl .hepsi{display:inline-block;margin:6px 4px 8px;color:#0b6e78;font-weight:700}
-.gs.bt>.gsb{background:linear-gradient(120deg,#43256f,#7a4bb5)}.gs.bt .dn2{font-size:14px;color:#56677d}.gs.bt .ac{border-color:#7a4bb5;background:#f4effb}.gs.bt .ac a{font-weight:700;font-style:normal;color:#5b3494}.gs.bt .alt button{background:#5b3494}
+.gs.kos>.gsb{background:linear-gradient(120deg,#43256f,#7a4bb5)}.gs.kos>.gsb.iki{align-items:stretch}.gs.kos .gst b{line-height:1.2}.gs.kos .gst .dur{margin-top:auto}@media(max-width:480px){.gs.kos>.gsb.iki{gap:6px;padding:8px}.gs.kos .gst b{font-size:14.5px}.gs.kos .gst small{font-size:12px;-webkit-line-clamp:3}}.gs.kos .dn2{font-size:14px;color:#56677d}.gs.kos .ac{border-color:#7a4bb5;background:#f4effb}.gs.kos .ac a{font-weight:700;font-style:normal;color:#5b3494}.gs.kos .alt button{background:#5b3494}
 .hafta{margin-top:18px;border-radius:12px;background:#fff;color:#14263d;box-shadow:0 6px 18px rgba(0,0,0,.28);overflow:hidden}
 .hafta>.hb{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:10px 14px;background:linear-gradient(120deg,#08243a,#16476b);color:#fff}.hafta>.hb b{font-size:19px}.hafta>.hb small{font-size:13.5px;opacity:.9}
 .hafta .hs{display:grid;grid-template-columns:repeat(3,1fr)}
@@ -586,19 +586,6 @@ function anaRehber(){
   return d;
 }
 
-// Duyurular: Günün Sorusu gibi kapalı gelir; oka dokununca en yakın üç duyuru aşağı doğru açılır.
-function duyuruKutusu(du, hepsi){
-  const b0 = bugun(), sirali = [...du.filter(x => x.tarih >= b0), ...du.filter(x => x.tarih < b0).reverse()], ilk = sirali[0];
-  const ozet = el('small', null, du.length + ' duyuru · ' + (ilk.tarih >= b0 ? 'Yaklaşan: ' : 'Son: ') + tarihYaz(ilk.tarih) + ' · ' + ilk.baslik);
-  const bas = el('button', 'gsb', el('b', null, 'Duyurular'), el('i', 'ok'), ozet); bas.type = 'button';
-  const kapat = el('button', 'kapat', 'Duyuruları kapat'); kapat.type = 'button';
-  const ic = el('div', null, el('div', 'dl', duyuruListesi(sirali.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])), kapat);
-  const kutu = el('section', 'gs dy', bas, el('div', 'gic', ic));
-  const ac = (a, kaydir) => { kutu.classList.toggle('acik', a); ic.inert = !a; bas.setAttribute('aria-expanded', a); if(a) say('duyuru/ac'); if(kaydir) kutu.scrollIntoView({block: 'start'}); };
-  bas.addEventListener('click', () => ac(!kutu.classList.contains('acik'))); kapat.addEventListener('click', () => ac(false, true)); ac(false);
-  return kutu;
-}
-
 // Bu hafta bilim tarihinde (Ömer 31.12): pazartesi değişir, kapalı gelir. Önce merak sorusu, dokununca açıklama ve ilgili sayfa.
 // [pazartesi, tarih, kişi ya da olay, soru, açıklama, bağlantı, bağlantı adı]. Tarihler kaynaktan doğrulanmıştır; günü bilinmeyene gün yazılmaz.
 const BILIM_TARIHI = [
@@ -629,19 +616,38 @@ const BILIM_TARIHI = [
   ["2027-06-14", "YKS haftası", "Aziz Sancar", "Güneş ışığının zarar verdiği DNA onarılabilir mi?", "Hücreler hasarlı DNA'yı onarabilir. Mardin'in Savur ilçesinde doğan Aziz Sancar bu onarımın nasıl gerçekleştiğini açıkladı ve 2015'te Nobel Kimya Ödülü'nü paylaştı. YKS'ye giren bütün öğrencilere başarılar dileriz.", "#tyt", "TYT sayfası"],
   ["2027-06-21", "Haziran 1037", "İbn Sînâ", "Bakır, kimyasal yolla altına dönüştürülebilir mi?", "Dönüştürülemez. İbn Sînâ, simyacıların bu iddiasına bin yıl önce karşı çıktı. Kimyasal tepkimede atomların türü değişmez, yalnız aralarındaki bağlar değişir. İbn Sînâ Haziran 1037'de hayatını kaybetti.", "#9", "9. sınıf sayfası"],
 ];
-function bilimTarihi(){
-  const g = new Date(bugunTR() + 'T12:00:00Z'); g.setUTCDate(g.getUTCDate() - (g.getUTCDay() + 6) % 7);
-  const h = BILIM_TARIHI.find(x => x[0] === g.toISOString().slice(0, 10)); if(!h) return null;
-  const [, tarih, kim, soru, cevap, yol, yolAd] = h;
-  const bas = el('button', 'gsb', el('b', null, 'Bu hafta bilim tarihinde'), el('i', 'ok'), el('small', null, tarih + ' · ' + kim)); bas.type = 'button';
+// Biliyor muydunuz? (Ömer 31.12): kısa, belgeli bilim hikâyeleri; perşembe değişir. Aynı alanlar. Yalnız Ömer'in onayladığı metin yazılır; boşsa sekme çıkmaz.
+const BILIYOR = [
+];
+// Haftanın kaydı: ilk = haftanın başladığı gün (1 pazartesi, 4 perşembe)
+function haftaninki(liste, ilk){
+  const g = new Date(bugunTR() + 'T12:00:00Z'); g.setUTCDate(g.getUTCDate() - (g.getUTCDay() - ilk + 7) % 7);
+  return liste.find(x => x[0] === g.toISOString().slice(0, 10));
+}
+function merakGovdesi(h, ad){
+  const [, , , soru, cevap, yol, yolAd] = h;
+  const a = el('a', null, yolAd + ' ›'); a.href = yol; a.addEventListener('click', () => say(ad + '/git/' + h[0]));
+  const ac = el('div', 'ac gizli', el('p', null, cevap), el('p', 'ip', a)), goster = el('button', null, 'Açıklamayı göster'); goster.type = 'button';
+  const alt = el('div', 'alt', goster); goster.addEventListener('click', () => { ac.classList.remove('gizli'); alt.classList.add('gizli'); say(ad + '/cevap/' + h[0]); });
+  return el('div', 'gv', el('p', 'pe', h[1] + ' · ' + h[2]), el('p', 'kk', soru), el('p', 'dn2', 'Önce tahmin ediniz, sonra açıklamayı okuyunuz.'), alt, ac);
+}
+// Yan yana üç sekme: Biliyor muydunuz? (perşembe), Bilim tarihinde (pazartesi), Duyurular. Hepsi kapalı gelir, dokunulan altta açılır.
+function koseler(du, hepsi){
+  const S = [], sek = (ad, alt, govde, olay, yeni) => { const d = el('span', 'dur'), t = el('button', 'gst', el('b', null, ad), ...(yeni ? [el('em', null, 'Yeni')] : []), el('small', null, alt), d); t.type = 'button'; S.push({t, d, govde, olay}); };
+  const m = haftaninki(BILIYOR, 4), b = haftaninki(BILIM_TARIHI, 1);
+  if(m) sek('Biliyor muydunuz?', m[2], merakGovdesi(m, 'biliyor'), 'biliyor/ac');
+  if(b) sek('Bu hafta bilim tarihinde', b[2], merakGovdesi(b, 'bilim-tarihi'), 'bilim-tarihi/ac');
+  if(du.length){
+    const b0 = bugun(), sirali = [...du.filter(x => x.tarih >= b0), ...du.filter(x => x.tarih < b0).reverse()], ilk = sirali[0];
+    const yeni = du.some(x => x.eklendi && Date.parse(b0) - Date.parse(x.eklendi) <= 3 * 864e5); // icerik.json "eklendi": son 3 günde eklenen duyuruda "Yeni" etiketi
+    sek('Duyurular', (ilk.tarih >= b0 ? 'Yaklaşan: ' : 'Son: ') + tarihYaz(ilk.tarih) + ' · ' + ilk.baslik, el('div', 'dl', duyuruListesi(sirali.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])), 'duyuru/ac', yeni);
+  }
+  if(!S.length) return null;
   const kapat = el('button', 'kapat', 'Kapat'); kapat.type = 'button';
-  const a = el('a', null, yolAd + ' ›'); a.href = yol; a.addEventListener('click', () => say('bilim-tarihi/git/' + h[0]));
-  const ac1 = el('div', 'ac gizli', el('p', null, cevap), el('p', 'ip', a)), goster = el('button', null, 'Açıklamayı göster'); goster.type = 'button';
-  const alt = el('div', 'alt', goster); goster.addEventListener('click', () => { ac1.classList.remove('gizli'); alt.classList.add('gizli'); say('bilim-tarihi/cevap/' + h[0]); });
-  const ic = el('div', null, el('div', 'gv', el('p', 'kk', soru), el('p', 'dn2', 'Önce tahmin ediniz, sonra açıklamayı okuyunuz.'), alt, ac1), kapat);
-  const kutu = el('section', 'gs dy bt', bas, el('div', 'gic', ic));
-  const ac = (x, kaydir) => { kutu.classList.toggle('acik', x); ic.inert = !x; bas.setAttribute('aria-expanded', x); if(x) say('bilim-tarihi/ac'); if(kaydir) kutu.scrollIntoView({block: 'start'}); };
-  bas.addEventListener('click', () => ac(!kutu.classList.contains('acik'))); kapat.addEventListener('click', () => ac(false, true)); ac(false);
+  const ic = el('div', null, ...S.map(x => x.govde), kapat), kutu = el('section', 'gs dy kos', el('div', 'gsb iki', ...S.map(x => x.t)), el('div', 'gic', ic));
+  let acik = -1;
+  const ac = (i, kaydir) => { acik = i; kutu.classList.toggle('acik', i >= 0); ic.inert = i < 0; S.forEach((x, j) => { x.govde.classList.toggle('gizli', j !== i); x.d.textContent = j === i ? 'Kapatınız' : 'Açınız'; x.t.setAttribute('aria-expanded', j === i); x.t.classList.toggle('sec', j === i); }); if(i >= 0) say(S[i].olay); if(kaydir) kutu.scrollIntoView({block: 'start'}); };
+  S.forEach((x, i) => x.t.addEventListener('click', () => ac(acik === i ? -1 : i))); kapat.addEventListener('click', () => ac(-1, true)); ac(-1);
   return kutu;
 }
 
@@ -657,12 +663,11 @@ function evCiz(){
     ...(ogr ? [ogretmenler] : []),
     el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
     gunluk ? gununSorusu() : Object.assign(el('div', 'gizli'), {id: 'gunun'}),
-    ...[buHafta(), bilimTarihi()].filter(Boolean),
+    ...[buHafta(), koseler(du, hepsi)].filter(Boolean),
     testKutusu(),
     ...(ogr ? [] : [ogretmenler]),
     tanitimKutusu(),
     anaRehber(),
-    ...(du.length ? [duyuruKutusu(du, hepsi)] : []),
     el('h2', null, 'Son yüklenenler'), liste(son, true));
 }
 
