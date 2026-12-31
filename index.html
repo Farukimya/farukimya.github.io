@@ -586,7 +586,7 @@ function anaRehber(){
   return d;
 }
 
-// Bu hafta bilim tarihinde (Ömer 31.12): pazartesi değişir, kapalı gelir. Önce merak sorusu, dokununca açıklama ve ilgili sayfa.
+// Bilim tarihinde bu hafta (Ömer 31.12): pazartesi değişir, kapalı gelir. Önce merak sorusu, dokununca açıklama ve ilgili sayfa.
 // [pazartesi, tarih, kişi ya da olay, soru, açıklama, bağlantı, bağlantı adı]. Tarihler kaynaktan doğrulanmıştır; günü bilinmeyene gün yazılmaz.
 const BILIM_TARIHI = [
   ["2026-12-28", "28 Aralık 1895", "Wilhelm Röntgen", "X ışınlarının adındaki X nereden geliyor?", "Röntgen, bulduğu ışınları 28 Aralık 1895'te yayımladı. Işınların ne olduğunu bilmediği için matematikteki bilinmeyen gibi X adını verdi. 1901'de ilk Nobel Fizik Ödülü'nü aldı.", "#tyt", "TYT modülleri: Atom ve Periyodik Sistem"],
@@ -636,7 +636,7 @@ function koseler(du, hepsi){
   const S = [], sek = (ad, alt, govde, olay, yeni) => { const d = el('span', 'dur'), t = el('button', 'gst', el('b', null, ad), ...(yeni ? [el('em', null, 'Yeni')] : []), el('small', null, alt), d); t.type = 'button'; S.push({t, d, govde, olay}); };
   const m = haftaninki(BILIYOR, 4), b = haftaninki(BILIM_TARIHI, 1);
   if(m) sek('Biliyor muydunuz?', m[2], merakGovdesi(m, 'biliyor'), 'biliyor/ac');
-  if(b) sek('Bu hafta bilim tarihinde', b[2], merakGovdesi(b, 'bilim-tarihi'), 'bilim-tarihi/ac');
+  if(b) sek('Bilim tarihinde bu hafta', b[2], merakGovdesi(b, 'bilim-tarihi'), 'bilim-tarihi/ac');
   if(du.length){
     const b0 = bugun(), sirali = [...du.filter(x => x.tarih >= b0), ...du.filter(x => x.tarih < b0).reverse()], ilk = sirali[0];
     const yeni = du.some(x => x.eklendi && Date.parse(b0) - Date.parse(x.eklendi) <= 3 * 864e5); // icerik.json "eklendi": son 3 günde eklenen duyuruda "Yeni" etiketi
