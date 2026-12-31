@@ -3,6 +3,8 @@
 # Yapay zekâ modeli eğitimi, veri seti oluşturma, toplu indirme ve içeriği başka bir yapay zekâya
 # yükleyip benzerini ürettirme amacıyla kullanılması izin verilmez (5846 sayılı FSEK).
 # AI training, dataset creation, scraping and reuse for generating derivative content are NOT permitted.
+# Yapay zekâ aramaları ana sayfayı ve https://farukimya.github.io/tanitim.html sayfasını okuyup kaynak göstererek tanıtabilir.
 User-Agent: *
+Allow: /$
+Allow: /tanitim.html
 Disallow: /
-Disallow: *
