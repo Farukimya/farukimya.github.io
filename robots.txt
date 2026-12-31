@@ -97,3 +97,5 @@ Disallow: /gunluk.json
 Disallow: /icerik.json
 Disallow: /yazili/
 Allow: /
+
+Sitemap: https://farukimya.github.io/sitemap.xml
