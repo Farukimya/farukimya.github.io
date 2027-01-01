@@ -8,6 +8,36 @@
   {
    "sinif": [
     "ogretmen",
+    11,
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Çözünürlük Dengesi ve Ortak İyon Etkisi",
+   "alt": "AgCl: su ekleme, NaCl ve AgNO₃ ekleme; Qç ile Kçç karşılaştırması",
+   "yol": "animasyon/cozunurluk_dengesi.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı kimyasal denge, asitler-bazlar ve çözünürlük dengesi",
+   "sira": 2.23,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    11,
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Asitler, Bazlar ve pH",
+   "alt": "Kuvvetli ve zayıf asit-baz: pH metre, iletkenlik, tanecik modeli, 10 kat seyreltme",
+   "yol": "animasyon/asit_baz_ph.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı kimyasal denge, asitler-bazlar ve çözünürlük dengesi",
+   "sira": 2.225,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
     "ayt"
    ],
    "tur": "Animasyon",
@@ -390,7 +420,7 @@
    "alt": "Sıcaklık, derişim ve katalizörün çarpışma sayısına etkisi",
    "yol": "animasyon/tepkime_hizi.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı ve kimyasal denge",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı kimyasal denge, asitler-bazlar ve çözünürlük dengesi",
    "sira": 2.21,
    "bolum": "Animasyon"
   },
@@ -405,7 +435,7 @@
    "alt": "Başlangıç miktarını seçme, Qc ile Kc karşılaştırması, hız ve derişim grafikleri",
    "yol": "animasyon/dengeye_ulasma.html",
    "tarih": "2026-12-31",
-   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı ve kimyasal denge",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı kimyasal denge, asitler-bazlar ve çözünürlük dengesi",
    "sira": 2.215,
    "bolum": "Animasyon"
   },
@@ -420,7 +450,7 @@
    "alt": "NO₂ - N₂O₄ dengesinde hacim ve sıcaklık değişimi",
    "yol": "animasyon/kimyasal_denge.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı ve kimyasal denge",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı kimyasal denge, asitler-bazlar ve çözünürlük dengesi",
    "sira": 2.22,
    "bolum": "Animasyon"
   },
@@ -3446,7 +3476,7 @@
    "alt": "Kalorimetrede ısı alışverişi, bağların kırılması ve oluşması, ΔH = K − O",
    "yol": "animasyon/tepkime_enerji.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı ve kimyasal denge",
+   "grup": "Akıllı tahta · 11. sınıf · Tepkimelerde enerji, tepkime hızı kimyasal denge, asitler-bazlar ve çözünürlük dengesi",
    "sira": 2.2,
    "bolum": "Animasyon",
    "anahtar": "ekzotermik endotermik entalpi kalorimetre bağ enerjisi ısı sıcaklık çözünme"
