@@ -604,7 +604,11 @@ function anaRehber(){
 let BILIM = {tarih: [], biliyor: []};
 // Günün Özeti (Ömer 01.01.2027): haber.json'da her sayı = gun + haberler[] (bolum egitim/bilim/gundem, baslik, ozet, kimya?, kaynak, yol). Günü gelen en son sayı görünür.
 let HABER = {sayilar: []};
-fetch('haber.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { HABER = j; const k = $('koseler'); if(k) k.replaceWith(koseler()); }).catch(() => {});
+let HABER_METIN = '';
+const haberYukle = () => fetch('haber.json', {cache: 'no-cache'}).then(r => r.text()).then(t => { if(t === HABER_METIN) return; HABER_METIN = t; HABER = JSON.parse(t); const k = $('koseler'); if(k && !k.classList.contains('acik')) k.replaceWith(koseler()); }).catch(() => {});
+haberYukle();
+// Uygulama arka planda açık kalsa da yeni sayı görünsün: sayfaya her dönüşte haber.json yeniden sorulur, değiştiyse sekme yenilenir.
+document.addEventListener('visibilitychange', () => { if(!document.hidden) haberYukle(); });
 const HBOL = {egitim: ['Eğitim', '#7c3aed'], bilim: ['Bilim ve teknoloji', '#0369a1'], gundem: ['Gündem', '#b45309']};
 function haberSayisi(s){
   return el('div', 'gv hb', ...s.haberler.map(h => { const b = HBOL[h.bolum] || ['', '#555'], a = el('a', null, h.kaynak + ' ›'); a.href = h.yol; a.target = '_blank'; a.rel = 'noopener'; a.addEventListener('click', () => say('haber/git/' + s.gun));
