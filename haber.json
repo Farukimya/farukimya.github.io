@@ -1,0 +1,46 @@
+{
+ "sayilar": [
+  {
+   "gun": "2027-01-01",
+   "haberler": [
+    {
+     "bolum": "egitim",
+     "baslik": "YKS başvuruları 4 Şubat'ta başlıyor",
+     "ozet": "2027 YKS başvuruları 4 Şubat-2 Mart arasında alınacak. TYT 19 Haziran Cumartesi, AYT ve YDT 20 Haziran Pazar günü yapılacak; sonuçlar 21 Temmuz'da açıklanacak.",
+     "kaynak": "ÖSYM",
+     "yol": "https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak"
+    },
+    {
+     "bolum": "egitim",
+     "baslik": "Birinci dönem 22 Ocak'ta bitiyor",
+     "ozet": "Okullarda birinci dönem 22 Ocak Cuma günü sona eriyor. Yarıyıl tatili 25 Ocak-5 Şubat arasında, ikinci dönem 8 Şubat Pazartesi başlıyor.",
+     "kaynak": "MEB",
+     "yol": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-takvimi-aciklandi/haber/41057/tr"
+    },
+    {
+     "bolum": "bilim",
+     "baslik": "2026 TÜBİTAK ödülleri verildi",
+     "ozet": "TÜBİTAK'ın 2026 ödülleri Ankara'daki törenle sahiplerine ulaştı. Toplam 19 bilim insanından 4'ü bilim, 3'ü hizmet, 12'si teşvik ödülü aldı.",
+     "kaynak": "TÜBİTAK, 29 Aralık",
+     "yol": "https://tubitak.gov.tr/tr/haber/2026-tubitak-bilim-ozel-hizmet-ve-tesvik-odulleri-verildi"
+    },
+    {
+     "bolum": "bilim",
+     "baslik": "Ucuz lityum tuzlarından pil katodu",
+     "ozet": "ABD'de Oregon Devlet Üniversitesinin öncülük ettiği ekip, lityum karbonat ve lityum sülfat gibi ucuz tuzların bakır iyonu eklenince pilde katot olarak çalışabildiğini gösterdi. Nature Materials'ta yayımlanan çalışma daha ucuz ve güçlü piller için umut veriyor.",
+     "kimya": "Pil şarj olurken lityum iyonları katottan ayrılır, boşalırken geri döner. Bakır iyonları bu tuzların iyon alışverişine katılmasını sağlıyor.",
+     "kaynak": "ChemEurope, 10 Aralık",
+     "yol": "https://www.chemeurope.com/en/news/1190532/battery-scientists-unlock-hidden-energy-storage-potential-in-inexpensive-industrial-chemicals.html"
+    },
+    {
+     "bolum": "gundem",
+     "baslik": "Yeni yılla yürürlüğe girenler",
+     "ozet": "Bugünden itibaren net asgari ücret 36.521 lira oldu. Evlerde devlet destekli elektrik için yıllık tüketim sınırı 4.000 kilovatsaatten 3.000 kilovatsaate indi.",
+     "kimya": "Kilovatsaat bir enerji birimidir: 1 kWh, 3,6 milyon joule eder. Tepkime ısılarını da aynı birim olan joule ile ölçeriz.",
+     "kaynak": "Gazete Oksijen",
+     "yol": "https://gazeteoksijen.com/turkiye/duzenlemeler-milyonlari-ilgilendiriyor-1-ocakta-hayatimizda-neler-degisecek-301053"
+    }
+   ]
+  }
+ ]
+}

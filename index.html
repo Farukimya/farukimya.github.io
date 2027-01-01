@@ -100,6 +100,7 @@ h2{font-size:17px;margin:22px 0 9px}
 .hafta .hs nav{display:flex;flex-wrap:wrap;gap:6px}.hafta .hs nav a,.hafta .hs nav button{padding:6px 10px;border-radius:8px;border:0;font:inherit;font-size:13.5px;font-weight:700;text-decoration:none;cursor:pointer;background:var(--r);color:#fff}.hafta .hs nav a{background:#e9f0f7;color:#14263d}
 .hafta .tatil{color:#56677d;font-style:italic}
 @media(max-width:640px){.hafta .hs{grid-template-columns:1fr}.hafta .hs>div+div{border-left:0}}
+.gs.kos .hb article{padding:10px 0 11px;border-bottom:1px solid color-mix(in srgb,var(--k) 20%,#fff)}.gs.kos .hb article:last-of-type{border-bottom:0}.gs .he{display:inline-block;font-size:11.5px;font-weight:800;color:#fff;padding:2px 8px;border-radius:12px;letter-spacing:.3px;margin-bottom:5px}.gs .hbs{font-weight:800;font-size:16.5px;line-height:1.35;margin:0 0 3px!important}.gs .hk{font-size:14.5px;background:color-mix(in srgb,var(--k) 9%,#fff);border-left:3px solid var(--k);padding:5px 9px;border-radius:4px}.gs .hk b{color:var(--k)}.gs .hkay{font-size:13px;color:#4b5b6b}.gs .hkay a{font-weight:700;color:var(--k)}.gs .hnot{font-size:12px;color:#6b7b8b;font-style:italic;margin-top:6px!important}@media(max-width:640px){.gs.kos>.gsb.iki{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){.gs .gic,.gs .ok{transition:none}}
 .gs details{border-top:1px solid #e3ecf4}.gs summary{padding:9px 15px;cursor:pointer;font-weight:700;color:#0b6e78}
 /* Bölüm sayfası */
@@ -601,6 +602,17 @@ function anaRehber(){
 // Ana sayfa köşeleri (Ömer 31.12), üç sabit sekme: Duyurular | Bilim tarihinde bu hafta (pazartesi) | Bunları biliyor muydunuz? (perşembe).
 // Metinler bilim.json'da: gun = yayına giriş günü, vurucu = görünen kısa giriş, metin = "Devamını oku" ile açılan paragraflar. Yalnız onaylı metin yazılır.
 let BILIM = {tarih: [], biliyor: []};
+// Günün Özeti (Ömer 01.01.2027): haber.json'da her sayı = gun + haberler[] (bolum egitim/bilim/gundem, baslik, ozet, kimya?, kaynak, yol). Günü gelen en son sayı görünür.
+let HABER = {sayilar: []};
+fetch('haber.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { HABER = j; const k = $('koseler'); if(k) k.replaceWith(koseler()); }).catch(() => {});
+const HBOL = {egitim: ['Eğitim', '#7c3aed'], bilim: ['Bilim ve teknoloji', '#0369a1'], gundem: ['Gündem', '#b45309']};
+function haberSayisi(s){
+  return el('div', 'gv hb', ...s.haberler.map(h => { const b = HBOL[h.bolum] || ['', '#555'], a = el('a', null, h.kaynak + ' ›'); a.href = h.yol; a.target = '_blank'; a.rel = 'noopener'; a.addEventListener('click', () => say('haber/git/' + s.gun));
+    const e = el('span', 'he', b[0]); e.style.background = b[1];
+    return el('article', null, e, el('p', 'hbs', h.baslik), el('p', null, h.ozet), ...(h.kimya ? [el('p', 'hk', el('b', null, 'Kimyası ne? '), h.kimya)] : []), el('p', 'hkay', 'Kaynak: ', a)); }),
+    el('p', 'hnot', 'Haberler kaynağından kendi cümlelerimizle özetlenir. Ayrıntı için kaynağa gidiniz.'));
+}
+fetch('bilim.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { BILIM = j; const k = $('koseler'); if(k) k.replaceWith(koseler()); }).catch(() => {});
 fetch('bilim.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { BILIM = j; const k = $('koseler'); if(k) k.replaceWith(koseler()); }).catch(() => {});
 // Günü gelmiş en son kayıt; liste biterse son kayıt kalır.
 const guncelKayit = liste => { const b = bugunTR(); return liste.filter(x => x.gun <= b).sort((x, y) => y.gun.localeCompare(x.gun))[0]; };
@@ -611,12 +623,13 @@ function hikaye(h, ad){
   return el('div', 'gv', el('p', 'pe', (h.tarih ? h.tarih + ' · ' : '') + h.kim), el('p', 'vur', h.vurucu), el('p', 'kk', h.soru), alt, tam);
 }
 function koseler(){
-  const du = duyurular(), S = [], sek = (ad, alt, tarih, govde, olay) => { const d = el('span', 'dur'), t = el('button', 'gst', el('b', null, ad), el('small', null, alt), ...(tarih ? [el('span', 'gt2', 'Güncelleme: ' + tarihYaz(tarih))] : []), d); t.type = 'button'; const r = [['#c2410c', '#e0620d'], ['#1d4ed8', '#2f80ea'], ['#be185d', '#e0357f']][S.length]; [t, govde].forEach(x => { x.style.setProperty('--k', r[0]); x.style.setProperty('--k2', r[1]); }); S.push({t, d, govde, olay}); };
+  const du = duyurular(), S = [], sek = (ad, alt, tarih, govde, olay) => { const d = el('span', 'dur'), t = el('button', 'gst', el('b', null, ad), el('small', null, alt), ...(tarih ? [el('span', 'gt2', 'Güncelleme: ' + tarihYaz(tarih))] : []), d); t.type = 'button'; const r = [['#c2410c', '#e0620d'], ['#1d4ed8', '#2f80ea'], ['#be185d', '#e0357f'], ['#047857', '#10b981']][S.length]; [t, govde].forEach(x => { x.style.setProperty('--k', r[0]); x.style.setProperty('--k2', r[1]); }); S.push({t, d, govde, olay}); };
   const hazir = () => el('div', 'gv', el('p', null, 'Hazırlanıyor, ilk hikâye yakında.'));
   const b0 = bugun(), sirali = [...du.filter(x => x.tarih >= b0), ...du.filter(x => x.tarih < b0).reverse()], ilk = sirali[0];
   const hepsi = el('a', 'hepsi', 'Bütün duyurular (' + du.length + ')'); hepsi.href = '#duyuru';
   sek('Duyurular', ilk ? (ilk.tarih >= b0 ? 'Yaklaşan: ' : 'Son: ') + tarihYaz(ilk.tarih) + ' · ' + ilk.baslik : 'Yeni duyuru yok', veri.duyuruGuncelleme, ilk ? el('div', 'dl', duyuruListesi(sirali.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])) : el('div', 'gv', el('p', null, 'Şu anda yeni duyuru yok.')), 'duyuru/ac');
   [['Bilim tarihinde bu hafta', BILIM.tarih, 'bilim-tarihi'], ['Bunları biliyor muydunuz?', BILIM.biliyor, 'biliyor']].forEach(([ad, liste, olay]) => { const h = guncelKayit(liste); sek(ad, h ? h.kim : 'Yakında', h && h.gun, h ? hikaye(h, olay) : hazir(), olay + '/ac'); });
+  { const h = guncelKayit(HABER.sayilar); sek('Günün Özeti', h ? h.haberler.length + ' haber · 1 dakikada oku' : 'Yakında', h && h.gun, h ? haberSayisi(h) : el('div', 'gv', el('p', null, 'İlk sayı yakında.')), 'haber/ac'); }
   const kapat = el('button', 'kapat', 'Kapat'); kapat.type = 'button';
   const ic = el('div', null, ...S.map(x => x.govde), kapat), kutu = el('section', 'gs dy kos', el('div', 'gsb iki', ...S.map(x => x.t)), el('div', 'gic', ic)); kutu.id = 'koseler';
   let acik = -1;
