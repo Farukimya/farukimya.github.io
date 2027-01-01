@@ -12,6 +12,21 @@
     "tyt"
    ],
    "tur": "Animasyon",
+   "baslik": "Kristal ve Amorf Katılar",
+   "alt": "NaCl, bakır, elmas, grafit, buz, iyot ve cam: dövme, iletkenlik, erime testleri",
+   "yol": "animasyon/kristal_katilar.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "sira": 2.015,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    9,
+    "tyt"
+   ],
+   "tur": "Animasyon",
    "baslik": "Alev Testi ve Hidrojen Spektrumu",
    "alt": "Metal tuzlarının alev renkleri, çizgi spektrumu; Bohr modelinde 3, 4, 5, 6 → 2 geçişleri",
    "yol": "animasyon/alev_spektrum.html",
