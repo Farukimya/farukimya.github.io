@@ -8,6 +8,34 @@
   {
    "sinif": [
     "ogretmen",
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Aldehitlerde Gümüş Aynası",
+   "alt": "Tollens testi: etanal, metanal, glikoz, propanon ve etanol; Ag⁺ iyonunun indirgenmesi",
+   "yol": "animasyon/gumus_aynasi.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi, elektrokimya ve organik kimya",
+   "sira": 2.34,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Alkenlerde Katılma ve Markovnikov Kuralı",
+   "alt": "Bromlu su testi; propen, büten ve 2-metilpropene H₂, HBr, H₂O, Br₂ katılması",
+   "yol": "animasyon/markovnikov.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi, elektrokimya ve organik kimya",
+   "sira": 2.33,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
     10,
     "tyt"
    ],
@@ -421,7 +449,7 @@
    "alt": "Elektron akışı, tuz köprüsü ve elektrot kütleleri",
    "yol": "animasyon/cinko_bakir_pili.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi ve elektrokimya",
+   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi, elektrokimya ve organik kimya",
    "sira": 2.31,
    "bolum": "Animasyon"
   },
@@ -3296,7 +3324,7 @@
    "alt": "Ortaklanmamış çift, bağ açısı, bağ ve molekül polarlığı",
    "yol": "animasyon/molekul_sekli.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi ve elektrokimya",
+   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi, elektrokimya ve organik kimya",
    "sira": 2.3,
    "bolum": "Animasyon",
    "anahtar": "molekül geometrisi VSEPR bağ açısı polar apolar dipol ortaklanmamış elektron çifti Lewis"
@@ -3433,7 +3461,7 @@
    "alt": "Su, NaCl eriyiği ve çözeltisi, CuSO₄: hangi elektrotta ne, ne kadar oluşur?",
    "yol": "animasyon/elektroliz.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi ve elektrokimya",
+   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi, elektrokimya ve organik kimya",
    "sira": 2.32,
    "bolum": "Animasyon",
    "anahtar": "elektroliz anot katot faraday kaplama suyun elektrolizi eriyik üreteç redoks"
