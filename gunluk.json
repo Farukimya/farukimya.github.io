@@ -275,6 +275,45 @@
     "alt": "3CH₂=CH₂ + 2KMnO₄ + 4H₂O → 3 glikol (iki karbonun altında birer OH) + 2MnO₂ + 2KOH"
    },
    "program": "Klasik"
+  },
+  {
+   "tarih": "2027-01-02",
+   "duzey": "TYT",
+   "konu": "Atom ve periyodik sistem · İyonlar",
+   "giris": "X²⁻, Y⁺ ve Z³⁺ iyonlarının her birinde 10 elektron vardır.",
+   "oncul": [
+    "I. Atom numarası en büyük olan Z'dir.",
+    "II. X ile Z arasında oluşan bileşiğin bir formül biriminde 2 tane Z bulunur.",
+    "III. İyon yarıçapı en büyük olan Z³⁺'tür.",
+    "IV. Y ve Z aynı periyottadır."
+   ],
+   "kok": "Buna göre yukarıdaki yargılardan hangileri doğrudur?",
+   "siklar": {
+    "A": "I ve II",
+    "B": "II ve III",
+    "C": "I, II ve IV",
+    "D": "I, III ve IV",
+    "E": "II, III ve IV"
+   },
+   "cevap": "C",
+   "aciklama": [
+    "Atom numaraları: X = 8, Y = 11, Z = 13.",
+    "I doğru: Z'nin 13 protonu vardır.",
+    "II doğru: X²⁻ ve Z³⁺ iyonlarından Z₂X₃ bileşiği oluşur (yük denkliği 2·(+3) = 3·(−2)).",
+    "III yanlış: Elektron sayıları eşit iyonlarda proton sayısı arttıkça yarıçap küçülür. En büyük X²⁻, en küçük Z³⁺ iyonudur.",
+    "IV doğru: Y (2, 8, 1) ve Z (2, 8, 3) atomlarının üçüncü katmanı vardır; ikisi de 3. periyottadır."
+   ],
+   "ipucu": "Elektron sayısı aynı olan iyonlarda çekirdek yükü büyüdükçe elektronlar daha çok çekilir, iyon küçülür.",
+   "yanlis": {
+    "A": "IV de doğrudur: Y (11) ve Z (13) 3. periyottadır.",
+    "B": "Yükü büyük iyon büyük değildir; Z³⁺ en çok protona sahip olduğu için en küçük iyondur.",
+    "D": "III yanlıştır: en büyük iyon X²⁻'dir. II ise doğrudur: bileşik Z₂X₃'tür.",
+    "E": "III yanlıştır: Z³⁺ en küçük iyondur."
+   },
+   "onay": true,
+   "kaynak": "Claude (tyt_aday)",
+   "program": "Ortak",
+   "sinif": "9"
   }
  ]
 }
