@@ -228,7 +228,7 @@ section.grup{position:relative}section.grup>h2 small{position:absolute;top:-13px
 <header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem_yazili.png" alt="FaruKimya amblemi"><div><b>Faru<i>Kimya</i></b></div></a><div class="soz"><img src="ikon/soz.svg?2" alt="Her öğrenci bir cevherdir" width="2188" height="236"></div></div></header>
 <nav class="gezin gizli" id="gezin"><div class="ic"></div></nav>
 <main class="ic">
-  <div class="yukkutu gizli" id="yukKutu"><button class="btn-video" id="ustVideo" type="button" aria-label="Tanıtım videosunu izle"><img src="video/tanitim2.jpg" alt=""><span><b>Tanıtım videosu</b>FaruKimya 1,5 dakikada: notlar, testler, animasyonlar</span><i></i></button><button class="btn-yukle" id="yukle" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.500 10 12 15.500 17.500 10M4 20.500h16"/></svg><i id="yukAd"></i></button><a class="btn-durum" id="ustDurum" href="durum/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.200 3.100z"/><path d="M9 8.5c0 4 2.5 6.5 6.5 6.5l.5-2-2-1-1 1c-1-.5-1.800-1.300-2.300-2.300l1-1-1-2z" style="fill:currentColor;stroke-width:.5"/></svg><i>WhatsApp'ta paylaş</i></a><p class="yol gizli" id="yukMetin"></p></div>
+  <div class="yukkutu gizli" id="yukKutu"><button class="btn-video" id="ustVideo" type="button" aria-label="Tanıtım videosunu izle"><img src="video/tanitim3.jpg" alt=""><span><b>Tanıtım videosu</b>FaruKimya 2 dakikada: notlar, testler, animasyonlar</span><i></i></button><button class="btn-yukle" id="yukle" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.500 10 12 15.500 17.500 10M4 20.500h16"/></svg><i id="yukAd"></i></button><a class="btn-durum" id="ustDurum" href="durum/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.200 3.100z"/><path d="M9 8.5c0 4 2.5 6.5 6.5 6.5l.5-2-2-1-1 1c-1-.5-1.800-1.300-2.300-2.300l1-1-1-2z" style="fill:currentColor;stroke-width:.5"/></svg><i>WhatsApp'ta paylaş</i></a><p class="yol gizli" id="yukMetin"></p></div>
   <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Konu arayınız: gazlar, iyonik bağ…" aria-label="Konu ara" autocomplete="off"></div>
   <div class="rol gizli" id="rol"><span>Size uygun dosyaları hazırlayabilmemiz için seçiniz:</span></div>
   <div class="duyuru gizli" id="uyari"></div>
@@ -388,7 +388,7 @@ function testKutusu(){
 }
 
 // Tanıtım videosu: dokununca tam ekran oynatılır; sayfa açılışında indirilmez.
-const TANITIM = 'video/tanitim2';   // video değişince yalnız bu ad ve üst kutudaki kapak görseli güncellenir
+const TANITIM = 'video/tanitim3';   // video değişince yalnız bu ad ve üst kutudaki kapak görseli güncellenir
 $('ustVideo').addEventListener('click', () => {
   say('video/tanitim');
   const v = el('video'); v.src = TANITIM + '.mp4'; v.controls = true; v.autoplay = true; v.playsInline = true; v.poster = TANITIM + '.jpg';
