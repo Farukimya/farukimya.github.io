@@ -8,6 +8,36 @@
   {
    "sinif": [
     "ogretmen",
+    9,
+    "tyt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Alev Testi ve Hidrojen Spektrumu",
+   "alt": "Metal tuzlarının alev renkleri, çizgi spektrumu; Bohr modelinde 3, 4, 5, 6 → 2 geçişleri",
+   "yol": "animasyon/alev_spektrum.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "sira": 1.98,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    9,
+    "tyt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Rutherford Altın Levha Deneyi",
+   "alt": "Thomson ve Rutherford modelinde alfa taneciklerinin yolu; sapma sayımı",
+   "yol": "animasyon/rutherford.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "sira": 1.97,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
     10,
     "tyt"
    ],
@@ -191,7 +221,7 @@
    "alt": "Aufbau, Pauli ve Hund, Cr ve Cu istisnası; atomdan iyona: elektron hangi orbitalden kopar",
    "yol": "animasyon/elektron_dizilimi.html",
    "tarih": "2026-12-31",
-   "grup": "Akıllı tahta · 9. sınıf · Elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
    "sira": 1.99,
    "bolum": "Animasyon"
   },
@@ -3516,7 +3546,7 @@
    "alt": "Bakır, sodyum, tuz ve şekerde iletkenlik, dövme, eritme, suya atma",
    "yol": "animasyon/bag_turleri.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 9. sınıf · Elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
    "sira": 2.01,
    "bolum": "Animasyon",
    "anahtar": "kimyasal bağ iyonik kovalent metalik iletkenlik elektron denizi kırılganlık"
@@ -3531,7 +3561,7 @@
    "alt": "İyon-dipol, hidrojen bağı ve London kuvvetleri: tuz, şeker, iyot",
    "yol": "animasyon/cozunme_etkilesim.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 9. sınıf · Elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
    "sira": 2.02,
    "bolum": "Animasyon",
    "anahtar": "çözünme iyon-dipol hidrojen bağı London kuvvetleri polar apolar hekzan benzer benzeri çözer"
@@ -3594,7 +3624,7 @@
    "alt": "Atom yarıçapı, iyonlaşma enerjisi, elektronegatiflik ve iyon yarıçapı nasıl değişir?",
    "yol": "animasyon/periyodik_ozellikler.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 9. sınıf · Elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
    "sira": 2.0,
    "bolum": "Animasyon",
    "anahtar": "periyodik tablo atom yarıçapı iyonlaşma enerjisi elektronegatiflik metalik izoelektronik iyon yarıçapı"
@@ -3610,7 +3640,7 @@
    "alt": "Denge buhar basıncı, kaynama ve viskozite: üç deney",
    "yol": "animasyon/sivilar.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 9. sınıf · Elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
    "sira": 2.03,
    "bolum": "Animasyon",
    "anahtar": "sıvılar buharlaşma denge buhar basıncı kaynama noktası viskozite dış basınç düdüklü tencere"
@@ -3626,7 +3656,7 @@
    "alt": "Ataş neden batmaz? Damla, kılcal boru, adezyon ve kohezyon",
    "yol": "animasyon/yuzey_gerilimi.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 9. sınıf · Elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
    "sira": 2.04,
    "bolum": "Animasyon",
    "anahtar": "yüzey gerilimi adezyon kohezyon kılcallık ıslatma sabun deterjan cıva sıvılar"
@@ -3670,7 +3700,7 @@
    "alt": "Günün Elementi bilmecesi; tabloya dokun, element kendini anlatsın",
    "yol": "animasyon/elementler.html",
    "tarih": "2027-01-01",
-   "grup": "Akıllı tahta · 9. sınıf · Elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "grup": "Akıllı tahta · 9. sınıf · Atom modelleri, elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
    "sira": 2.0,
    "bolum": "Animasyon",
    "anahtar": "element periyodik tablo sodyum demir iyot günün elementi bilmece tanıtım"
