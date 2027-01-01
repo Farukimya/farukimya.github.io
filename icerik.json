@@ -12,6 +12,36 @@
     "tyt"
    ],
    "tur": "Animasyon",
+   "baslik": "Çözelti Hazırlama ve Seyreltme",
+   "alt": "Balon jojede molar derişimde çözelti hazırlama adımları; M₁V₁ = M₂V₂",
+   "yol": "animasyon/cozelti_hazirlama.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 10. sınıf · Tepkime türleri, mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "sira": 2.135,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    10,
+    "tyt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Kütlenin Korunumu ve Denkleştirme",
+   "alt": "Açık ve kapalı kapta terazi deneyi; atom sayarak katsayı bulma",
+   "yol": "animasyon/kutle_korunumu.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 10. sınıf · Tepkime türleri, mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "sira": 2.08,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    10,
+    "tyt"
+   ],
+   "tur": "Animasyon",
    "baslik": "Tepkime Türleri",
    "alt": "Yedi deney: çökelme, nötrleşme, yanma, indirgenme-yükseltgenme; türü öğrenci belirler",
    "yol": "animasyon/tepkime_turleri.html",
