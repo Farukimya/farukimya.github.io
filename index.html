@@ -311,7 +311,7 @@ function cikmisGruplari(){
       a.href = x[s]; a.target = '_blank'; a.rel = 'noopener'; a.dataset.say = 'cikmis/' + ad + ' ' + x.yil; a.style.setProperty('--r', BOLUM.cikmis.r); return a;
     }))}));
 }
-// Yalnız bütün soruları Faruk Akbulut'un defterlerinden gelen dosyalarda (icerik.json "ozgun": true) gösterilir.
+// Yalnız bütün soruları Faruk Akbulut'un defterlerinden gelen ya da onun onayladığı sorulardan oluşan dosyalarda (icerik.json "ozgun": true) gösterilir.
 const rozet = () => { const r = el('span', 'ozgun rozet', '✓ Özgün sorular'); r.title = OZGUN; return r; };
 const OZGUN = "Sorular ve ders anlatım modülleri özgündür. Büyük bölümü, önceki yıllarda derslerde kullanılmak üzere hazırlanan çalışmalardan uyarlanmıştır. Herhangi bir kaynaktan veya yayından alıntı soru bulunmamaktadır.";
 const SINIF_SIRASI = ['Yazılıya hazırlık', 'Konu tarama testi', 'Animasyon', 'Ders anlatımı', 'Klasik özet ve test kâğıtları', 'Maarif etkinlik kâğıtları'];
