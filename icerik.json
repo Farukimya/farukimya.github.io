@@ -8,6 +8,34 @@
   {
    "sinif": [
     "ogretmen",
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Korozyon ve Katodik Koruma",
+   "alt": "Altı tüpte demir çivi: hava, su, tuzlu su, Mg ve Cu ile temas",
+   "yol": "animasyon/korozyon.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi, elektrokimya ve organik kimya",
+   "sira": 2.325,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Esterleşme ve Meyve Kokuları",
+   "alt": "Asit + alkol → ester + su; ¹⁸O ile işaretli atomun izi, ester adları ve kokuları",
+   "yol": "animasyon/esterlesme.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi, elektrokimya ve organik kimya",
+   "sira": 2.35,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
     11,
     "ayt"
    ],
