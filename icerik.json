@@ -3471,6 +3471,24 @@
    "grup": "Mesleki gelişim · Konuyu derinleştiren notlar",
    "sira": 1,
    "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    9,
+    10,
+    11,
+    "tyt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Elementler Köşesi",
+   "alt": "Günün Elementi bilmecesi; tabloya dokun, element kendini anlatsın",
+   "yol": "animasyon/elementler.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 9. sınıf · Elektron dizilimi, periyodik özellikler, kimyasal bağlar, etkileşimler ve sıvılar",
+   "sira": 2.0,
+   "bolum": "Animasyon",
+   "anahtar": "element periyodik tablo sodyum demir iyot günün elementi bilmece tanıtım"
   }
  ],
  "videolar": [

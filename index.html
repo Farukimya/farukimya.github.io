@@ -217,6 +217,11 @@ section.grup{position:relative}section.grup>h2 small{position:absolute;top:-13px
 .izinsec,.izindug{display:flex;flex-wrap:wrap;gap:8px}.izindug{margin-top:12px}
 .izin button{font:inherit;font-weight:700;padding:10px 15px;border-radius:10px;border:2px solid #c9d6e0;background:#fff;color:#16324f;cursor:pointer}
 .izin button.on{border-color:#0c5b6b;background:#e3f2f4}.izin #izinAc{background:#0c5b6b;border-color:#0c5b6b;color:#fff}.izin #izinAc:disabled{opacity:.45;cursor:default}.izin .ikinci{border-color:transparent;font-weight:600}
+.gunel{margin-top:18px;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#6a2bb8,#c2367a);box-shadow:0 6px 18px #0004}
+.gunel .ge-s{flex:none;width:56px;height:64px;border-radius:10px;border:2px dashed #ffc53d;display:grid;place-items:center;font:800 34px system-ui;color:#ffc53d;background:#0003}
+.gunel .ge-m{display:flex;flex-direction:column;gap:2px;min-width:0}.gunel b{font-size:18px}.gunel span{font-size:15px;opacity:.95}
+.gunel .ge-d{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}.gunel i{font-style:normal;font-weight:700;font-size:14px;padding:7px 12px;border-radius:999px;background:#ffc53d;color:#2a1600}.gunel i+i{background:#fff3;color:#fff}
+.gunel .ge-o{margin-left:auto;font-size:32px;opacity:.8}
 </style>
 </head>
 <body class="ana">
@@ -421,6 +426,13 @@ function soruGovdesi(q, acik){
   if(acik) goster();  // Önceki seçim gösterilmez: soru her açılışta sıfırdan çözülür.
   return g;
 }
+// Günün Elementi: animasyon/elementler.html ile aynı sıra (atom numarasına göre) ve aynı gün hesabı. Yeni element eklenince bu liste de güncellenir.
+const GUNUN_ELEMENTI = [[11, 'Bıçakla kesilecek kadar yumuşak bir metalim; kesik yüzüm birkaç saniyede matlaşır.'], [26, 'Nemli havada kızıl kahverengiye bürünür, pul pul dökülürüm.'], [53, 'Adım eski Yunancada menekşe renkli anlamına gelir.']];
+function gununElementi(){
+  const b = new Date(), n = Math.floor(Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) / 864e5), ip = GUNUN_ELEMENTI[n % GUNUN_ELEMENTI.length][1];
+  const a = el('a', 'gunel', el('div', 'ge-s', '?'), el('div', 'ge-m', el('b', null, 'Günün Elementi · Ben kimim?'), el('span', null, '“' + ip + '”'), el('div', 'ge-d', el('i', null, 'Tahmin et'), el('i', null, 'Tabloyu aç'))), el('div', 'ge-o', '›'));
+  a.href = 'animasyon/elementler.html'; a.dataset.say = 'gunun-elementi'; return a;
+}
 function gununSorusu(){
   if(!gunluk) return el('div', 'gizli'); 
   const b = bugunTR(), qs = gunluk.sorular.filter(q => q.tarih <= b).sort((x, y) => y.tarih.localeCompare(x.tarih));
@@ -624,6 +636,7 @@ function evCiz(){
     ...(ogr ? [ogretmenler] : []),
     el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
     gunluk ? gununSorusu() : Object.assign(el('div', 'gizli'), {id: 'gunun'}),
+    gununElementi(),
     ...[buHafta(), koseler()].filter(Boolean),
     testKutusu(),
     ...(ogr ? [] : [ogretmenler]),
