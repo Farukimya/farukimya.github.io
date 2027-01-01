@@ -410,12 +410,13 @@
    "gun": "2026-12-31",
    "tarih": "",
    "kim": "Antoine Lavoisier",
-   "vurucu": "Başını kesmek bir an sürdü. Yerine bir benzerini yetiştirmeye yüz yıl yetmeyebilirdi.",
+   "vurucu": "O başı düşürmeleri bir an sürdü. Bir benzerini yetiştirmeye belki yüz yıl yetmez.",
    "soru": "Kütlenin korunumunu gösteren Lavoisier neden idam edildi?",
    "metin": [
     "Kütlenin korunumunu gösteren Lavoisier'nin iki işi vardı: kimya ve vergi. Laboratuvarda maddeyi tartıyor, dışarıda ise büyük bir vergi şirketinin ortağı olarak çalışıyordu.",
     "Şirket kral adına vergi topluyordu ve halk bu şirketten nefret ediyordu. Fransız Devrimi'nde şirketin ortaklarının tutuklanması emredildi. Suçlamalardan biri de satılan tütüne su katılmasıydı. Duruşma bir günden kısa sürdü. Lavoisier 8 Mayıs 1794'te, 27 kişiyle birlikte aynı gün giyotinle idam edildi. 50 yaşındaydı.",
-    "Yargıcın “Cumhuriyetin bilginlere ihtiyacı yok.” dediği çok anlatılır, fakat tarihçiler bu sözün söylendiğine dair belge olmadığını belirtir. Matematikçi Lagrange'a ait olduğu aktarılan söz ise şöyledir: “O başı kesmek bir an sürdü, benzerini yetiştirmeye yüz yıl yetmeyebilir.”",
+    "Yargıcın “Cumhuriyetin bilginlere ihtiyacı yok.” dediği çok anlatılır, fakat tarihçiler bu sözün söylendiğine dair belge olmadığını belirtir. Matematikçi Lagrange'a ait olduğu aktarılan söz ise şöyledir: “O başı düşürmeleri bir an sürdü; bir benzerini yetiştirmeye belki yüz yıl yetmez.”",
+    "Joseph-Louis Lagrange (1736-1813), Torino doğumlu bir matematikçi ve gök bilimcidir. Mekaniği matematiksel denklemlerle yeniden kurmuş, metre ve kilogramı belirleyen komisyonda Lavoisier ile birlikte çalışmıştır. Bugün James Webb Uzay Teleskobu'nun bulunduğu L2 noktası, onun adını taşıyan Lagrange noktalarından biridir.",
     "Yaklaşık bir buçuk yıl sonra devlet onu akladı. Bugün her denklem denkleştirdiğimizde onun ilkesini uyguluyoruz."
    ],
    "yol": "#10",
