@@ -8,6 +8,35 @@
   {
    "sinif": [
     "ogretmen",
+    10,
+    "tyt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Tepkime Türleri",
+   "alt": "Yedi deney: çökelme, nötrleşme, yanma, indirgenme-yükseltgenme; türü öğrenci belirler",
+   "yol": "animasyon/tepkime_turleri.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 10. sınıf · Tepkime türleri, mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "sira": 2.09,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
+    "ayt"
+   ],
+   "tur": "Animasyon",
+   "baslik": "Hibritleşme ve σ, π Bağları",
+   "alt": "CH₄, C₂H₄, C₂H₂, BF₃, BeCl₂, NH₃, H₂O: temel hâl, uyarılma, hibrit orbitaller",
+   "yol": "animasyon/hibritlesme.html",
+   "tarih": "2027-01-01",
+   "grup": "Akıllı tahta · 12. sınıf · Molekül geometrisi, elektrokimya ve organik kimya",
+   "sira": 2.295,
+   "bolum": "Animasyon"
+  },
+  {
+   "sinif": [
+    "ogretmen",
     "ayt"
    ],
    "tur": "Animasyon",
@@ -102,7 +131,7 @@
    "alt": "Saf su, şeker, NaCl ve CaCl₂ çözeltisinde kaynama ve donma: tanecik sayısı",
    "yol": "animasyon/koligatif.html",
    "tarih": "2026-12-31",
-   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "grup": "Akıllı tahta · 10. sınıf · Tepkime türleri, mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.125,
    "bolum": "Animasyon"
   },
@@ -117,7 +146,7 @@
    "alt": "NH₃ - HCl borusunda beyaz halka, küçük delikten kaçan He ve CO₂",
    "yol": "animasyon/difuzyon.html",
    "tarih": "2026-12-31",
-   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "grup": "Akıllı tahta · 10. sınıf · Tepkime türleri, mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.115,
    "bolum": "Animasyon"
   },
@@ -493,7 +522,7 @@
    "alt": "Piston, sıcaklık ve tanecik sayısıyla basınç-hacim ölçümü",
    "yol": "animasyon/gaz_yasalari.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "grup": "Akıllı tahta · 10. sınıf · Tepkime türleri, mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.11,
    "bolum": "Animasyon"
   },
@@ -522,7 +551,7 @@
    "alt": "Kuvvetli ve zayıf asitte pH eğrisi, indikatör seçimi",
    "yol": "animasyon/titrasyon.html",
    "tarih": "2026-12-24",
-   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "grup": "Akıllı tahta · 10. sınıf · Tepkime türleri, mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.13,
    "bolum": "Animasyon",
    "anahtar": "asit baz pH indikatör nötrleşme tampon"
@@ -538,7 +567,7 @@
    "alt": "KNO₃, NaCl ve Ce₂(SO₄)₃ için sıcaklık-çözünürlük verisi",
    "yol": "animasyon/cozunurluk.html",
    "tarih": "2026-12-25",
-   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "grup": "Akıllı tahta · 10. sınıf · Tepkime türleri, mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.12,
    "bolum": "Animasyon",
    "anahtar": "çözünürlük doymuş çözelti kristallenme sıcaklık endotermik ekzotermik KNO3"
@@ -3488,7 +3517,7 @@
    "alt": "Hangi madde önce tükenir, ne kadar ürün oluşur, ne artar?",
    "yol": "animasyon/sinirlayici_bilesen.html",
    "tarih": "2026-12-28",
-   "grup": "Akıllı tahta · 10. sınıf · Mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
+   "grup": "Akıllı tahta · 10. sınıf · Tepkime türleri, mol hesabı, gazlar, çözeltiler, asitler ve bazlar",
    "sira": 2.1,
    "bolum": "Animasyon",
    "anahtar": "sınırlayıcı bileşen yüzde verim artan madde mol stokiyometri tepkime hesaplamaları artanlı artansız"
