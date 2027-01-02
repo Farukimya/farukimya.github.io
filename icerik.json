@@ -980,7 +980,49 @@
     "ogretmen"
    ],
    "tur": "Ders anlatımı",
-   "baslik": "Basamak 1 · Kimyasal Denklemler ve Hesaplamalar",
+   "yol": "dosya/FaruKimya_10_Tepkimelerin_Olusumu.fk",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5,
+   "tarih": "2027-01-02",
+   "baslik": "Basamak 1 · Kimyasal Tepkimelerin Oluşumu",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 15 soru"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "yol": "dosya/FaruKimya_10_Tepkime_Turleri.fk",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5,
+   "tarih": "2027-01-02",
+   "baslik": "Basamak 2 · Kimyasal Tepkime Türleri",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 11 soru"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "yol": "dosya/FaruKimya_10_Mol_Kavrami.fk",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5,
+   "tarih": "2027-01-02",
+   "baslik": "Basamak 3 · Mol Kavramı",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 21 soru"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Basamak 4 · Kimyasal Denklemler ve Hesaplamalar",
    "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 9 soru",
    "yol": "dosya/FaruKimya_10_Ders1_Kimyasal_Denklemler.fk",
    "tarih": "2026-12-29",
@@ -994,7 +1036,7 @@
     "ogretmen"
    ],
    "tur": "Ders anlatımı",
-   "baslik": "Basamak 2 · Sınırlayıcı Bileşen ve Yüzde Verim",
+   "baslik": "Basamak 5 · Sınırlayıcı Bileşen ve Yüzde Verim",
    "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 8 soru",
    "yol": "dosya/FaruKimya_10_Ders2_Sinirlayici_Bilesen_ve_Verim.fk",
    "tarih": "2026-12-29",
@@ -1008,7 +1050,7 @@
     "ogretmen"
    ],
    "tur": "Ders anlatımı",
-   "baslik": "Basamak 3 · Gazların Özellikleri ve Gaz Yasaları",
+   "baslik": "Basamak 6 · Gazların Özellikleri ve Gaz Yasaları",
    "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 23 soru",
    "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari.fk",
    "tarih": "2027-01-02",
@@ -1022,13 +1064,69 @@
     "ogretmen"
    ],
    "tur": "Ders anlatımı",
-   "baslik": "Basamak 4 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
+   "baslik": "Basamak 7 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
    "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 16 soru",
    "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon.fk",
    "tarih": "2027-01-02",
    "grup": "10. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 6.5
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "yol": "dosya/FaruKimya_10_Cozunme_Sureci.fk",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5,
+   "tarih": "2027-01-02",
+   "baslik": "Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 13 soru"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "yol": "dosya/FaruKimya_10_Cozunurluk_ve_Cozelti_Turleri.fk",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5,
+   "tarih": "2027-01-02",
+   "baslik": "Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 23 soru"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "yol": "dosya/FaruKimya_10_Derisim_ve_Koligatif_Ozellikler.fk",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5,
+   "tarih": "2027-01-02",
+   "baslik": "Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 26 soru"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "yol": "dosya/FaruKimya_10_Yesil_Kimya_ve_Atmosfer.fk",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5,
+   "tarih": "2027-01-02",
+   "baslik": "Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 27 soru"
   },
   {
    "sinif": [
@@ -1711,7 +1809,49 @@
     "ogretmen"
    ],
    "tur": "Çalışma kâğıdı",
-   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Denklemler ve Hesaplamalar",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.071,
+   "bolum": "Klasik özet ve test kâğıtları",
+   "yol": "dosya/FaruKimya_10_Tepkimelerin_Olusumu_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.073,
+   "bolum": "Klasik özet ve test kâğıtları",
+   "yol": "dosya/FaruKimya_10_Tepkime_Turleri_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "baslik": "10. Sınıf · Basamak 2 · Kimyasal Tepkime Türleri"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.075,
+   "bolum": "Klasik özet ve test kâğıtları",
+   "yol": "dosya/FaruKimya_10_Mol_Kavrami_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "baslik": "10. Sınıf · Basamak 3 · Mol Kavramı"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 4 · Kimyasal Denklemler ve Hesaplamalar",
    "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
    "yol": "dosya/FaruKimya_10_Ders1_Kimyasal_Denklemler_Ozet_ve_Test.pdf",
    "tarih": "2026-12-26",
@@ -1721,24 +1861,11 @@
   },
   {
    "sinif": [
-    "ogretmen"
-   ],
-   "tur": "Çalışma kâğıdı",
-   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Denklemler ve Hesaplamalar",
-   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
-   "yol": "dosya/FaruKimya_10_Ders1_Kimyasal_Denklemler_Calisma_Kagidi.pdf.og",
-   "tarih": "2026-12-26",
-   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
-   "sira": 1.081,
-   "bolum": "Maarif etkinlik kâğıtları"
-  },
-  {
-   "sinif": [
     10,
     "ogretmen"
    ],
    "tur": "Çalışma kâğıdı",
-   "baslik": "10. Sınıf · Basamak 2 · Sınırlayıcı Bileşen ve Yüzde Verim",
+   "baslik": "10. Sınıf · Basamak 5 · Sınırlayıcı Bileşen ve Yüzde Verim",
    "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
    "yol": "dosya/FaruKimya_10_Ders2_Sinirlayici_Bilesen_ve_Verim_Ozet_ve_Test.pdf",
    "tarih": "2026-12-26",
@@ -1748,16 +1875,230 @@
   },
   {
    "sinif": [
+    10,
     "ogretmen"
    ],
    "tur": "Çalışma kâğıdı",
-   "baslik": "10. Sınıf · Basamak 2 · Sınırlayıcı Bileşen ve Yüzde Verim",
+   "baslik": "10. Sınıf · Basamak 6 · Gazların Özellikleri ve Gaz Yasaları",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.092,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 7 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.093,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.0934,
+   "bolum": "Klasik özet ve test kâğıtları",
+   "yol": "dosya/FaruKimya_10_Cozunme_Sureci_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "baslik": "10. Sınıf · Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.0937,
+   "bolum": "Klasik özet ve test kâğıtları",
+   "yol": "dosya/FaruKimya_10_Cozunurluk_ve_Cozelti_Turleri_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "baslik": "10. Sınıf · Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.094,
+   "bolum": "Klasik özet ve test kâğıtları",
+   "yol": "dosya/FaruKimya_10_Derisim_ve_Koligatif_Ozellikler_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "baslik": "10. Sınıf · Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.0943,
+   "bolum": "Klasik özet ve test kâğıtları",
+   "yol": "dosya/FaruKimya_10_Yesil_Kimya_ve_Atmosfer_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "baslik": "10. Sınıf · Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "bolum": "Maarif etkinlik kâğıtları",
+   "yol": "dosya/FaruKimya_10_Tepkimelerin_Olusumu_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.072,
+   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "bolum": "Maarif etkinlik kâğıtları",
+   "yol": "dosya/FaruKimya_10_Tepkime_Turleri_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.074,
+   "baslik": "10. Sınıf · Basamak 2 · Kimyasal Tepkime Türleri"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "bolum": "Maarif etkinlik kâğıtları",
+   "yol": "dosya/FaruKimya_10_Mol_Kavrami_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.076,
+   "baslik": "10. Sınıf · Basamak 3 · Mol Kavramı"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 4 · Kimyasal Denklemler ve Hesaplamalar",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_10_Ders1_Kimyasal_Denklemler_Calisma_Kagidi.pdf.og",
+   "tarih": "2026-12-26",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.081,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 5 · Sınırlayıcı Bileşen ve Yüzde Verim",
    "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
    "yol": "dosya/FaruKimya_10_Ders2_Sinirlayici_Bilesen_ve_Verim_Calisma_Kagidi.pdf.og",
    "tarih": "2026-12-26",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.091,
    "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 6 · Gazların Özellikleri ve Gaz Yasaları",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.0921,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 7 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.0931,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "bolum": "Maarif etkinlik kâğıtları",
+   "yol": "dosya/FaruKimya_10_Cozunme_Sureci_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.0935,
+   "baslik": "10. Sınıf · Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "bolum": "Maarif etkinlik kâğıtları",
+   "yol": "dosya/FaruKimya_10_Cozunurluk_ve_Cozelti_Turleri_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.0938,
+   "baslik": "10. Sınıf · Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "bolum": "Maarif etkinlik kâğıtları",
+   "yol": "dosya/FaruKimya_10_Derisim_ve_Koligatif_Ozellikler_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.0941,
+   "baslik": "10. Sınıf · Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "bolum": "Maarif etkinlik kâğıtları",
+   "yol": "dosya/FaruKimya_10_Yesil_Kimya_ve_Atmosfer_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.0944,
+   "baslik": "10. Sınıf · Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer"
   },
   {
    "sinif": [
@@ -2089,34 +2430,6 @@
   },
   {
    "sinif": [
-    10,
-    "ogretmen"
-   ],
-   "tur": "Çalışma kâğıdı",
-   "baslik": "10. Sınıf · Basamak 3 · Gazların Özellikleri ve Gaz Yasaları",
-   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
-   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari_Ozet_ve_Test.pdf",
-   "tarih": "2027-01-02",
-   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
-   "sira": 1.092,
-   "bolum": "Klasik özet ve test kâğıtları"
-  },
-  {
-   "sinif": [
-    10,
-    "ogretmen"
-   ],
-   "tur": "Çalışma kâğıdı",
-   "baslik": "10. Sınıf · Basamak 4 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
-   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
-   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon_Ozet_ve_Test.pdf",
-   "tarih": "2027-01-02",
-   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
-   "sira": 1.093,
-   "bolum": "Klasik özet ve test kâğıtları"
-  },
-  {
-   "sinif": [
     "ogretmen"
    ],
    "tur": "Çalışma kâğıdı",
@@ -2179,32 +2492,6 @@
    "tarih": "2026-12-31",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1918,
-   "bolum": "Maarif etkinlik kâğıtları"
-  },
-  {
-   "sinif": [
-    "ogretmen"
-   ],
-   "tur": "Çalışma kâğıdı",
-   "baslik": "10. Sınıf · Basamak 3 · Gazların Özellikleri ve Gaz Yasaları",
-   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
-   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari_Calisma_Kagidi.pdf.og",
-   "tarih": "2027-01-02",
-   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
-   "sira": 1.0921,
-   "bolum": "Maarif etkinlik kâğıtları"
-  },
-  {
-   "sinif": [
-    "ogretmen"
-   ],
-   "tur": "Çalışma kâğıdı",
-   "baslik": "10. Sınıf · Basamak 4 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
-   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
-   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon_Calisma_Kagidi.pdf.og",
-   "tarih": "2027-01-02",
-   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
-   "sira": 1.0931,
    "bolum": "Maarif etkinlik kâğıtları"
   },
   {
@@ -2326,7 +2613,49 @@
     "ogretmen"
    ],
    "tur": "Cevap kâğıdı",
-   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Denklemler ve Hesaplamalar",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "oku": true,
+   "yol": "dosya/FaruKimya_10_Tepkimelerin_Olusumu_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.072,
+   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "oku": true,
+   "yol": "dosya/FaruKimya_10_Tepkime_Turleri_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.074,
+   "baslik": "10. Sınıf · Basamak 2 · Kimyasal Tepkime Türleri"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "oku": true,
+   "yol": "dosya/FaruKimya_10_Mol_Kavrami_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.076,
+   "baslik": "10. Sınıf · Basamak 3 · Mol Kavramı"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "10. Sınıf · Basamak 4 · Kimyasal Denklemler ve Hesaplamalar",
    "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
    "yol": "dosya/FaruKimya_10_Ders1_Kimyasal_Denklemler_Cevap_Kagidi.pdf.og",
    "tarih": "2026-12-26",
@@ -2340,7 +2669,7 @@
     "ogretmen"
    ],
    "tur": "Cevap kâğıdı",
-   "baslik": "10. Sınıf · Basamak 2 · Sınırlayıcı Bileşen ve Yüzde Verim",
+   "baslik": "10. Sınıf · Basamak 5 · Sınırlayıcı Bileşen ve Yüzde Verim",
    "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
    "yol": "dosya/FaruKimya_10_Ders2_Sinirlayici_Bilesen_ve_Verim_Cevap_Kagidi.pdf.og",
    "tarih": "2026-12-26",
@@ -2348,6 +2677,90 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.091,
    "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "10. Sınıf · Basamak 6 · Gazların Özellikleri ve Gaz Yasaları",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.0921,
+   "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "10. Sınıf · Basamak 7 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.0931,
+   "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "oku": true,
+   "yol": "dosya/FaruKimya_10_Cozunme_Sureci_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.0935,
+   "baslik": "10. Sınıf · Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "oku": true,
+   "yol": "dosya/FaruKimya_10_Cozunurluk_ve_Cozelti_Turleri_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.0938,
+   "baslik": "10. Sınıf · Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "oku": true,
+   "yol": "dosya/FaruKimya_10_Derisim_ve_Koligatif_Ozellikler_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.0941,
+   "baslik": "10. Sınıf · Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "oku": true,
+   "yol": "dosya/FaruKimya_10_Yesil_Kimya_ve_Atmosfer_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "sira": 1.0944,
+   "baslik": "10. Sınıf · Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer"
   },
   {
    "sinif": [
@@ -2551,34 +2964,6 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1918,
-   "oku": true
-  },
-  {
-   "sinif": [
-    "ogretmen"
-   ],
-   "tur": "Cevap kâğıdı",
-   "baslik": "10. Sınıf · Basamak 3 · Gazların Özellikleri ve Gaz Yasaları",
-   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
-   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari_Cevap_Kagidi.pdf.og",
-   "tarih": "2027-01-02",
-   "bolum": "Maarif cevap kâğıtları",
-   "grup": "Maarif cevap kâğıtları (öğretmen için)",
-   "sira": 1.0921,
-   "oku": true
-  },
-  {
-   "sinif": [
-    "ogretmen"
-   ],
-   "tur": "Cevap kâğıdı",
-   "baslik": "10. Sınıf · Basamak 4 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
-   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
-   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon_Cevap_Kagidi.pdf.og",
-   "tarih": "2027-01-02",
-   "bolum": "Maarif cevap kâğıtları",
-   "grup": "Maarif cevap kâğıtları (öğretmen için)",
-   "sira": 1.0931,
    "oku": true
   },
   {
@@ -4118,6 +4503,6 @@
   "tuz": "PRc0PMHOlmW8swE6SlYZNg==",
   "tur": 600000,
   "kontrol": "ZeZ+0Lk+6WzOMI6ku178T8QbrDkjg2vgFJLMcdSDkfBBLOuEnw==",
-  "yazililar": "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"
+  "yazililar": "dkSspflkvNa5g2dT173qcnMVbl77BZjXlWeJLCcvvc42Qgg2Kkb9o77qmh/9F1q0RsFzr4+2C0XuT3m+TUldsVy5MQbNsnBcGc1HBO6k7YxVvitgDPSbHZIFYaMh+WsbIwhWrirCWslQ3v73Fd67a3yQU54nwH75jrviioDSh+W4WE5QOYll3gRXqpz6wz6pYo65PwHAq2vtNjaSj2XNsu4BqCzboEMsKoBdK++/pdejeiRi16msaq0BS4rLEOlXEz+iYkrFnYE+VfeUKTCyCJ+fzTyOYIgKQBi7WYkSwWriPK3TdBSOv3L/BJ5cUIdL6AVK2PZp2R0smwm6RhWLog/qzj3YIN+i2zcMb1sAszS4ajjF62/GS0efx550LyNu6IhvzmATnPVYYJ0sbahkk3ybI5he8EB3h09YwRGNAKMuDEeIHr2oCN5xCpWgrZQDjF1Db/pHEDQl9w6S7LwCZdEKZGbdI+CwUY3p5E5LsAS3pJd3evo5x1j8dYkg/DBypy5EJOMfn95h2c2P6BsCqzJHJyKy1wV9rh/UUpXfmGzZaXzxSXrJah0KqBtLomqUigNS7yLLnFbzV+d13X3pRB5oT05R6tFgp38IQFN7+TL+r/p22vVJjtVoXG7Cw4ljaUFZCQXmtjehfPoHKRoJfkVQ6/MECgmsspndrbm3RSCvEjEZ2t0gFnJ9FqGlJ9nXVnomZQq9H6kb3+bV7TSz0ju6Zuo6R6Vk/Fi8utlsZDyqdG8aSGPFSFi1UaX6k+VL3azRJRoaYCe3Td+GvEqsfBlqdEAg3pWgGnGOY1t5yt16Vumxj7rL761j2WtCk1G7i/yIRoZnazX0OVWc09r9V9YC2bSFBC24MCOVClsK9SRpZFpsR9Rd+XvBjJU0ZRcFMLP0KBlvfZ/G4rVjGBwUcx6G01lBazYyRrlc6jf7GnKfUEDOLqFCMMSgwPjHpiXZFX6ITeDwNnCzjIakEr8KigTSrbqshT7/Te0KnOL3BqDpZyuXXTMcISLj6uFELIZ3a+hs4lzdjnoX7ESJ8UbFH121u7HfJo4s2bX3xx3ioxRI4NzGecghoFRKaHl6WIgH8TqQeqnHQaxEQDgIoSrrVJAup1CK63OPtRS9QOGcv/cotUaiWUK6+w/Xt5XoLZ+YZ7cfQpju9L8WqRSisdpO2DaPODloU1XJPmW9OAonwHWnpe1P+++RtJtKL/+Djr0GK8Wz4w0bFVpAcP1NIAzc4PLX0J7pwMFm2GRyHEOOUtKgDf6Xwtf8+aqTLMP4hj4qyvCywjV+qPj1kKV5lEKyDAywMvHpiPMbVTz1HlCYZpWg76ZOgN7t7uMs28sT4gFIiFs5O4bgpJ9nOIfqQ60RKq50nZxT6EWffxGU+XotykhoPK0N9KYCWI/zI9qgo00sFYQEBXhIswoDrhDjUyyhZO+NmIfM07sns9cxsx28Nl95mB7SyRAFL0MUNAAu9i4jbdPAVir+AIWwhMELvT+NgoofwVLOJg3JiJ1KfbRmSWmaFZcytupcr3cHq0FCqQiMhN6gbF8ZhbZygnUjnfDFP1WlT1FLIOKe8dGpp0Le3rOP1CncTM4QlhV7t2NzQGGgU8P8pJpcfmKx7I/NQK/NReudajuHR7KBVlGcQuQYTYMprc+J+/kfg842wBpamgGrCbl+3ARBXUcyUOAmfJSk5SX302+u2m651aL5oZFE90BTxQ4E3YMwgeif9KII85wyKYLLou3grxprJjZatFJVTpKGjVwNzI5KdkpsKpf31nH9lFOHNBKY4M4ypO+vTT8m3B7EHo+EDxMjq/pJNJ1+Ook7byrewEEASjg0aK1zY7EMKLImuJFNGDEvHjUgbQvL4UsROgIvGgJTkDOP1XCbXpxAtThVyn8SYmeA2MBW4X1q391h7Tc7dlr8dGFzv1iNnTEYZiuQ54eTUM+u095tTzvpM3IovmPgB4v1L+kwZhfNlzX8u4uKCL1A196JZfX/5fwi0phlOdjwoo4EodP4BWuthCx6vMepwsnwinXiFXJvx7mN4L8obfgyilYCBVgd90tjStH6zWwzfijlosfzSLJYUBPlYT2bzdS/u7cX/R+QAlu7viMSB53MjB+Hn+HF5++PnqSi+/6traKmDewBHcoXX/3xmzBl5b4T6kUJZvJQeFn81bgdaHcrV8caoJLpChhzLoUczAd9mPxfMUGibMEf10+Tx+gMXii4HqQ6kJzb1LfVKkZXASwekjzUIj3QcP82OhKaPBBnNLZU4NBlmiaQOYbo2VZnkw9bpXCI20u5eki6Fh0GRWaRoNu6/4FTQ11HkqEwocnlptByUZriXzra4T178mgZ7jg5jbAZSTbPvzgFm4LpIGRJq/0Um2jb20m8IR36gE3CWEjxQY5uBUDlgQkOJorLqd0lqIVaOa4U9KpVy2NaIvh9ANoBBBttwYoYROkB2GImi2hTn5MDoyFz2ctv1htdq0YofCK4QUmIgp/8FbfjjfShqCjHa0jQ5P0sp84eA23QkiVBQg4u2ThxFSZS0fT1d6J9M0ZnJoPrs6WPFhQQwzCYG5CzsRjNzmjW3+BAGOxwlyDgvDCI/IiBEBRNp5HAgBgC3sWkzqNqKLehDNJuU28CZiYRAx0d8hN0pOghzJhBDeE7JSsqVbiDKaU3OfAceWL1PnRVK1gLeMbJbgWpEKznVaYj21yd7zVeGjQKX20HdUPZzU4L+jVzQdMJUwFFpj6FAR0/l3ZiwHlx2hC2ryWYOQVupJ9+C70kTe6h+Eh8BDfSpu74Q4kwBZaTjmJoPOsoVTvNpRcemh6vuWc2acowhfTR2GwULrHJJx7o1psAauguz01m/YCNQVktoL1E7Kab9vzsPCyA82sIJzUtNw32sc90zO688VNQyFQOChTFnHLqpi2sJ+29O8tlBdk/cRMVz/EfSuj+9OvtXM0WVwectTanVum/C5W8kOksCLXBVYSQu7dPKGZtz05nor6SuokOonEknHJhB2MFEAW3gHcYnHv4H9NJyAj94BkdIuRklCZ64ab6HTvrYr/zxLjF2n+LUJ121ha01585Ymb6FHb9oeN9edQSEkgI1O3k80o20M/Iu8gbKfIgMc84KBY3Ex4pJqVCbY8oWTPFG9ONczoff/Q/6evJmuiJVqvcmHep2FyTTIIe36+pqlT5XBfvt51zlhAc5ZLPI4E8IqutnODR4bpFw65wQC/SluQi4NEBCcnwJUXzBqho8VmYp7lk/xJgpa9EjLiTAjG3Nrb3FP1TjDIANGcBeW0ERVfh3+eR5sQt3hDKAr6prXCqTcdJDZjVY7YOWxBbcD0MYtHOJ3Fauwyo93vlYr4FOvIZjZC22ZvAu8cNkjuYGc5sFKfRh5VbH1jNPu5wUtTZG9uIFmRLUrGQ1FHNbxi4+eJ3TX3qAU101pbUtj3tMKvkSWVjRODqsbjHTKDIFiiUFMcS0cetzmCRcyx2z0nk+8GjfNGMack3OCt8fEEe3Lhpl7QnSB9WvyMk8PMIfoKtxXiYkPRal7SZMg7xeHTt5lhJVyLmKfe6TYTko7UlSQhLoYs4B261x4pWk0y3KGIOtNP3Kd1eKrvdQHb9Y3JQgp5KAsjkKd+xGOp+NhfTC0zhCpe+548IqWQuQQKKcdzMO6Chz0DRIOCm1RFp2qXpiOS01n7kqExewcR+CLfGVa0ksWdX+zijM5EC8MUPmGOj9GyjZ+sLoxF2PiP73lIDLydamIZqGxe5XgRC4Hd0poIaEVEtSdf3TcugoL5rVZW3XMjH177YTxR5VhT68QbE8aKOoiXNfQLH1ozG1MKLG542uEBYVZmlUlacuVdDDJNc3r2LG9YHLPkPUhVqlSqirmcn3pVeiQDJZj5MtbdUfZZ4lwJd2HYNZ+AiOMmOROTgpTIF9RYZ0YNNs87sMm8LbjHqDD6iS7viRK3SYOEZWxftos46cWW46mgKn6fGSvD5lTG4uIIG2pCo6Elfe0qJvmJNG5sJCfQ/anpExuIaaOkPBuA77D5rZ9/wMfVp0TTXbXeRhB1teqX8KzlSTXsov1oKfZzEsNJ0Uem3bhClSIyWg8NWD1oQqKZyS86TudQ10MHsM7yf4rfqUxTR1lEjYks2RZgQRUorbL+h71gpyhZ0Sv3wyRugS0aoffk9QKU+rCbR+p9/vyIwNNQvUTDMMaiG5dHxN9OxrS0HoscQw9gPLXAyYZrzlOcHI2yYwHnpYKP6JVTdCfaZ2Lid844NrBwTgWLAhb/mn6f8IVfMx3x/Rujt9fmv0eXn3t4nxqhKWbD9huGlNcjSxHjwRe+xlo/deUEwqW3vtXWkTfC0u63Oc/w8BzGVC+Ic0M0TEIhuI7lW5msyNOwuV83F5ib+rRHz3b27lLeMEjGAfqeUTfeqF2HL2GJ+7w0mAv8s1QJwXfACqow10rFbHzWhkt0R9SlKbzchkb2KPQ6Swdh6Gn3f/jabpi5aFGw7mXJHdwIbeuBG0sgyXzc+ou0chN6i/LIBZgWeaYIvqIRr1xfvKEllXCuy4DrSscLFqpJ7EXn7HJgp+f1O4tDl3gYsCpLB3yq9K80pu8pxRaguYHW2hYGPNlmjwOuQY/TpdXf2ct6TJQp9WjqK8H6piBhM6oRZwVla8ptz2hN+JlwAOi5ejwWHAZjDFqYTuzUARTCk9ZiB1dckXWIxxyCha/xRhMwaMPNxCh6+yedHyDQKV6S8FBWS/aq9ex6THP0It6D/4XXn4OoKAEmqB643/0TP3D1/9Mnfo2C2tC8A4GxlaZgLi4zVBkI2aqRwqyM1DsV778yKpUAf6+owcJxy2Pdp9SqRjGL5rCInzX42KIvlBhC46vQncUox8Wc9iR1pEJBPjNJPGv0RzonvPh8NFa+pH+Pyha45Ol23uGUX67yvs9kc+kSoSxX9SaU="
  }
 }
