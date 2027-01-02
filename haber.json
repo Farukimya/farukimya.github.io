@@ -41,6 +41,47 @@
      "yol": "https://gazeteoksijen.com/turkiye/duzenlemeler-milyonlari-ilgilendiriyor-1-ocakta-hayatimizda-neler-degisecek-301053"
     }
    ]
+  },
+  {
+   "gun": "2027-01-02",
+   "haberler": [
+    {
+     "bolum": "egitim",
+     "baslik": "Dönemin son yazılıları pazartesi başlıyor",
+     "ozet": "Birinci dönem 2. ortak yazılı sınavları 4-12 Ocak arasında yapılacak. Lisede kimya dahil on ders bu takvime giriyor, mazeret sınavları 11-19 Ocak arasında.",
+     "kaynak": "MEB, 22 Aralık",
+     "yol": "https://www.meb.gov.tr/2026-2027-egitim-ogretim-yili-1-donem-2-ortak-yazili-sinav-tarihleri-aciklandi/haber/42933/tr"
+    },
+    {
+     "bolum": "egitim",
+     "baslik": "MSÜ başvuruları 13 Ocak'ta açılıyor",
+     "ozet": "Millî Savunma Üniversitesi sınavına başvurular 13 Ocak-10 Şubat arasında alınacak. Sınav 20 Mart'ta yapılacak, sonuçlar 15 Nisan'da açıklanacak.",
+     "kaynak": "ÖSYM",
+     "yol": "https://www.osym.gov.tr/yks-19-20-haziran-2027de-yapilacak"
+    },
+    {
+     "bolum": "bilim",
+     "baslik": "Türkiye kıyılarında 4.500 yıllık batık",
+     "ozet": "Dalgıçların bulduğu Erken Tunç Çağı batığı, 2026'nın öne çıkan keşifleri arasına girdi. Geminin ahşabı kalmamış, fakat üç taş çapa ile 30 amfora yerinde duruyor.",
+     "kimya": "Amforalar kilin fırında pişirilmesiyle yapılır. Pişen kil suyunu kaybeder ve suya dayanıklı sert bir seramiğe dönüşür.",
+     "kaynak": "Sözcü, 27 Aralık",
+     "yol": "https://www.sozcu.com.tr/2026-nin-7-buyuk-bilimsel-kesfi-dunyanin-en-eski-batigi-turkiye-de-bulundu-p394029"
+    },
+    {
+     "bolum": "bilim",
+     "baslik": "Yılın bilimsel atılımı: matematikte yapay zekâ",
+     "ozet": "Science dergisi 2026'nın atılımı olarak yapay zekânın matematikteki kullanımını seçti. Listede atom çekirdeği saatleri ve 1,2 milyon yıllık buz karotu da yer aldı.",
+     "kaynak": "wissenschaft.de, 18 Aralık",
+     "yol": "https://wissenschaft.de/artikel/ki-in-der-mathematik-ist-durchbruch-des-jahres"
+    },
+    {
+     "bolum": "gundem",
+     "baslik": "Mevduat güvencesi 1,6 milyon liraya çıktı",
+     "ozet": "Yeni yılla birlikte bankadaki mevduatın devlet güvencesindeki üst sınırı 1,2 milyon liradan 1,6 milyon liraya yükseldi. Bu tutara kadar olan birikim, banka batsa bile geri ödeniyor.",
+     "kaynak": "Gazete Oksijen",
+     "yol": "https://gazeteoksijen.com/turkiye/duzenlemeler-milyonlari-ilgilendiriyor-1-ocakta-hayatimizda-neler-degisecek-301053"
+    }
+   ]
   }
  ]
 }
