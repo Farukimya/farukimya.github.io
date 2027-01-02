@@ -900,7 +900,9 @@
    "tarih": "2026-12-29",
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 5.5
+   "sira": 5.5,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 1 · Metalik Bağ"
   },
   {
    "sinif": [
@@ -914,7 +916,9 @@
    "tarih": "2026-12-29",
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 5.5
+   "sira": 5.5,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 2 · İyonik Bağ"
   },
   {
    "sinif": [
@@ -928,7 +932,9 @@
    "tarih": "2026-12-29",
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 5.5
+   "sira": 5.5,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 3 · Kovalent Bağ"
   },
   {
    "sinif": [
@@ -943,7 +949,9 @@
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 5.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 4 · Lewis Yapısı ve Polarlık"
   },
   {
    "sinif": [
@@ -958,7 +966,9 @@
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 5.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 5 · Bileşiklerin Adlandırılması"
   },
   {
    "sinif": [
@@ -972,7 +982,9 @@
    "tarih": "2026-12-29",
    "grup": "9. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 5.5
+   "sira": 5.5,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 6 · Moleküller Arası Etkileşimler"
   },
   {
    "sinif": [
@@ -986,7 +998,10 @@
    "sira": 6.5,
    "tarih": "2027-01-02",
    "baslik": "Basamak 1 · Kimyasal Tepkimelerin Oluşumu",
-   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 15 soru"
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 15 soru",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
   },
   {
    "sinif": [
@@ -1000,7 +1015,10 @@
    "sira": 6.5,
    "tarih": "2027-01-02",
    "baslik": "Basamak 2 · Kimyasal Tepkime Türleri",
-   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 11 soru"
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 11 soru",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 2 · Kimyasal Tepkime Türleri"
   },
   {
    "sinif": [
@@ -1014,7 +1032,10 @@
    "sira": 6.5,
    "tarih": "2027-01-02",
    "baslik": "Basamak 3 · Mol Kavramı",
-   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 21 soru"
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 21 soru",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 3 · Mol Kavramı"
   },
   {
    "sinif": [
@@ -1028,7 +1049,10 @@
    "tarih": "2026-12-29",
    "grup": "10. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 6.5
+   "sira": 6.5,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 4 · Kimyasal Denklemler ve Hesaplamalar"
   },
   {
    "sinif": [
@@ -1042,7 +1066,10 @@
    "tarih": "2026-12-29",
    "grup": "10. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 6.5
+   "sira": 6.5,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 5 · Sınırlayıcı Bileşen ve Yüzde Verim"
   },
   {
    "sinif": [
@@ -1056,7 +1083,10 @@
    "tarih": "2027-01-02",
    "grup": "10. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 6.5
+   "sira": 6.5,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Gazlar",
+   "kisa": "Basamak 6 · Gazların Özellikleri ve Gaz Yasaları"
   },
   {
    "sinif": [
@@ -1070,7 +1100,10 @@
    "tarih": "2027-01-02",
    "grup": "10. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 6.5
+   "sira": 6.5,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Gazlar",
+   "kisa": "Basamak 7 · İdeal Gaz Yasası, Difüzyon ve Efüzyon"
   },
   {
    "sinif": [
@@ -1084,7 +1117,10 @@
    "sira": 6.5,
    "tarih": "2027-01-02",
    "baslik": "Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik",
-   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 13 soru"
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 13 soru",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
   },
   {
    "sinif": [
@@ -1098,7 +1134,10 @@
    "sira": 6.5,
    "tarih": "2027-01-02",
    "baslik": "Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri",
-   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 23 soru"
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 23 soru",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 2 · Çözünürlük ve Çözelti Türleri"
   },
   {
    "sinif": [
@@ -1112,7 +1151,10 @@
    "sira": 6.5,
    "tarih": "2027-01-02",
    "baslik": "Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler",
-   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 26 soru"
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 26 soru",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
   },
   {
    "sinif": [
@@ -1126,7 +1168,10 @@
    "sira": 6.5,
    "tarih": "2027-01-02",
    "baslik": "Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer",
-   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 27 soru"
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 27 soru",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Yeşil Kimya, Çevresel ve Ekolojik Sürdürülebilirlik",
+   "kisa": "Basamak 1 · Yeşil Kimya ve Atmosfer"
   },
   {
    "sinif": [
@@ -1141,7 +1186,10 @@
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 1 · Tepkimelerde Enerji"
   },
   {
    "sinif": [
@@ -1156,7 +1204,10 @@
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 2 · Maddelerin Enerji Kaynağı Potansiyeli"
   },
   {
    "sinif": [
@@ -1171,7 +1222,10 @@
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 3 · Bağ Enerjisi"
   },
   {
    "sinif": [
@@ -1186,7 +1240,10 @@
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 4 · Standart Oluşum Entalpisi"
   },
   {
    "sinif": [
@@ -1201,7 +1258,10 @@
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 5 · Tepkimelerin Gerçekleşme Şartları"
   },
   {
    "sinif": [
@@ -1215,7 +1275,10 @@
    "tarih": "2026-12-29",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 1 · Tepkime Hızının Zamanla Değişimi"
   },
   {
    "sinif": [
@@ -1230,7 +1293,10 @@
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 2 · Hıza Etki Eden Faktörler"
   },
   {
    "sinif": [
@@ -1245,7 +1311,10 @@
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 3 · Hız Denklemi"
   },
   {
    "sinif": [
@@ -1260,7 +1329,10 @@
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
    "sira": 7.5,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 4 · Çok Basamaklı Tepkimeler"
   },
   {
    "sinif": [
@@ -1274,7 +1346,10 @@
    "tarih": "2026-12-31",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 1 · Tersinir Tepkimeler ve Kimyasal Denge"
   },
   {
    "sinif": [
@@ -1288,7 +1363,10 @@
    "tarih": "2026-12-31",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 2 · Denge Sabiti"
   },
   {
    "sinif": [
@@ -1302,7 +1380,10 @@
    "tarih": "2026-12-31",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 3 · Tepkime Oranı"
   },
   {
    "sinif": [
@@ -1316,7 +1397,10 @@
    "tarih": "2026-12-31",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 4 · Dengeyi Etkileyen Faktörler"
   },
   {
    "sinif": [
@@ -1330,7 +1414,10 @@
    "tarih": "2027-01-02",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 1 · Saf Suyun Otoiyonizasyonu ve pH"
   },
   {
    "sinif": [
@@ -1344,7 +1431,10 @@
    "tarih": "2027-01-02",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 2 · Asit-Baz Teorileri"
   },
   {
    "sinif": [
@@ -1358,7 +1448,10 @@
    "tarih": "2027-01-02",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 3 · Asitlerin ve Bazların Kuvveti"
   },
   {
    "sinif": [
@@ -1372,7 +1465,10 @@
    "tarih": "2027-01-02",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 4 · Nötralleşme ve Titrasyon"
   },
   {
    "sinif": [
@@ -1386,7 +1482,10 @@
    "tarih": "2027-01-02",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.3. Çözünürlük Dengesi",
+   "kisa": "Basamak 1 · Çözünürlük Dengesi ve Molar Çözünürlük"
   },
   {
    "sinif": [
@@ -1400,7 +1499,10 @@
    "tarih": "2027-01-02",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.3. Çözünürlük Dengesi",
+   "kisa": "Basamak 2 · Çözünürlüğe Etki Eden Faktörler"
   },
   {
    "sinif": [
@@ -1414,7 +1516,10 @@
    "tarih": "2027-01-02",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 1 · Yeşil Hidrojen Enerjisi"
   },
   {
    "sinif": [
@@ -1428,7 +1533,10 @@
    "tarih": "2027-01-02",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 2 · Nanoteknolojik Ürünler"
   },
   {
    "sinif": [
@@ -1442,7 +1550,10 @@
    "tarih": "2027-01-02",
    "grup": "11. sınıf · Ders anlatımı",
    "bolum": "Ders anlatımı",
-   "sira": 7.5
+   "sira": 7.5,
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 3 · Mikroplastik ve Nanoplastikler"
   },
   {
    "sinif": [
@@ -1748,7 +1859,9 @@
    "tarih": "2026-12-26",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.01,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 1 · Metalik Bağ"
   },
   {
    "sinif": [
@@ -1761,7 +1874,9 @@
    "tarih": "2026-12-26",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.011,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 1 · Metalik Bağ"
   },
   {
    "sinif": [
@@ -1775,7 +1890,9 @@
    "tarih": "2026-12-26",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.02,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 2 · İyonik Bağ"
   },
   {
    "sinif": [
@@ -1788,7 +1905,9 @@
    "tarih": "2026-12-26",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.021,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 2 · İyonik Bağ"
   },
   {
    "sinif": [
@@ -1802,7 +1921,9 @@
    "tarih": "2026-12-26",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.03,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 3 · Kovalent Bağ"
   },
   {
    "sinif": [
@@ -1815,7 +1936,9 @@
    "tarih": "2026-12-26",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.031,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 3 · Kovalent Bağ"
   },
   {
    "sinif": [
@@ -1830,7 +1953,9 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.04,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 4 · Lewis Yapısı ve Polarlık"
   },
   {
    "sinif": [
@@ -1844,7 +1969,9 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.041,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 4 · Lewis Yapısı ve Polarlık"
   },
   {
    "sinif": [
@@ -1859,7 +1986,9 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.05,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 5 · Bileşiklerin Adlandırılması"
   },
   {
    "sinif": [
@@ -1873,7 +2002,9 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.051,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 5 · Bileşiklerin Adlandırılması"
   },
   {
    "sinif": [
@@ -1887,7 +2018,9 @@
    "tarih": "2026-12-26",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.06,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 6 · Moleküller Arası Etkileşimler"
   },
   {
    "sinif": [
@@ -1900,7 +2033,9 @@
    "tarih": "2026-12-26",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.061,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 6 · Moleküller Arası Etkileşimler"
   },
   {
    "sinif": [
@@ -1941,7 +2076,10 @@
    "bolum": "Klasik özet ve test kâğıtları",
    "yol": "dosya/FaruKimya_10_Tepkimelerin_Olusumu_Ozet_ve_Test.pdf",
    "tarih": "2027-01-02",
-   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
+   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Tepkimelerin Oluşumu",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
   },
   {
    "sinif": [
@@ -1955,7 +2093,10 @@
    "bolum": "Klasik özet ve test kâğıtları",
    "yol": "dosya/FaruKimya_10_Tepkime_Turleri_Ozet_ve_Test.pdf",
    "tarih": "2027-01-02",
-   "baslik": "10. Sınıf · Basamak 2 · Kimyasal Tepkime Türleri"
+   "baslik": "10. Sınıf · Basamak 2 · Kimyasal Tepkime Türleri",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 2 · Kimyasal Tepkime Türleri"
   },
   {
    "sinif": [
@@ -1969,7 +2110,10 @@
    "bolum": "Klasik özet ve test kâğıtları",
    "yol": "dosya/FaruKimya_10_Mol_Kavrami_Ozet_ve_Test.pdf",
    "tarih": "2027-01-02",
-   "baslik": "10. Sınıf · Basamak 3 · Mol Kavramı"
+   "baslik": "10. Sınıf · Basamak 3 · Mol Kavramı",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 3 · Mol Kavramı"
   },
   {
    "sinif": [
@@ -1983,7 +2127,10 @@
    "tarih": "2026-12-26",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.08,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 4 · Kimyasal Denklemler ve Hesaplamalar"
   },
   {
    "sinif": [
@@ -1997,7 +2144,10 @@
    "tarih": "2026-12-26",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.09,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 5 · Sınırlayıcı Bileşen ve Yüzde Verim"
   },
   {
    "sinif": [
@@ -2011,7 +2161,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.092,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Gazlar",
+   "kisa": "Basamak 6 · Gazların Özellikleri ve Gaz Yasaları"
   },
   {
    "sinif": [
@@ -2025,7 +2178,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.093,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Gazlar",
+   "kisa": "Basamak 7 · İdeal Gaz Yasası, Difüzyon ve Efüzyon"
   },
   {
    "sinif": [
@@ -2039,7 +2195,10 @@
    "bolum": "Klasik özet ve test kâğıtları",
    "yol": "dosya/FaruKimya_10_Cozunme_Sureci_Ozet_ve_Test.pdf",
    "tarih": "2027-01-02",
-   "baslik": "10. Sınıf · Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
+   "baslik": "10. Sınıf · Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
   },
   {
    "sinif": [
@@ -2053,7 +2212,10 @@
    "bolum": "Klasik özet ve test kâğıtları",
    "yol": "dosya/FaruKimya_10_Cozunurluk_ve_Cozelti_Turleri_Ozet_ve_Test.pdf",
    "tarih": "2027-01-02",
-   "baslik": "10. Sınıf · Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri"
+   "baslik": "10. Sınıf · Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 2 · Çözünürlük ve Çözelti Türleri"
   },
   {
    "sinif": [
@@ -2067,7 +2229,10 @@
    "bolum": "Klasik özet ve test kâğıtları",
    "yol": "dosya/FaruKimya_10_Derisim_ve_Koligatif_Ozellikler_Ozet_ve_Test.pdf",
    "tarih": "2027-01-02",
-   "baslik": "10. Sınıf · Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
+   "baslik": "10. Sınıf · Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
   },
   {
    "sinif": [
@@ -2081,7 +2246,10 @@
    "bolum": "Klasik özet ve test kâğıtları",
    "yol": "dosya/FaruKimya_10_Yesil_Kimya_ve_Atmosfer_Ozet_ve_Test.pdf",
    "tarih": "2027-01-02",
-   "baslik": "10. Sınıf · Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer"
+   "baslik": "10. Sınıf · Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Yeşil Kimya, Çevresel ve Ekolojik Sürdürülebilirlik",
+   "kisa": "Basamak 1 · Yeşil Kimya ve Atmosfer"
   },
   {
    "sinif": [
@@ -2094,7 +2262,10 @@
    "yol": "dosya/FaruKimya_10_Tepkimelerin_Olusumu_Calisma_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.072,
-   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
+   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Tepkimelerin Oluşumu",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
   },
   {
    "sinif": [
@@ -2107,7 +2278,10 @@
    "yol": "dosya/FaruKimya_10_Tepkime_Turleri_Calisma_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.074,
-   "baslik": "10. Sınıf · Basamak 2 · Kimyasal Tepkime Türleri"
+   "baslik": "10. Sınıf · Basamak 2 · Kimyasal Tepkime Türleri",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 2 · Kimyasal Tepkime Türleri"
   },
   {
    "sinif": [
@@ -2120,7 +2294,10 @@
    "yol": "dosya/FaruKimya_10_Mol_Kavrami_Calisma_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.076,
-   "baslik": "10. Sınıf · Basamak 3 · Mol Kavramı"
+   "baslik": "10. Sınıf · Basamak 3 · Mol Kavramı",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 3 · Mol Kavramı"
   },
   {
    "sinif": [
@@ -2133,7 +2310,10 @@
    "tarih": "2026-12-26",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.081,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 4 · Kimyasal Denklemler ve Hesaplamalar"
   },
   {
    "sinif": [
@@ -2146,7 +2326,10 @@
    "tarih": "2026-12-26",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.091,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 5 · Sınırlayıcı Bileşen ve Yüzde Verim"
   },
   {
    "sinif": [
@@ -2159,7 +2342,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.0921,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Gazlar",
+   "kisa": "Basamak 6 · Gazların Özellikleri ve Gaz Yasaları"
   },
   {
    "sinif": [
@@ -2172,7 +2358,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.0931,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Gazlar",
+   "kisa": "Basamak 7 · İdeal Gaz Yasası, Difüzyon ve Efüzyon"
   },
   {
    "sinif": [
@@ -2185,7 +2374,10 @@
    "yol": "dosya/FaruKimya_10_Cozunme_Sureci_Calisma_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.0935,
-   "baslik": "10. Sınıf · Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
+   "baslik": "10. Sınıf · Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
   },
   {
    "sinif": [
@@ -2198,7 +2390,10 @@
    "yol": "dosya/FaruKimya_10_Cozunurluk_ve_Cozelti_Turleri_Calisma_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.0938,
-   "baslik": "10. Sınıf · Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri"
+   "baslik": "10. Sınıf · Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 2 · Çözünürlük ve Çözelti Türleri"
   },
   {
    "sinif": [
@@ -2211,7 +2406,10 @@
    "yol": "dosya/FaruKimya_10_Derisim_ve_Koligatif_Ozellikler_Calisma_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.0941,
-   "baslik": "10. Sınıf · Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
+   "baslik": "10. Sınıf · Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
   },
   {
    "sinif": [
@@ -2224,7 +2422,10 @@
    "yol": "dosya/FaruKimya_10_Yesil_Kimya_ve_Atmosfer_Calisma_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.0944,
-   "baslik": "10. Sınıf · Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer"
+   "baslik": "10. Sınıf · Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Yeşil Kimya, Çevresel ve Ekolojik Sürdürülebilirlik",
+   "kisa": "Basamak 1 · Yeşil Kimya ve Atmosfer"
   },
   {
    "sinif": [
@@ -2266,7 +2467,10 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.11,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 1 · Tepkimelerde Enerji"
   },
   {
    "sinif": [
@@ -2280,7 +2484,10 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.111,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 1 · Tepkimelerde Enerji"
   },
   {
    "sinif": [
@@ -2295,7 +2502,10 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.12,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 2 · Maddelerin Enerji Kaynağı Potansiyeli"
   },
   {
    "sinif": [
@@ -2309,7 +2519,10 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.121,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 2 · Maddelerin Enerji Kaynağı Potansiyeli"
   },
   {
    "sinif": [
@@ -2324,7 +2537,10 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.13,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 3 · Bağ Enerjisi"
   },
   {
    "sinif": [
@@ -2338,7 +2554,10 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1309999999999998,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 3 · Bağ Enerjisi"
   },
   {
    "sinif": [
@@ -2353,7 +2572,10 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1400000000000001,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 4 · Standart Oluşum Entalpisi"
   },
   {
    "sinif": [
@@ -2367,7 +2589,10 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.141,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 4 · Standart Oluşum Entalpisi"
   },
   {
    "sinif": [
@@ -2382,7 +2607,10 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.15,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 5 · Tepkimelerin Gerçekleşme Şartları"
   },
   {
    "sinif": [
@@ -2396,7 +2624,10 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1509999999999998,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 5 · Tepkimelerin Gerçekleşme Şartları"
   },
   {
    "sinif": [
@@ -2410,7 +2641,10 @@
    "tarih": "2026-12-26",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.16,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 1 · Tepkime Hızının Zamanla Değişimi"
   },
   {
    "sinif": [
@@ -2423,7 +2657,10 @@
    "tarih": "2026-12-26",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1609999999999998,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 1 · Tepkime Hızının Zamanla Değişimi"
   },
   {
    "sinif": [
@@ -2438,7 +2675,10 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.17,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 2 · Hıza Etki Eden Faktörler"
   },
   {
    "sinif": [
@@ -2452,7 +2692,10 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1709999999999998,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 2 · Hıza Etki Eden Faktörler"
   },
   {
    "sinif": [
@@ -2467,7 +2710,10 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.18,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 3 · Hız Denklemi"
   },
   {
    "sinif": [
@@ -2481,7 +2727,10 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1809999999999998,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 3 · Hız Denklemi"
   },
   {
    "sinif": [
@@ -2496,7 +2745,10 @@
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.19,
    "bolum": "Klasik özet ve test kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 4 · Çok Basamaklı Tepkimeler"
   },
   {
    "sinif": [
@@ -2510,7 +2762,10 @@
    "tarih": "2026-12-31",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1902,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 1 · Tersinir Tepkimeler ve Kimyasal Denge"
   },
   {
    "sinif": [
@@ -2524,7 +2779,10 @@
    "tarih": "2026-12-31",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1904,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 2 · Denge Sabiti"
   },
   {
    "sinif": [
@@ -2538,7 +2796,10 @@
    "tarih": "2026-12-31",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1906,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 3 · Tepkime Oranı"
   },
   {
    "sinif": [
@@ -2552,7 +2813,10 @@
    "tarih": "2026-12-31",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1908,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 4 · Dengeyi Etkileyen Faktörler"
   },
   {
    "sinif": [
@@ -2566,7 +2830,10 @@
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1909999999999998,
    "bolum": "Maarif etkinlik kâğıtları",
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 4 · Çok Basamaklı Tepkimeler"
   },
   {
    "sinif": [
@@ -2579,7 +2846,10 @@
    "tarih": "2026-12-31",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1912,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 1 · Tersinir Tepkimeler ve Kimyasal Denge"
   },
   {
    "sinif": [
@@ -2592,7 +2862,10 @@
    "tarih": "2026-12-31",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1914,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 2 · Denge Sabiti"
   },
   {
    "sinif": [
@@ -2605,7 +2878,10 @@
    "tarih": "2026-12-31",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1916,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 3 · Tepkime Oranı"
   },
   {
    "sinif": [
@@ -2618,7 +2894,10 @@
    "tarih": "2026-12-31",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1918,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 4 · Dengeyi Etkileyen Faktörler"
   },
   {
    "sinif": [
@@ -2646,7 +2925,9 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.011,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 1 · Metalik Bağ"
   },
   {
    "sinif": [
@@ -2660,7 +2941,9 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.021,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 2 · İyonik Bağ"
   },
   {
    "sinif": [
@@ -2674,7 +2957,9 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.031,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 3 · Kovalent Bağ"
   },
   {
    "sinif": [
@@ -2689,7 +2974,9 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.041,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 4 · Lewis Yapısı ve Polarlık"
   },
   {
    "sinif": [
@@ -2704,7 +2991,9 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.051,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 5 · Bileşiklerin Adlandırılması"
   },
   {
    "sinif": [
@@ -2718,7 +3007,9 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.061,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Etkileşimler",
+   "kisa": "Basamak 6 · Moleküller Arası Etkileşimler"
   },
   {
    "sinif": [
@@ -2746,7 +3037,10 @@
    "yol": "dosya/FaruKimya_10_Tepkimelerin_Olusumu_Cevap_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.072,
-   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
+   "baslik": "10. Sınıf · Basamak 1 · Kimyasal Tepkimelerin Oluşumu",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 1 · Kimyasal Tepkimelerin Oluşumu"
   },
   {
    "sinif": [
@@ -2760,7 +3054,10 @@
    "yol": "dosya/FaruKimya_10_Tepkime_Turleri_Cevap_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.074,
-   "baslik": "10. Sınıf · Basamak 2 · Kimyasal Tepkime Türleri"
+   "baslik": "10. Sınıf · Basamak 2 · Kimyasal Tepkime Türleri",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 2 · Kimyasal Tepkime Türleri"
   },
   {
    "sinif": [
@@ -2774,7 +3071,10 @@
    "yol": "dosya/FaruKimya_10_Mol_Kavrami_Cevap_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.076,
-   "baslik": "10. Sınıf · Basamak 3 · Mol Kavramı"
+   "baslik": "10. Sınıf · Basamak 3 · Mol Kavramı",
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 3 · Mol Kavramı"
   },
   {
    "sinif": [
@@ -2788,7 +3088,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.081,
-   "oku": true
+   "oku": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 4 · Kimyasal Denklemler ve Hesaplamalar"
   },
   {
    "sinif": [
@@ -2802,7 +3105,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.091,
-   "oku": true
+   "oku": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Kimyasal Tepkimeler",
+   "kisa": "Basamak 5 · Sınırlayıcı Bileşen ve Yüzde Verim"
   },
   {
    "sinif": [
@@ -2816,7 +3122,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.0921,
-   "oku": true
+   "oku": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Gazlar",
+   "kisa": "Basamak 6 · Gazların Özellikleri ve Gaz Yasaları"
   },
   {
    "sinif": [
@@ -2830,7 +3139,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.0931,
-   "oku": true
+   "oku": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Gazlar",
+   "kisa": "Basamak 7 · İdeal Gaz Yasası, Difüzyon ve Efüzyon"
   },
   {
    "sinif": [
@@ -2844,7 +3156,10 @@
    "yol": "dosya/FaruKimya_10_Cozunme_Sureci_Cevap_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.0935,
-   "baslik": "10. Sınıf · Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
+   "baslik": "10. Sınıf · Tema 2 · Basamak 1 · Çözünme Süreci ve Çözünebilirlik",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 1 · Çözünme Süreci ve Çözünebilirlik"
   },
   {
    "sinif": [
@@ -2858,7 +3173,10 @@
    "yol": "dosya/FaruKimya_10_Cozunurluk_ve_Cozelti_Turleri_Cevap_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.0938,
-   "baslik": "10. Sınıf · Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri"
+   "baslik": "10. Sınıf · Tema 2 · Basamak 2 · Çözünürlük ve Çözelti Türleri",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 2 · Çözünürlük ve Çözelti Türleri"
   },
   {
    "sinif": [
@@ -2872,7 +3190,10 @@
    "yol": "dosya/FaruKimya_10_Derisim_ve_Koligatif_Ozellikler_Cevap_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.0941,
-   "baslik": "10. Sınıf · Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
+   "baslik": "10. Sınıf · Tema 2 · Basamak 3 · Derişim Birimleri ve Koligatif Özellikler",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Çözeltiler",
+   "kisa": "Basamak 3 · Derişim Birimleri ve Koligatif Özellikler"
   },
   {
    "sinif": [
@@ -2886,7 +3207,10 @@
    "yol": "dosya/FaruKimya_10_Yesil_Kimya_ve_Atmosfer_Cevap_Kagidi.pdf.og",
    "tarih": "2027-01-02",
    "sira": 1.0944,
-   "baslik": "10. Sınıf · Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer"
+   "baslik": "10. Sınıf · Tema 3 · Basamak 1 · Yeşil Kimya ve Atmosfer",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Yeşil Kimya, Çevresel ve Ekolojik Sürdürülebilirlik",
+   "kisa": "Basamak 1 · Yeşil Kimya ve Atmosfer"
   },
   {
    "sinif": [
@@ -2915,7 +3239,10 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.111,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 1 · Tepkimelerde Enerji"
   },
   {
    "sinif": [
@@ -2930,7 +3257,10 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.121,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 2 · Maddelerin Enerji Kaynağı Potansiyeli"
   },
   {
    "sinif": [
@@ -2945,7 +3275,10 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1309999999999998,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 3 · Bağ Enerjisi"
   },
   {
    "sinif": [
@@ -2960,7 +3293,10 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.141,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 4 · Standart Oluşum Entalpisi"
   },
   {
    "sinif": [
@@ -2975,7 +3311,10 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1509999999999998,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.1. Enerji",
+   "kisa": "Basamak 5 · Tepkimelerin Gerçekleşme Şartları"
   },
   {
    "sinif": [
@@ -2989,7 +3328,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1609999999999998,
-   "oku": true
+   "oku": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 1 · Tepkime Hızının Zamanla Değişimi"
   },
   {
    "sinif": [
@@ -3004,7 +3346,10 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1709999999999998,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 2 · Hıza Etki Eden Faktörler"
   },
   {
    "sinif": [
@@ -3019,7 +3364,10 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1809999999999998,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 3 · Hız Denklemi"
   },
   {
    "sinif": [
@@ -3034,7 +3382,10 @@
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1909999999999998,
    "oku": true,
-   "ozgun": true
+   "ozgun": true,
+   "tema": "1. Tema · Etkileşim",
+   "konu": "1.2. Kimyasal Tepkimelerde Hız",
+   "kisa": "Basamak 4 · Çok Basamaklı Tepkimeler"
   },
   {
    "sinif": [
@@ -3048,7 +3399,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1912,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 1 · Tersinir Tepkimeler ve Kimyasal Denge"
   },
   {
    "sinif": [
@@ -3062,7 +3416,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1914,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 2 · Denge Sabiti"
   },
   {
    "sinif": [
@@ -3076,7 +3433,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1916,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 3 · Tepkime Oranı"
   },
   {
    "sinif": [
@@ -3090,7 +3450,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1918,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.1. Denge",
+   "kisa": "Basamak 4 · Dengeyi Etkileyen Faktörler"
   },
   {
    "sinif": [
@@ -4353,7 +4716,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.192,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 1 · Saf Suyun Otoiyonizasyonu ve pH"
   },
   {
    "sinif": [
@@ -4366,7 +4732,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.192,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 1 · Saf Suyun Otoiyonizasyonu ve pH"
   },
   {
    "sinif": [
@@ -4380,7 +4749,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.192,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 1 · Saf Suyun Otoiyonizasyonu ve pH"
   },
   {
    "sinif": [
@@ -4394,7 +4766,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1922,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 2 · Asit-Baz Teorileri"
   },
   {
    "sinif": [
@@ -4407,7 +4782,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1922,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 2 · Asit-Baz Teorileri"
   },
   {
    "sinif": [
@@ -4421,7 +4799,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1922,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 2 · Asit-Baz Teorileri"
   },
   {
    "sinif": [
@@ -4435,7 +4816,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1924,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 3 · Asitlerin ve Bazların Kuvveti"
   },
   {
    "sinif": [
@@ -4448,7 +4832,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1924,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 3 · Asitlerin ve Bazların Kuvveti"
   },
   {
    "sinif": [
@@ -4462,7 +4849,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1924,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 3 · Asitlerin ve Bazların Kuvveti"
   },
   {
    "sinif": [
@@ -4476,7 +4866,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1926,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 4 · Nötralleşme ve Titrasyon"
   },
   {
    "sinif": [
@@ -4489,7 +4882,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1926,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 4 · Nötralleşme ve Titrasyon"
   },
   {
    "sinif": [
@@ -4503,7 +4899,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1926,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.2. Asit ve Baz Çözeltilerinde Denge",
+   "kisa": "Basamak 4 · Nötralleşme ve Titrasyon"
   },
   {
    "sinif": [
@@ -4517,7 +4916,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1928,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.3. Çözünürlük Dengesi",
+   "kisa": "Basamak 1 · Çözünürlük Dengesi ve Molar Çözünürlük"
   },
   {
    "sinif": [
@@ -4530,7 +4932,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1928,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.3. Çözünürlük Dengesi",
+   "kisa": "Basamak 1 · Çözünürlük Dengesi ve Molar Çözünürlük"
   },
   {
    "sinif": [
@@ -4544,7 +4949,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1928,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.3. Çözünürlük Dengesi",
+   "kisa": "Basamak 1 · Çözünürlük Dengesi ve Molar Çözünürlük"
   },
   {
    "sinif": [
@@ -4558,7 +4966,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.193,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.3. Çözünürlük Dengesi",
+   "kisa": "Basamak 2 · Çözünürlüğe Etki Eden Faktörler"
   },
   {
    "sinif": [
@@ -4571,7 +4982,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.193,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.3. Çözünürlük Dengesi",
+   "kisa": "Basamak 2 · Çözünürlüğe Etki Eden Faktörler"
   },
   {
    "sinif": [
@@ -4585,7 +4999,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.193,
-   "oku": true
+   "oku": true,
+   "tema": "2. Tema · Çeşitlilik",
+   "konu": "2.3. Çözünürlük Dengesi",
+   "kisa": "Basamak 2 · Çözünürlüğe Etki Eden Faktörler"
   },
   {
    "sinif": [
@@ -4599,7 +5016,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1932,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 1 · Yeşil Hidrojen Enerjisi"
   },
   {
    "sinif": [
@@ -4612,7 +5032,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1932,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 1 · Yeşil Hidrojen Enerjisi"
   },
   {
    "sinif": [
@@ -4626,7 +5049,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1932,
-   "oku": true
+   "oku": true,
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 1 · Yeşil Hidrojen Enerjisi"
   },
   {
    "sinif": [
@@ -4640,7 +5066,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1934,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 2 · Nanoteknolojik Ürünler"
   },
   {
    "sinif": [
@@ -4653,7 +5082,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1934,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 2 · Nanoteknolojik Ürünler"
   },
   {
    "sinif": [
@@ -4667,7 +5099,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1934,
-   "oku": true
+   "oku": true,
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 2 · Nanoteknolojik Ürünler"
   },
   {
    "sinif": [
@@ -4681,7 +5116,10 @@
    "tarih": "2027-01-02",
    "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1936,
-   "bolum": "Klasik özet ve test kâğıtları"
+   "bolum": "Klasik özet ve test kâğıtları",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 3 · Mikroplastik ve Nanoplastikler"
   },
   {
    "sinif": [
@@ -4694,7 +5132,10 @@
    "tarih": "2027-01-02",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1936,
-   "bolum": "Maarif etkinlik kâğıtları"
+   "bolum": "Maarif etkinlik kâğıtları",
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 3 · Mikroplastik ve Nanoplastikler"
   },
   {
    "sinif": [
@@ -4708,7 +5149,10 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1936,
-   "oku": true
+   "oku": true,
+   "tema": "3. Tema · Sürdürülebilirlik",
+   "konu": "3.1. Nanoteknoloji ve Sürdürülebilirlik",
+   "kisa": "Basamak 3 · Mikroplastik ve Nanoplastikler"
   }
  ],
  "videolar": [

@@ -191,6 +191,8 @@ body:not(.ana) .suz button:hover{border-color:var(--lac2)}
 section.grup{margin:16px 0 0;padding:4px 16px 16px;background:#fff;border-radius:14px;border-top:5px solid var(--r);box-shadow:0 4px 16px rgba(8,36,58,.08)}
 section.grup>h2{margin:12px 0 11px;display:flex;align-items:center;gap:9px;color:color-mix(in srgb,var(--r) 80%,#000)}
 section.grup>h2::before{content:"";flex:none;width:10px;height:10px;border-radius:3px;background:var(--r);transform:rotate(45deg)}
+section.grup nav.icindekiler{margin:2px 0 10px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--r) 7%,#fff);border:1px solid color-mix(in srgb,var(--r) 25%,#fff);display:grid;gap:7px}section.grup nav.icindekiler div{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}section.grup nav.icindekiler a{color:color-mix(in srgb,var(--r) 80%,#000);text-decoration:none;font-size:14.5px}section.grup nav.icindekiler a:hover{text-decoration:underline}section.grup nav.icindekiler b a{font-size:15px}section.grup h3.tema,section.grup h4.konu{scroll-margin-top:70px}
+section.grup h3.tema{margin:18px 0 8px;padding:7px 12px;border-radius:9px;font-size:17px;color:#fff;background:var(--r)}section.grup .icindekiler+h3.tema{margin-top:4px}section.grup h4.konu{margin:12px 0 7px;font-size:15px;color:color-mix(in srgb,var(--r) 80%,#000);border-bottom:2px solid color-mix(in srgb,var(--r) 30%,#fff);padding-bottom:4px}
 section.grup .kart{background:color-mix(in srgb,var(--r) 12%,#fff);border-color:color-mix(in srgb,var(--r) 28%,#fff);border-left:4px solid var(--r);transition:transform .15s,box-shadow .15s}
 section.grup .kart:hover{transform:translateY(-2px);box-shadow:0 6px 14px color-mix(in srgb,var(--r) 22%,transparent);border-color:var(--r)}
 section.grup .kart i{box-shadow:0 2px 6px color-mix(in srgb,var(--r) 40%,transparent)}
@@ -369,6 +371,23 @@ function video(x){
   a.append(im, el('div', null, x.baslik)); return a;
 }
 const liste = (ds, yerli) => el('div', 'kartlar', ...ds.map(x => kart(x, yerli)));
+// Sınıf sayfasında modüller ve özet kâğıtları MEB kitabının sırasıyla tema → konu başlıkları altında dizilir (Ömer 02.01.2027).
+function temaListe(ds){
+  if(!ds.some(x => x.tema)) return liste(ds);
+  const n = x => (x.tema ? 1e4 : 0) + veri.dosyalar.indexOf(x), o = el('div', 'temalar'); let t, k, l;
+  [...ds].sort((a, b) => n(a) - n(b)).forEach(x => {
+    if((x.tema || '') !== t){ t = x.tema || ''; k = undefined; l = null; if(t) o.append(el('h3', 'tema', t)); }
+    if((x.konu || '') !== k){ k = x.konu || ''; l = null; if(k) o.append(el('h4', 'konu', k)); }
+    if(!l) l = o.appendChild(liste([]));
+    l.append(kart(x.kisa ? {...x, baslik: x.kisa} : x));
+  });
+  // Başta kuş bakışı içindekiler: tema ve konu adına dokununca o başlığa gidilir.
+  const bas = [...o.querySelectorAll('h3.tema, h4.konu')]; if(bas.length < 3) return o;
+  const ic = el('nav', 'icindekiler'); let sat;
+  bas.forEach(h => { const a = el('a', null, h.textContent); a.href = '#' + location.hash.slice(1); a.addEventListener('click', e => { e.preventDefault(); h.scrollIntoView({behavior: 'smooth', block: 'start'}); });
+    if(h.tagName === 'H3'){ sat = el('div', null, el('b', null, a)); ic.append(sat); } else sat.append(a); });
+  o.prepend(ic); return o;
+}
 // Uzun gruplarda ilk n dosya görünür, kalanı düğmeyle açılır.
 function kisaListe(ds, n){
   const l = liste(ds.slice(0, n)); if(ds.length <= n + 1) return liste(ds);
@@ -525,7 +544,7 @@ const HAFTALAR = [
  ['2027-06-07', ['Metal, alaşım ve nanoparçacıkların çevresel etkileri', 'nano'], ['Atmosferdeki tepkimeler ve küresel sorunlar', ''], ['Mikroplastik ve nanoplastikler', 'plastik']],
  ['2027-06-14', P, P, P],
  ['2027-06-21', S, S, S]];
-const dosyaAra = (m, s) => { const kelime = sade(m).split(/\s+/).filter(Boolean); return veri.dosyalar.filter(x => icinde(x, s) && kelime.every(w => sade([x.baslik, x.alt, x.tur, x.grup, x.anahtar || ''].join(' ')).includes(w))); };
+const dosyaAra = (m, s) => { const kelime = sade(m).split(/\s+/).filter(Boolean); return veri.dosyalar.filter(x => icinde(x, s) && kelime.every(w => sade([x.baslik, x.alt, x.tur, x.grup, x.tema || '', x.konu || '', x.anahtar || ''].join(' ')).includes(w))); };
 function buHafta(){
   const g = new Date(bugunTR() + 'T12:00:00Z'), gun = g.getUTCDay(), son = gun === 0 || gun === 6, pzt = new Date(g); pzt.setUTCDate(g.getUTCDate() - ((gun + 6) % 7) + (son ? 7 : 0));
   const p = pzt.toISOString().slice(0, 10), i = HAFTALAR.findIndex(h => h[0] === p); if(i < 0) return null;
@@ -713,7 +732,7 @@ function gruplar(k){
   if(sinifMi) ds.sort((a, b) => SINIF_SIRASI.indexOf(ad(a)) - SINIF_SIRASI.indexOf(ad(b))); else { const n = x => k === 'ayt' && x.tur === 'Animasyon' ? 98 : x.sira || 99; ds.sort((a, b) => n(a) - n(b)); } // AYT'de önce modüller
   if(k === 'ogretmen'){ const n = x => OGRETMEN_SIRASI.findIndex(s => x.grup.startsWith(s)); ds.sort((a, b) => n(a) - n(b)); }
   const g = new Map(); ds.forEach(x => g.set(ad(x), [...(g.get(ad(x)) || []), x]));
-  const o = [...g].map(([baslik, d]) => ({baslik, kisa: /^Akıllı tahta · /.test(baslik) ? (k === 'ogretmen' ? 'Animasyon ' : '') + baslik.split(' · ')[1] : k === 'ogretmen' ? /^Konu testleri · AYT/.test(baslik) ? 'AYT konu testleri' : baslik.split(' · ')[0].split(' (sınıfta')[0].replace(/^(TYT|AYT)$/, /tarama/.test(baslik) ? '$1 testleri' : '$1') + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : liste(d), tam: () => liste(d), ozgun: d.every(x => x.ozgun)}));
+  const o = [...g].map(([baslik, d]) => ({baslik, kisa: /^Akıllı tahta · /.test(baslik) ? (k === 'ogretmen' ? 'Animasyon ' : '') + baslik.split(' · ')[1] : k === 'ogretmen' ? /^Konu testleri · AYT/.test(baslik) ? 'AYT konu testleri' : baslik.split(' · ')[0].split(' (sınıfta')[0].replace(/^(TYT|AYT)$/, /tarama/.test(baslik) ? '$1 testleri' : '$1') + (/Ders anlatım modülleri/.test(baslik) ? ' modülleri' : /Denemeler/.test(baslik) ? ' denemeleri' : '') : baslik.split(' (')[0].replace(/^(TYT|AYT) · /, ''), govde: k === 'ogretmen' ? kisaListe(d, 3) : sinifMi ? temaListe(d) : liste(d), tam: () => sinifMi ? temaListe(d) : liste(d), ozgun: d.every(x => x.ozgun)}));
   if(k === 'animasyon') ['9', '10', '11', '12'].forEach((s, i) => { if(!o.some(x => x.kisa.startsWith(s + '.'))) o.splice(i, 0, {baslik: 'Akıllı tahta · ' + s + '. sınıf', kisa: s + '. sınıf', govde: el('p', 'bos', 'Bu sınıfın animasyonları hazırlanıyor.')}); });
   const vs = videolari(BOLUM[k]);
   if(k === 'video') ['9', '10', '11', 'tyt'].forEach(s => { const v = vs.filter(x => [].concat(x.sinif).map(String)[0] === s); if(v.length) o.push({baslik: BOLUM[s].ad, kisa: BOLUM[s].ad, govde: videoListesi(v)}); });
