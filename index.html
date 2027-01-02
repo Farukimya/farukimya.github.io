@@ -594,10 +594,10 @@ function anaRehber(){
   return d;
 }
 
-// Ana sayfa köşeleri (Ömer 31.12), üç sabit sekme (+ Günün Özeti, pazar: Pazar Kahvesi): Duyurular | Bilim tarihinde bu hafta (pazartesi) | Bunları biliyor muydunuz? (perşembe).
+// Ana sayfa köşeleri (Ömer 31.12), üç sabit sekme (+ Günün Haberleri, pazar: Pazar Kahvesi): Duyurular | Bilim tarihinde bu hafta (pazartesi) | Bunları biliyor muydunuz? (perşembe).
 // Metinler bilim.json'da: gun = yayına giriş günü, vurucu = görünen kısa giriş, metin = "Devamını oku" ile açılan paragraflar. Yalnız onaylı metin yazılır.
 let BILIM = {tarih: [], biliyor: []};
-// Günün Özeti (Ömer 01.01.2027): haber.json'da her sayı = gun + haberler[] (bolum egitim/bilim/gundem, baslik, ozet, kimya?, kaynak, yol). Günü gelen en son sayı görünür.
+// Günün Haberleri (Ömer 01.01.2027): haber.json'da her sayı = gun + haberler[] (bolum egitim/bilim/gundem, baslik, ozet, kimya?, kaynak, yol). Günü gelen en son sayı görünür.
 let HABER = {sayilar: []};
 let HABER_METIN = '';
 const haberYukle = () => fetch('haber.json', {cache: 'no-cache'}).then(r => r.text()).then(t => { if(t === HABER_METIN) return; HABER_METIN = t; HABER = JSON.parse(t); const k = $('koseler'); if(k && !k.classList.contains('acik')) k.replaceWith(koseler()); }).catch(() => {});
@@ -611,7 +611,6 @@ function haberSayisi(s){
     return el('article', null, e, el('p', 'hbs', h.baslik), el('p', null, h.ozet), ...(h.kimya ? [el('p', 'hk', el('b', null, 'Kimyası ne? '), h.kimya)] : []), el('p', 'hkay', 'Kaynak: ', a)); }),
     el('p', 'hnot', 'Haberler kaynağından kendi cümlelerimizle özetlenir. Ayrıntı için kaynağa gidiniz.'));
 }
-fetch('bilim.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { BILIM = j; const k = $('koseler'); if(k) k.replaceWith(koseler()); }).catch(() => {});
 fetch('bilim.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { BILIM = j; const k = $('koseler'); if(k) k.replaceWith(koseler()); }).catch(() => {});
 // Günü gelmiş en son kayıt; liste biterse son kayıt kalır.
 const guncelKayit = liste => { const b = bugunTR(); return liste.filter(x => x.gun <= b).sort((x, y) => y.gun.localeCompare(x.gun))[0]; };
@@ -637,7 +636,7 @@ function koseler(){
   const hepsi = el('a', 'hepsi', 'Bütün duyurular (' + du.length + ')'); hepsi.href = '#duyuru';
   sek('Duyurular', ilk ? (ilk.tarih >= b0 ? 'Yaklaşan: ' : 'Son: ') + tarihYaz(ilk.tarih) + ' · ' + ilk.baslik : 'Yeni duyuru yok', veri.duyuruGuncelleme, ilk ? el('div', 'dl', duyuruListesi(sirali.slice(0, 3)), ...(du.length > 3 ? [hepsi] : [])) : el('div', 'gv', el('p', null, 'Şu anda yeni duyuru yok.')), 'duyuru/ac');
   [['Bilim tarihinde bu hafta', BILIM.tarih, 'bilim-tarihi'], ['Bunları biliyor muydunuz?', BILIM.biliyor, 'biliyor']].forEach(([ad, liste, olay]) => { const h = guncelKayit(liste); sek(ad, h ? h.kim : 'Yakında', h && h.gun, h ? hikaye(h, olay) : hazir(), olay + '/ac'); });
-  { const h = guncelKayit(HABER.sayilar); sek('Günün Özeti', h ? h.haberler.length + ' haber · 1 dakikada oku' : 'Yakında', h && h.gun, h ? haberSayisi(h) : el('div', 'gv', el('p', null, 'İlk sayı yakında.')), 'haber/ac'); }
+  { const h = guncelKayit(HABER.sayilar); sek('Günün Haberleri', h ? 'Eğitim, bilim, teknoloji · 1 dakikada oku' : 'Yakında', h && h.gun, h ? haberSayisi(h) : el('div', 'gv', el('p', null, 'İlk sayı yakında.')), 'haber/ac'); }
   { const h = guncelKayit(BILIM.kahve || []); if(h) sek('Pazar Kahvesi', h.baslik + ' · 3 dakikada oku', h.gun, kahveYazi(h), 'kahve/ac'); }
   const kapat = el('button', 'kapat', 'Kapat'); kapat.type = 'button';
   const ic = el('div', null, ...S.map(x => x.govde), kapat), kutu = el('section', 'gs dy kos', el('div', 'gsb iki', ...S.map(x => x.t)), el('div', 'gic', ic)); kutu.id = 'koseler';
