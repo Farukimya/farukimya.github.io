@@ -314,6 +314,42 @@
    "kaynak": "Claude (tyt_aday)",
    "program": "Ortak",
    "sinif": "9"
+  },
+  {
+   "tarih": "2027-01-03",
+   "duzey": "Günlük hayat",
+   "konu": "Kışın yollara tuz serpilmesi",
+   "giris": "Kışın buzlanmayı önlemek için yollara tuz (NaCl) serpilir. Bazı belediyeler bunun yerine CaCl₂ kullanır.",
+   "oncul": [
+    "I. Tuz, suyun donmaya başlama sıcaklığını düşürür.",
+    "II. Eşit mol sayıda çözündüklerinde CaCl₂, NaCl'ye göre donma sıcaklığını daha çok düşürür.",
+    "III. NaCl, buzla temas edince ısı açığa çıkararak buzu eritir."
+   ],
+   "kok": "Buna göre hangileri doğrudur?",
+   "siklar": {
+    "A": "Yalnız I",
+    "B": "I ve II",
+    "C": "I ve III",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "cevap": "B",
+   "aciklama": [
+    "I doğru: Suda çözünen tuz, suyun donmaya başlama sıcaklığını düşürür. Yol 0 °C'nin altına inse de su donmayabilir.",
+    "II doğru: Donma sıcaklığındaki düşme, çözünen taneciklerin sayısına bağlıdır. 1 mol NaCl 2 mol iyon, 1 mol CaCl₂ 3 mol iyon verir.",
+    "III yanlış: Tuz buzu ısıtmaz. NaCl'nin suda çözünmesi ısı açığa çıkarmaz; buz, donma sıcaklığı düştüğü için erir."
+   ],
+   "ipucu": "Tuzun etkisi madde türüne değil, suda oluşan tanecik sayısına bağlıdır.",
+   "yanlis": {
+    "A": "II de doğrudur: CaCl₂ suda daha çok iyon verir.",
+    "C": "Tuz buzu ısıtarak eritmez; suyun donma sıcaklığını düşürür.",
+    "D": "III yanlıştır: tuzun buzu ısıttığı düşüncesi yaygın bir yanılgıdır.",
+    "E": "III yanlıştır: tuz ısı açığa çıkarmaz."
+   },
+   "onay": true,
+   "kaynak": "Claude (tyt_aday)",
+   "program": "Ortak",
+   "sinif": "10"
   }
  ]
 }
