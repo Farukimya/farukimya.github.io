@@ -592,5 +592,37 @@
    "yol": "animasyon/kimyasal_denge.html",
    "yolAd": "Kimyasal denge animasyonu"
   }
+ ],
+ "kahve": [
+  {
+   "gun": "2027-01-03",
+   "baslik": "Bir fincan kahvenin kimyası",
+   "vurucu": "Kahve bitkisi kafeini bizi uyandırmak için üretmez. Kafein, bitkinin kendini böceklere karşı koruma yoludur.",
+   "soru": "Sabah içtiğimiz kahvede daha neler saklı?",
+   "metin": [
+    "Bitkinin silahı|Kafein (C₈H₁₀N₄O₂) kahve çekirdeğinde, çay yaprağında ve kakao tohumunda bulunan azotlu bir bileşiktir. 1984'te Science dergisinde yayımlanan bir çalışmada kafeinin, bitkiyle beslenen böceklerin beslenmesini bozduğu ve onlar için doğal bir böcek ilacı gibi davrandığı bulunmuştur. Fincanımızdaki uyarıcı, bitki için bir savunma aracıdır.",
+    "Koku nereden geliyor?|Çiğ kahve çekirdeği yeşilimsi renkte ve neredeyse kokusuzdur. Çekirdek 200 °C'nin üzerinde kavrulurken içindeki şekerler ile amino asitler tepkime verir. Maillard tepkimeleri denilen bu tepkimeler, ekmeğin kabuğunu ve kızarmış etin yüzeyini de kahverengiye çevirir. Kavrulmuş kahvede bugüne kadar yaklaşık bin uçucu bileşik belirlenmiştir. Yani kahve kokusu tek bir maddeden değil, pek çok maddenin karışımından kaynaklanır.",
+    "Sıcak su neden daha hızlı demler?|Kafeinin suda çözünürlüğü sıcaklık arttıkça hızla artar. Oda sıcaklığında 100 mL suda yaklaşık 2 g kafein çözünür. Kaynama noktasına yakın suda bu değer 60 g'ı geçer. Demlemede kafeinle birlikte aroma bileşikleri ve asitler de suya geçer. Soğuk demleme kahvenin saatler sürmesi bundan kaynaklanır.",
+    "Kafeinsiz kahve nasıl yapılır?|1900'lerin başında kafein, benzen gibi sağlığa zararlı çözücülerle ayrılıyordu. 1967'de Alman kimyacı Kurt Zosel, yüksek basınç altındaki karbondioksitin kafeini çözdüğünü fark etti. Yaklaşık 31 °C ve 73 atm'nin üzerindeki CO₂ ne tam gazdır ne tam sıvı: gaz gibi çekirdeğin içine sızar, sıvı gibi madde çözer. Bu süper kritik CO₂ nemlendirilmiş çekirdekten kafeini alır, aroma bileşiklerinin çoğunu bırakır. Kafein daha sonra aktif karbonla CO₂'den ayrılır ve çekirdekte çözücü kalıntısı kalmaz.",
+    "Fincanda iki karışım|Türk kahvesi kültürü ve geleneği 2013'te UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsilî Listesi'ne alınmıştır. Cezvede süzülmeden pişirilen bu kahvede kafein ve aroma bileşikleri suda çözünür. İnce çekilmiş taneler ise çözünmez, fincanda bir süre bekleyince dibe çöker ve telveyi oluşturur. Bir fincan Türk kahvesinde homojen ve heterojen karışım bir aradadır.",
+    "Kimyada nerede karşımıza çıkıyor?|Çözünürlüğe sıcaklığın etkisi, homojen ve heterojen karışımlar, ayırma yöntemleri, maddenin hâlleri ve kimyasal tepkimeler."
+   ],
+   "tartisma": "Kafeini ayırmak için CO₂ yerine yalnız sıcak su kullanılırsa çekirdekten başka hangi maddeler de ayrılır? Kahvenin tadı bundan nasıl etkilenir?",
+   "sinif": "Çözünürlük konusuna \"Soğuk demleme kahve neden saatler sürer?\" sorusuyla girilebilir. Gruplar önce tahmin eder, sonra sıcak ve soğuk suda aynı miktar çayın rengini 5 dakika boyunca karşılaştırır.",
+   "kaynak": [
+    {
+     "ad": "Max Planck Topluluğu (kafeinsiz kahve)",
+     "yol": "https://www.mpg.de/8365156/coffee-decaffeination-processes"
+    },
+    {
+     "ad": "UNESCO (Türk kahvesi)",
+     "yol": "https://ich.unesco.org/en/RL/turkish-coffee-culture-and-tradition-00645"
+    },
+    {
+     "ad": "Nathanson, Science, 1984",
+     "yol": ""
+    }
+   ]
+  }
  ]
 }
