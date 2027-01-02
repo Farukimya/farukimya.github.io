@@ -678,7 +678,7 @@ function hizliCiz(){
   const alt = el('div', 'hzg iki', kare('ogretmen', 'Öğretmen Köşesi', BOLUM.ogretmen.im), kare('proje', 'Projeler', BOLUM.proje.im), kare('video', 'Videolar', BOLUM.video.im));
   const og = rol() === 'ogretmen';
   const ds = veri.dosyalar, say1 = f => ds.filter(f).length;
-  $('vitrin').replaceChildren(Object.assign(el('div', 'slogan'), {innerHTML: '<img src="ikon/slogan.svg" alt="Kimya artık elinizin altında">'}), el('div', null, ...[[say1(x => x.tur !== 'Animasyon' && !/testi$/.test(x.tur)), 'dosya'], [say1(x => /testi$/.test(x.tur)), 'test'], [say1(BOLUM.animasyon.sec), 'animasyon'], [videolari(BOLUM.video).length, 'video']].map(([n, a]) => el('span', null, el('strong', null, String(n)), a))), el('p', 'ozg', el('b', null, 'ÖZGÜN'), el('span', null, 'ders modülleri, animasyonlar ve sorular\u00a0(bağlam\u00a0temelli)')));
+  $('vitrin').replaceChildren(Object.assign(el('div', 'slogan'), {innerHTML: '<img src="ikon/slogan.svg" alt="Kimya artık elinizin altında">'}), el('div', null, ...[[say1(x => x.tur !== 'Animasyon' && !/testi$/.test(x.tur)), 'dosya'], [say1(x => /testi$/.test(x.tur)), 'test'], [say1(BOLUM.animasyon.sec), 'animasyon'], [videolari(BOLUM.video).length, 'video']].map(([n, a]) => el('span', null, el('strong', null, String(n)), a))), el('p', 'ozg', el('b', null, 'ÖZGÜN'), el('span', null, 'ders modülleri, animasyonlar ve bağlam\u00a0temelli\u00a0sorular')));
   $('hizli').replaceChildren(...(og ? [alt] : []), ders, el('p', 'hzb', 'Bugün ne var?'), gun, ...(og ? [] : [alt]));
 }
 
