@@ -58,7 +58,8 @@ h2{font-size:17px;margin:22px 0 9px}
 .btn-paylas{background:#128c7e;color:#fff}
 /* Telefonda çözülen testler: sarı, bütün genişlikte tek kutu */
 .oynat{position:fixed;inset:0;z-index:50;background:rgba(3,12,22,.94);display:flex;align-items:center;justify-content:center;padding:14px}
-.oynat video{max-width:100%;max-height:100%;border-radius:12px;background:#000}
+.oynat .osec{position:absolute;top:calc(12px + env(safe-area-inset-top));left:12px;display:flex;gap:8px}.oynat .osec button{position:static;width:auto;height:40px;border-radius:20px;padding:0 14px;font-size:14px;background:#ffffff26;color:#fff;border:1px solid #ffffff55}.oynat .osec button.on{background:#facc15;color:#08243a;border-color:#facc15}
+.oynat video{max-width:100%;max-height:calc(100% - 96px);border-radius:12px;background:#000}
 .oynat button{position:absolute;top:calc(10px + env(safe-area-inset-top));right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#08243a;font-size:24px;font-weight:700;cursor:pointer}
 .test{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:18px;padding:14px 16px;border-radius:12px;color:#08243a;background:linear-gradient(155deg,#ffe680 0,#facc15 60%);box-shadow:0 6px 18px rgba(0,0,0,.28)}
 .test>a{flex:1 1 330px;display:flex;align-items:center;gap:12px;text-decoration:none}.test .im{flex:none;width:50px;height:50px}
@@ -410,12 +411,13 @@ function testKutusu(){
 }
 
 // Tanıtım videosu: dokununca tam ekran oynatılır; sayfa açılışında indirilmez.
-const TANITIM = 'video/tanitim3';   // video değişince yalnız bu ad güncellenir
+const TANITIM = 'video/tanitim4', ONCEKI = 'video/tanitim3';   // video değişince yalnız bu adlar güncellenir; önceki video oynatıcıdan açılır (Ömer 02.01: kaldırılmasın)
 $('ustVideo').addEventListener('click', () => {
   say('video/tanitim');
   const v = el('video'); v.src = TANITIM + '.mp4'; v.controls = true; v.autoplay = true; v.playsInline = true; v.poster = TANITIM + '.jpg';
   const k = el('button', null, '×'); k.type = 'button'; k.setAttribute('aria-label', 'Kapat');
-  const o = el('div', 'oynat', v, k); const kapat = () => { v.pause(); o.remove(); };
+  const sec = el('div', 'osec', ...[['Yeni tanıtım', TANITIM], ['Önceki tanıtım', ONCEKI]].map(([ad, yol], i) => { const b = el('button', i ? '' : 'on', ad); b.type = 'button'; b.addEventListener('click', () => { sec.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); v.poster = yol + '.jpg'; v.src = yol + '.mp4'; v.play().catch(() => {}); if(i) say('video/onceki-tanitim'); }); return b; }));
+  const o = el('div', 'oynat', v, k, sec); const kapat = () => { v.pause(); o.remove(); };
   k.addEventListener('click', kapat); o.addEventListener('click', e => { if(e.target === o) kapat(); });
   document.body.append(o);
 });
