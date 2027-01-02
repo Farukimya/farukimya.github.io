@@ -37,6 +37,7 @@ const SAYAC = 'farukimya';
 function say(yol){ try{ const p = new URLSearchParams({p: yol, t: yol, e: 'true', s: screen.width, rnd: Math.random().toString(36).slice(2)}); navigator.sendBeacon('https://' + SAYAC + '.goatcounter.com/count?' + p); }catch(e){} }
 const ADRES = 'https://farukimya.github.io';
 const GORSEL = [
+  {ad: 'site-yenilendi', baslik: 'FaruKimya yenilendi', alt: 'Bütün bölümler ilk ekranda', yazi: 'Kimya artık elinizin altında. Ders modülleri, testler, animasyonlar ve her gün yeni bir soru 👇'},
   {ad: 'ogretmen', baslik: 'Öğretmenlere', alt: 'Testler, yazılı örnekleri, projeler', yazi: 'Kimya öğretmenlerine ücretsiz testler, yazılı örnekleri ve proje dosyaları 👇'},
   {ad: 'ogrenci', baslik: '9, 10, 11. sınıflara', alt: 'Ders anlatımı ve telefonda test', yazi: 'Kimya yazılısına telefondan hazırlan: ders anlatımları ve çözümlü testler 👇'},
   {ad: 'yks', baslik: 'TYT ve AYT', alt: 'Modüller, sorular, denemeler', yazi: 'YKS kimya tek adreste: ders anlatım modülleri, özgün sorular ve denemeler 👇'},
