@@ -222,14 +222,35 @@ section.grup{position:relative}section.grup>h2 small{position:absolute;top:-13px
 .gunel .ge-m{display:flex;flex-direction:column;gap:2px;min-width:0}.gunel b{font-size:18px}.gunel span{font-size:15px;opacity:.95}
 .gunel .ge-d{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}.gunel i{font-style:normal;font-weight:700;font-size:14px;padding:7px 12px;border-radius:999px;background:#ffc53d;color:#2a1600}.gunel i+i{background:#fff3;color:#fff}
 .gunel .ge-o{margin-left:auto;font-size:32px;opacity:.8}
+
+/* İlk ekran */
+.ana header{padding-bottom:12px}.yukkutu{margin:0 0 10px;padding:0;background:none;border:0;box-shadow:none;gap:8px;flex-wrap:wrap}
+.yukkutu .btn-video,.yukkutu .btn-yukle,.yukkutu .btn-durum{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:6px;height:42px;padding:0 10px;border:0;border-radius:11px;font:inherit;font-size:14px;font-weight:800;white-space:nowrap;box-shadow:none}
+.yukkutu .btn-video{background:#04101c;color:#fff;border:1px solid rgba(255,255,255,.28)}.yukkutu .btn-video b{font-size:14px;display:inline}.yukkutu .btn-video i{position:static;width:22px;height:22px}.yukkutu .btn-video i:before{border-width:5px 0 5px 8px;margin-left:2px}.yukkutu svg{width:18px;height:18px}
+.ustsira{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.ustsira .ara{flex:1 1 100%;min-width:0}.yukkutu:not(.gizli){display:contents}.ana .ustsira .ara{margin-top:0}.ana .ustsira .ara:not(.genis-ara):has(+.yukkutu:not(.gizli)){flex:1 1 90px}
+.ana .ustsira .ara input{height:42px!important;border-radius:11px;font-size:16px}.ana .ustsira .ara svg{top:11px!important}.ana .ustsira .ara:not(.genis-ara):has(+.yukkutu:not(.gizli)) input{padding:0 4px 0 31px;font-size:13.5px;font-weight:700}.ana .ustsira .ara:not(.genis-ara):has(+.yukkutu:not(.gizli)) svg{left:9px;width:18px;height:18px;top:12px!important}
+@media(max-width:679px){.yukkutu .btn-video,.yukkutu .btn-yukle,.yukkutu .btn-durum{padding:0 7px!important;font-size:13px!important;gap:4px!important;flex:0 1 auto!important}.yukkutu .btn-video b{font-size:13px!important}.yukkutu svg{width:17px!important;height:17px!important}}@media(min-width:680px){.ana .ustsira .ara:not(.genis-ara):has(+.yukkutu:not(.gizli)){flex:0 1 260px}.ustsira{margin-bottom:4px}}
+@media(max-width:400px){.ustsira{gap:5px;flex-wrap:wrap}.yukkutu .btn-video,.yukkutu .btn-yukle,.yukkutu .btn-durum{padding:0 6px!important;font-size:12px!important;gap:3px!important}.yukkutu .btn-video b{font-size:12px!important}.yukkutu .btn-video i{width:18px!important;height:18px!important}.yukkutu .btn-video i:before{border-width:4px 0 4px 6px!important}.ana .ustsira .ara:not(.genis-ara):has(+.yukkutu:not(.gizli)){flex:1 1 80px}.ana .ustsira .ara:not(.genis-ara):has(+.yukkutu:not(.gizli)) input{padding-left:27px;font-size:13px}.ana .ustsira .ara:not(.genis-ara):has(+.yukkutu:not(.gizli)) svg{left:7px;width:16px;height:16px;top:13px!important}}
+.hzg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}.hz{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:76px;padding:4px 2px;border-radius:13px;color:#fff;text-decoration:none;text-align:center;background:linear-gradient(160deg,var(--p),var(--r));border:1px solid rgba(255,255,255,.22);box-shadow:0 3px 10px rgba(0,0,0,.28)}
+.hz strong{font-size:27px;line-height:1.1;font-weight:800;letter-spacing:-.5px}.hz span{font-size:12.5px;line-height:1.15;font-weight:700}.hz svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.hz:active{transform:scale(.97)}
+.hzb{margin:12px 0 -3px;font-size:14px;font-weight:800;color:var(--sari)}.hzg.bugun .hz{background:#fff;color:var(--r);border:0}.hzg.bugun .hz span{color:#16324f}
+.hzg.iki{grid-template-columns:1.35fr 1fr 1fr}.vitrin{margin:0 0 10px;color:#fff;text-align:center}.slogan{position:relative;max-width:430px;margin:0 auto 5px;animation:yazil 1.5s ease-out both}.slogan img{display:block;width:100%;height:auto;filter:drop-shadow(0 2px 5px rgba(0,0,0,.45))}
+.slogan::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.9) 50%,transparent 58%) 160% 0/250% 100% no-repeat;-webkit-mask:url(ikon/slogan.svg) 0 0/100% 100%;mask:url(ikon/slogan.svg) 0 0/100% 100%;animation:isik 6s ease-in-out 2s infinite}@keyframes yazil{from{clip-path:inset(-10% 100% -10% 0)}to{clip-path:inset(-10% -5% -10% 0)}}@media(prefers-reduced-motion:reduce){.slogan{animation:none}.slogan::after{display:none}}
+.vitrin div:not(.slogan){display:flex;justify-content:space-around;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:11px;padding:4px 6px}.vitrin span{font-size:13px;font-weight:600}.vitrin strong{font-size:18px;color:var(--sari);margin-right:4px}.hzg.iki .hz{flex-direction:row;gap:6px;height:46px}.hzg.iki .hz span{font-size:13px}.hzg.iki .hz svg{width:23px;height:23px}
+@media(max-width:679px){.ana header{padding-top:calc(8px + env(safe-area-inset-top))}.ana header .ic{display:flex;align-items:center;justify-content:space-between;gap:10px}.ana .marka{gap:8px}.ana .marka img{width:54px;height:54px}.ana .marka b{font-size:23px}.ana .soz{flex:1 1 0;min-width:0;margin:0;max-width:170px}.ana .ara input{height:46px}.ana .ara svg{top:13px}}
+@media(min-width:680px){.hzg:not(.iki){grid-template-columns:repeat(8,1fr)}.hzg.bugun{grid-template-columns:repeat(4,1fr)!important}.slogan{max-width:560px}.hz{height:96px}.hz span{font-size:14px}.hzg.bugun .hz{flex-direction:row;gap:10px;height:60px}.ana .marka img{width:84px!important;height:84px!important}.yukkutu .btn-video,.yukkutu .btn-yukle,.yukkutu .btn-durum{flex:0 1 auto;padding:0 18px}}
 </style>
 </head>
 <body class="ana">
 <header id="ust"><div class="ic"><a class="marka" href="#"><img src="ikon/amblem_yazili.png" alt="FaruKimya amblemi"><div><b>Faru<i>Kimya</i></b></div></a><div class="soz"><img src="ikon/soz.svg?2" alt="Her öğrenci bir cevherdir" width="2188" height="236"></div></div></header>
 <nav class="gezin gizli" id="gezin"><div class="ic"></div></nav>
 <main class="ic">
-  <div class="yukkutu gizli" id="yukKutu"><button class="btn-video" id="ustVideo" type="button" aria-label="Tanıtım videosunu izle"><img src="video/tanitim3.jpg" alt=""><span><b>Tanıtım videosu</b>FaruKimya 2 dakikada: notlar, testler, animasyonlar</span><i></i></button><button class="btn-yukle" id="yukle" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.500 10 12 15.500 17.500 10M4 20.500h16"/></svg><i id="yukAd"></i></button><a class="btn-durum" id="ustDurum" href="durum/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.200 3.100z"/><path d="M9 8.5c0 4 2.5 6.5 6.5 6.5l.5-2-2-1-1 1c-1-.5-1.800-1.300-2.300-2.300l1-1-1-2z" style="fill:currentColor;stroke-width:.5"/></svg><i>WhatsApp'ta paylaş</i></a><p class="yol gizli" id="yukMetin"></p></div>
-  <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Konu arayınız: gazlar, iyonik bağ…" aria-label="Konu ara" autocomplete="off"></div>
+  <div class="vitrin" id="vitrin"></div>
+  <div class="ustsira">
+  <div class="ara" id="ara"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6.5"/><path d="M13.5 13.5 19 19"/></svg><input id="aranan" type="search" placeholder="Ara…" aria-label="Konu ara" autocomplete="off"></div>
+  <div class="yukkutu gizli" id="yukKutu"><button class="btn-video" id="ustVideo" type="button" aria-label="Tanıtım videosunu izle"><i></i><b>Tanıtım</b></button><button class="btn-yukle" id="yukle" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.500 10 12 15.500 17.500 10M4 20.500h16"/></svg><i id="yukAd"></i></button><a class="btn-durum" id="ustDurum" href="durum/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.200 3.100z"/><path d="M9 8.5c0 4 2.5 6.5 6.5 6.5l.5-2-2-1-1 1c-1-.5-1.800-1.300-2.300-2.300l1-1-1-2z" style="fill:currentColor;stroke-width:.5"/></svg><i>Paylaş</i></a><p class="yol gizli" id="yukMetin"></p></div>
+  </div>
+  <div class="hizli" id="hizli"></div>
   <div class="rol gizli" id="rol"><span>Size uygun dosyaları hazırlayabilmemiz için seçiniz:</span></div>
   <div class="duyuru gizli" id="uyari"></div>
   <div id="ev"></div>
@@ -388,7 +409,7 @@ function testKutusu(){
 }
 
 // Tanıtım videosu: dokununca tam ekran oynatılır; sayfa açılışında indirilmez.
-const TANITIM = 'video/tanitim3';   // video değişince yalnız bu ad ve üst kutudaki kapak görseli güncellenir
+const TANITIM = 'video/tanitim3';   // video değişince yalnız bu ad güncellenir
 $('ustVideo').addEventListener('click', () => {
   say('video/tanitim');
   const v = el('video'); v.src = TANITIM + '.mp4'; v.controls = true; v.autoplay = true; v.playsInline = true; v.poster = TANITIM + '.jpg';
@@ -611,7 +632,7 @@ function haberSayisi(s){
     return el('article', null, e, el('p', 'hbs', h.baslik), el('p', null, h.ozet), ...(h.kimya ? [el('p', 'hk', el('b', null, 'Kimyası ne? '), h.kimya)] : []), el('p', 'hkay', 'Kaynak: ', a)); }),
     el('p', 'hnot', 'Haberler kaynağından kendi cümlelerimizle özetlenir. Ayrıntı için kaynağa gidiniz.'));
 }
-fetch('bilim.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { BILIM = j; const k = $('koseler'); if(k) k.replaceWith(koseler()); }).catch(() => {});
+fetch('bilim.json', {cache: 'no-cache'}).then(r => r.json()).then(j => { BILIM = j; const k = $('koseler'); if(k){ k.replaceWith(koseler()); hizliCiz(); } }).catch(() => {});
 // Günü gelmiş en son kayıt; liste biterse son kayıt kalır.
 const guncelKayit = liste => { const b = bugunTR(); return liste.filter(x => x.gun <= b).sort((x, y) => y.gun.localeCompare(x.gun))[0]; };
 function hikaye(h, ad){
@@ -646,7 +667,21 @@ function koseler(){
   return kutu;
 }
 
-function evCiz(){
+// Ana sayfanın ilk ekranı: bütün bölümler tek bakışta. Bölüm düğmeleri sayfayı, "Bugün" düğmeleri aşağıdaki kutuyu açar.
+function hizliCiz(){
+  const kare = (k, ad, im, r, git) => { const b = BOLUM[k] || {}, a = el('a', 'hz', im.startsWith('M') ? simge(im) : el('strong', null, im), el('span', null, ad)); a.style.setProperty('--r', r || b.r); a.style.setProperty('--p', r || b.p); a.href = '#' + (git ? '' : k); if(git) a.addEventListener('click', e => { e.preventDefault(); git(); }); return a; };
+  const simge = d => { const t = document.createElement('div'); t.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + d + '"/></svg>'; return t.firstChild; };
+  const ac = (kutu, ad) => () => { const t = [...document.querySelectorAll(kutu + ' .gst')].find(x => x.querySelector('b').textContent === ad); if(!t) return; if(t.getAttribute('aria-expanded') !== 'true') t.click(); setTimeout(() => $(kutu.slice(1)).scrollIntoView({behavior: 'smooth', block: 'start'}), 60); };
+  const ders = el('div', 'hzg', kare('9', 'Sınıf', '9.'), kare('10', 'Sınıf', '10.'), kare('11', 'Sınıf', '11.'), kare('tyt', 'Kimya', 'TYT'), kare('ayt', 'Kimya', 'AYT'), kare('cikmis', 'Çıkmış Sorular', BOLUM.cikmis.im), kare('coz', 'Telefonda Çöz', BOLUM.coz.im), kare('animasyon', 'Animasyon', BOLUM.animasyon.im));
+  const gun = el('div', 'hzg bugun', kare('', 'Günün Sorusu', 'M9 9a3 3 0 1 1 4.500 2.600c-1 .6-1.500 1.200-1.500 2.400M12 17.500v.1M12 2.500a9.500 9.500 0 1 0 0 19 9.500 9.500 0 0 0 0-19', '#0f766e', ac('#gunun-sorusu', 'Günün Sorusu')), kare('', 'Günün Haberleri', 'M4 4h13v16H6a2 2 0 0 1-2-2zM17 9h3v9a2 2 0 0 1-2 2M7.500 8h6M7.500 12h6M7.500 16h4', '#047857', ac('#koseler', 'Günün Haberleri')), kare('', 'Günün Elementi', 'M4 3h16v18H4zM8 7h2M9 17V11h4.500M9 14h3.500', '#7a2fb5', () => { location.href = 'animasyon/elementler.html'; }), guncelKayit(BILIM.kahve || []) ? kare('', 'Pazar Kahvesi', 'M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10.500h1.500a2.500 2.500 0 0 1 0 5H17M8 3v2.500M12.500 3v2.500', '#8a4b1f', ac('#koseler', 'Pazar Kahvesi')) : kare('', 'Biliyor muydunuz?', 'M9 18h6M10 21h4M12 3a6 6 0 0 0-3.500 10.900V15.500h7v-1.600A6 6 0 0 0 12 3', '#be185d', ac('#koseler', 'Bunları biliyor muydunuz?')));
+  const alt = el('div', 'hzg iki', kare('ogretmen', 'Öğretmen Köşesi', BOLUM.ogretmen.im), kare('proje', 'Projeler', BOLUM.proje.im), kare('video', 'Videolar', BOLUM.video.im));
+  const og = rol() === 'ogretmen';
+  const ds = veri.dosyalar, say1 = f => ds.filter(f).length;
+  $('vitrin').replaceChildren(Object.assign(el('div', 'slogan'), {innerHTML: '<img src="ikon/slogan.svg" alt="Kimya artık elinizin altında">'}), el('div', null, ...[[say1(x => x.tur !== 'Animasyon' && !/testi$/.test(x.tur)), 'dosya'], [say1(x => /testi$/.test(x.tur)), 'test'], [say1(BOLUM.animasyon.sec), 'animasyon'], [videolari(BOLUM.video).length, 'video']].map(([n, a]) => el('span', null, el('strong', null, String(n)), a))));
+  $('hizli').replaceChildren(...(og ? [alt] : []), ders, el('p', 'hzb', 'Bugün ne var?'), gun, ...(og ? [] : [alt]));
+}
+
+function evCiz(){ hizliCiz();
   // Son yüklenenler: tarihe göre, aynı bölümden bir dosya
   const gorulen = new Set(), son = [...veri.dosyalar].sort((a, b) => b.tarih.localeCompare(a.tarih)).filter(x => { const g = x.grup.split(' · ')[0]; return !gorulen.has(g) && gorulen.add(g); }).slice(0, 6);
   // Öğretmen olduğunu belirten ziyaretçide öğretmen satırı en üstte yer alır.
@@ -655,7 +690,6 @@ function evCiz(){
   const ogr = rol() === 'ogretmen';
   $('ev').replaceChildren(
     ...(ogr ? [ogretmenler] : []),
-    el('div', 'genis', sira('Öğrenciler', '9', '10', '11'), sira("YKS'ye hazırlananlar", 'tyt', 'ayt', 'cikmis')),
     gunluk ? gununSorusu() : Object.assign(el('div', 'gizli'), {id: 'gunun'}),
     gununElementi(),
     ...[buHafta(), koseler()].filter(Boolean),
@@ -822,6 +856,8 @@ fetch('icerik.json', {cache:'no-cache'}).then(r => r.json()).then(j => { veri = 
 
 $('paylas').addEventListener('click', () => { const k = bolumu(); paylas(BOLUM[k] ? BOLUM[k].ad : ''); });
 
+// Arama kutusu ana sayfada kısa durur, dokununca bütün satıra yayılır.
+$('aranan').addEventListener('focus', () => $('ara').classList.add('genis-ara')); $('aranan').addEventListener('blur', () => setTimeout(() => $('ara').classList.remove('genis-ara'), 250));
 // Telefona yükleme
 let istek = null;
 const iosCihaz = /iphone|ipad|ipod/i.test(navigator.userAgent), androidCihaz = /android/i.test(navigator.userAgent);
@@ -832,13 +868,13 @@ let yuklendi = !!yuklu, yukYol = false;   // yukYol: elle yükleme adımları g�
 // Kutu ana sayfanın en üstündedir. Tarayıcı yükleme penceresi sunmuyorsa düğme elle yükleme adımlarını gösterir.
 function yukGoster(){
   const evde = !BOLUM[bolumu()] && !$('aranan').value.trim();
-  $('yukKutu').classList.toggle('gizli', !evde); $('altDurum').classList.toggle('gizli', evde);
+  $('yukKutu').classList.toggle('gizli', !evde); $('hizli').classList.toggle('gizli', !evde); $('vitrin').classList.toggle('gizli', !evde); $('altDurum').classList.toggle('gizli', evde);
   const telefon = iosCihaz || androidCihaz;
-  $('yukAd').textContent = telefon ? 'Telefona yükle' : 'Bilgisayara yükle';
+  $('yukAd').textContent = 'Yükle';
   $('yukMetin').classList.toggle('gizli', !yukYol);
   $('yukMetin').textContent = yuklendi && yukYol ? 'Uygulama bu cihazda yüklü. Başka bir cihaza yüklemek için o cihazda farukimya.github.io adresini açınız.' : !yukYol ? ''
     : iosCihaz ? (icTarayici ? '1) Bu tarayıcı yükleme yapamıyor, farukimya.github.io adresini Safari\'de açınız. ' : '1) Safari\'de açınız. ') + '2) Paylaş düğmesine (yukarı oklu kare) dokununuz. 3) Listeyi aşağı kaydırıp "Ana Ekrana Ekle"yi seçiniz. Bildirimler, uygulama ana ekrandan açıldığında kullanılabilir.'
-    : androidCihaz ? (icTarayici ? '1) Bu tarayıcı yükleme yapamıyor, sayfa Chrome\'da açılıyor. Açılmazsa farukimya.github.io adresini Chrome\'a yazınız. 2) Orada "Telefona yükle"ye yeniden dokununuz.' : '1) Sağ üstteki ⋮ menüsüne dokununuz. 2) "Ana ekrana ekle"yi ya da "Uygulamayı yükle"yi seçiniz. Menüde "Uygulamayı aç" yazıyorsa uygulama zaten yüklüdür.')
+    : androidCihaz ? (icTarayici ? '1) Bu tarayıcı yükleme yapamıyor, sayfa Chrome\'da açılıyor. Açılmazsa farukimya.github.io adresini Chrome\'a yazınız. 2) Orada "Yükle"ye yeniden dokununuz.' : '1) Sağ üstteki ⋮ menüsüne dokununuz. 2) "Ana ekrana ekle"yi ya da "Uygulamayı yükle"yi seçiniz. Menüde "Uygulamayı aç" yazıyorsa uygulama zaten yüklüdür.')
     : 'Sayfayı Chrome ya da Edge\'de açınız, adres çubuğunun sağındaki yükleme simgesine tıklayınız. Telefonunuza yüklemek için telefonda farukimya.github.io adresini açınız.';
 }
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); istek = e; yukGoster(); });
