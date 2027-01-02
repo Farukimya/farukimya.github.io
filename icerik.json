@@ -1004,6 +1004,34 @@
   },
   {
    "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Basamak 3 · Gazların Özellikleri ve Gaz Yasaları",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 23 soru",
+   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari.fk",
+   "tarih": "2027-01-02",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Basamak 4 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 16 soru",
+   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon.fk",
+   "tarih": "2027-01-02",
+   "grup": "10. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 6.5
+  },
+  {
+   "sinif": [
     11,
     "ogretmen"
    ],
@@ -2061,6 +2089,34 @@
   },
   {
    "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 3 · Gazların Özellikleri ve Gaz Yasaları",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.092,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    10,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 4 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.093,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
     "ogretmen"
    ],
    "tur": "Çalışma kâğıdı",
@@ -2123,6 +2179,32 @@
    "tarih": "2026-12-31",
    "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
    "sira": 1.1918,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 3 · Gazların Özellikleri ve Gaz Yasaları",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.0921,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "10. Sınıf · Basamak 4 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.0931,
    "bolum": "Maarif etkinlik kâğıtları"
   },
   {
@@ -2469,6 +2551,34 @@
    "bolum": "Maarif cevap kâğıtları",
    "grup": "Maarif cevap kâğıtları (öğretmen için)",
    "sira": 1.1918,
+   "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "10. Sınıf · Basamak 3 · Gazların Özellikleri ve Gaz Yasaları",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_10_Ders3_Gazlarin_Ozellikleri_ve_Gaz_Yasalari_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.0921,
+   "oku": true
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "10. Sınıf · Basamak 4 · İdeal Gaz Yasası, Difüzyon ve Efüzyon",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_10_Ders4_Ideal_Gaz_Difuzyon_ve_Efuzyon_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.0931,
    "oku": true
   },
   {
@@ -4008,6 +4118,6 @@
   "tuz": "PRc0PMHOlmW8swE6SlYZNg==",
   "tur": 600000,
   "kontrol": "ZeZ+0Lk+6WzOMI6ku178T8QbrDkjg2vgFJLMcdSDkfBBLOuEnw==",
-  "yazililar": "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"
+  "yazililar": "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"
  }
 }
