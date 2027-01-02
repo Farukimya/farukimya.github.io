@@ -1320,6 +1320,132 @@
   },
   {
    "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Asit-Baz 1 · Saf Suyun Otoiyonizasyonu ve pH",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 5 soru",
+   "yol": "dosya/FaruKimya_11_AsitBaz1_Saf_Suyun_Otoiyonizasyonu_ve_pH.fk",
+   "tarih": "2027-01-02",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Asit-Baz 2 · Asit-Baz Teorileri",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 6 soru",
+   "yol": "dosya/FaruKimya_11_AsitBaz2_Asit_Baz_Teorileri.fk",
+   "tarih": "2027-01-02",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Asit-Baz 3 · Asitlerin ve Bazların Kuvveti",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 8 soru",
+   "yol": "dosya/FaruKimya_11_AsitBaz3_Asitlerin_ve_Bazlarin_Kuvveti.fk",
+   "tarih": "2027-01-02",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Asit-Baz 4 · Nötralleşme ve Titrasyon",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 9 soru",
+   "yol": "dosya/FaruKimya_11_AsitBaz4_Notrallesme_ve_Titrasyon.fk",
+   "tarih": "2027-01-02",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Çözünürlük 1 · Çözünürlük Dengesi ve Molar Çözünürlük",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 11 soru",
+   "yol": "dosya/FaruKimya_11_Cozunurluk1_Cozunurluk_Dengesi_ve_Molar_Cozunurluk.fk",
+   "tarih": "2027-01-02",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Çözünürlük 2 · Çözünürlüğe Etki Eden Faktörler",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 10 soru",
+   "yol": "dosya/FaruKimya_11_Cozunurluk2_Cozunurluge_Etki_Eden_Faktorler.fk",
+   "tarih": "2027-01-02",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Sürdürülebilirlik 1 · Yeşil Hidrojen Enerjisi",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 5 soru",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik1_Yesil_Hidrojen_Enerjisi.fk",
+   "tarih": "2027-01-02",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Sürdürülebilirlik 2 · Nanoteknolojik Ürünler",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 4 soru",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik2_Nanoteknolojik_Urunler.fk",
+   "tarih": "2027-01-02",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Ders anlatımı",
+   "baslik": "Sürdürülebilirlik 3 · Mikroplastik ve Nanoplastikler",
+   "alt": "Ders modülü · konu anlatımı, çözümlü örnekler, 4 soru",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik3_Mikroplastik_ve_Nanoplastikler.fk",
+   "tarih": "2027-01-02",
+   "grup": "11. sınıf · Ders anlatımı",
+   "bolum": "Ders anlatımı",
+   "sira": 7.5
+  },
+  {
+   "sinif": [
     "tyt",
     "ogretmen"
    ],
@@ -4214,6 +4340,375 @@
    "sira": 2.0,
    "bolum": "Animasyon",
    "anahtar": "element periyodik tablo sodyum demir iyot günün elementi bilmece tanıtım"
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 1 · Saf Suyun Otoiyonizasyonu ve pH",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_AsitBaz1_Saf_Suyun_Otoiyonizasyonu_ve_pH_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.192,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 1 · Saf Suyun Otoiyonizasyonu ve pH",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_AsitBaz1_Saf_Suyun_Otoiyonizasyonu_ve_pH_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.192,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 1 · Saf Suyun Otoiyonizasyonu ve pH",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_AsitBaz1_Saf_Suyun_Otoiyonizasyonu_ve_pH_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.192,
+   "oku": true
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 2 · Asit-Baz Teorileri",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_AsitBaz2_Asit_Baz_Teorileri_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1922,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 2 · Asit-Baz Teorileri",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_AsitBaz2_Asit_Baz_Teorileri_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1922,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 2 · Asit-Baz Teorileri",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_AsitBaz2_Asit_Baz_Teorileri_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1922,
+   "oku": true
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 3 · Asitlerin ve Bazların Kuvveti",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_AsitBaz3_Asitlerin_ve_Bazlarin_Kuvveti_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1924,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 3 · Asitlerin ve Bazların Kuvveti",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_AsitBaz3_Asitlerin_ve_Bazlarin_Kuvveti_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1924,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 3 · Asitlerin ve Bazların Kuvveti",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_AsitBaz3_Asitlerin_ve_Bazlarin_Kuvveti_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1924,
+   "oku": true
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 4 · Nötralleşme ve Titrasyon",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_AsitBaz4_Notrallesme_ve_Titrasyon_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1926,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 4 · Nötralleşme ve Titrasyon",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_AsitBaz4_Notrallesme_ve_Titrasyon_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1926,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Asit-Baz 4 · Nötralleşme ve Titrasyon",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_AsitBaz4_Notrallesme_ve_Titrasyon_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1926,
+   "oku": true
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Çözünürlük 1 · Çözünürlük Dengesi ve Molar Çözünürlük",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_Cozunurluk1_Cozunurluk_Dengesi_ve_Molar_Cozunurluk_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1928,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Çözünürlük 1 · Çözünürlük Dengesi ve Molar Çözünürlük",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_Cozunurluk1_Cozunurluk_Dengesi_ve_Molar_Cozunurluk_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1928,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Çözünürlük 1 · Çözünürlük Dengesi ve Molar Çözünürlük",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Cozunurluk1_Cozunurluk_Dengesi_ve_Molar_Cozunurluk_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1928,
+   "oku": true
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Çözünürlük 2 · Çözünürlüğe Etki Eden Faktörler",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_Cozunurluk2_Cozunurluge_Etki_Eden_Faktorler_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.193,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Çözünürlük 2 · Çözünürlüğe Etki Eden Faktörler",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_Cozunurluk2_Cozunurluge_Etki_Eden_Faktorler_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.193,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Çözünürlük 2 · Çözünürlüğe Etki Eden Faktörler",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Cozunurluk2_Cozunurluge_Etki_Eden_Faktorler_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.193,
+   "oku": true
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Sürdürülebilirlik 1 · Yeşil Hidrojen Enerjisi",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik1_Yesil_Hidrojen_Enerjisi_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1932,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Sürdürülebilirlik 1 · Yeşil Hidrojen Enerjisi",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik1_Yesil_Hidrojen_Enerjisi_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1932,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Sürdürülebilirlik 1 · Yeşil Hidrojen Enerjisi",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik1_Yesil_Hidrojen_Enerjisi_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1932,
+   "oku": true
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Sürdürülebilirlik 2 · Nanoteknolojik Ürünler",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik2_Nanoteknolojik_Urunler_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1934,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Sürdürülebilirlik 2 · Nanoteknolojik Ürünler",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik2_Nanoteknolojik_Urunler_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1934,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Sürdürülebilirlik 2 · Nanoteknolojik Ürünler",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik2_Nanoteknolojik_Urunler_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1934,
+   "oku": true
+  },
+  {
+   "sinif": [
+    11,
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Sürdürülebilirlik 3 · Mikroplastik ve Nanoplastikler",
+   "alt": "Konu özeti, kavram yanılgıları ve test; cevapsız",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik3_Mikroplastik_ve_Nanoplastikler_Ozet_ve_Test.pdf",
+   "tarih": "2027-01-02",
+   "grup": "Klasik özet ve test kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1936,
+   "bolum": "Klasik özet ve test kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Çalışma kâğıdı",
+   "baslik": "11. Sınıf · Sürdürülebilirlik 3 · Mikroplastik ve Nanoplastikler",
+   "alt": "Merak sorusu, Bil bakalım ve Sıra sende; yazma satırlı, cevapsız",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik3_Mikroplastik_ve_Nanoplastikler_Calisma_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "grup": "Maarif etkinlik kâğıtları (sınıfta öğrencilere çoğaltılıp dağıtılabilir)",
+   "sira": 1.1936,
+   "bolum": "Maarif etkinlik kâğıtları"
+  },
+  {
+   "sinif": [
+    "ogretmen"
+   ],
+   "tur": "Cevap kâğıdı",
+   "baslik": "11. Sınıf · Sürdürülebilirlik 3 · Mikroplastik ve Nanoplastikler",
+   "alt": "Merak sorusu, Bil bakalım, Sıra sende ve yanlışı düzeltelim cevapları; test anahtarı",
+   "yol": "dosya/FaruKimya_11_Surdurulebilirlik3_Mikroplastik_ve_Nanoplastikler_Cevap_Kagidi.pdf.og",
+   "tarih": "2027-01-02",
+   "bolum": "Maarif cevap kâğıtları",
+   "grup": "Maarif cevap kâğıtları (öğretmen için)",
+   "sira": 1.1936,
+   "oku": true
   }
  ],
  "videolar": [
@@ -4503,6 +4998,6 @@
   "tuz": "PRc0PMHOlmW8swE6SlYZNg==",
   "tur": 600000,
   "kontrol": "ZeZ+0Lk+6WzOMI6ku178T8QbrDkjg2vgFJLMcdSDkfBBLOuEnw==",
-  "yazililar": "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"
+  "yazililar": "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"
  }
 }
